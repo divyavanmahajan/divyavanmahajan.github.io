@@ -2528,5 +2528,9 @@
   "ai-economics",
   "nvidia",
   "anthropic"
+ ],
+ "2026-11-29-the-personal-software-people-are-actually-building-with-ai": [
+  "agents",
+  "ai-coding"
  ]
 }
