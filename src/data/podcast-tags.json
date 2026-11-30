@@ -4381,6 +4381,11 @@
   "nvidia",
   "hugging-face"
  ],
+ "cognitive-revolution/2026-11-28-1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-eve": [
+  "ai-coding",
+  "ai-safety",
+  "models-and-benchmarks"
+ ],
  "dwarkesh/2020-07-10-tyler-cowen-the-great-reset": [
   "economics-and-crypto"
  ],
@@ -7684,6 +7689,12 @@
   "ai-coding",
   "anthropic"
  ],
+ "turing-post/2026-11-29-what-does-ai-abundance-actually-mean-google-deepmind-s-alex-imas-on-jo": [
+  "agents",
+  "jobs-and-work",
+  "economics-and-crypto",
+  "google"
+ ],
  "epoch-ai/2025-01-16-ai-in-2030-scaling-bottlenecks-and-explosive-growth": [
   "infrastructure-and-chips",
   "models-and-benchmarks",
@@ -9648,5 +9659,10 @@
   "nvidia",
   "openai"
  ],
- "moonshots-diamandis/2026-11-26-thanksgiving-special-the-moments-that-almost-ended-us-and-why-were-gra": []
+ "moonshots-diamandis/2026-11-26-thanksgiving-special-the-moments-that-almost-ended-us-and-why-were-gra": [],
+ "moonshots-diamandis/2026-11-28-can-the-glp-1-market-outpace-the-ai-market-inside-the-coming-longevity": [
+  "ai-for-science",
+  "models-and-benchmarks",
+  "science"
+ ]
 }

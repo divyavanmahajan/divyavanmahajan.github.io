@@ -1021,6 +1021,7 @@
   "cognitive-revolution/2026-11-14-ai-the-modern-enigma-nathan-s-keynote-at-it-revolution-s-enterprise-ai": "extraction",
   "cognitive-revolution/2026-11-21-spend-the-lead-on-safety-biden-ai-advisors-ben-buchanan-tantum-collins": "extraction",
   "cognitive-revolution/2026-11-26-ai-am-number-must-go-up-christiano-s-warning-jensen-s-return-givedirec": "extraction",
+  "cognitive-revolution/2026-11-28-1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-eve": "extraction",
   "dwarkesh/2020-07-10-tyler-cowen-the-great-reset": "extraction",
   "dwarkesh/2022-01-31-david-deutsch-ai-america-fun-bayes": "extraction",
   "dwarkesh/2022-07-05-sam-bankman-fried-crypto-altruism-and-leadership": "extraction",
@@ -1867,6 +1868,7 @@
   "turing-post/2026-10-08-i-tried-openai-dots-how-much-can-i-hand-over": "extraction",
   "turing-post/2026-10-09-peter-norvig-disagrees-with-yann-lecun-here-s-why": "extraction",
   "turing-post/2026-11-19-simon-willison-on-ai-coding-agents-and-weird-software": "extraction",
+  "turing-post/2026-11-29-what-does-ai-abundance-actually-mean-google-deepmind-s-alex-imas-on-jo": "extraction",
   "epoch-ai/2025-01-16-ai-in-2030-scaling-bottlenecks-and-explosive-growth": "extraction",
   "epoch-ai/2025-03-28-is-it-3-years-or-3-decades-away-disagreements-on-agi-timelines": "extraction",
   "epoch-ai/2025-09-05-forecasting-ai-progress-until-2040": "extraction",
@@ -2309,7 +2311,8 @@
   "moonshots-diamandis/2026-11-19-anthropics-1-4t-ipo-the-biggest-wealth-event-in-human-history": "extraction",
   "moonshots-diamandis/2026-11-22-ai-market-shocks-anthropics-stock-slide-gemini-releases-and-elons-435m": "extraction",
   "moonshots-diamandis/2026-11-24-jensen-huang-is-back-inside-nvidias-1-trillion-comeback-after-11-days": "extraction",
-  "moonshots-diamandis/2026-11-26-thanksgiving-special-the-moments-that-almost-ended-us-and-why-were-gra": "extraction"
+  "moonshots-diamandis/2026-11-26-thanksgiving-special-the-moments-that-almost-ended-us-and-why-were-gra": "extraction",
+  "moonshots-diamandis/2026-11-28-can-the-glp-1-market-outpace-the-ai-market-inside-the-coming-longevity": "extraction"
  },
  "topics": {
   "machine-learning": {
@@ -3497,22 +3500,22 @@
     ]
    },
    "turing-post": {
-    "extractionEpisodes": 2,
+    "extractionEpisodes": 3,
     "related": [
      {
-      "name": "AI talent and lab reorganization",
+      "name": "AI agents",
       "kind": "concept",
       "central": 1,
-      "mentions": 1
+      "mentions": 2
      },
      {
-      "name": "Ammaar Reshi",
-      "kind": "person",
+      "name": "AI and jobs",
+      "kind": "concept",
       "central": 1,
-      "mentions": 1
+      "mentions": 2
      },
      {
-      "name": "Automated AI research",
+      "name": "AI and inequality",
       "kind": "concept",
       "central": 1,
       "mentions": 1
@@ -3660,7 +3663,7 @@
     ]
    },
    "cognitive-revolution": {
-    "extractionEpisodes": 152,
+    "extractionEpisodes": 153,
     "related": [
      {
       "name": "GPT-4",
@@ -4030,23 +4033,23 @@
     ]
    },
    "turing-post": {
-    "extractionEpisodes": 2,
+    "extractionEpisodes": 3,
     "related": [
      {
-      "name": "Choice Suite",
-      "kind": "product",
+      "name": "AI and jobs",
+      "kind": "concept",
       "central": 1,
-      "mentions": 1
+      "mentions": 2
      },
      {
-      "name": "Corporate corruption",
+      "name": "AI agents",
       "kind": "concept",
       "central": 1,
       "mentions": 1
      },
      {
-      "name": "Eric Ries",
-      "kind": "person",
+      "name": "AI and inequality",
+      "kind": "concept",
       "central": 1,
       "mentions": 1
      }
@@ -4563,7 +4566,7 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 28,
+    "extractionEpisodes": 29,
     "related": [
      {
       "name": "AI and jobs",
@@ -4657,7 +4660,7 @@
     ]
    },
    "cognitive-revolution": {
-    "extractionEpisodes": 54,
+    "extractionEpisodes": 55,
     "related": [
      {
       "name": "Recursive self-improvement",
@@ -4818,7 +4821,7 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 12,
+    "extractionEpisodes": 13,
     "related": [
      {
       "name": "AI and jobs",
@@ -4827,16 +4830,16 @@
       "mentions": 7
      },
      {
-      "name": "AI agents",
-      "kind": "concept",
-      "central": 1,
-      "mentions": 4
+      "name": "Life Biosciences",
+      "kind": "company",
+      "central": 2,
+      "mentions": 3
      },
      {
-      "name": "Emad Mostaque",
+      "name": "David Sinclair",
       "kind": "person",
-      "central": 1,
-      "mentions": 4
+      "central": 2,
+      "mentions": 2
      }
     ]
    },
@@ -6072,23 +6075,23 @@
     ]
    },
    "turing-post": {
-    "extractionEpisodes": 3,
+    "extractionEpisodes": 4,
     "related": [
      {
-      "name": "Artificial Intelligence: A Modern Approach",
-      "kind": "publication",
-      "central": 1,
-      "mentions": 1
-     },
-     {
-      "name": "CK-12 Foundation",
-      "kind": "organization",
-      "central": 1,
-      "mentions": 1
-     },
-     {
-      "name": "Corporate corruption",
+      "name": "AI agents",
       "kind": "concept",
+      "central": 1,
+      "mentions": 2
+     },
+     {
+      "name": "AI and inequality",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Alex Imas",
+      "kind": "person",
       "central": 1,
       "mentions": 1
      }
@@ -7535,13 +7538,13 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 49,
+    "extractionEpisodes": 50,
     "related": [
      {
       "name": "David Sinclair",
       "kind": "person",
-      "central": 6,
-      "mentions": 8
+      "central": 7,
+      "mentions": 9
      },
      {
       "name": "Abundance",
@@ -7955,7 +7958,7 @@
     ]
    },
    "cognitive-revolution": {
-    "extractionEpisodes": 39,
+    "extractionEpisodes": 40,
     "related": [
      {
       "name": "AI and jobs",
@@ -7964,16 +7967,16 @@
       "mentions": 7
      },
      {
-      "name": "Logan Kilpatrick",
-      "kind": "person",
+      "name": "Formal verification",
+      "kind": "concept",
       "central": 3,
       "mentions": 3
      },
      {
-      "name": "AI agents",
-      "kind": "concept",
-      "central": 2,
-      "mentions": 12
+      "name": "Logan Kilpatrick",
+      "kind": "person",
+      "central": 3,
+      "mentions": 3
      }
     ]
    },
@@ -8139,7 +8142,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 185,
+    "extractionEpisodes": 186,
     "related": [
      {
       "name": "AI agents",
@@ -8977,12 +8980,18 @@
     ]
    },
    "turing-post": {
-    "extractionEpisodes": 9,
+    "extractionEpisodes": 10,
     "related": [
      {
       "name": "Agentic coding",
       "kind": "concept",
       "central": 2,
+      "mentions": 3
+     },
+     {
+      "name": "AI and jobs",
+      "kind": "concept",
+      "central": 1,
       "mentions": 2
      },
      {
@@ -8990,12 +8999,6 @@
       "kind": "concept",
       "central": 1,
       "mentions": 2
-     },
-     {
-      "name": "AI builders",
-      "kind": "concept",
-      "central": 1,
-      "mentions": 1
      }
     ]
    },
@@ -9092,7 +9095,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 132,
+    "extractionEpisodes": 133,
     "related": [
      {
       "name": "Enterprise AI adoption",
