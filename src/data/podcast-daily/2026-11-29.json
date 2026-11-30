@@ -1,0 +1,72 @@
+{
+ "date": "2026-11-29",
+ "month": "2026-11",
+ "weekday": "Sunday",
+ "generated": "2026-11-30",
+ "episodeCount": 2,
+ "counts": {
+  "aidb": 1,
+  "turing-post": 1
+ },
+ "headline": "NLW surveyed the personal software people are building with AI, finding that six of 14 cases were home-built CRMs. On Turing Post, Google DeepMind's Alex Imas argued that coders are becoming managers of agents and that demand for them is still rising.",
+ "themes": [
+  {
+   "title": "Personal software and home-built CRMs",
+   "body": "NLW reviews 14 cases of individuals and small teams building their own software, and six of them rebuilt a CRM. One founder of a French training center built his own after agencies quoted 50 to 100k with a six-month minimum. NLW expects SaaS to persist but predicts a flowering of custom software experimentation, while flagging maintenance, sharing, cost and security problems.",
+   "eps": [
+    "aidb/2026-11-29-the-personal-software-people-are-actually-building-with-ai"
+   ]
+  },
+  {
+   "title": "Butlers, gardeners and agent managers",
+   "body": "NLW draws on Nicholas Sherrier's essay: butler agents serve one person, while gardener agents tend a shared space such as a code base, CRM or company brain that outlives its workers. The test is whether the agent leaves with a departing employee. On Turing Post, Alex Imas makes a similar point about work, saying that hiring a coder now essentially means hiring a manager of agents.",
+   "eps": [
+    "aidb/2026-11-29-the-personal-software-people-are-actually-building-with-ai",
+    "turing-post/2026-11-29-what-does-ai-abundance-actually-mean-google-deepmind-s-alex-imas-on-jo"
+   ]
+  },
+  {
+   "title": "What AI abundance means for jobs",
+   "body": "Imas, director of AGI economics at Google DeepMind, defines abundance as plentiful supply plus people having enough money to buy what they need, and argues AI enables it because expertise can be replicated at the cost of compute. He says data so far show AI has not wiped out coding jobs, and that his AGI levels are defined by economic tasks rather than test scores.",
+   "eps": [
+    "turing-post/2026-11-29-what-does-ai-abundance-actually-mean-google-deepmind-s-alex-imas-on-jo"
+   ]
+  }
+ ],
+ "whyItMatters": "As teams build their own tools and agents on shared systems such as CRMs and code bases, technology leaders should decide which agents serve individuals and which tend shared assets, and govern the shared ones like any other enterprise system.",
+ "themesEpisodeCount": 2,
+ "episodes": [
+  {
+   "key": "aidb/2026-11-29-the-personal-software-people-are-actually-building-with-ai",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-11-29",
+   "slug": "the-personal-software-people-are-actually-building-with-ai",
+   "title": "The Personal Software People Are Actually Building With AI",
+   "url": "https://www.patreon.com/posts/176706279",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "NLW revisits whether people will use AI to build custom personal software, using Nicholas Sherrier's butler-versus-gardener agent framework. He surveys about 14 examples, many of them self-built CRMs, and covers problems with speed, maintenance, sharing, cost and security. He concludes SaaS will persist but custom software experimentation by individuals and small teams will flourish.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "turing-post/2026-11-29-what-does-ai-abundance-actually-mean-google-deepmind-s-alex-imas-on-jo",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-11-29",
+   "slug": "what-does-ai-abundance-actually-mean-google-deepmind-s-alex-imas-on-jo",
+   "title": "What Does AI Abundance Actually Mean? Google DeepMind's Alex Imas on Jobs, Agents, and Who Gets to Benefit",
+   "url": "https://www.turingpost.com/p/what-does-ai-abundance-actually-mean-google-deepmind-s-alex-imas-on-jobs-agents-and-who-gets-to-bene",
+   "youtube": "https://www.youtube.com/watch?v=0Y99PYTaHyI",
+   "guests": [
+    "Alex"
+   ],
+   "durationMin": null,
+   "summary": "Ksenia Se interviews Alex Imas, director of AGI economics at Google DeepMind, on what radical abundance means economically and his framework of AGI levels. They discuss coders becoming managers of agents, elasticity of demand as missing data for labor forecasts, Project ATLAS, AI agents and behavioral biases, tacit knowledge, and the distribution of AI gains.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

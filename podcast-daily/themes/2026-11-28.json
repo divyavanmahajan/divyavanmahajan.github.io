@@ -1,0 +1,23 @@
+{
+ "date": "2026-11-28",
+ "episodeCount": 2,
+ "headline": "Lovable CTO Fabian Hedin told The Cognitive Revolution that software is now a hundred times cheaper to build, with 1.2 million new projects a week on Lovable. Moonshots compared Eli Lilly's GLP-1 revenue with Anthropic's and heard David Sinclair describe AI-assisted drug screening for longevity.",
+ "themes": [
+  {
+   "title": "Cheap software and who builds it",
+   "body": "Fabian Hedin says building software is now a hundred times faster and cheaper: a prototype that once took weeks and thousands of dollars now takes a day and twenty dollars. He says over 70 million projects have been built on Lovable, with 1.2 million new ones a week, and argues this means far more niche software gets built that would never otherwise have existed.",
+   "eps": ["cognitive-revolution/2026-11-28"]
+  },
+  {
+   "title": "Enterprise controls and security",
+   "body": "Hedin says employees at two-thirds of Fortune 500 companies have tried Lovable, and calls enterprise controls red tape that usually exists for good reasons. He compares today's security situation to Murphy's law. Lovable scans every project for free, creates row-level security rules for the databases it builds, and formally verifies whether app data is reachable rather than relying on tests.",
+   "eps": ["cognitive-revolution/2026-11-28"]
+  },
+  {
+   "title": "Longevity as a market next to AI",
+   "body": "Peter Diamandis says Eli Lilly booked $24.4 billion in revenue last quarter against Anthropic's $17 billion, and that tirzepatide sold $44 billion in nine months. David Sinclair says AI lets his lab screen 60 billion virtual molecules against known targets, and that federal funding cuts took his lab budget to zero before a donor group, Friends of Sinclair Lab, stepped in.",
+   "eps": ["moonshots-diamandis/2026-11-28"]
+  }
+ ],
+ "whyItMatters": "If AI tools let business users build working applications in a day, technology leaders need security scanning, data-access rules and governance that apply to that software by default instead of reviewing each app by hand."
+}

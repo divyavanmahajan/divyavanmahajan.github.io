@@ -1,0 +1,73 @@
+{
+ "date": "2026-11-28",
+ "month": "2026-11",
+ "weekday": "Saturday",
+ "generated": "2026-11-30",
+ "episodeCount": 2,
+ "counts": {
+  "cognitive-revolution": 1,
+  "moonshots-diamandis": 1
+ },
+ "headline": "Lovable CTO Fabian Hedin told The Cognitive Revolution that software is now a hundred times cheaper to build, with 1.2 million new projects a week on Lovable. Moonshots compared Eli Lilly's GLP-1 revenue with Anthropic's and heard David Sinclair describe AI-assisted drug screening for longevity.",
+ "themes": [
+  {
+   "title": "Cheap software and who builds it",
+   "body": "Fabian Hedin says building software is now a hundred times faster and cheaper: a prototype that once took weeks and thousands of dollars now takes a day and twenty dollars. He says over 70 million projects have been built on Lovable, with 1.2 million new ones a week, and argues this means far more niche software gets built that would never otherwise have existed.",
+   "eps": [
+    "cognitive-revolution/2026-11-28-1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-eve"
+   ]
+  },
+  {
+   "title": "Enterprise controls and security",
+   "body": "Hedin says employees at two-thirds of Fortune 500 companies have tried Lovable, and calls enterprise controls red tape that usually exists for good reasons. He compares today's security situation to Murphy's law. Lovable scans every project for free, creates row-level security rules for the databases it builds, and formally verifies whether app data is reachable rather than relying on tests.",
+   "eps": [
+    "cognitive-revolution/2026-11-28-1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-eve"
+   ]
+  },
+  {
+   "title": "Longevity as a market next to AI",
+   "body": "Peter Diamandis says Eli Lilly booked $24.4 billion in revenue last quarter against Anthropic's $17 billion, and that tirzepatide sold $44 billion in nine months. David Sinclair says AI lets his lab screen 60 billion virtual molecules against known targets, and that federal funding cuts took his lab budget to zero before a donor group, Friends of Sinclair Lab, stepped in.",
+   "eps": [
+    "moonshots-diamandis/2026-11-28-can-the-glp-1-market-outpace-the-ai-market-inside-the-coming-longevity"
+   ]
+  }
+ ],
+ "whyItMatters": "If AI tools let business users build working applications in a day, technology leaders need security scanning, data-access rules and governance that apply to that software by default instead of reviewing each app by hand.",
+ "themesEpisodeCount": 2,
+ "episodes": [
+  {
+   "key": "cognitive-revolution/2026-11-28-1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-eve",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-11-28",
+   "slug": "1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-eve",
+   "title": "1M+ Projects a Week, $600M ARR: Lovable CTO Fabian Hedin on Empowering Everyone to Shape the World",
+   "url": "https://www.cognitiverevolution.ai/1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-everyone-to-shape-the-world/",
+   "youtube": "https://www.youtube.com/watch?v=Bh17p93s8O4",
+   "guests": [
+    "Fabian Hedin"
+   ],
+   "durationMin": 92,
+   "summary": "Nathan Labenz interviews Lovable co-founder and CTO Fabian Hedin about Lovable's scale ($600M ARR, 1.2M new projects a week), how far cheaper software empowers new builders, and enterprise governance. They cover automated security, formal verification of database access rules, AIUC certification, business-execution agents, TanStack Start, model routing, the SaaSpocalypse, lab relationships, European sovereignty, competition and AI risk.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-11-28-can-the-glp-1-market-outpace-the-ai-market-inside-the-coming-longevity",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-11-28",
+   "slug": "can-the-glp-1-market-outpace-the-ai-market-inside-the-coming-longevity",
+   "title": "Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom With David Sinclair | #317",
+   "url": "https://www.youtube.com/watch?v=svdww-tW3Ys",
+   "youtube": "https://www.youtube.com/watch?v=svdww-tW3Ys",
+   "guests": [
+    "David Sinclair"
+   ],
+   "durationMin": 124,
+   "summary": "Peter Diamandis and the Moonshot Mates interview Harvard geneticist David Sinclair, opening with a comparison of Eli Lilly's GLP-1 revenues to Anthropic's. They discuss the ER-100 human trial, the oral SL-100 cocktail, the information theory of aging, AI-driven drug discovery and frontier-lab collaborations, and the Friends of Sinclair Lab funding model. They also cover longevity escape velocity, regulation, euthanasia and cryonics.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}
