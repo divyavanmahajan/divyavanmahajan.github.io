@@ -2312,7 +2312,17 @@
   "moonshots-diamandis/2026-11-22-ai-market-shocks-anthropics-stock-slide-gemini-releases-and-elons-435m": "extraction",
   "moonshots-diamandis/2026-11-24-jensen-huang-is-back-inside-nvidias-1-trillion-comeback-after-11-days": "extraction",
   "moonshots-diamandis/2026-11-26-thanksgiving-special-the-moments-that-almost-ended-us-and-why-were-gra": "extraction",
-  "moonshots-diamandis/2026-11-28-can-the-glp-1-market-outpace-the-ai-market-inside-the-coming-longevity": "extraction"
+  "moonshots-diamandis/2026-11-28-can-the-glp-1-market-outpace-the-ai-market-inside-the-coming-longevity": "extraction",
+  "mckinsey/2026-09-03-made-in-america-again-rethinking-us-manufacturing-resilience": "extraction",
+  "mckinsey/2026-09-10-is-progress-behind-us-or-is-plenty-still-possible": "extraction",
+  "mckinsey/2026-09-17-why-transformations-stall-and-where-only-ceos-make-the-difference": "extraction",
+  "mckinsey/2026-09-24-democratized-superintelligence-is-coming-the-world-needs-to-get-ready": "extraction",
+  "mckinsey/2026-10-08-the-playbook-for-seeing-around-geopolitical-corners": "extraction",
+  "mckinsey/2026-10-15-place-purpose-and-the-path-to-economic-mobility": "extraction",
+  "mckinsey/2026-10-22-what-trends-are-influencing-the-food-and-beverage-industry": "extraction",
+  "mckinsey/2026-10-29-the-algorithm-isnt-the-advantage-the-team-is": "extraction",
+  "mckinsey/2026-11-05-beauty-redefined": "extraction",
+  "mckinsey/2026-11-13-always-orbiting-how-consumers-plan-travel-experiences-now": "extraction"
  },
  "topics": {
   "machine-learning": {
@@ -2755,6 +2765,29 @@
      }
     ]
    },
+   "mckinsey": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "AI agents",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Bret Taylor",
+      "kind": "person",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Cybersecurity",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
    "ai-daily-brief": {
     "extractionEpisodes": 77,
     "related": [
@@ -2987,8 +3020,31 @@
      }
     ]
    },
+   "mckinsey": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "Achilles heel imports",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "McKinsey Global Institute",
+      "kind": "organization",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Ramp-up factor",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
    "ai-daily-brief": {
-    "extractionEpisodes": 67,
+    "extractionEpisodes": 69,
     "related": [
      {
       "name": "Data centers and power",
@@ -3006,7 +3062,7 @@
       "name": "AI bubble",
       "kind": "concept",
       "central": 3,
-      "mentions": 13
+      "mentions": 14
      }
     ]
    }
@@ -3869,8 +3925,31 @@
      }
     ]
    },
+   "mckinsey": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "AI agents",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Bret Taylor",
+      "kind": "person",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Cybersecurity",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
    "ai-daily-brief": {
-    "extractionEpisodes": 44,
+    "extractionEpisodes": 45,
     "related": [
      {
       "name": "OpenClaw",
@@ -4123,6 +4202,29 @@
       "mentions": 6
      }
     ]
+   },
+   "mckinsey": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "A Century of Plenty",
+      "kind": "publication",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Abundance",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Chris Bradley",
+      "kind": "person",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
    }
   },
   "enterprise-adoption": {
@@ -4307,6 +4409,29 @@
       "kind": "concept",
       "central": 1,
       "mentions": 2
+     }
+    ]
+   },
+   "mckinsey": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "Consumer behavior",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Duncan Miller",
+      "kind": "person",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Frank Sänger",
+      "kind": "person",
+      "central": 1,
+      "mentions": 1
      }
     ]
    },
@@ -5703,13 +5828,13 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 123,
+    "extractionEpisodes": 124,
     "related": [
      {
       "name": "Anthropic",
       "kind": "company",
-      "central": 19,
-      "mentions": 54
+      "central": 20,
+      "mentions": 55
      },
      {
       "name": "AI bubble",
@@ -7745,6 +7870,29 @@
       "mentions": 1
      }
     ]
+   },
+   "mckinsey": {
+    "extractionEpisodes": 2,
+    "related": [
+     {
+      "name": "Achilles heel imports",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "AI in geopolitical risk assessment",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Foresight tools",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
    }
   },
   "interpretability": {
@@ -8816,8 +8964,31 @@
      }
     ]
    },
+   "mckinsey": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "Credit underwriting",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Explainable AI",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Fair lending",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
    "ai-daily-brief": {
-    "extractionEpisodes": 41,
+    "extractionEpisodes": 42,
     "related": [
      {
       "name": "Personal AI agents",
@@ -9091,6 +9262,29 @@
       "kind": "concept",
       "central": 3,
       "mentions": 4
+     }
+    ]
+   },
+   "mckinsey": {
+    "extractionEpisodes": 3,
+    "related": [
+     {
+      "name": "Consumer behavior",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 2
+     },
+     {
+      "name": "Alex Gersovitz",
+      "kind": "person",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Alexis Wolfer",
+      "kind": "person",
+      "central": 1,
+      "mentions": 1
      }
     ]
    },
@@ -10209,13 +10403,13 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 149,
+    "extractionEpisodes": 151,
     "related": [
      {
       "name": "OpenAI",
       "kind": "company",
-      "central": 20,
-      "mentions": 71
+      "central": 21,
+      "mentions": 73
      },
      {
       "name": "AI and jobs",

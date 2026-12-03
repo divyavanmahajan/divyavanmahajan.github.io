@@ -9664,5 +9664,34 @@
   "ai-for-science",
   "models-and-benchmarks",
   "science"
+ ],
+ "mckinsey/2026-09-03-made-in-america-again-rethinking-us-manufacturing-resilience": [
+  "policy-and-regulation",
+  "history-and-geopolitics"
+ ],
+ "mckinsey/2026-09-10-is-progress-behind-us-or-is-plenty-still-possible": [
+  "economics-and-crypto"
+ ],
+ "mckinsey/2026-09-17-why-transformations-stall-and-where-only-ceos-make-the-difference": [],
+ "mckinsey/2026-09-24-democratized-superintelligence-is-coming-the-world-needs-to-get-ready": [
+  "agents",
+  "ai-safety",
+  "infrastructure-and-chips"
+ ],
+ "mckinsey/2026-10-08-the-playbook-for-seeing-around-geopolitical-corners": [
+  "history-and-geopolitics"
+ ],
+ "mckinsey/2026-10-15-place-purpose-and-the-path-to-economic-mobility": [],
+ "mckinsey/2026-10-22-what-trends-are-influencing-the-food-and-beverage-industry": [
+  "enterprise-adoption"
+ ],
+ "mckinsey/2026-10-29-the-algorithm-isnt-the-advantage-the-team-is": [
+  "consumer-ai"
+ ],
+ "mckinsey/2026-11-05-beauty-redefined": [
+  "agents"
+ ],
+ "mckinsey/2026-11-13-always-orbiting-how-consumers-plan-travel-experiences-now": [
+  "agents"
  ]
 }
