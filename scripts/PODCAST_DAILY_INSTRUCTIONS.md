@@ -9,7 +9,7 @@ episode of the day with its summary and links on its own; you write what sits ab
 Get the pack with `node scripts/podcast-daily.mjs --pack --day YYYY-MM-DD`. It lists every episode
 published that day across all shows (The AI Daily Brief, Practical AI, Latent Space, The Cognitive
 Revolution, Dwarkesh, Lex Fridman, No Priors, Turing Post, Epoch After Hours, The Pragmatic Engineer,
-The Moonshot Podcast, Moonshots with Peter Diamandis): a ref in brackets, the show, the title, the
+The Moonshot Podcast, Moonshots with Peter Diamandis, The McKinsey Podcast): a ref in brackets, the show, the title, the
 guests, a 2-3 sentence summary and the central items of the episode with claims as reported on the
 show. Work from the pack only. Do not read transcripts or browse the web.
 

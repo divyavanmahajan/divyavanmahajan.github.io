@@ -81,6 +81,12 @@ export const podcastShows = [
     description: 'Peter H. Diamandis (XPRIZE, Singularity University, Abundance360) and his Moonshot Mates Salim Ismail, Dave Blundin and Alexander Wissner-Gross on AI, exponential technology, longevity, robotics, energy, space and abundance, with founders, investors and scientists.',
     homepage: 'https://www.diamandis.com/podcast',
   },
+  {
+    slug: 'mckinsey',
+    name: 'The McKinsey Podcast',
+    description: "McKinsey & Company's flagship podcast: McKinsey partners, researchers and outside CEOs with hosts Lucia Rahilly and Roberta Fusaro on strategy, leadership, AI and technology, operations, the economy, geopolitics and the workplace.",
+    homepage: 'https://www.mckinsey.com/featured-insights/mckinsey-podcast',
+  },
 ];
 
 export const podcastShowSlugs = podcastShows.map((s) => s.slug);
