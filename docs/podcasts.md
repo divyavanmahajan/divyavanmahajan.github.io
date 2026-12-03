@@ -303,4 +303,7 @@ npm run build
   a second `## Edited transcript (speaker-labelled)`; summary quotes come only from `## Transcript`.
   Summaries were written per stage (newest first) with the per-show `episode-queue.py`. Most episodes
   are business topics (strategy, leadership, consumer, economics), so many get only secondary topic
-  tags or none.
+  tags or none: business extraction names (Economic outlook, Globalization, Economic mobility, Private
+  equity; Women in the workplace, Broken rung, Employee burnout, Mental health at work, DEI) are mapped
+  to economics-and-crypto / society-and-culture in `src/data/podcast-taxonomy.json`; about 118 of 265
+  episodes still have no topic tag (no new topics were created).
