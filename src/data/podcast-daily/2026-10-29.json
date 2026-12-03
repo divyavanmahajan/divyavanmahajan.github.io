@@ -2,10 +2,11 @@
  "date": "2026-10-29",
  "month": "2026-10",
  "weekday": "Thursday",
- "generated": "2026-11-28",
- "episodeCount": 4,
+ "generated": "2026-12-03",
+ "episodeCount": 5,
  "counts": {
   "aidb": 1,
+  "mckinsey": 1,
   "no-priors": 1,
   "practical-ai": 1,
   "pragmatic-engineer": 1
@@ -65,6 +66,24 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Google's Gemini 4 Carbon launch, Microsoft and Google cloud earnings with signs of a CapEx slowdown, and a broadening DOJ antitrust probe of Nvidia. The main episode explains Artificial Analysis's Intelligence Index V5, its shift to private and agentic benchmarks, the resulting reshuffled rankings and a widening open-weights gap.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-10-29-the-algorithm-isnt-the-advantage-the-team-is",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-10-29",
+   "slug": "the-algorithm-isnt-the-advantage-the-team-is",
+   "title": "The algorithm isn’t the advantage–the team is",
+   "url": "https://www.mckinsey.com/industries/financial-services/our-insights/the-algorithm-isnt-the-advantage-the-team-is",
+   "youtube": "https://www.youtube.com/watch?v=JqfinxVBYzc",
+   "guests": [
+    "Eric Kutcher",
+    "Will Lansing"
+   ],
+   "durationMin": 23,
+   "summary": "McKinsey North America chair Eric Kutcher interviews FICO CEO Will Lansing about FICO's origins and the industry-wide FICO Score, AI in credit decisioning, explainable AI and fair lending, agentic commerce and consumer-permissioned data in underwriting. Lansing also discusses optionality in strategy, FICO's ownership culture, remote work, consumption-based pricing and advice for aspiring CEOs.",
    "summarySource": "extraction",
    "partial": false
   },

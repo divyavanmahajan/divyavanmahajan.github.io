@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-02",
+ "month": "2026-12",
+ "weekday": "Wednesday",
+ "generated": "2026-12-03",
+ "episodeCount": 3,
+ "counts": {
+  "aidb": 1,
+  "moonshots-diamandis": 1,
+  "pragmatic-engineer": 1
+ },
+ "headline": "Amazon's return to frontier models led the day: NLW covered Ergo, a 1.1-trillion-parameter open-weight model announced by Jeff Bezos. Moonshots turned to AI and cybersecurity and Dario Amodei's call for slowdowns, while Ramp's CTO explained how the fintech built its own agent tooling.",
+ "themes": [
+  {
+   "title": "Amazon's Ergo open model",
+   "body": "NLW reports that Jeff Bezos, not Andy Jassy or Matt Garman, announced Ergo, a mixture-of-experts model with 1.1 trillion parameters and 55 billion active per token. It scored 38 on the Artificial Analysis Intelligence Index, seven points ahead of Inkling 2 Small, the previous best US open model. AWS VP Peter DeSantis says Amazon spent a year rebuilding its model pipeline after shuttering its AGI lab.",
+   "eps": [
+    "aidb/2026-12-02-bezos-is-back-with-americas-best-open-ai-model"
+   ]
+  },
+  {
+   "title": "AI security and calls to slow down",
+   "body": "On Moonshots, Peter Diamandis says Anthropic found and fixed 18,000 security issues in its own code using its AI, and reads Dario Amodei's new paper as asking Washington to make every lab slow down. Alexander Wissner-Gross notes Anthropic is replacing third-party dependencies with in-house software. Dave Blundin argues Claude is not sabotaging AI research, as a clip suggested, but has been restricted for it.",
+   "eps": [
+    "moonshots-diamandis/2026-12-02-can-ai-hack-everything-inside-cybersecuritys-covid-moment-ep-318"
+   ]
+  },
+  {
+   "title": "Ramp builds its own agent stack",
+   "body": "Ramp CTO Rahul Sengottuvelu tells Gergely Orosz that he merges over 100 PRs a month, largely by delegating to the Inspect coding agent. Veeral Patel says Inspect has replaced the engineering buddy for new hires. Laminar, an in-house managed agents API, runs support, accounting and Inspect, while Ramp Router began as a reliability project and now gives visibility into AI spend.",
+   "eps": [
+    "pragmatic-engineer/2026-12-02-how-ramp-builds-with-ai"
+   ]
+  },
+  {
+   "title": "The money and hardware behind AI",
+   "body": "NLW cites The Information: OpenAI expects to burn $45 billion this year on $35 billion of revenue and forecasts another $40 billion in losses next year. On Moonshots, Diamandis says the FCC authorized SpaceX to launch a million Starmind orbital data centers by 2040, and Blundin claims that fleet would hold 30 times the compute of every computer on Earth.",
+   "eps": [
+    "aidb/2026-12-02-bezos-is-back-with-americas-best-open-ai-model",
+    "moonshots-diamandis/2026-12-02-can-ai-hack-everything-inside-cybersecuritys-covid-moment-ep-318"
+   ]
+  }
+ ],
+ "whyItMatters": "A credible US open-weight model from a hyperscaler widens the options for teams that want fine-tuning and data control, and Ramp shows that routing, cost visibility and managed agent platforms are becoming core internal infrastructure rather than experiments.",
+ "themesEpisodeCount": 3,
+ "episodes": [
+  {
+   "key": "aidb/2026-12-02-bezos-is-back-with-americas-best-open-ai-model",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-12-02",
+   "slug": "bezos-is-back-with-americas-best-open-ai-model",
+   "title": "Bezos Is Back With America’s Best Open AI Model",
+   "url": "https://www.patreon.com/posts/177065315",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Headlines cover Meta's Muse Charm AI device, OpenAI's cash burn and stalled funding round, Google's plan to turn Search into a personal agent, and Jensen Huang's congressional testimony on Nvidia chip diversion. The main segment covers Amazon's Ergo, a 1.1-trillion-parameter open-weight model announced by Jeff Bezos, its benchmarks, Trainium chips, and its fit with enterprise demand for fine-tuning and data control.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-12-02-can-ai-hack-everything-inside-cybersecuritys-covid-moment-ep-318",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-12-02",
+   "slug": "can-ai-hack-everything-inside-cybersecuritys-covid-moment-ep-318",
+   "title": "Can AI Hack Everything? Inside Cybersecurity’s COVID Moment | EP #318",
+   "url": "https://www.youtube.com/watch?v=UtD5n3J_ZNU",
+   "youtube": "https://www.youtube.com/watch?v=UtD5n3J_ZNU",
+   "guests": [
+    "Emad Mostaque"
+   ],
+   "durationMin": 132,
+   "summary": "Peter Diamandis, Salim Ismail, Dave Blundin and Alexander Wissner-Gross, with guest Emad Mostaque, discuss rumors that AI is breaking encryption, Dario Amodei's 'pace the frontier' part two proposal for slowdowns and regulation, and accusations that Claude sabotages AI research. They also cover the FCC authorizing SpaceX's million-satellite Starmind orbital data center constellation, Trump accounts, Nvidia KYC rules, Emad's one-axiom quantum mechanics paper, Google's Cell Gemma, and an AMA on P vs NP, Apple and orbital heat dissipation.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "pragmatic-engineer/2026-12-02-how-ramp-builds-with-ai",
+   "show": "pragmatic-engineer",
+   "showName": "The Pragmatic Engineer",
+   "date": "2026-12-02",
+   "slug": "how-ramp-builds-with-ai",
+   "title": "How Ramp builds with AI",
+   "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+   "youtube": "https://www.youtube.com/watch?v=wFj0jbgSJmU",
+   "guests": [
+    "WorkOS Atlas"
+   ],
+   "durationMin": 94,
+   "summary": "Gergely Orosz talks with Ramp CTO Rahul Sengottuvelu and Head of Applied AI Veeral Patel about how the fintech built its own AI tooling: the Inspect coding agent, the Laminar managed agents platform, Ramp Router and the Glass AI workspace. They cover model upgrades, fine-tuning, inference and AI cost management, agent-to-agent code review, AI-narrated frontend bug-fix videos, hiring and performance reviews, and why Ramp now sells these internal tools.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

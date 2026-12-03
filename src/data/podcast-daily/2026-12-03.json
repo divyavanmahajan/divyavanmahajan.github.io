@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-03",
+ "month": "2026-12",
+ "weekday": "Thursday",
+ "generated": "2026-12-03",
+ "episodeCount": 1,
+ "counts": {
+  "latent-space": 1
+ },
+ "headline": "A quiet day with one episode: on Latent Space, Octant CEO Sri Kosuri argued that AI may learn to run the scientific method, choosing which experiment to do next, before it understands how biology works.",
+ "themes": [
+  {
+   "title": "AI choosing the next experiment",
+   "body": "Octant co-founder and CEO Sri Kosuri tells Latent Space hosts Brandon Anderson and RJ Honicky that language models may get good at the scientific method before they get good at biology. His point, according to the show notes, is that AI could become useful at deciding which experiment to run next well before it understands what happens inside a cell, and he discusses what that would mean for research.",
+   "eps": [
+    "latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-sri-kos"
+   ]
+  }
+ ],
+ "whyItMatters": "If AI proves useful at deciding what to test next before it fully understands a domain, technology leaders can apply it to planning experiments and prioritising work without waiting for complete models of the underlying system.",
+ "themesEpisodeCount": 1,
+ "episodes": [
+  {
+   "key": "latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-sri-kos",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-12-03",
+   "slug": "why-llms-may-get-the-scientific-method-before-they-get-biology-sri-kos",
+   "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+   "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
+   "youtube": null,
+   "guests": [
+    "Sri Kosuri"
+   ],
+   "durationMin": 89,
+   "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
+   "summarySource": "show-notes",
+   "partial": false
+  }
+ ]
+}

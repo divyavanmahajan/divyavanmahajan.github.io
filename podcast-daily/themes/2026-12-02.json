@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-02",
+ "episodeCount": 3,
+ "headline": "Amazon's return to frontier models led the day: NLW covered Ergo, a 1.1-trillion-parameter open-weight model announced by Jeff Bezos. Moonshots turned to AI and cybersecurity and Dario Amodei's call for slowdowns, while Ramp's CTO explained how the fintech built its own agent tooling.",
+ "themes": [
+  {
+   "title": "Amazon's Ergo open model",
+   "body": "NLW reports that Jeff Bezos, not Andy Jassy or Matt Garman, announced Ergo, a mixture-of-experts model with 1.1 trillion parameters and 55 billion active per token. It scored 38 on the Artificial Analysis Intelligence Index, seven points ahead of Inkling 2 Small, the previous best US open model. AWS VP Peter DeSantis says Amazon spent a year rebuilding its model pipeline after shuttering its AGI lab.",
+   "eps": ["aidb/2026-12-02"]
+  },
+  {
+   "title": "AI security and calls to slow down",
+   "body": "On Moonshots, Peter Diamandis says Anthropic found and fixed 18,000 security issues in its own code using its AI, and reads Dario Amodei's new paper as asking Washington to make every lab slow down. Alexander Wissner-Gross notes Anthropic is replacing third-party dependencies with in-house software. Dave Blundin argues Claude is not sabotaging AI research, as a clip suggested, but has been restricted for it.",
+   "eps": ["moonshots-diamandis/2026-12-02"]
+  },
+  {
+   "title": "Ramp builds its own agent stack",
+   "body": "Ramp CTO Rahul Sengottuvelu tells Gergely Orosz that he merges over 100 PRs a month, largely by delegating to the Inspect coding agent. Veeral Patel says Inspect has replaced the engineering buddy for new hires. Laminar, an in-house managed agents API, runs support, accounting and Inspect, while Ramp Router began as a reliability project and now gives visibility into AI spend.",
+   "eps": ["pragmatic-engineer/2026-12-02"]
+  },
+  {
+   "title": "The money and hardware behind AI",
+   "body": "NLW cites The Information: OpenAI expects to burn $45 billion this year on $35 billion of revenue and forecasts another $40 billion in losses next year. On Moonshots, Diamandis says the FCC authorized SpaceX to launch a million Starmind orbital data centers by 2040, and Blundin claims that fleet would hold 30 times the compute of every computer on Earth.",
+   "eps": ["aidb/2026-12-02", "moonshots-diamandis/2026-12-02"]
+  }
+ ],
+ "whyItMatters": "A credible US open-weight model from a hyperscaler widens the options for teams that want fine-tuning and data control, and Ramp shows that routing, cost visibility and managed agent platforms are becoming core internal infrastructure rather than experiments."
+}

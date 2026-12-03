@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-03",
+ "episodeCount": 1,
+ "headline": "A quiet day with one episode: on Latent Space, Octant CEO Sri Kosuri argued that AI may learn to run the scientific method, choosing which experiment to do next, before it understands how biology works.",
+ "themes": [
+  {
+   "title": "AI choosing the next experiment",
+   "body": "Octant co-founder and CEO Sri Kosuri tells Latent Space hosts Brandon Anderson and RJ Honicky that language models may get good at the scientific method before they get good at biology. His point, according to the show notes, is that AI could become useful at deciding which experiment to run next well before it understands what happens inside a cell, and he discusses what that would mean for research.",
+   "eps": ["latent-space/2026-12-03-why-llms-may-get-the-sci"]
+  }
+ ],
+ "whyItMatters": "If AI proves useful at deciding what to test next before it fully understands a domain, technology leaders can apply it to planning experiments and prioritising work without waiting for complete models of the underlying system."
+}
