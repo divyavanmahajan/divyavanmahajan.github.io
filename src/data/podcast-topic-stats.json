@@ -1961,6 +1961,7 @@
   "pragmatic-engineer/2026-11-16-software-engineering-after-code-becomes-cheap-with-satya-nadella": "extraction",
   "pragmatic-engineer/2026-11-18-software-factories-and-code-reviews-with-harjot-gill": "extraction",
   "pragmatic-engineer/2026-11-25-how-anthropic-builds-software-in-2026-with-katelyn-lesse": "extraction",
+  "pragmatic-engineer/2026-12-02-how-ramp-builds-with-ai": "extraction",
   "moonshot/2025-03-10-driving-the-future": "extraction",
   "moonshot/2025-03-17-essential-connections": "extraction",
   "moonshot/2025-03-24-machines-that-think-the-ai-moonshot": "extraction",
@@ -2313,6 +2314,7 @@
   "moonshots-diamandis/2026-11-24-jensen-huang-is-back-inside-nvidias-1-trillion-comeback-after-11-days": "extraction",
   "moonshots-diamandis/2026-11-26-thanksgiving-special-the-moments-that-almost-ended-us-and-why-were-gra": "extraction",
   "moonshots-diamandis/2026-11-28-can-the-glp-1-market-outpace-the-ai-market-inside-the-coming-longevity": "extraction",
+  "moonshots-diamandis/2026-12-02-can-ai-hack-everything-inside-cybersecuritys-covid-moment-ep-318": "extraction",
   "mckinsey/2026-09-03-made-in-america-again-rethinking-us-manufacturing-resilience": "extraction",
   "mckinsey/2026-09-10-is-progress-behind-us-or-is-plenty-still-possible": "extraction",
   "mckinsey/2026-09-17-why-transformations-stall-and-where-only-ceos-make-the-difference": "extraction",
@@ -2998,7 +3000,7 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 36,
+    "extractionEpisodes": 37,
     "related": [
      {
       "name": "Bitcoin",
@@ -3015,8 +3017,8 @@
      {
       "name": "Emad Mostaque",
       "kind": "person",
-      "central": 4,
-      "mentions": 7
+      "central": 5,
+      "mentions": 8
      }
     ]
    },
@@ -4367,23 +4369,23 @@
     ]
    },
    "pragmatic-engineer": {
-    "extractionEpisodes": 1,
+    "extractionEpisodes": 2,
     "related": [
      {
-      "name": "Capability gaslighting",
+      "name": "AI code review",
       "kind": "concept",
       "central": 1,
       "mentions": 1
      },
      {
-      "name": "Design engineering",
+      "name": "AI cost management",
       "kind": "concept",
       "central": 1,
       "mentions": 1
      },
      {
-      "name": "GitHub Next",
-      "kind": "organization",
+      "name": "Background agents",
+      "kind": "concept",
       "central": 1,
       "mentions": 1
      }
@@ -4691,7 +4693,7 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 29,
+    "extractionEpisodes": 30,
     "related": [
      {
       "name": "AI and jobs",
@@ -4700,14 +4702,14 @@
       "mentions": 8
      },
      {
-      "name": "Naveen Jain",
+      "name": "Emad Mostaque",
       "kind": "person",
       "central": 3,
-      "mentions": 3
+      "mentions": 5
      },
      {
-      "name": "Viome",
-      "kind": "company",
+      "name": "Naveen Jain",
+      "kind": "person",
       "central": 3,
       "mentions": 3
      }
@@ -5527,7 +5529,7 @@
     ]
    },
    "pragmatic-engineer": {
-    "extractionEpisodes": 2,
+    "extractionEpisodes": 3,
     "related": [
      {
       "name": "Retrieval-augmented generation",
@@ -5536,13 +5538,13 @@
       "mentions": 2
      },
      {
-      "name": "AI and software engineering jobs",
+      "name": "AI engineering",
       "kind": "concept",
       "central": 1,
-      "mentions": 1
+      "mentions": 2
      },
      {
-      "name": "AI engineering",
+      "name": "AI and software engineering jobs",
       "kind": "concept",
       "central": 1,
       "mentions": 1
@@ -5573,8 +5575,14 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 4,
+    "extractionEpisodes": 5,
     "related": [
+     {
+      "name": "Open-weight models",
+      "kind": "concept",
+      "central": 2,
+      "mentions": 2
+     },
      {
       "name": "Grok 4.5",
       "kind": "model",
@@ -5583,12 +5591,6 @@
      },
      {
       "name": "AGI",
-      "kind": "concept",
-      "central": 1,
-      "mentions": 1
-     },
-     {
-      "name": "AI and cybersecurity",
       "kind": "concept",
       "central": 1,
       "mentions": 1
@@ -5828,7 +5830,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 124,
+    "extractionEpisodes": 125,
     "related": [
      {
       "name": "Anthropic",
@@ -6037,13 +6039,13 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 22,
+    "extractionEpisodes": 23,
     "related": [
      {
       "name": "Chip export controls",
       "kind": "concept",
-      "central": 7,
-      "mentions": 11
+      "central": 8,
+      "mentions": 12
      },
      {
       "name": "Anthropic",
@@ -6052,10 +6054,10 @@
       "mentions": 11
      },
      {
-      "name": "US–China AI competition",
-      "kind": "concept",
+      "name": "OpenAI",
+      "kind": "company",
       "central": 4,
-      "mentions": 8
+      "mentions": 12
      }
     ]
    }
@@ -6524,25 +6526,25 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 50,
+    "extractionEpisodes": 51,
     "related": [
      {
       "name": "US–China AI competition",
       "kind": "concept",
       "central": 6,
-      "mentions": 16
+      "mentions": 17
+     },
+     {
+      "name": "Chip export controls",
+      "kind": "concept",
+      "central": 3,
+      "mentions": 8
      },
      {
       "name": "AI licensing regime",
       "kind": "concept",
       "central": 3,
       "mentions": 3
-     },
-     {
-      "name": "Chip export controls",
-      "kind": "concept",
-      "central": 2,
-      "mentions": 7
      }
     ]
    }
@@ -7291,7 +7293,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 30,
+    "extractionEpisodes": 31,
     "related": [
      {
       "name": "Donald Trump",
@@ -7300,16 +7302,16 @@
       "mentions": 7
      },
      {
+      "name": "Open-weight models",
+      "kind": "concept",
+      "central": 3,
+      "mentions": 6
+     },
+     {
       "name": "Data centers and power",
       "kind": "concept",
       "central": 3,
       "mentions": 5
-     },
-     {
-      "name": "AI diffusion rule",
-      "kind": "government",
-      "central": 3,
-      "mentions": 3
      }
     ]
    }
@@ -8244,7 +8246,7 @@
     ]
    },
    "pragmatic-engineer": {
-    "extractionEpisodes": 45,
+    "extractionEpisodes": 46,
     "related": [
      {
       "name": "AI coding agents",
@@ -8256,7 +8258,7 @@
       "name": "Junior engineers in the AI era",
       "kind": "concept",
       "central": 6,
-      "mentions": 14
+      "mentions": 15
      },
      {
       "name": "Developer productivity",
@@ -10357,13 +10359,13 @@
     ]
    },
    "pragmatic-engineer": {
-    "extractionEpisodes": 15,
+    "extractionEpisodes": 16,
     "related": [
      {
       "name": "Technical interviews",
       "kind": "concept",
       "central": 5,
-      "mentions": 5
+      "mentions": 6
      },
      {
       "name": "AI and jobs",
@@ -10375,12 +10377,12 @@
       "name": "Junior engineers in the AI era",
       "kind": "concept",
       "central": 3,
-      "mentions": 5
+      "mentions": 6
      }
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 54,
+    "extractionEpisodes": 55,
     "related": [
      {
       "name": "OpenAI",
@@ -10389,16 +10391,16 @@
       "mentions": 42
      },
      {
+      "name": "SpaceX",
+      "kind": "company",
+      "central": 12,
+      "mentions": 18
+     },
+     {
       "name": "AI and jobs",
       "kind": "concept",
       "central": 11,
       "mentions": 21
-     },
-     {
-      "name": "SpaceX",
-      "kind": "company",
-      "central": 11,
-      "mentions": 17
      }
     ]
    },
@@ -10823,13 +10825,13 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 44,
+    "extractionEpisodes": 45,
     "related": [
      {
       "name": "Anthropic",
       "kind": "company",
-      "central": 14,
-      "mentions": 17
+      "central": 15,
+      "mentions": 18
      },
      {
       "name": "OpenAI",
@@ -10986,22 +10988,22 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 5,
+    "extractionEpisodes": 6,
     "related": [
      {
-      "name": "AI and jobs",
-      "kind": "concept",
-      "central": 1,
-      "mentions": 2
-     },
-     {
-      "name": "Anthropic",
+      "name": "OpenAI",
       "kind": "company",
-      "central": 1,
-      "mentions": 2
+      "central": 2,
+      "mentions": 3
      },
      {
       "name": "Benchmarks",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 3
+     },
+     {
+      "name": "AI and jobs",
       "kind": "concept",
       "central": 1,
       "mentions": 2
