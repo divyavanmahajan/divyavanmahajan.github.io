@@ -7,7 +7,13 @@ description: >-
   Garman. The host ar...
 pubDate: 2026-12-02T00:00:00.000Z
 type: episode
-tags: []
+tags:
+  - open-weight-models
+  - us-china
+  - training-and-rl
+  - nvidia
+  - amazon
+  - openai
 url: 'https://www.patreon.com/posts/177065315'
 draft: false
 ---

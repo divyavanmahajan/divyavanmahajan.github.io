@@ -2543,5 +2543,13 @@
   "consumer-ai",
   "openai",
   "anthropic"
+ ],
+ "2026-12-02-bezos-is-back-with-americas-best-open-ai-model": [
+  "open-weight-models",
+  "us-china",
+  "training-and-rl",
+  "nvidia",
+  "amazon",
+  "openai"
  ]
 }
