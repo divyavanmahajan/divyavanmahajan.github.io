@@ -3,14 +3,15 @@
  "start": "2026-09-01",
  "end": "2026-09-30",
  "inProgress": false,
- "generated": "2026-11-27",
- "episodeCount": 81,
+ "generated": "2026-12-03",
+ "episodeCount": 85,
  "counts": {
   "aidb": 26,
   "latent-space": 9,
   "moonshots-diamandis": 15,
   "pragmatic-engineer": 4,
   "cognitive-revolution": 11,
+  "mckinsey": 4,
   "no-priors": 4,
   "practical-ai": 4,
   "dwarkesh": 3,
@@ -127,7 +128,8 @@
     "moonshots-diamandis/2026-09-13-ask-the-mates-anything-moonshots-ama-289",
     "moonshots-diamandis/2026-09-15-martine-rothblatt-growing-unlimited-organs-ai-consciousness-digital-pe",
     "moonshots-diamandis/2026-09-28-why-we-gave-away-3-500-000-00-for-someone-to-build-the-next-star-trek",
-    "moonshots-diamandis/2026-09-30-why-were-living-in-a-biological-singularity-with-ben-lamm-moonshots-li"
+    "moonshots-diamandis/2026-09-30-why-were-living-in-a-biological-singularity-with-ben-lamm-moonshots-li",
+    "mckinsey/2026-09-10-is-progress-behind-us-or-is-plenty-still-possible"
    ]
   },
   {
@@ -144,7 +146,8 @@
     "latent-space/2026-09-16-underwriting-superintelligence-backing-agents-you-can-sue-rune-kvist-a",
     "pragmatic-engineer/2026-09-09-building-codex-with-tibo-sottiaux",
     "pragmatic-engineer/2026-09-30-distributed-databases-with-peter-mattis",
-    "moonshots-diamandis/2026-09-28-we-gave-away-2-000-000-to-5-ai-builders-moonshots-live"
+    "moonshots-diamandis/2026-09-28-we-gave-away-2-000-000-to-5-ai-builders-moonshots-live",
+    "mckinsey/2026-09-17-why-transformations-stall-and-where-only-ceos-make-the-difference"
    ]
   },
   {
@@ -159,7 +162,8 @@
     "aidb/2026-09-27-the-rise-of-the-ai-moderates",
     "cognitive-revolution/2026-09-29-obsolete-or-irreplaceable-garrison-lovely-on-stopping-the-race-to-repl",
     "cognitive-revolution/2026-09-15-the-balance-of-ai-power-anton-leicht-on-politics-pacing-deals-and-mudd",
-    "moonshots-diamandis/2026-09-28-palmer-luckey-autonomous-weapons-are-ancient-and-why-anduril-wont-buil"
+    "moonshots-diamandis/2026-09-28-palmer-luckey-autonomous-weapons-are-ancient-and-why-anduril-wont-buil",
+    "mckinsey/2026-09-03-made-in-america-again-rethinking-us-manufacturing-resilience"
    ]
   },
   {
@@ -175,7 +179,8 @@
     "aidb/2026-09-17-why-everyone-is-getting-excited-about-personal-ai-agents",
     "aidb/2026-09-04-how-ai-changed-this-summer",
     "cognitive-revolution/2026-09-27-ai-am-what-if-it-works-too-well-colluding-agents-200m-safety-orgs-virt",
-    "moonshots-diamandis/2026-09-29-cathie-wood-on-tesla-spacex-merger-1m-bitcoin-more-ais-than-humans-ep"
+    "moonshots-diamandis/2026-09-29-cathie-wood-on-tesla-spacex-merger-1m-bitcoin-more-ais-than-humans-ep",
+    "mckinsey/2026-09-24-democratized-superintelligence-is-coming-the-world-needs-to-get-ready"
    ]
   }
  ],
@@ -186,7 +191,7 @@
   "Shared team agents with common knowledge, memory and configuration are becoming a product category. Decide early who owns each agent, what it knows, what it can touch and how it is run, because those choices are hard to retrofit.",
   "Cheap calibrated judgment models suit triage, rule checks and scoring inside workflows. Many high-volume decisions may be better served by these small, code-consumed calls than by a general chat model, which changes cost and testing approaches."
  ],
- "themesEpisodeCount": 81,
+ "themesEpisodeCount": 85,
  "episodes": [
   {
    "key": "aidb/2026-09-30-the-most-important-new-ai-tools-from-openai-devday",
@@ -553,6 +558,24 @@
    "partial": false
   },
   {
+   "key": "mckinsey/2026-09-24-democratized-superintelligence-is-coming-the-world-needs-to-get-ready",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-09-24",
+   "slug": "democratized-superintelligence-is-coming-the-world-needs-to-get-ready",
+   "title": "Democratized superintelligence is coming: The world needs to get ready",
+   "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/democratized-superintelligence-is-coming-the-world-needs-to-get-ready",
+   "youtube": "https://www.youtube.com/watch?v=Idb6s66kK_c",
+   "guests": [
+    "Eric Kutcher",
+    "Bret Taylor"
+   ],
+   "durationMin": 24,
+   "summary": "McKinsey's Eric Kutcher interviews OpenAI chair and Sierra cofounder Bret Taylor on AI approaching superintelligence and where AI agents are reshaping customer service, sales and software engineering. They discuss short-term cybersecurity risk, open-weight versus frontier models, the risks and financing of the data center buildout and community pushback, and AI's effect on jobs and productivity.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "no-priors/2026-09-24-re-founding-incumbents-for-the-ai-era-with-sequence-holdings-co-founde",
    "show": "no-priors",
    "showName": "No Priors",
@@ -879,6 +902,24 @@
    "partial": false
   },
   {
+   "key": "mckinsey/2026-09-17-why-transformations-stall-and-where-only-ceos-make-the-difference",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-09-17",
+   "slug": "why-transformations-stall-and-where-only-ceos-make-the-difference",
+   "title": "Why transformations stall—and where only CEOs make the difference",
+   "url": "https://www.mckinsey.com/capabilities/transformation/our-insights/why-transformations-stall-and-where-only-ceos-make-the-difference",
+   "youtube": "https://www.youtube.com/watch?v=mQewpKD9_SA",
+   "guests": [
+    "Kurt Strovink",
+    "Mathew Lee"
+   ],
+   "durationMin": 24,
+   "summary": "Kurt Strovink and Mathew Lee join Lucia Rahilly to discuss five collective-action problems that stall organizational transformations: the negotiated settlement, the hoarding habit, the lure of the local, the trustworthy few, and the finite program. They describe early warning signs, CEO interventions such as full-potential targets, radical transparency and enterprise-wide incentives, and why the CEO's role in transformation is nondelegable.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "practical-ai/2026-09-17-how-to-get-discovered-in-ai-search",
    "show": "practical-ai",
    "showName": "Practical AI",
@@ -1168,6 +1209,26 @@
    "partial": false
   },
   {
+   "key": "mckinsey/2026-09-10-is-progress-behind-us-or-is-plenty-still-possible",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-09-10",
+   "slug": "is-progress-behind-us-or-is-plenty-still-possible",
+   "title": "Is progress behind us, or is ‘plenty’ still possible?",
+   "url": "https://www.mckinsey.com/mgi/our-research/is-progress-behind-us-or-is-plenty-still-possible",
+   "youtube": "https://www.youtube.com/watch?v=hpPNUZyTsAI",
+   "guests": [
+    "Chris Bradley",
+    "Sven Smit",
+    "Nick Leung",
+    "Marc Canal"
+   ],
+   "durationMin": 10,
+   "summary": "An adapted segment from MGI's 'A Century of Plenty' podcast in which coauthors Chris Bradley, Sven Smit, Nick Leung and Marc Canal discuss a century of progress, its unfinished business, and abundance as the path to prosperity. Roberta Fusaro then talks with Sven Smit about AI's role in research, LLMs' limits for contrarian ideas, asking the right question, and countering pessimism.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "no-priors/2026-09-10-coinbase-s-everything-exchange-agentic-finance-stablecoins-and-tokeniz",
    "show": "no-priors",
    "showName": "No Priors",
@@ -1390,6 +1451,24 @@
    "guests": [],
    "durationMin": null,
    "summary": "A webinar with Nufar Gaspar on applying agentic loops and graph engineering to knowledge work. It covers when tasks are loop-worthy, designing verifiable finish lines via a goal card, failure modes, and composing multiple agents into work graphs and org graphs, with demos in Claude Code and n8n.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-09-03-made-in-america-again-rethinking-us-manufacturing-resilience",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-09-03",
+   "slug": "made-in-america-again-rethinking-us-manufacturing-resilience",
+   "title": "Made in America, again? Rethinking US manufacturing resilience",
+   "url": "https://www.mckinsey.com/mgi/our-research/made-in-america-again-rethinking-us-manufacturing-resilience",
+   "youtube": "https://www.youtube.com/watch?v=r8KsueYpnhA",
+   "guests": [
+    "Rebecca J. Anderson",
+    "Shubham Singhal"
+   ],
+   "durationMin": 25,
+   "summary": "MGI chair Shubham Singhal and senior fellow Rebecca J. Anderson discuss MGI's report on ramping up US manufacturing with host Roberta Fusaro. They cover $3 trillion in manufactured imports, 'Achilles' heel' dependencies, the ramp-up factor metric, a possible $2 trillion investment need, AI's role, choke points and friendshoring, and American capacity for innovation.",
    "summarySource": "extraction",
    "partial": false
   },

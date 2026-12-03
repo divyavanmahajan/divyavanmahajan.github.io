@@ -1,6 +1,6 @@
 {
   "period": "2026-10",
-  "episodeCount": 83,
+  "episodeCount": 87,
   "headline": "October was dominated by Anthropic's IPO filing and the money questions around it, from a 400-page S-1 to neocloud distress and GPU credit. Underneath, AI agents moved onto both sides of the ledger: finding vulnerabilities, producing mathematical results and running whole companies.",
   "themes": [
     {
@@ -17,7 +17,8 @@
         "aidb/2026-10-15",
         "moonshots-diamandis/2026-10-21-chamath-agi-is-here",
         "moonshots-diamandis/2026-10-28-anthropics-2t-ipo",
-        "moonshots-diamandis/2026-10-31-making-sense-of-this-weeks"
+        "moonshots-diamandis/2026-10-31-making-sense-of-this-weeks",
+        "mckinsey/2026-10-15-place-purpose-and-the-pa"
       ]
     },
     {
@@ -31,7 +32,8 @@
         "no-priors/2026-10-15",
         "cognitive-revolution/2026-10-24",
         "cognitive-revolution/2026-10-31",
-        "aidb/2026-10-19"
+        "aidb/2026-10-19",
+        "mckinsey/2026-10-08-the-playbook-for-seeing-"
       ]
     },
     {
@@ -64,7 +66,8 @@
         "practical-ai/2026-10-29",
         "latent-space/2026-10-28",
         "pragmatic-engineer/2026-10-14",
-        "pragmatic-engineer/2026-10-07"
+        "pragmatic-engineer/2026-10-07",
+        "mckinsey/2026-10-29-the-algorithm-isnt-the-a"
       ]
     },
     {
@@ -121,7 +124,8 @@
         "aidb/2026-10-14",
         "no-priors/2026-10-15",
         "cognitive-revolution/2026-10-17",
-        "cognitive-revolution/2026-10-14"
+        "cognitive-revolution/2026-10-14",
+        "mckinsey/2026-10-22-what-trends-are-influenc"
       ]
     },
     {

@@ -2,10 +2,11 @@
  "date": "2026-11-13",
  "month": "2026-11",
  "weekday": "Friday",
- "generated": "2026-11-28",
- "episodeCount": 2,
+ "generated": "2026-12-03",
+ "episodeCount": 3,
  "counts": {
   "aidb": 1,
+  "mckinsey": 1,
   "practical-ai": 1
  },
  "headline": "NLW tracked how Jensen Huang's ouster from Nvidia has pushed chip export controls to the top of Washington's agenda, with hearings ahead. Practical AI looked at a quieter subject: using federated learning to train agents on private data.",
@@ -30,10 +31,17 @@
    "eps": [
     "practical-ai/2026-11-13-implementing-federated-learning-to-enhance-agentic-ai"
    ]
+  },
+  {
+   "title": "Travelers who never stop planning",
+   "body": "On The McKinsey Podcast, Margaux Constantin and Alex Gersovitz describe travelers who 'orbit' trips, researching and reassessing even after booking. Social media is the top source of inspiration, family members remain the most trusted advisers, and many travelers want AI tools to offer a handful of tailored ideas, which pushes travel brands to be visible wherever inspiration starts.",
+   "eps": [
+    "mckinsey/2026-11-13-always-orbiting-how-consumers-plan-travel-experiences-now"
+   ]
   }
  ],
  "whyItMatters": "Export-control politics now reach directly into GPU supply and financing, and agent logs are emerging as sensitive data, so leaders should treat compute sourcing as a policy risk and agent trajectories as private data from the start.",
- "themesEpisodeCount": 2,
+ "themesEpisodeCount": 3,
  "episodes": [
   {
    "key": "aidb/2026-11-13-washington-is-taking-control-of-ai",
@@ -47,6 +55,24 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW covers the Washington fallout from Jensen Huang's ouster: momentum for bipartisan chip export control bills in the lame duck session, the hawk-versus-Jensen debate on selling chips to China, upcoming congressional hearings, and doubts about the Alice Huang spy narrative. He also examines new chip smuggling reporting and what interim CEO Colette Kress means for Nvidia's role as the AI industry's financial backstop.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-11-13-always-orbiting-how-consumers-plan-travel-experiences-now",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-11-13",
+   "slug": "always-orbiting-how-consumers-plan-travel-experiences-now",
+   "title": "Always orbiting: How consumers plan travel experiences now",
+   "url": "https://www.mckinsey.com/industries/travel/our-insights/always-orbiting-how-consumers-plan-travel-experiences-now",
+   "youtube": "https://www.youtube.com/watch?v=zmrhO3iB4eA",
+   "guests": [
+    "Margaux Constantin",
+    "Alex Gersovitz"
+   ],
+   "durationMin": 22,
+   "summary": "McKinsey partners Alex Gersovitz and Margaux Constantin discuss research showing travelers now 'orbit' trips, continually researching and reassessing even after booking. They cover social media and TV (set-jetting) as inspiration, trust in AI tools, machine readability and generative engine optimization for travel brands, and hesitancy to let AI book trips.",
    "summarySource": "extraction",
    "partial": false
   },

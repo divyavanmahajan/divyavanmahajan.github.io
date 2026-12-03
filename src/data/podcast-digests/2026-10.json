@@ -3,14 +3,15 @@
  "start": "2026-10-01",
  "end": "2026-10-31",
  "inProgress": false,
- "generated": "2026-11-27",
- "episodeCount": 83,
+ "generated": "2026-12-03",
+ "episodeCount": 87,
  "counts": {
   "cognitive-revolution": 11,
   "latent-space": 12,
   "moonshots-diamandis": 10,
   "aidb": 26,
   "dwarkesh": 3,
+  "mckinsey": 4,
   "no-priors": 6,
   "practical-ai": 5,
   "pragmatic-engineer": 4,
@@ -33,7 +34,8 @@
     "aidb/2026-10-15-how-the-latest-ai-leap-is-disrupting-business-models",
     "moonshots-diamandis/2026-10-21-chamath-agi-is-here-anthropics-100b-giveaway-elons-spacex-shares-for-7",
     "moonshots-diamandis/2026-10-28-anthropics-2t-ipo-elon-predicts-neocloud-death-and-chinas-kimi-catches",
-    "moonshots-diamandis/2026-10-31-making-sense-of-this-weeks-ai-market-crashes-307"
+    "moonshots-diamandis/2026-10-31-making-sense-of-this-weeks-ai-market-crashes-307",
+    "mckinsey/2026-10-15-place-purpose-and-the-path-to-economic-mobility"
    ]
   },
   {
@@ -47,7 +49,8 @@
     "no-priors/2026-10-15-the-changing-physics-of-cybersecurity-and-drug-development-with-openai",
     "cognitive-revolution/2026-10-24-ai-am-highlights-clean-neurons-black-october-the-gpu-credit-crunch-and",
     "cognitive-revolution/2026-10-31-ai-am-carbon-in-the-arena-mistral-s-le-chonk-the-agent-run-economy-fer",
-    "aidb/2026-10-19-the-ai-wealth-problem"
+    "aidb/2026-10-19-the-ai-wealth-problem",
+    "mckinsey/2026-10-08-the-playbook-for-seeing-around-geopolitical-corners"
    ]
   },
   {
@@ -80,7 +83,8 @@
     "practical-ai/2026-10-29-abundant-intelligence-at-the-midwest-ai-summit",
     "latent-space/2026-10-28-why-agents-love-supabase",
     "pragmatic-engineer/2026-10-14-ubers-ai-infra-from-the-inside",
-    "pragmatic-engineer/2026-10-07-building-resilient-systems-with-sam-newman"
+    "pragmatic-engineer/2026-10-07-building-resilient-systems-with-sam-newman",
+    "mckinsey/2026-10-29-the-algorithm-isnt-the-advantage-the-team-is"
    ]
   },
   {
@@ -137,7 +141,8 @@
     "aidb/2026-10-14-what-gemini-4-argon-is-actually-good-for",
     "no-priors/2026-10-15-the-changing-physics-of-cybersecurity-and-drug-development-with-openai",
     "cognitive-revolution/2026-10-17-ai-am-where-s-the-steering-wheel-my-agent-set-the-password-hidden-vale",
-    "cognitive-revolution/2026-10-14-governing-ai-agents-alan-chan-of-govai-on-monitoring-agent-ids-rogue-a"
+    "cognitive-revolution/2026-10-14-governing-ai-agents-alan-chan-of-govai-on-monitoring-agent-ids-rogue-a",
+    "mckinsey/2026-10-22-what-trends-are-influencing-the-food-and-beverage-industry"
    ]
   },
   {
@@ -177,7 +182,7 @@
   "Agent-run workflows in these accounts succeed when determinism surrounds them: agent registries and identities, approvals, audit trails, verifiers and evals built from staff feedback. Build these controls into the platform before scaling agent autonomy across teams.",
   "Watch the financial health of AI vendors. Neocloud distress, compute debt and IPO scrutiny of the labs mean contracts, data portability and exit plans deserve the same attention as model capability."
  ],
- "themesEpisodeCount": 83,
+ "themesEpisodeCount": 87,
  "episodes": [
   {
    "key": "cognitive-revolution/2026-10-31-ai-am-carbon-in-the-arena-mistral-s-le-chonk-the-agent-run-economy-fer",
@@ -275,6 +280,24 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Google's Gemini 4 Carbon launch, Microsoft and Google cloud earnings with signs of a CapEx slowdown, and a broadening DOJ antitrust probe of Nvidia. The main episode explains Artificial Analysis's Intelligence Index V5, its shift to private and agentic benchmarks, the resulting reshuffled rankings and a widening open-weights gap.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-10-29-the-algorithm-isnt-the-advantage-the-team-is",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-10-29",
+   "slug": "the-algorithm-isnt-the-advantage-the-team-is",
+   "title": "The algorithm isn’t the advantage–the team is",
+   "url": "https://www.mckinsey.com/industries/financial-services/our-insights/the-algorithm-isnt-the-advantage-the-team-is",
+   "youtube": "https://www.youtube.com/watch?v=JqfinxVBYzc",
+   "guests": [
+    "Eric Kutcher",
+    "Will Lansing"
+   ],
+   "durationMin": 23,
+   "summary": "McKinsey North America chair Eric Kutcher interviews FICO CEO Will Lansing about FICO's origins and the industry-wide FICO Score, AI in credit decisioning, explainable AI and fair lending, agentic commerce and consumer-permissioned data in underwriting. Lansing also discusses optionality in strategy, FICO's ownership culture, remote work, consumption-based pricing and advice for aspiring CEOs.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -614,6 +637,24 @@
    "partial": false
   },
   {
+   "key": "mckinsey/2026-10-22-what-trends-are-influencing-the-food-and-beverage-industry",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-10-22",
+   "slug": "what-trends-are-influencing-the-food-and-beverage-industry",
+   "title": "What trends are influencing the food and beverage industry?",
+   "url": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/what-trends-are-influencing-the-food-and-beverage-industry",
+   "youtube": "https://www.youtube.com/watch?v=w0Ur_Jue70c",
+   "guests": [
+    "Frank Sänger",
+    "Duncan Miller"
+   ],
+   "durationMin": 21,
+   "summary": "McKinsey senior partners Frank Sänger and Duncan Miller discuss the State of Food and Beverage report with Roberta Fusaro: the sector's near-$1 trillion value loss from slowing volume growth, consumers trading down and up, and small brands and private label squeezing incumbents. They argue AI should fund and drive growth rather than just cut costs, recommending focus on one or two domains to escape pilotitis, and name product innovation as decisive.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "no-priors/2026-10-22-the-new-apex-predator-crowdstrike-ceo-george-kurtz-on-adversaries-arme",
    "show": "no-priors",
    "showName": "No Priors",
@@ -857,6 +898,24 @@
    "guests": [],
    "durationMin": null,
    "summary": "The episode explores how models like Astra and Opus 5.5 enable decompiling and rebuilding software and games, and how Adobe, Epic, Xbox, Bumble's buyers, Bending Spoons and David's Bridal are responding. Headlines cover Anthropic's pre-IPO Q3 revenue, CoreWeave's distressed bonds, ASML supply constraints, Jensen Huang on AI safety, and Bank of America's Mythos patching effort.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-10-15-place-purpose-and-the-path-to-economic-mobility",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-10-15",
+   "slug": "place-purpose-and-the-path-to-economic-mobility",
+   "title": "Place, purpose, and the path to economic mobility",
+   "url": "https://www.mckinsey.com/institute-for-economic-mobility/our-insights/place-purpose-and-the-path-to-economic-mobility",
+   "youtube": "https://www.youtube.com/watch?v=sMa14nfkU_c",
+   "guests": [
+    "JP Julien",
+    "Diana Ellsworth"
+   ],
+   "durationMin": 22,
+   "summary": "McKinsey's Diana Ellsworth and JP Julien discuss a McKinsey Institute for Economic Mobility survey of 30,000 Americans, finding two-thirds share financial security as their top aspiration and cost of living as the biggest barrier. They cover life-stage differences, health, community connection, the role of place, and actions for employers, educators and policymakers.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1166,6 +1225,23 @@
    ],
    "durationMin": 84,
    "summary": "Periodic Labs co-founders Liam Fedus and Ekin Dogus Cubuk explain their thesis that scientific discovery requires closing the loop between AI, simulation and high-throughput physical experiments. They discuss uncertainty in materials characterization (XRD, phases), RL environments built from lab data, DFT's limits, lab automation, negative results, forward-deployed engineering for semiconductor customers, and the path to superconductors.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-10-08-the-playbook-for-seeing-around-geopolitical-corners",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-10-08",
+   "slug": "the-playbook-for-seeing-around-geopolitical-corners",
+   "title": "The playbook for seeing around geopolitical corners",
+   "url": "https://www.mckinsey.com/capabilities/geopolitics/our-insights/the-playbook-for-seeing-around-geopolitical-corners",
+   "youtube": "https://www.youtube.com/watch?v=nTm-kZayQ0A",
+   "guests": [
+    "Ziad Haider"
+   ],
+   "durationMin": 17,
+   "summary": "McKinsey geopolitics practice leader Ziad Haider talks with Roberta Fusaro about five foresight tools (horizon scanning, scenario planning, contingency planning, simulations, tabletop exercises) and why few companies use them at scale. They discuss AI's emerging role in geopolitical risk assessment, the value of human intelligence, and how leading organizations pursue both geopolitical opportunity and resilience.",
    "summarySource": "extraction",
    "partial": false
   },

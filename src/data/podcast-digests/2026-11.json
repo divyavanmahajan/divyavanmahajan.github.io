@@ -2,20 +2,21 @@
  "period": "2026-11",
  "start": "2026-11-01",
  "end": "2026-11-30",
- "inProgress": true,
- "generated": "2026-11-28",
- "episodeCount": 66,
+ "inProgress": false,
+ "generated": "2026-12-03",
+ "episodeCount": 74,
  "counts": {
-  "aidb": 24,
+  "aidb": 26,
+  "latent-space": 11,
+  "turing-post": 2,
+  "cognitive-revolution": 8,
+  "moonshots-diamandis": 10,
   "dwarkesh": 2,
-  "latent-space": 10,
-  "cognitive-revolution": 7,
-  "moonshots-diamandis": 9,
   "practical-ai": 4,
   "pragmatic-engineer": 4,
   "lex-fridman": 2,
   "no-priors": 3,
-  "turing-post": 1
+  "mckinsey": 2
  },
  "headline": "November was dominated by Jensen Huang's ouster from Nvidia over an alleged Chinese spy affair and by Anthropic's record IPO, which pulled chip export controls and AI valuations into Washington politics. Underneath, enterprise AI spend and coding-agent use kept climbing while warnings about recursive self-improvement grew louder.",
  "themes": [
@@ -111,7 +112,9 @@
     "cognitive-revolution/2026-11-11-agents-that-think-together-cisco-s-vijoy-pandey-on-semantic-alignment",
     "turing-post/2026-11-19-simon-willison-on-ai-coding-agents-and-weird-software",
     "latent-space/2026-11-02-building-legal-agents-when-you-can-t-see-the-data-jacob-lauritzen-cto",
-    "aidb/2026-11-05-why-a-data-center-slowdown-benefits-big-tech"
+    "aidb/2026-11-05-why-a-data-center-slowdown-benefits-big-tech",
+    "mckinsey/2026-11-13-always-orbiting-how-consumers-plan-travel-experiences-now",
+    "mckinsey/2026-11-05-beauty-redefined"
    ]
   },
   {
@@ -147,8 +150,106 @@
   "Do not choose models on launch benchmarks. New flagships arrive jagged, with regressions on some tasks, so keep task-level evaluations and let teams stay on older models where those still perform better.",
   "Prepare governance for faster AI progress and stricter rules. Independent lab evaluations, pause proposals and state-level data center fights suggest controls on frontier systems and infrastructure could tighten quickly."
  ],
- "themesEpisodeCount": 56,
+ "themesEpisodeCount": 58,
  "episodes": [
+  {
+   "key": "aidb/2026-11-30-ai-acceleration-controversies",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-11-30",
+   "slug": "ai-acceleration-controversies",
+   "title": "AI Acceleration Controversies",
+   "url": "https://www.patreon.com/posts/176849557",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "A Thanksgiving-week catch-up on AI controversies: Anthropic's volatile post-IPO stock, Dario Amodei's rebuttal on handoverism, accusations that Claude sabotaged users' ML work, and rumors that AI labs cracked RSA cryptography. It also covers rumored new Anthropic and Google models and Amodei's essay proposing five principles for frontier AI legislation, including an RSI speed limit.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-11-30-your-brain-is-not-ram-your-personality-is-in-the-wetware-viren-jain-go",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-11-30",
+   "slug": "your-brain-is-not-ram-your-personality-is-in-the-wetware-viren-jain-go",
+   "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+   "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
+   "youtube": null,
+   "guests": [
+    "Viren Jain"
+   ],
+   "durationMin": 82,
+   "summary": "Viren Jain of Google Research explains how connectomes are built with electron and expansion microscopy plus ML reconstruction, using the viral Drosophila male CNS connectome, a human cortex sample and a whole larval zebrafish brain. The episode covers proofreading costs, Pathfinder, scaling to a mouse connectome, drug-discovery applications, brain simulation and uploading, and what neuroscience may still offer AI.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "aidb/2026-11-29-the-personal-software-people-are-actually-building-with-ai",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-11-29",
+   "slug": "the-personal-software-people-are-actually-building-with-ai",
+   "title": "The Personal Software People Are Actually Building With AI",
+   "url": "https://www.patreon.com/posts/176706279",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "NLW revisits whether people will use AI to build custom personal software, using Nicholas Sherrier's butler-versus-gardener agent framework. He surveys about 14 examples, many of them self-built CRMs, and covers problems with speed, maintenance, sharing, cost and security. He concludes SaaS will persist but custom software experimentation by individuals and small teams will flourish.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "turing-post/2026-11-29-what-does-ai-abundance-actually-mean-google-deepmind-s-alex-imas-on-jo",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-11-29",
+   "slug": "what-does-ai-abundance-actually-mean-google-deepmind-s-alex-imas-on-jo",
+   "title": "What Does AI Abundance Actually Mean? Google DeepMind's Alex Imas on Jobs, Agents, and Who Gets to Benefit",
+   "url": "https://www.turingpost.com/p/what-does-ai-abundance-actually-mean-google-deepmind-s-alex-imas-on-jobs-agents-and-who-gets-to-bene",
+   "youtube": "https://www.youtube.com/watch?v=0Y99PYTaHyI",
+   "guests": [
+    "Alex"
+   ],
+   "durationMin": null,
+   "summary": "Ksenia Se interviews Alex Imas, director of AGI economics at Google DeepMind, on what radical abundance means economically and his framework of AGI levels. They discuss coders becoming managers of agents, elasticity of demand as missing data for labor forecasts, Project ATLAS, AI agents and behavioral biases, tacit knowledge, and the distribution of AI gains.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "cognitive-revolution/2026-11-28-1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-eve",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-11-28",
+   "slug": "1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-eve",
+   "title": "1M+ Projects a Week, $600M ARR: Lovable CTO Fabian Hedin on Empowering Everyone to Shape the World",
+   "url": "https://www.cognitiverevolution.ai/1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-everyone-to-shape-the-world/",
+   "youtube": "https://www.youtube.com/watch?v=Bh17p93s8O4",
+   "guests": [
+    "Fabian Hedin"
+   ],
+   "durationMin": 92,
+   "summary": "Nathan Labenz interviews Lovable co-founder and CTO Fabian Hedin about Lovable's scale ($600M ARR, 1.2M new projects a week), how far cheaper software empowers new builders, and enterprise governance. They cover automated security, formal verification of database access rules, AIUC certification, business-execution agents, TanStack Start, model routing, the SaaSpocalypse, lab relationships, European sovereignty, competition and AI risk.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-11-28-can-the-glp-1-market-outpace-the-ai-market-inside-the-coming-longevity",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-11-28",
+   "slug": "can-the-glp-1-market-outpace-the-ai-market-inside-the-coming-longevity",
+   "title": "Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom With David Sinclair | #317",
+   "url": "https://www.youtube.com/watch?v=svdww-tW3Ys",
+   "youtube": "https://www.youtube.com/watch?v=svdww-tW3Ys",
+   "guests": [
+    "David Sinclair"
+   ],
+   "durationMin": 124,
+   "summary": "Peter Diamandis and the Moonshot Mates interview Harvard geneticist David Sinclair, opening with a comparison of Eli Lilly's GLP-1 revenues to Anthropic's. They discuss the ER-100 human trial, the oral SL-100 cocktail, the information theory of aging, AI-driven drug discovery and frontier-lab collaborations, and the Friends of Sinclair Lab funding model. They also cover longevity escape velocity, regulation, euthanasia and cryonics.",
+   "summarySource": "extraction",
+   "partial": false
+  },
   {
    "key": "aidb/2026-11-27-ai-is-too-big-to-fail",
    "show": "aidb",
@@ -749,6 +850,24 @@
    "partial": false
   },
   {
+   "key": "mckinsey/2026-11-13-always-orbiting-how-consumers-plan-travel-experiences-now",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-11-13",
+   "slug": "always-orbiting-how-consumers-plan-travel-experiences-now",
+   "title": "Always orbiting: How consumers plan travel experiences now",
+   "url": "https://www.mckinsey.com/industries/travel/our-insights/always-orbiting-how-consumers-plan-travel-experiences-now",
+   "youtube": "https://www.youtube.com/watch?v=zmrhO3iB4eA",
+   "guests": [
+    "Margaux Constantin",
+    "Alex Gersovitz"
+   ],
+   "durationMin": 22,
+   "summary": "McKinsey partners Alex Gersovitz and Margaux Constantin discuss research showing travelers now 'orbit' trips, continually researching and reassessing even after booking. They cover social media and TV (set-jetting) as inspiration, trust in AI tools, machine readability and generative engine optimization for travel brands, and hesitancy to let AI book trips.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "practical-ai/2026-11-13-implementing-federated-learning-to-enhance-agentic-ai",
    "show": "practical-ai",
    "showName": "Practical AI",
@@ -1071,6 +1190,24 @@
    "durationMin": 105,
    "summary": "Nathan Labenz talks with Joshua Monrad, co-founder of biosecurity nonprofit Sentinel Bio, about AI bio-risk: wet-lab uplift studies (including a 150-person trial), AI wearing down tacit-knowledge barriers, filtering dangerous training data, DNA synthesis screening as a chokepoint and combining weak signals ('KYC will become KYA'), unsecured benchtop DNA printers, and pausing AI until resilience standards are met.",
    "summarySource": "digest",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-11-05-beauty-redefined",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-11-05",
+   "slug": "beauty-redefined",
+   "title": "Beauty, redefined",
+   "url": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/beauty-redefined",
+   "youtube": "https://www.youtube.com/watch?v=ylig6zKbMKc",
+   "guests": [
+    "Alexis Wolfer",
+    "Sara Hudson"
+   ],
+   "durationMin": 22,
+   "summary": "McKinsey partners Alexis Wolfer and Sara Hudson talk with Lucia Rahilly about McKinsey's latest State of Beauty research. They cover the shift from department store counters to TikTok, a broader definition of beauty that includes wellness and GLP-1s, K-beauty, fragrance growth, livestream shopping, and how AI agents and generative engine optimization are changing beauty marketing.",
+   "summarySource": "extraction",
    "partial": false
   },
   {

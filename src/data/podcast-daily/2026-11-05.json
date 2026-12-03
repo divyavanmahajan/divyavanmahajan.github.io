@@ -2,11 +2,12 @@
  "date": "2026-11-05",
  "month": "2026-11",
  "weekday": "Thursday",
- "generated": "2026-11-28",
- "episodeCount": 5,
+ "generated": "2026-12-03",
+ "episodeCount": 6,
  "counts": {
   "aidb": 1,
   "cognitive-revolution": 1,
+  "mckinsey": 1,
   "no-priors": 1,
   "practical-ai": 1,
   "pragmatic-engineer": 1
@@ -22,10 +23,11 @@
    ]
   },
   {
-   "title": "Robinhood and tokenized ownership",
-   "body": "Robinhood CEO Vlad Tenev tells Sarah Guo the company's mission is ownership. He describes stock tokens relaunched this year alongside Robinhood Chain, which he claims leads in developer activity, and predicts tokens will become the default way people in countries without strong capital markets buy US equities. He also argues AI-driven discovery, including his math startup Harmonic, should be decentralized rather than owned by labs.",
+   "title": "Ownership, shopping and new consumer channels",
+   "body": "Robinhood CEO Vlad Tenev tells Sarah Guo the company's mission is ownership, predicting stock tokens on Robinhood Chain will become the default way people without strong capital markets buy US equities. On The McKinsey Podcast, Alexis Wolfer and Sara Hudson describe beauty discovery moving from department store counters to TikTok and livestreams, and warn that brands not picked up by AI shopping agents risk being skipped.",
    "eps": [
-    "no-priors/2026-11-05-tokenization-agentic-trading-harmonic-robinhood-s-mission-to-expand-ow"
+    "no-priors/2026-11-05-tokenization-agentic-trading-harmonic-robinhood-s-mission-to-expand-ow",
+    "mckinsey/2026-11-05-beauty-redefined"
    ]
   },
   {
@@ -51,7 +53,7 @@
   }
  ],
  "whyItMatters": "Slower infrastructure build-outs, accountability that stays with named people, and agent monitoring modelled on know-your-customer checks all point to governance and capacity planning, not model choice, as the main constraints on enterprise AI.",
- "themesEpisodeCount": 5,
+ "themesEpisodeCount": 6,
  "episodes": [
   {
    "key": "aidb/2026-11-05-why-a-data-center-slowdown-benefits-big-tech",
@@ -83,6 +85,24 @@
    "durationMin": 105,
    "summary": "Nathan Labenz talks with Joshua Monrad, co-founder of biosecurity nonprofit Sentinel Bio, about AI bio-risk: wet-lab uplift studies (including a 150-person trial), AI wearing down tacit-knowledge barriers, filtering dangerous training data, DNA synthesis screening as a chokepoint and combining weak signals ('KYC will become KYA'), unsecured benchtop DNA printers, and pausing AI until resilience standards are met.",
    "summarySource": "digest",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-11-05-beauty-redefined",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-11-05",
+   "slug": "beauty-redefined",
+   "title": "Beauty, redefined",
+   "url": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/beauty-redefined",
+   "youtube": "https://www.youtube.com/watch?v=ylig6zKbMKc",
+   "guests": [
+    "Alexis Wolfer",
+    "Sara Hudson"
+   ],
+   "durationMin": 22,
+   "summary": "McKinsey partners Alexis Wolfer and Sara Hudson talk with Lucia Rahilly about McKinsey's latest State of Beauty research. They cover the shift from department store counters to TikTok, a broader definition of beauty that includes wellness and GLP-1s, K-beauty, fragrance growth, livestream shopping, and how AI agents and generative engine optimization are changing beauty marketing.",
+   "summarySource": "extraction",
    "partial": false
   },
   {
