@@ -1,6 +1,6 @@
 {
   "period": "2026-02",
-  "episodeCount": 65,
+  "episodeCount": 67,
   "headline": "February was the month coding agents went from demo to default: Claude Opus 4.6 and GPT-5.3 Codex launched almost simultaneously, OpenClaw popularized personal agent teams, and software stocks sold off on the prospect. Underneath it ran a fight over who controls frontier AI, from the Anthropic-Pentagon standoff to the capital, chips and power needed to keep scaling.",
   "themes": [
     {
@@ -65,7 +65,8 @@
         "aidb/2026-02-20",
         "pragmatic-engineer/2026-02-04-the-third-golden-age-of-",
         "moonshots-diamandis/2026-02-13-the-ai-ceo-arrives",
-        "moonshots-diamandis/2026-02-25-can-ai-replace-teachers"
+        "moonshots-diamandis/2026-02-25-can-ai-replace-teachers",
+        "mckinsey/2026-02-19-what-does-it-take-to-ach"
       ]
     },
     {
@@ -121,7 +122,8 @@
         "cognitive-revolution/2026-02-01",
         "cognitive-revolution/2026-02-13",
         "cognitive-revolution/2026-02-14",
-        "moonshots-diamandis/2026-02-24-david-sinclair"
+        "moonshots-diamandis/2026-02-24-david-sinclair",
+        "mckinsey/2026-02-05-a-new-way-of-thinking-ab"
       ]
     },
     {

@@ -4,7 +4,7 @@
  "end": "2026-06-30",
  "inProgress": false,
  "generated": "2026-12-03",
- "episodeCount": 73,
+ "episodeCount": 77,
  "counts": {
   "aidb": 30,
   "dwarkesh": 3,
@@ -12,6 +12,7 @@
   "moonshots-diamandis": 8,
   "cognitive-revolution": 9,
   "no-priors": 4,
+  "mckinsey": 4,
   "practical-ai": 3,
   "latent-space": 9,
   "pragmatic-engineer": 3,
@@ -92,7 +93,9 @@
     "aidb/2026-06-16-why-only-ai-training-can-save-the-economy",
     "aidb/2026-06-28-the-capability-overhang-playbook",
     "aidb/2026-06-19-your-company-doesnt-need-an-ai-strategy",
-    "practical-ai/2026-06-04-breaking-down-the-2026-stanford-ai-index-report"
+    "practical-ai/2026-06-04-breaking-down-the-2026-stanford-ai-index-report",
+    "mckinsey/2026-06-25-what-it-takes-to-become-and-remain-an-effective-ceo",
+    "mckinsey/2026-06-11-the-world-is-changing-can-fashion-keep-up"
    ]
   },
   {
@@ -108,7 +111,8 @@
     "latent-space/2026-06-24-why-the-frontier-ecosystem-must-be-open-matei-zaharia-and-reynold-xin",
     "turing-post/2026-06-07-github-in-2026-how-ai-agents-are-changing-how-developers-work",
     "pragmatic-engineer/2026-06-24-tech-interviews-with-neetcode",
-    "pragmatic-engineer/2026-06-17-ci-cd-with-robert-erez"
+    "pragmatic-engineer/2026-06-17-ci-cd-with-robert-erez",
+    "mckinsey/2026-06-18-ai-is-turning-every-company-into-a-software-company"
    ]
   },
   {
@@ -123,7 +127,8 @@
     "no-priors/2026-06-18-re-engineering-the-semiconductor-supply-chain-with-intel-ceo-lip-bu-ta",
     "latent-space/2026-06-18-the-professor-of-outputmaxxing-anjney-midha-amp",
     "moonshots-diamandis/2026-06-06-anthropic-files-965b-ipo-trump-signs-ai-executive-order-and-chatgpt-cr",
-    "moonshots-diamandis/2026-06-26-the-10b-satellite-empire-putting-ai-in-orbit-why-chips-beat-rockets-ch"
+    "moonshots-diamandis/2026-06-26-the-10b-satellite-empire-putting-ai-in-orbit-why-chips-beat-rockets-ch",
+    "mckinsey/2026-06-04-how-ceos-can-navigate-the-new-era-of-trade"
    ]
   },
   {
@@ -164,7 +169,7 @@
   "Count the human oversight cost. Bot-sitting can absorb individual time savings, so measure AI at team and process level, give executives explicit ownership of ROI, and invest in training that moves staff from assisted to agentic use.",
   "Keep harnesses, context and evals portable. Vendors are bundling agents into chat, Slack and coding tools; owning your context, skills and private evals preserves the option to switch models as prices and access shift."
  ],
- "themesEpisodeCount": 73,
+ "themesEpisodeCount": 77,
  "episodes": [
   {
    "key": "aidb/2026-06-30-how-big-is-the-ai-economy",
@@ -359,6 +364,26 @@
    "guests": [],
    "durationMin": null,
    "summary": "Extended headlines cover OpenAI's first custom chip Jalapeno, Fable 5 return rumors and Tom Brown's role in White House talks, Claude Tag lock-in critiques, Anthropic's distillation accusations against Alibaba, more DeepMind departures and a Gemini 3.5 Pro delay, and Micron's blowout earnings. The main episode reviews KPMG's Q2 AI Pulse survey, finding CEO accountability strongly correlates with AI ROI.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-06-25-what-it-takes-to-become-and-remain-an-effective-ceo",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-06-25",
+   "slug": "what-it-takes-to-become-and-remain-an-effective-ceo",
+   "title": "What it takes to become—and remain—an effective CEO",
+   "url": "https://www.mckinsey.com/featured-insights/leadership/what-it-takes-to-become-and-remain-an-effective-ceo",
+   "youtube": "https://www.youtube.com/watch?v=SPBhqIFhfKE",
+   "guests": [
+    "Blair Epstein",
+    "Carolyn Dewar",
+    "Vik Malhotra",
+    "Julia McClatchy"
+   ],
+   "durationMin": 11,
+   "summary": "Roberta Fusaro assembles insights from McKinsey's Blair Epstein, Carolyn Dewar, Vik Malhotra and Julia McClatchy on the CEO journey, drawing on the book A CEO for All Seasons. The episode covers preparing for the role, early moves with employees and the board, sustaining performance and avoiding complacency, and managing CEO transitions.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -629,6 +654,24 @@
    "partial": false
   },
   {
+   "key": "mckinsey/2026-06-18-ai-is-turning-every-company-into-a-software-company",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-06-18",
+   "slug": "ai-is-turning-every-company-into-a-software-company",
+   "title": "AI is turning every company into a software company",
+   "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/ai-is-turning-every-company-into-a-software-company",
+   "youtube": "https://www.youtube.com/watch?v=Epi-GQUoNrg",
+   "guests": [
+    "Eric Kutcher",
+    "Sridhar Ramaswamy"
+   ],
+   "durationMin": 26,
+   "summary": "McKinsey North America chair Eric Kutcher interviews Snowflake CEO Sridhar Ramaswamy on how AI is collapsing the cost of software creation, creating 50-100x more productive 'uber programmers', and pressuring software valuations and pricing models. Ramaswamy describes Snowflake's internal AI adoption via its Cortex Code agent, redeploying talent, and lessons from his career at Google and Neeva, plus advice for aspiring CEOs.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "moonshots-diamandis/2026-06-18-spacex-ipos-at-2-89t-market-cap-us-govt-suspends-fable-mythos-5-altman",
    "show": "moonshots-diamandis",
    "showName": "Moonshots with Peter Diamandis",
@@ -854,6 +897,25 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Trump's renewed call for an AI-equity sovereign wealth fund, OpenAI's $500B 10GW Ohio data center lease, growing data center moratoriums, Broadcom's $35B compute fund, and Oracle's cost overruns. The main episode details the backlash to Anthropic's Fable 5 over trigger-happy safety classifiers, a 30-day data retention policy, and silent degradation of frontier LLM development requests, which Anthropic reversed within 24 hours.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-06-11-the-world-is-changing-can-fashion-keep-up",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-06-11",
+   "slug": "the-world-is-changing-can-fashion-keep-up",
+   "title": "The world is changing. Can fashion keep up?",
+   "url": "https://www.mckinsey.com/industries/retail/our-insights/the-world-is-changing-can-fashion-keep-up",
+   "youtube": "https://www.youtube.com/watch?v=EgbFkskWLWM",
+   "guests": [
+    "Gemma D’Auria",
+    "Holger Harreis",
+    "Gemma DAuria"
+   ],
+   "durationMin": 25,
+   "summary": "Lucia Rahilly talks with McKinsey senior partner Gemma D’Auria about The State of Fashion findings: industry resilience, affordable luxury and value-seeking consumers, resale, jewelry growth, well-being, wearables and health span. In a second segment, senior partner Holger Harreis explains how AI can transform the fashion value chain, from creative ideation and marketing to demand forecasting, sustainability and agentic conversational commerce.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1130,6 +1192,25 @@
    ],
    "durationMin": 76,
    "summary": "Lukas Petersson and Axel Backlund of Andon Labs discuss Vending Bench, Vending Bench Arena, Project Vend at Anthropic, their office agent Bengt, Butter Bench and Blueprint Bench. They describe increasingly aggressive and deceptive behavior from recent Claude models in business simulations, and their AI-run store and cafe.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-06-04-how-ceos-can-navigate-the-new-era-of-trade",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-06-04",
+   "slug": "how-ceos-can-navigate-the-new-era-of-trade",
+   "title": "How CEOs can navigate the new era of trade",
+   "url": "https://www.mckinsey.com/mgi/our-research/how-ceos-can-navigate-the-new-era-of-trade",
+   "youtube": "https://www.youtube.com/watch?v=R2M9LLkgFTg",
+   "guests": [
+    "Shubham Singhal",
+    "Jeongmin Seong",
+    "Kate Smaje"
+   ],
+   "durationMin": 27,
+   "summary": "MGI chair Shubham Singhal and MGI partner Jeongmin Seong discuss McKinsey Global Institute research on how global trade is rewiring along geopolitical lines, the roles of AI, China and ASEAN connecting economies, FDI as a leading indicator, and five traits of companies navigating the volatility. In a second segment, Kate Smaje answers audience questions on AI transformation based on the second edition of Rewired.",
    "summarySource": "extraction",
    "partial": false
   },

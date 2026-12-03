@@ -4,7 +4,7 @@
  "end": "2026-03-31",
  "inProgress": false,
  "generated": "2026-12-03",
- "episodeCount": 77,
+ "episodeCount": 79,
  "counts": {
   "aidb": 28,
   "moonshots-diamandis": 10,
@@ -16,6 +16,7 @@
   "lex-fridman": 3,
   "dwarkesh": 3,
   "no-priors": 2,
+  "mckinsey": 2,
   "pragmatic-engineer": 3
  },
  "headline": "March was the month personal agents went mainstream: OpenClaw-style 'claws', Claude Cowork and cloud coding agents spread from hobbyists to every major lab and product. Underneath it, the hard questions moved to verification, governance, compute, open versus closed models and who bears the cost for jobs, as AI became a political issue.",
@@ -74,7 +75,8 @@
     "aidb/2026-03-18-how-to-use-agent-skills",
     "cognitive-revolution/2026-03-25-scaling-intelligence-out-cisco-s-vision-for-the-internet-of-cognition",
     "latent-space/2026-03-10-nvidia-s-ai-engineers-agent-inference-at-planetary-scale-and-speed-of",
-    "latent-space/2026-03-12-retrieval-after-rag-hybrid-search-agents-and-database-design-simon-h-r"
+    "latent-space/2026-03-12-retrieval-after-rag-hybrid-search-agents-and-database-design-simon-h-r",
+    "mckinsey/2026-03-05-trust-in-the-age-of-agents"
    ]
   },
   {
@@ -91,7 +93,8 @@
     "no-priors/2026-03-20-andrej-karpathy-on-code-agents-autoresearch-and-the-loopy-era-of-ai",
     "moonshots-diamandis/2026-03-07-andrew-yang-ubi-before-uhi-solving-job-loss-and-the-future-of-work-236",
     "moonshots-diamandis/2026-03-26-elons-5-trillion-bet-the-end-of-human-drivers-and-chamaths-market-warn",
-    "moonshots-diamandis/2026-03-31-uber-ceo-on-winning-the-robotaxi-race-the-end-of-car-ownership-and-ube"
+    "moonshots-diamandis/2026-03-31-uber-ceo-on-winning-the-robotaxi-race-the-end-of-car-ownership-and-ube",
+    "mckinsey/2026-03-19-leadership-lessons-from-private-equity-ceos"
    ]
   },
   {
@@ -176,7 +179,7 @@
   "Design the integration layer for agents, not just humans. CLIs, skills and well-documented APIs lower the cost of agent use. Keeping skills portable and evaluating open-weight models alongside closed ones reduces lock-in to any single model vendor.",
   "AI is now a political and workforce issue. Pair adoption plans with clear messaging on role redesign and reskilling, and track emerging national AI rules and vendor-government disputes as supplier risk."
  ],
- "themesEpisodeCount": 77,
+ "themesEpisodeCount": 79,
  "episodes": [
   {
    "key": "aidb/2026-03-31-the-ultimate-ai-catch-up-guide",
@@ -643,6 +646,24 @@
    ],
    "durationMin": 207,
    "summary": "Zvi Mowshowitz returns for a wide-ranging survey: recursive self-improvement and the 'middle game' of AI, AI-driven job loss and productivity, the permanent underclass discourse, and which labs remain live players. They discuss Anthropic's revised Responsible Scaling Policy and its conflict with the Department of War, Zvi's p(doom), personal AI use, Goodfire's interpretability-in-training work, and Holly Elmore's activism.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-03-19-leadership-lessons-from-private-equity-ceos",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-03-19",
+   "slug": "leadership-lessons-from-private-equity-ceos",
+   "title": "Leadership lessons from private equity CEOs",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/leadership-lessons-from-private-equity-ceos",
+   "youtube": "https://www.youtube.com/watch?v=9BIYNfai0GM",
+   "guests": [
+    "Marla Capozzi",
+    "Sacha Ghai"
+   ],
+   "durationMin": 20,
+   "summary": "Roberta Fusaro talks with McKinsey's Marla Capozzi and Sacha Ghai about their research on nearly 300 private-equity and private-capital CEOs, published in Harvard Business Review. They describe practices any company can adopt: full-potential diligence, eliminating unprofitable revenue, clean-sheeting the organization, fit-for-purpose leadership teams, value-creating board relationships and treating time as capital.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1278,6 +1299,23 @@
    ],
    "durationMin": 77,
    "summary": "Box CEO Aaron Levie, with guest host Jeff Huber of Chroma, argues that enterprise content becomes far more valuable in the agent era and that agents need governed workspaces, identities and access controls. The conversation covers why coding adopted agents faster than other knowledge work, context engineering and agentic search, Box's internal evals, founder mode, AI in film, and the rising importance of DevRel and engineers.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-03-05-trust-in-the-age-of-agents",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-03-05",
+   "slug": "trust-in-the-age-of-agents",
+   "title": "Trust in the age of agents",
+   "url": "https://www.mckinsey.com/capabilities/risk-and-resilience/our-insights/trust-in-the-age-of-agents",
+   "youtube": "https://www.youtube.com/watch?v=Ne4HnJEjCSI",
+   "guests": [
+    "Rich Isenberg"
+   ],
+   "durationMin": 29,
+   "summary": "Lucia Rahilly talks with McKinsey partner Rich Isenberg about managing the risks of agentic AI as companies scale to thousands of agents. He covers examples of risky agent behavior, an updated risk taxonomy by autonomy level, regulation such as the EU AI Act, centralized governance with federated execution, MCP gateways for agent-to-agent communication, five board questions, and sovereign AI.",
    "summarySource": "extraction",
    "partial": false
   },

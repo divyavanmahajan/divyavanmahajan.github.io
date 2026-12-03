@@ -4,7 +4,7 @@
  "end": "2026-02-28",
  "inProgress": false,
  "generated": "2026-12-03",
- "episodeCount": 65,
+ "episodeCount": 67,
  "counts": {
   "aidb": 25,
   "latent-space": 9,
@@ -12,6 +12,7 @@
   "cognitive-revolution": 8,
   "moonshots-diamandis": 9,
   "pragmatic-engineer": 3,
+  "mckinsey": 2,
   "practical-ai": 3,
   "dwarkesh": 2,
   "lex-fridman": 2
@@ -80,7 +81,8 @@
     "aidb/2026-02-20-does-gemini-31-pro-matter",
     "pragmatic-engineer/2026-02-04-the-third-golden-age-of-software-engineering-thanks-to-ai-with-grady-b",
     "moonshots-diamandis/2026-02-13-the-ai-ceo-arrives-sam-altmans-succession-plan-job-loss-continues-and",
-    "moonshots-diamandis/2026-02-25-can-ai-replace-teachers-inside-the-40m-company-using-ai-tutors-to-teac"
+    "moonshots-diamandis/2026-02-25-can-ai-replace-teachers-inside-the-40m-company-using-ai-tutors-to-teac",
+    "mckinsey/2026-02-19-what-does-it-take-to-achieve-and-sustain-growth"
    ]
   },
   {
@@ -136,7 +138,8 @@
     "cognitive-revolution/2026-02-01-the-ai-powered-biohub-why-mark-zuckerberg-priscilla-chan-are-investing",
     "cognitive-revolution/2026-02-13-approaching-the-ai-event-horizon-part-1-w-james-zou-sam-hammond-shosha",
     "cognitive-revolution/2026-02-14-approaching-the-ai-event-horizon-part-2-w-abhi-mahajan-helen-toner-jer",
-    "moonshots-diamandis/2026-02-24-david-sinclair-harvard-professor-reveals-age-reversing-science-to-look"
+    "moonshots-diamandis/2026-02-24-david-sinclair-harvard-professor-reveals-age-reversing-science-to-look",
+    "mckinsey/2026-02-05-a-new-way-of-thinking-about-metabolic-health"
    ]
   },
   {
@@ -174,7 +177,7 @@
   "Vendor access can change for political reasons, as the Anthropic-Pentagon dispute showed. Keep a multi-model strategy with tested fallbacks and contract terms that address usage restrictions and sudden policy shifts.",
   "Evidence on productivity is mixed: output and new capabilities rise, but work can intensify. Measure outcomes rather than time saved, and plan for the cognitive load and role changes that come with supervising agents."
  ],
- "themesEpisodeCount": 65,
+ "themesEpisodeCount": 67,
  "episodes": [
   {
    "key": "aidb/2026-02-28-are-40-staff-cuts-the-new-ai-normal",
@@ -495,6 +498,24 @@
    ],
    "durationMin": 55,
    "summary": "a16z's Martin Casado and Sarah Wang discuss how AI has blurred venture and growth investing, the capital flywheel of frontier labs that may let them outspend app companies built on top, and talent wars. They also cover Character.AI, robotics, custom ASIC economics, World Labs, Thinking Machines, Cursor and agent-lab margins.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-02-19-what-does-it-take-to-achieve-and-sustain-growth",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-02-19",
+   "slug": "what-does-it-take-to-achieve-and-sustain-growth",
+   "title": "What does it take to achieve and sustain growth?",
+   "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/what-does-it-take-to-achieve-and-sustain-growth",
+   "youtube": "https://www.youtube.com/watch?v=53mlAwdpK68",
+   "guests": [
+    "Jill Zucker",
+    "Greg Kelly"
+   ],
+   "durationMin": 23,
+   "summary": "Roberta Fusaro talks with McKinsey senior partners Jill Zucker and Greg Kelly about McKinsey research on why executives' growth mindsets often fail to translate into growth behaviors. They cover five growth mindsets, execution discipline, bold bets in downturns, customer data use, talent for growth, re-underwriting, and the role of AI and agents in 2026.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1044,6 +1065,23 @@
    ],
    "durationMin": 170,
    "summary": "Elon Musk, interviewed by Dwarkesh Patel and John Collison, argues that power constraints on Earth will make space the cheapest place for AI compute within about 36 months. They discuss Grok and alignment, xAI's business plan, Optimus and humanoid manufacturing, China's manufacturing dominance, SpaceX management lessons, DOGE, and a proposed TeraFab chip fab.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-02-05-a-new-way-of-thinking-about-metabolic-health",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-02-05",
+   "slug": "a-new-way-of-thinking-about-metabolic-health",
+   "title": "A new way of thinking about metabolic health",
+   "url": "https://www.mckinsey.com/mhi/our-insights/a-new-way-of-thinking-about-metabolic-health",
+   "youtube": "https://www.youtube.com/watch?v=70MxrepRhJc",
+   "guests": [
+    "Lars Hartenstein"
+   ],
+   "durationMin": 17,
+   "summary": "Roberta Fusaro talks with Lars Hartenstein of the McKinsey Health Institute about its report The Path Toward a Metabolic Health Revolution. They contrast a treatment-focused path with a more ambitious prevention-focused path, walk through five shifts needed, cite examples such as Singapore's step challenge, Yuka and Swiss Re, and discuss what is known and unknown about GLP-1 medications.",
    "summarySource": "extraction",
    "partial": false
   },

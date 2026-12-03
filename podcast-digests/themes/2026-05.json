@@ -1,6 +1,6 @@
 {
   "period": "2026-05",
-  "episodeCount": 74,
+  "episodeCount": 78,
   "headline": "May was dominated by compute scarcity: Anthropic ended subsidised third-party harness usage, signed for xAI's Colossus 1 through SpaceX and posted its first profitable quarter, while inference providers described a severe GPU crunch. Underneath it, agents moved into the background and into the enterprise, which made agent security, harness design and human oversight the practical questions of the month.",
   "themes": [
     {
@@ -65,7 +65,8 @@
         "cognitive-revolution/2026-05-26",
         "practical-ai/2026-05-14",
         "turing-post/2026-05-29-eric-ries-on-building-in",
-        "moonshots-diamandis/2026-05-30-pope-leo"
+        "moonshots-diamandis/2026-05-30-pope-leo",
+        "mckinsey/2026-05-14-sell-close-or-continue-t"
       ]
     },
     {
@@ -82,7 +83,10 @@
         "aidb/2026-05-25",
         "aidb/2026-05-05",
         "aidb/2026-05-09",
-        "moonshots-diamandis/2026-05-26-the-organizational-singularity"
+        "moonshots-diamandis/2026-05-26-the-organizational-singularity",
+        "mckinsey/2026-05-28-move-first-or-fall-behin",
+        "mckinsey/2026-05-21-the-next-era-of-healthca",
+        "mckinsey/2026-05-07-rewiring-for-ai-from-amb"
       ]
     },
     {

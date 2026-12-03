@@ -4,7 +4,7 @@
  "end": "2026-05-31",
  "inProgress": false,
  "generated": "2026-12-03",
- "episodeCount": 74,
+ "episodeCount": 78,
  "counts": {
   "aidb": 27,
   "cognitive-revolution": 8,
@@ -12,6 +12,7 @@
   "lex-fridman": 2,
   "turing-post": 3,
   "latent-space": 7,
+  "mckinsey": 4,
   "no-priors": 5,
   "practical-ai": 4,
   "moonshot": 3,
@@ -85,7 +86,8 @@
     "cognitive-revolution/2026-05-26-your-biggest-lever-designing-your-ai-career-for-maximum-impact-with-80",
     "practical-ai/2026-05-14-u-s-congressman-beyer-on-ai-challenges-facing-america-and-the-world",
     "turing-post/2026-05-29-eric-ries-on-building-incorruptible-companies-ai-disruption-and-the-fu",
-    "moonshots-diamandis/2026-05-30-pope-leo-vs-ai-gpt-5-5-beats-claude-and-sam-altman-walks-back-job-apoc"
+    "moonshots-diamandis/2026-05-30-pope-leo-vs-ai-gpt-5-5-beats-claude-and-sam-altman-walks-back-job-apoc",
+    "mckinsey/2026-05-14-sell-close-or-continue-the-transfer-of-us-businesses-is-at-a-crossroad"
    ]
   },
   {
@@ -102,7 +104,10 @@
     "aidb/2026-05-25-the-4-ai-team-members-execs-should-hire-right-now",
     "aidb/2026-05-05-why-openai-and-anthropic-are-becoming-consultants",
     "aidb/2026-05-09-how-to-build-an-ai-native-team-with-mike-cannon-brookes",
-    "moonshots-diamandis/2026-05-26-the-organizational-singularity-ai-proof-your-company-ep-258"
+    "moonshots-diamandis/2026-05-26-the-organizational-singularity-ai-proof-your-company-ep-258",
+    "mckinsey/2026-05-28-move-first-or-fall-behind-how-ai-is-rewriting-the-rules-of-banking",
+    "mckinsey/2026-05-21-the-next-era-of-healthcare-is-personal",
+    "mckinsey/2026-05-07-rewiring-for-ai-from-ambition-to-advantage"
    ]
   },
   {
@@ -170,7 +175,7 @@
   "Shift from individual experimentation to team-level deployment. Background agents and long-running goals change how work is scoped, so define which tasks suit goals, who reviews agent output and how to manage the larger backlog agents expose.",
   "Frame AI adoption around growth and new capacity rather than headcount cuts. The pack's commentators report markets rewarding AI-driven growth and growing skepticism of AI-blamed layoffs, which matters for internal change management and workforce planning."
  ],
- "themesEpisodeCount": 74,
+ "themesEpisodeCount": 78,
  "episodes": [
   {
    "key": "aidb/2026-05-31-how-to-use-goal-to-do-more-with-ai",
@@ -315,6 +320,23 @@
    ],
    "durationMin": 68,
    "summary": "Cognition co-founder Walden Yan and OpenInspect creator Cole Murray discuss the rise of background (cloud) coding agents since late 2025. Topics include harness-in-the-box vs out-of-the-box architectures, sandbox infrastructure, agent memory, testing, multi-agent systems, AI code slop, and common enterprise use cases.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-05-28-move-first-or-fall-behind-how-ai-is-rewriting-the-rules-of-banking",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-05-28",
+   "slug": "move-first-or-fall-behind-how-ai-is-rewriting-the-rules-of-banking",
+   "title": "Move first or fall behind: How AI is rewriting the rules of banking",
+   "url": "https://www.mckinsey.com/industries/financial-services/our-insights/move-first-or-fall-behind-how-ai-is-rewriting-the-rules-of-banking",
+   "youtube": "https://www.youtube.com/watch?v=ieGq5bdmRcI",
+   "guests": [
+    "Ido Segev"
+   ],
+   "durationMin": 24,
+   "summary": "McKinsey senior partner Ido Segev talks with Roberta Fusaro about findings from McKinsey's Global Banking Annual Review on how AI and agentic AI are reshaping banking: drivers of adoption, how to scale beyond pilots, early use cases, cost and profit-pool scenarios, and why early movers gain. He also covers the report's 'precision over heft' theme.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -588,6 +610,24 @@
    ],
    "durationMin": 70,
    "summary": "Daytona CEO Ivan Burazin explains the company's pivot from human dev environments to sandboxes, which he calls composable computers for AI agents, running on bare metal with its own scheduler. The conversation covers spiky RL/eval workloads, Windows and macOS computer-use sandboxes, open-source licensing, compute shortages, and his view that SaaS token reselling is not real revenue re-acceleration.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-05-21-the-next-era-of-healthcare-is-personal",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-05-21",
+   "slug": "the-next-era-of-healthcare-is-personal",
+   "title": "The next era of healthcare is personal",
+   "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/the-next-era-of-healthcare-is-personal",
+   "youtube": "https://www.youtube.com/watch?v=SRuXUnOdvDc",
+   "guests": [
+    "Eric Kutcher",
+    "Stéphane Bancel"
+   ],
+   "durationMin": 26,
+   "summary": "In a CEO leadership series interview, McKinsey North America chair Eric Kutcher talks with Moderna CEO Stéphane Bancel about mRNA as an information platform, individualized cancer immunotherapy, regulatory approval of manufacturing processes, prevention and cost of care, and how AI and robotics are changing drug discovery, development and Moderna's organization. Bancel also reflects on talent and legacy.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -869,6 +909,24 @@
    "partial": false
   },
   {
+   "key": "mckinsey/2026-05-14-sell-close-or-continue-the-transfer-of-us-businesses-is-at-a-crossroad",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-05-14",
+   "slug": "sell-close-or-continue-the-transfer-of-us-businesses-is-at-a-crossroad",
+   "title": "Sell, close, or continue? The transfer of US businesses is at a crossroads",
+   "url": "https://www.mckinsey.com/institute-for-economic-mobility/our-insights/sell-close-or-continue-the-transfer-of-us-businesses-is-at-a-crossroads",
+   "youtube": "https://www.youtube.com/watch?v=wwfJp6Btwhg",
+   "guests": [
+    "Shelley Stewart",
+    "Ken Yearwood"
+   ],
+   "durationMin": 26,
+   "summary": "McKinsey senior partner Shelley Stewart III and partner Ken Yearwood discuss the McKinsey Institute for Economic Mobility's report on the 'Great Ownership Transfer', as retiring baby boomers put millions of US small businesses up for transition. They cover the scale and stakes, barriers such as financing and the 'missing middle', risks to jobs and economic mobility, creative financing models, rural versus urban dynamics, and steps for owners, buyers, banks and officials.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "no-priors/2026-05-14-pax-silica-inside-the-trump-administration-s-tech-strategy-with-us-und",
    "show": "no-priors",
    "showName": "No Priors",
@@ -1107,6 +1165,25 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW covers Anthropic's Code with Claude developer event, including Managed Agents features Dreaming, Outcomes and multi-agent orchestration, Claude Finance agents, and hints of 'infinite' context. The main story is Anthropic's surprise deal with SpaceX for full use of xAI's Colossus 1 data center, which NLW frames as Elon's pivot to being a compute provider.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-05-07-rewiring-for-ai-from-ambition-to-advantage",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-05-07",
+   "slug": "rewiring-for-ai-from-ambition-to-advantage",
+   "title": "Rewiring for AI: From ambition to advantage",
+   "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/rewiring-for-ai-from-ambition-to-advantage",
+   "youtube": "https://www.youtube.com/watch?v=E7KxzkK2lYA",
+   "guests": [
+    "Rob Levin",
+    "Kate Smaje",
+    "Robert Levin"
+   ],
+   "durationMin": 21,
+   "summary": "Lucia Rahilly talks with McKinsey senior partners Kate Smaje and Robert Levin about the second edition of their book Rewired and how companies turn AI ambition into results. They cover the value captured by 20 top-performing companies, what has changed with agentic AI (end-to-end workflows, agentic engineering, the workforce), examples like DBS, Freeport-McMoRan and LATAM Airlines, and who should own AI transformation.",
    "summarySource": "extraction",
    "partial": false
   },

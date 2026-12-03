@@ -4,9 +4,10 @@
  "end": "2026-04-30",
  "inProgress": false,
  "generated": "2026-12-03",
- "episodeCount": 76,
+ "episodeCount": 81,
  "counts": {
   "aidb": 29,
+  "mckinsey": 5,
   "dwarkesh": 3,
   "moonshot": 5,
   "pragmatic-engineer": 4,
@@ -89,7 +90,9 @@
     "practical-ai/2026-04-23-the-mythos-of-mythos-and-allbirds-takes-flight-to-the-neocloud",
     "moonshot/2026-04-29-silicon-horizons",
     "moonshot/2026-04-08-chasing-the-wind-storing-the-sun",
-    "moonshots-diamandis/2026-04-14-elon-musk-vs-sam-altman-ai-job-loss-and-openais-852b-valuation-ep-247"
+    "moonshots-diamandis/2026-04-14-elon-musk-vs-sam-altman-ai-job-loss-and-openais-852b-valuation-ep-247",
+    "mckinsey/2026-04-16-follow-the-money-how-fdi-is-redrawing-the-global-economy",
+    "mckinsey/2026-04-09-can-the-us-sustain-its-competitive-edge"
    ]
   },
   {
@@ -103,7 +106,10 @@
     "aidb/2026-04-12-the-new-ai-org-chart",
     "latent-space/2026-04-22-shopify-s-ai-phase-transition-2026-usage-explosion-unlimited-opus-4-6",
     "no-priors/2026-04-17-scaling-global-organizations-in-the-age-of-ai-with-servicenow-chairman",
-    "pragmatic-engineer/2026-04-01-scaling-uber-with-thuan-pham-ubers-first-cto"
+    "pragmatic-engineer/2026-04-01-scaling-uber-with-thuan-pham-ubers-first-cto",
+    "mckinsey/2026-04-30-the-rise-of-the-human-ai-workforce",
+    "mckinsey/2026-04-23-what-great-leaders-know-about-not-knowing-it-all",
+    "mckinsey/2026-04-02-ai-is-everywhere-the-agentic-organization-isnt-yet"
    ]
   },
   {
@@ -161,7 +167,7 @@
   "Invest in people and shared platforms, not only licences. The adoption studies point to gaps in leadership, training, data and outcome measurement, and organization-level platforms like Ramp's Glass raise the floor more than individual tool access does.",
   "Standardize skills, context and memory as reusable assets. Skill libraries, portable context files and MCP servers reduce lock-in across converging agent tools, but they need governance, testing and ownership like any other shared enterprise component."
  ],
- "themesEpisodeCount": 76,
+ "themesEpisodeCount": 81,
  "episodes": [
   {
    "key": "aidb/2026-04-30-how-harness-as-a-service-will-change-agents",
@@ -175,6 +181,25 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover big tech Q1 earnings from Google, Amazon, Microsoft and Meta, showing strong AI-driven cloud growth and rising capex. The main segment uses Cursor's new SDK to propose 'Harness as a Service' as a new infrastructure category, comparing the OpenClaw era to hobbyist computing.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-04-30-the-rise-of-the-human-ai-workforce",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-04-30",
+   "slug": "the-rise-of-the-human-ai-workforce",
+   "title": "The rise of the human–AI workforce",
+   "url": "https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/the-rise-of-the-human-ai-workforce",
+   "youtube": "https://www.youtube.com/watch?v=pt7pbl7Jhhg",
+   "guests": [
+    "Alexis Krivkovich",
+    "Anu Madkavgar",
+    "Anu Madgavkar"
+   ],
+   "durationMin": 20,
+   "summary": "Lucia Rahilly speaks with McKinsey senior partner Alexis Krivkovich and McKinsey Global Institute partner Anu Madgavkar about MGI's report Agents, robots, and us, which frames humans and AI as skill partners. They discuss automation potential of US work hours, skills that will matter more, skills-based hiring, capturing AI value at scale, managing hybrid human-agent teams, rethinking education, and why moving too slowly is the bigger risk.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -434,6 +459,24 @@
    "guests": [],
    "durationMin": 55,
    "summary": "In an Unsupervised Learning crossover, host Jacob Effron interviews swyx after AI Engineer Europe about the state of the AI coding wars, the agent lab playbook of training own models, selling to agents, SaaS versus vibe-coded replacements, Anthropic's restricted Mythos release, open models' rising share, dark factories, multi-turn RL, and world models.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-04-23-what-great-leaders-know-about-not-knowing-it-all",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-04-23",
+   "slug": "what-great-leaders-know-about-not-knowing-it-all",
+   "title": "What great leaders know about not knowing it all",
+   "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/what-great-leaders-know-about-not-knowing-it-all",
+   "youtube": "https://www.youtube.com/watch?v=swN16yQYkTM",
+   "guests": [
+    "Eric Kutcher",
+    "David Novak"
+   ],
+   "durationMin": 22,
+   "summary": "In the first episode of a new monthly series, McKinsey's chair of North America Eric Kutcher interviews David Novak, cofounder and former CEO of Yum! Brands and chair of Versant, about the experiences that shaped his leadership. Novak discusses involving people to win commitment, confidence paired with humility, curiosity in the AI era, the Crystal Pepsi failure, learning from a KFC franchisee, and leading through recognition.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -727,6 +770,24 @@
    "partial": false
   },
   {
+   "key": "mckinsey/2026-04-16-follow-the-money-how-fdi-is-redrawing-the-global-economy",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-04-16",
+   "slug": "follow-the-money-how-fdi-is-redrawing-the-global-economy",
+   "title": "Follow the money: How FDI is redrawing the global economy",
+   "url": "https://www.mckinsey.com/mgi/our-research/follow-the-money-how-fdi-is-redrawing-the-global-economy",
+   "youtube": "https://www.youtube.com/watch?v=i1akAmTye5A",
+   "guests": [
+    "Olivia White",
+    "Nick Leung"
+   ],
+   "durationMin": 19,
+   "summary": "Roberta Fusaro talks with McKinsey senior partners Olivia White and Nick Leung about a McKinsey Global Institute report on foreign direct investment. They argue FDI has become a strategic early signal of where trade and competition are heading, with about three-quarters of recent announcements going to 'future-shaping industries' such as AI data centers, semiconductors, batteries and clean energy, and discuss shifts toward the US, China's turn to outbound investment, Europe's position, and what makes FDI succeed.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "practical-ai/2026-04-16-open-source-self-driving-with-comma-ai",
    "show": "practical-ai",
    "showName": "Practical AI",
@@ -962,6 +1023,21 @@
    ],
    "durationMin": 130,
    "summary": "Historian and podcaster Lars Brownworth talks with Lex Fridman about the Viking Age from the Lindisfarne raid in 793 to its end, covering longship technology, Ragnar Lothbrok, the Great Heathen Army, Rollo and Normandy, Norse religion and Valhalla, and voyages to Greenland and North America. They also discuss the Varangian Guard and the Byzantine Empire, Brownworth's early history podcast, and the great man theory of history and human nature.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-04-09-can-the-us-sustain-its-competitive-edge",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-04-09",
+   "slug": "can-the-us-sustain-its-competitive-edge",
+   "title": "Can the US sustain its competitive edge?",
+   "url": "https://www.mckinsey.com/mgi/our-research/can-the-us-sustain-its-competitive-edge",
+   "youtube": "https://www.youtube.com/watch?v=6bvFK0Nakdk",
+   "guests": [],
+   "durationMin": 24,
+   "summary": "Lucia Rahilly talks with Eric Kutcher and Olivia White about McKinsey Global Institute research on what drives US economic competitiveness as the country turns 250. They discuss strengths such as firm dynamism, pressure points such as debt, infrastructure, education and manufacturing know-how, imperatives including AI fluency, and questions boards should ask CEOs about AI.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1286,6 +1362,23 @@
    ],
    "durationMin": 67,
    "summary": "Moonlake co-founder Fan-yun Sun and Stanford NLP pioneer Chris Manning explain Moonlake's approach to world models: a multimodal reasoning model using symbolic abstractions and tools like game engines, plus the Reverie diffusion model for restyling. They contrast it with video-generation world models and Yann LeCun's JEPA, and discuss evaluation, spatial audio and hiring.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-04-02-ai-is-everywhere-the-agentic-organization-isnt-yet",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-04-02",
+   "slug": "ai-is-everywhere-the-agentic-organization-isnt-yet",
+   "title": "AI is everywhere. The agentic organization isn’t—yet",
+   "url": "https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/ai-is-everywhere-the-agentic-organization-isnt-yet",
+   "youtube": "https://www.youtube.com/watch?v=uqVT-2OOToo",
+   "guests": [
+    "Alexis Krivkovich"
+   ],
+   "durationMin": 25,
+   "summary": "Lucia Rahilly talks with McKinsey senior partner Alexis Krivkovich about building the agentic organization, based on McKinsey research outlining five pillars. They cover the gap between AI investment and bottom-line impact, business-model disruption, flatter structures, reshaped roles and skills, humans above the loop, junior talent development, culture and end-to-end workflow reimagination.",
    "summarySource": "extraction",
    "partial": false
   },

@@ -1,6 +1,6 @@
 {
   "period": "2026-06",
-  "episodeCount": 73,
+  "episodeCount": 77,
   "headline": "June was dominated by the US government forcing Anthropic to take Fable 5 and Mythos 5 offline, a saga that grew into what NLW calls an ad hoc AI licensing regime now covering OpenAI's GPT-5.6 too. Underneath it ran a quieter story about scarcity: tokens, compute and memory got expensive, pushing enterprises toward token efficiency, cheaper open-weight models and multi-model stacks.",
   "themes": [
     {
@@ -75,7 +75,9 @@
         "aidb/2026-06-16",
         "aidb/2026-06-28",
         "aidb/2026-06-19",
-        "practical-ai/2026-06-04"
+        "practical-ai/2026-06-04",
+        "mckinsey/2026-06-25-what-it-takes-to-become-",
+        "mckinsey/2026-06-11-the-world-is-changing-ca"
       ]
     },
     {
@@ -91,7 +93,8 @@
         "latent-space/2026-06-24",
         "turing-post/2026-06-07",
         "pragmatic-engineer/2026-06-24-tech-interviews-with-nee",
-        "pragmatic-engineer/2026-06-17-ci-cd-with-robert-erez"
+        "pragmatic-engineer/2026-06-17-ci-cd-with-robert-erez",
+        "mckinsey/2026-06-18-ai-is-turning-every-comp"
       ]
     },
     {
@@ -106,7 +109,8 @@
         "no-priors/2026-06-18",
         "latent-space/2026-06-18",
         "moonshots-diamandis/2026-06-06-anthropic-files-965b",
-        "moonshots-diamandis/2026-06-26-the-10b-satellite"
+        "moonshots-diamandis/2026-06-26-the-10b-satellite",
+        "mckinsey/2026-06-04-how-ceos-can-navigate-th"
       ]
     },
     {

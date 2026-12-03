@@ -37,10 +37,11 @@
   },
   {
    "title": "AI amplifies the team",
-   "body": "Chris Shinkle of SEP cites the 2025 DORA report to argue AI amplifies what is already in a team, and Andrew Dunlap lists six constraints, from token budget to code oversight, for choosing a level of agent autonomy; one banking app port saw a six-times effort reduction. Titus Winters tells The Pragmatic Engineer that software engineering stays a team sport even with agents.",
+   "body": "Chris Shinkle of SEP cites the 2025 DORA report to argue AI amplifies what is already in a team, and Andrew Dunlap lists six constraints for choosing a level of agent autonomy. Titus Winters tells The Pragmatic Engineer that software engineering stays a team sport even with agents. On The McKinsey Podcast, FICO CEO Will Lansing argues the team, not the algorithm, is the advantage, and discusses explainable AI in credit decisions.",
    "eps": [
     "practical-ai/2026-10-29-abundant-intelligence-at-the-midwest-ai-summit",
-    "pragmatic-engineer/2026-10-29-software-engineering-at-google-cs-education-with-titus-winters"
+    "pragmatic-engineer/2026-10-29-software-engineering-at-google-cs-education-with-titus-winters",
+    "mckinsey/2026-10-29-the-algorithm-isnt-the-advantage-the-team-is"
    ]
   },
   {
@@ -52,7 +53,7 @@
   }
  ],
  "whyItMatters": "Guardrails enforced in code rather than prompts, least-privilege access and AI-written deterministic tooling are emerging as the practical pattern for putting agents into enterprise workflows, while benchmark rankings move too fast to anchor model choices on their own.",
- "themesEpisodeCount": 4,
+ "themesEpisodeCount": 5,
  "episodes": [
   {
    "key": "aidb/2026-10-29-the-ai-rankings-just-got-reshuffled",

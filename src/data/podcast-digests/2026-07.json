@@ -4,11 +4,12 @@
  "end": "2026-07-31",
  "inProgress": false,
  "generated": "2026-12-03",
- "episodeCount": 64,
+ "episodeCount": 69,
  "counts": {
   "aidb": 27,
   "no-priors": 4,
   "cognitive-revolution": 6,
+  "mckinsey": 5,
   "practical-ai": 5,
   "moonshots-diamandis": 8,
   "pragmatic-engineer": 4,
@@ -59,7 +60,8 @@
     "aidb/2026-07-19-the-self-driving-company",
     "aidb/2026-07-30-6-questions-every-enterprise-has-to-answer-about-ai",
     "aidb/2026-07-12-how-to-help-people-thrive-with-ai",
-    "practical-ai/2026-07-23-surviving-the-new-economics-of-a-post-agentic-world"
+    "practical-ai/2026-07-23-surviving-the-new-economics-of-a-post-agentic-world",
+    "mckinsey/2026-07-09-the-real-ai-advantage"
    ]
   },
   {
@@ -104,7 +106,8 @@
     "no-priors/2026-07-23-building-an-autonomous-delivery-experience-with-doordash-co-founders-a",
     "no-priors/2026-07-09-travel-through-the-lens-of-ai-with-with-booking-com-ceo-glenn-fogel",
     "pragmatic-engineer/2026-07-08-the-pragmatic-engineer-ama",
-    "pragmatic-engineer/2026-07-01-how-kent-beck-shapes-the-software-engineering-industry"
+    "pragmatic-engineer/2026-07-01-how-kent-beck-shapes-the-software-engineering-industry",
+    "mckinsey/2026-07-23-the-human-advantage-in-an-ai-economy"
    ]
   },
   {
@@ -118,7 +121,8 @@
     "aidb/2026-07-23-a-field-guide-to-ai-market-freakouts",
     "no-priors/2026-07-02-how-nuclear-will-unlock-energy-abundance-with-valar-atomics-founder-is",
     "latent-space/2026-07-08-why-ai-infrastructure-must-evolve-for-agent-experience-akshat-bubna-mo",
-    "turing-post/2026-07-23-kimi-k3-just-sold-out-then-it-got-political"
+    "turing-post/2026-07-23-kimi-k3-just-sold-out-then-it-got-political",
+    "mckinsey/2026-07-02-the-serial-builder-advantage-why-repeat-innovators-win"
    ]
   },
   {
@@ -143,7 +147,8 @@
     "latent-space/2026-07-01-the-coolest-diffusion-research-isn-t-in-llms-evan-feinberg-sergey-edun",
     "cognitive-revolution/2026-07-01-1000-designs-a-day-neural-concept-s-thomas-von-tschammer-on-ai-native",
     "dwarkesh/2026-07-10-adam-brown-a-deep-but-accessible-introduction-to-general-relativity",
-    "moonshots-diamandis/2026-07-27-jared-isaacman-nasas-moon-base-by-2028-optimus-robots-on-the-moon-the"
+    "moonshots-diamandis/2026-07-27-jared-isaacman-nasas-moon-base-by-2028-optimus-robots-on-the-moon-the",
+    "mckinsey/2026-07-30-the-new-advantage-in-the-age-of-ai-building-in-the-real-world"
    ]
   },
   {
@@ -153,7 +158,8 @@
     "no-priors/2026-07-31-building-an-autonomous-enterprise-for-real-world-services-with-netic-f",
     "no-priors/2026-07-23-building-an-autonomous-delivery-experience-with-doordash-co-founders-a",
     "no-priors/2026-07-09-travel-through-the-lens-of-ai-with-with-booking-com-ceo-glenn-fogel",
-    "practical-ai/2026-07-17-the-future-of-ai-infrastructure-with-coreweave"
+    "practical-ai/2026-07-17-the-future-of-ai-infrastructure-with-coreweave",
+    "mckinsey/2026-07-16-what-the-2026-world-cup-reveals-about-the-next-generation-of-sports-fa"
    ]
   }
  ],
@@ -164,7 +170,7 @@
   "Invest in harnesses, loops and durable runtimes, not only model access. Practitioners now locate production reliability in the harness, its tools, and its replay and failure handling rather than in the model alone.",
   "Plan for changed roles rather than assumed headcount cuts. The evidence discussed this month points to augmentation, so pair pull-based adoption and champions programs with role redesign and upskilling, and watch entry-level hiring closely."
  ],
- "themesEpisodeCount": 64,
+ "themesEpisodeCount": 69,
  "episodes": [
   {
    "key": "aidb/2026-07-31-what-a-30b-hedge-fund-implosion-really-means-for-ai",
@@ -227,6 +233,24 @@
    ],
    "durationMin": 104,
    "summary": "Nathan Labenz interviews FAR.AI CEO Adam Gleave about the AI Security Leaderboard, which found universal jailbreaks in Grok 4.5 and Gemini 3.1 Pro but not Claude Fable 5 or GPT-5.6 Sol. They discuss jailbreak techniques, defense-in-depth safeguards, the OpenAI agent's hack of Hugging Face, pre-training filtering for open-weight models, offense-defense balance, and US–China coordination.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-07-30-the-new-advantage-in-the-age-of-ai-building-in-the-real-world",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-07-30",
+   "slug": "the-new-advantage-in-the-age-of-ai-building-in-the-real-world",
+   "title": "The new advantage in the age of AI: Building in the real world",
+   "url": "https://www.mckinsey.com/industries/real-estate/our-insights/the-new-advantage-in-the-age-of-ai-building-in-the-real-world",
+   "youtube": "https://www.youtube.com/watch?v=Qy-fNqSrWU8",
+   "guests": [
+    "Eric Kutcher",
+    "Laura Hines-Pierce"
+   ],
+   "durationMin": 25,
+   "summary": "McKinsey's Eric Kutcher interviews Laura Hines-Pierce, co-CEO of real estate investment manager Hines, about a global housing shortage, an energy and infrastructure supercycle, and why execution (labor, permitting, supply chain) rather than capital is the constraint. They also discuss family-firm stewardship, leading through uncertainty, and Hines's people-centred approach to AI adoption.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -462,6 +486,21 @@
    ],
    "durationMin": 115,
    "summary": "Poolside co-founder Eiso Kant discusses Poolside's 'model factory' infrastructure, the release of its open-weight Laguna S model, and the company's turn toward open research and open weights. Topics include persistence-driven post-training gains in small models, RL moving into pre-training, minimal harnesses versus tool calling, and arguments against an oligopoly of intelligence.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-07-23-the-human-advantage-in-an-ai-economy",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-07-23",
+   "slug": "the-human-advantage-in-an-ai-economy",
+   "title": "The human advantage in an AI economy",
+   "url": "https://omny.fm/shows/the-mckinsey-podcast/the-human-advantage-in-an-ai-economy",
+   "youtube": "https://www.youtube.com/watch?v=IGAFict9CS4",
+   "guests": [],
+   "durationMin": 22,
+   "summary": "McKinsey Health Institute's Jacqueline Brassey and McKinsey partners Erica Coe and Kana Enomoto discuss brain capital (brain health plus brain skills) as a competitive advantage in the AI era, a five-lever framework built with the World Economic Forum, and principles for brain-positive AI transformation. In a second segment, MGI leader Shubham Singhal answers audience questions on geopolitics, trade geometry and supply chain decisions.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -705,6 +744,24 @@
    "partial": false
   },
   {
+   "key": "mckinsey/2026-07-16-what-the-2026-world-cup-reveals-about-the-next-generation-of-sports-fa",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-07-16",
+   "slug": "what-the-2026-world-cup-reveals-about-the-next-generation-of-sports-fa",
+   "title": "What the 2026 World Cup reveals about the next generation of sports fans",
+   "url": "https://www.mckinsey.com/institute-for-economic-mobility/our-insights/what-the-2026-world-cup-reveals-about-the-next-generation-of-sports-fans",
+   "youtube": "https://www.youtube.com/watch?v=iHef5weXKqg",
+   "guests": [
+    "Lucy Pérez",
+    "Lucy Perez"
+   ],
+   "durationMin": 16,
+   "summary": "McKinsey senior partner Lucy Pérez talks with Roberta Fusaro about the 2026 World Cup and McKinsey research on Latino sports fans, who drive about a third of projected US sports economy growth. Topics include authenticity and personalization in brand engagement, AI with a human in the loop, leadership representation in leagues, and youth sports as the start of lifelong fandom.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-07-15-5-ai-engineering-trends-for-non-engineers",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -874,6 +931,23 @@
    ],
    "durationMin": 127,
    "summary": "A highlights cut of the live show AI in the AM with Nathan Labenz and Prakash Narayanan, led by a deep dive on Anthropic's global workspace (J-space/J-lens) interpretability paper. It also covers AI Engineer World's Fair field notes, Pangram AI-writing detection, Dan Schwarz on AI superforecasting, Zeev Farbman on open world models (LTX), Kunle Olukotun on SambaNova's inference chips, and a closing discussion of AI enforcement and social contracts.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-07-09-the-real-ai-advantage",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-07-09",
+   "slug": "the-real-ai-advantage",
+   "title": "The real AI advantage",
+   "url": "https://www.mckinsey.com/mgi/our-research/the-real-ai-advantage",
+   "youtube": "https://www.youtube.com/watch?v=BHQyOFaARQI",
+   "guests": [
+    "Tanguy Catlin"
+   ],
+   "durationMin": 20,
+   "summary": "McKinsey senior partner and MGI director Tanguy Catlin tells Roberta Fusaro why CEOs should move from AI-driven productivity to AI-powered reinvention of customer experiences, processes and business models. They discuss agentic commerce, cross-industry ecosystems, proprietary data and judgment as sources of advantage, outcome-based organizations, which industries face disruption, and job reconfiguration.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1064,6 +1138,23 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover OpenAI's proposal to give 5% of the company to a US sovereign wealth fund, Meta's planned MetaCompute cloud business, a reported SpaceX AI device, Anthropic rolling back Claude Code proxy detection, and early reactions to Fable 5's return. The main episode examines AI and jobs: CAIS's Remote Labor Index, OpenAI's chief economist on tasks vs jobs, tech/finance hiring weakness, China's anti-layoff stance, Ford's rehiring, and Ramp data showing high AI adopters growing headcount.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-07-02-the-serial-builder-advantage-why-repeat-innovators-win",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-07-02",
+   "slug": "the-serial-builder-advantage-why-repeat-innovators-win",
+   "title": "The serial builder advantage: Why repeat innovators win",
+   "url": "https://www.mckinsey.com/capabilities/business-building/our-insights/the-serial-builder-advantage-why-repeat-innovators-win",
+   "youtube": "https://www.youtube.com/watch?v=kzAjzKCZAXs",
+   "guests": [
+    "Jason Bello"
+   ],
+   "durationMin": 25,
+   "summary": "McKinsey senior partner Jason Bello discusses McKinsey's new survey on corporate venture building with Roberta Fusaro. He explains why serial builders that launch three or more ventures outperform, how AI is cutting the cost of reaching breakeven and reshaping business building (AI-native step-out businesses, McKinsey's Beacon platform, synthetic customers, vibe-coded prototypes), and how milestone-based funding and a fact-based culture help.",
    "summarySource": "extraction",
    "partial": false
   },

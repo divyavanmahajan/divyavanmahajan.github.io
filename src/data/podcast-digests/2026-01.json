@@ -4,11 +4,12 @@
  "end": "2026-01-31",
  "inProgress": false,
  "generated": "2026-12-03",
- "episodeCount": 60,
+ "episodeCount": 65,
  "counts": {
   "aidb": 26,
   "cognitive-revolution": 8,
   "epoch-ai": 1,
+  "mckinsey": 5,
   "no-priors": 4,
   "latent-space": 6,
   "pragmatic-engineer": 2,
@@ -59,7 +60,9 @@
     "aidb/2026-01-18-code-agi-is-functional-agi-and-its-here",
     "latent-space/2026-01-17-brex-s-ai-hail-mary-with-cto-james-reggio",
     "no-priors/2026-01-22-no-priors-live-building-durable-software-in-the-ai-age-with-mongodb-pr",
-    "moonshots-diamandis/2026-01-20-the-singularity-countdown-agi-by-2029-humans-merge-with-ai-and-intelli"
+    "moonshots-diamandis/2026-01-20-the-singularity-countdown-agi-by-2029-humans-merge-with-ai-and-intelli",
+    "mckinsey/2026-01-29-special-episode-2026-davos-highlights",
+    "mckinsey/2026-01-22-how-the-best-ceos-are-meeting-the-ai-moment"
    ]
   },
   {
@@ -74,7 +77,9 @@
     "aidb/2026-01-04-work-in-the-age-of-infinite-agents",
     "aidb/2026-01-11-does-work-still-matter-in-the-age-of-ai",
     "aidb/2026-01-10-what-happens-when-ai-obliterates-your-business-model",
-    "moonshots-diamandis/2026-01-13-tony-robbins-on-overcoming-job-loss-purposelessness-the-coming-ai-disr"
+    "moonshots-diamandis/2026-01-13-tony-robbins-on-overcoming-job-loss-purposelessness-the-coming-ai-disr",
+    "mckinsey/2026-01-02-the-future-of-work-is-agentic",
+    "mckinsey/2026-01-01-dont-get-stuck-in-a-rut-update-how-you-operate"
    ]
   },
   {
@@ -144,7 +149,8 @@
     "aidb/2026-01-22-agi-timelines-shift-forward",
     "aidb/2026-01-09-how-people-are-using-ai-for-health",
     "aidb/2026-01-12-google-to-officially-power-apple-ai-siri",
-    "cognitive-revolution/2026-01-09-ama-part-1-is-claude-code-agi-are-we-in-a-bubble-plus-live-player-anal"
+    "cognitive-revolution/2026-01-09-ama-part-1-is-claude-code-agi-are-we-in-a-bubble-plus-live-player-anal",
+    "mckinsey/2026-01-09-special-episode-mckinsey-at-ces-2026"
    ]
   }
  ],
@@ -155,7 +161,7 @@
   "Independent evaluations and leaderboards can be gamed or misread. Build internal evals on your own tasks, track cost per outcome alongside capability, and expect total AI spend to grow even as the price per unit of intelligence falls.",
   "Workforce exposure is uneven. Pair agent rollouts with skills programs for directing agents and redesigning processes, and identify roles with high exposure and low adaptability early so transitions are planned rather than reactive."
  ],
- "themesEpisodeCount": 60,
+ "themesEpisodeCount": 65,
  "episodes": [
   {
    "key": "aidb/2026-01-31-100000-ai-agents-joined-their-own-social-network-today-its-called-moltbook",
@@ -219,6 +225,21 @@
    ],
    "durationMin": 131,
    "summary": "Epoch AI researchers Greg Burnham and Anson Ho interview University of Toronto mathematician Daniel Litt about what AI can do in math today, why its abilities are jagged, and whether it is speeding up research. They cover junk papers, attention-bottlenecked problems, timelines (Litt's bet with Tamay Besiroglu, Millennium Prize odds), and what benchmarks like FrontierMath and the new FrontierMath: Open Problems actually measure.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-01-29-special-episode-2026-davos-highlights",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-01-29",
+   "slug": "special-episode-2026-davos-highlights",
+   "title": "Special episode: 2026 Davos highlights",
+   "url": "https://omny.fm/shows/the-mckinsey-podcast/special-episode-2026-davos-highlights",
+   "youtube": "https://www.youtube.com/watch?v=7VcklbPn9Co",
+   "guests": [],
+   "durationMin": 17,
+   "summary": "Lucia Rahilly talks with McKinsey senior partners Becca Coggins and Shelley Stewart III about what was top of mind for CEOs at the 2026 World Economic Forum meeting in Davos. Topics include geopolitics and resilience, closing the gap between AI promise and ROI, in-demand human skills, the changing role of leaders, physical AI and humanoid robots, a quieter sustainability agenda, and European competitiveness.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -488,6 +509,23 @@
    "guests": [],
    "durationMin": 144,
    "summary": "Solo AMA in which Nathan Labenz answers listener questions on fine-tuning and emergent misalignment, continual learning, personal AGI preparation and investing, job disruption timelines and UBI, benchmarks, AI tooling, and his editorial independence after a16z acquired Turpentine. He also gives an update on his son's cancer treatment and his use of AI in it.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-01-22-how-the-best-ceos-are-meeting-the-ai-moment",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-01-22",
+   "slug": "how-the-best-ceos-are-meeting-the-ai-moment",
+   "title": "How the best CEOs are meeting the AI moment",
+   "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/how-the-best-ceos-are-meeting-the-ai-moment",
+   "youtube": "https://www.youtube.com/watch?v=ImKPfb4PCI0",
+   "guests": [
+    "Eric Kutcher"
+   ],
+   "durationMin": 22,
+   "summary": "Lucia Rahilly talks with Eric Kutcher, McKinsey senior partner and chair of North America, about how CEOs can capture value from AI and agentic AI. He frames AI as 80 percent business transformation and 20 percent tech, and discusses fluency, flatter human-agent organizations, upskilling, agent governance, sovereign AI and geopolitics, leadership traits, and advice for junior employees.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -874,6 +912,26 @@
    "partial": false
   },
   {
+   "key": "mckinsey/2026-01-09-special-episode-mckinsey-at-ces-2026",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-01-09",
+   "slug": "special-episode-mckinsey-at-ces-2026",
+   "title": "Special episode: McKinsey at CES 2026",
+   "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/special-episode-mckinsey-at-ces-2026",
+   "youtube": "https://www.youtube.com/watch?v=Lrg9_9_BsQQ",
+   "guests": [
+    "Bill Wiseman",
+    "Bob Sternfels",
+    "Martin Kellner",
+    "Steffen Fuchs"
+   ],
+   "durationMin": 6,
+   "summary": "A short special episode with McKinsey leaders reporting from CES 2026 in Las Vegas. Bob Sternfels discusses uniquely human skills and talent sourcing in the AI era; Bill Wiseman covers real-world AI applications, cost per token and humanoid robotics; Steffen Fuchs stresses scaling AI as a system change; Martin Kellner discusses robotaxis and autonomous mobility.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "moonshots-diamandis/2026-01-09-the-2026-timeline-agi-arrival-safety-concerns-robotaxi-fleets-hypersca",
    "show": "moonshots-diamandis",
    "showName": "Moonshots with Peter Diamandis",
@@ -1080,6 +1138,21 @@
    "partial": false
   },
   {
+   "key": "mckinsey/2026-01-02-the-future-of-work-is-agentic",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-01-02",
+   "slug": "the-future-of-work-is-agentic",
+   "title": "The future of work is agentic",
+   "url": "https://omny.fm/shows/the-mckinsey-podcast/the-future-of-work-is-agentic",
+   "youtube": "https://www.youtube.com/watch?v=w4ux9lmFHls",
+   "guests": [],
+   "durationMin": 35,
+   "summary": "Rebroadcast from McKinsey Talks Talent in which senior partner Jorge Amar discusses AI agents with Brooke Weddle, Bryan Hancock and Lucia Rahilly. Topics include what distinguishes agentic from generative AI, use cases in customer service and HR, how agents are built and tuned, HR's role in change management, adoption barriers, risks, timelines and the skills needed in an agentic workforce.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "moonshots-diamandis/2026-01-02-ai-investor-panel-how-will-we-fund-the-global-ai-revolution-ep-219",
    "show": "moonshots-diamandis",
    "showName": "Moonshots with Peter Diamandis",
@@ -1112,6 +1185,23 @@
    ],
    "durationMin": 76,
    "summary": "A crosspost from the Future of Life Institute podcast in which Gus Docker interviews Luke Drago, co-author of The Intelligence Curse and co-founder of Workshop Labs. They discuss how AI that replaces human economic actors could concentrate power, the 'pyramid replacement' of white-collar jobs, lessons from the resource curse, open-weights AI, loyal and private AI agents, and career advice to pursue moonshots.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-01-01-dont-get-stuck-in-a-rut-update-how-you-operate",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-01-01",
+   "slug": "dont-get-stuck-in-a-rut-update-how-you-operate",
+   "title": "Don’t get stuck in a rut—update how you operate",
+   "url": "https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/dont-get-stuck-in-a-rut-update-how-you-operate",
+   "youtube": "https://www.youtube.com/watch?v=zJQQEliDtEs",
+   "guests": [
+    "Arne Gast"
+   ],
+   "durationMin": 19,
+   "summary": "McKinsey senior partner Arne Gast talks with Roberta Fusaro about how leaders can upgrade their personal operating models, covering priorities (mandate, critical moments, what to quit), time and meeting design, energy and purpose, and an experimental approach to change. He also discusses sharing operating models among leaders and his own struggles. The episode opens with plugs for McKinsey's America at 250 series and tariff coverage.",
    "summarySource": "extraction",
    "partial": false
   }

@@ -1,6 +1,6 @@
 {
   "period": "2026-03",
-  "episodeCount": 77,
+  "episodeCount": 79,
   "headline": "March was the month personal agents went mainstream: OpenClaw-style 'claws', Claude Cowork and cloud coding agents spread from hobbyists to every major lab and product. Underneath it, the hard questions moved to verification, governance, compute, open versus closed models and who bears the cost for jobs, as AI became a political issue.",
   "themes": [
     {
@@ -57,7 +57,8 @@
         "aidb/2026-03-18",
         "cognitive-revolution/2026-03-25",
         "latent-space/2026-03-10",
-        "latent-space/2026-03-12"
+        "latent-space/2026-03-12",
+        "mckinsey/2026-03-05-trust-in-the-age-of-agen"
       ]
     },
     {
@@ -74,7 +75,8 @@
         "no-priors/2026-03-20",
         "moonshots-diamandis/2026-03-07-andrew-yang",
         "moonshots-diamandis/2026-03-26-elons-5-trillion-bet",
-        "moonshots-diamandis/2026-03-31-uber-ceo"
+        "moonshots-diamandis/2026-03-31-uber-ceo",
+        "mckinsey/2026-03-19-leadership-lessons-from-"
       ]
     },
     {

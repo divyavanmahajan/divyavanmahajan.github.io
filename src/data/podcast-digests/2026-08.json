@@ -4,13 +4,14 @@
  "end": "2026-08-31",
  "inProgress": false,
  "generated": "2026-12-03",
- "episodeCount": 72,
+ "episodeCount": 76,
  "counts": {
   "aidb": 26,
   "turing-post": 12,
   "moonshots-diamandis": 9,
   "cognitive-revolution": 7,
   "practical-ai": 3,
+  "mckinsey": 4,
   "no-priors": 4,
   "latent-space": 4,
   "lex-fridman": 2,
@@ -127,7 +128,9 @@
     "aidb/2026-08-26-5-rules-for-better-ai-writing",
     "aidb/2026-08-23-the-real-future-of-ai-and-work",
     "practical-ai/2026-08-25-ai-proficiency-from-users-to-builders",
-    "moonshots-diamandis/2026-08-27-sam-altman-singularity-slow-down-emad-runs-18-grokbots-waymo-slashes-h"
+    "moonshots-diamandis/2026-08-27-sam-altman-singularity-slow-down-emad-runs-18-grokbots-waymo-slashes-h",
+    "mckinsey/2026-08-13-how-premium-leisure-travel-is-rewriting-airline-economics",
+    "mckinsey/2026-08-06-are-you-settling-for-a-b-life"
    ]
   },
   {
@@ -140,7 +143,9 @@
     "aidb/2026-08-17-ai-companies-still-havent-delivered-on-their-biggest-promises",
     "cognitive-revolution/2026-08-22-ai-in-the-am-weekly-highlights-relaunch-week-aug-17-20-2026",
     "aidb/2026-08-31-how-to-navigate-the-next-wave-of-ai-competition",
-    "aidb/2026-08-21-why-everyone-suddenly-hates-ai-data-centers"
+    "aidb/2026-08-21-why-everyone-suddenly-hates-ai-data-centers",
+    "mckinsey/2026-08-27-consumers-dont-trust-ai-advice-they-turn-to-it-anyway",
+    "mckinsey/2026-08-20-earning-and-sustaining-trust-in-the-age-of-ai"
    ]
   },
   {
@@ -177,7 +182,7 @@
   "Invest in non-engineer builders. Coding agents have made personal and production software reachable for domain experts, and the gap between frontier and typical firms is widening, so proficiency programs and internal champions matter more than tool licenses.",
   "Expect infrastructure and trust friction. Data center backlash, compute concentration among a few labs and public distrust can affect capacity, pricing and adoption, so build supplier diversity and transparent communication into AI plans."
  ],
- "themesEpisodeCount": 72,
+ "themesEpisodeCount": 76,
  "episodes": [
   {
    "key": "aidb/2026-08-31-how-to-navigate-the-next-wave-of-ai-competition",
@@ -333,6 +338,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Anthropic's expected $30 trillion TAM claim, Google's Gemini Enterprise for Legal and Finance, Apple's local-AI Mac minis, and Perplexity's local Portable Computer agent. The main episode contrasts Bill Gates' claim that nobody is addressing AI risk with the detailed OpenAI and METR post-mortems of the Hugging Face hacking incident by an agent swarm.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-08-27-consumers-dont-trust-ai-advice-they-turn-to-it-anyway",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-08-27",
+   "slug": "consumers-dont-trust-ai-advice-they-turn-to-it-anyway",
+   "title": "Consumers don’t trust AI advice. They turn to it anyway.",
+   "url": "https://omny.fm/shows/the-mckinsey-podcast/how-ai-and-new-consumer-habits-are-rewriting-the-path-to-purchase",
+   "youtube": "https://www.youtube.com/watch?v=jAdAm-bglHY",
+   "guests": [],
+   "durationMin": 21,
+   "summary": "Adapted from a McKinsey Live webinar, Lucia Rahilly talks with McKinsey senior partners Danielle Bozarth and Clarisse Magnin about McKinsey's state-of-the-consumer research. They cover four trends: an AI- and social-driven path to purchase with low consumer trust, the health and wellness revolution, the experience economy, and the resourceful consumer, plus what brands should do, including generative engine optimization.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -676,6 +696,24 @@
    "partial": false
   },
   {
+   "key": "mckinsey/2026-08-20-earning-and-sustaining-trust-in-the-age-of-ai",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-08-20",
+   "slug": "earning-and-sustaining-trust-in-the-age-of-ai",
+   "title": "Earning and sustaining trust in the age of AI",
+   "url": "https://www.mckinsey.com/industries/financial-services/our-insights/earning-and-sustaining-trust-in-the-age-of-ai",
+   "youtube": "https://www.youtube.com/watch?v=MdeNbeELbF0",
+   "guests": [
+    "Eric Kutcher",
+    "Andrew Schlossberg"
+   ],
+   "durationMin": 23,
+   "summary": "In a CEO leadership series episode, McKinsey North America chair Eric Kutcher interviews Invesco president and CEO Andrew Schlossberg. They discuss market volatility, how AI raises client expectations in asset management, putting AI tools in every employee's hands, leadership style, Invesco's role in Atlanta, career lessons such as 'slow down to speed up', and earning trust through consistency.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "no-priors/2026-08-20-from-restoring-sight-to-reimagining-the-brain-with-max-hodak",
    "show": "no-priors",
    "showName": "No Priors",
@@ -830,6 +868,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Cognition's $40B fundraise talks, Lovable's $13.3B Series C, CoreWeave and Nebius earnings, Tencent's tripled capex, Samsung's Claude Code gains and the White House expanding model testing to open models. The main segment covers Grok 4.6's release putting SpaceX AI back at the frontier, Google's struggles, a DeepSeek V4 Pro leak and Ramp data on weak Fable 5 adoption.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-08-13-how-premium-leisure-travel-is-rewriting-airline-economics",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-08-13",
+   "slug": "how-premium-leisure-travel-is-rewriting-airline-economics",
+   "title": "How premium leisure travel is rewriting airline economics",
+   "url": "https://omny.fm/shows/the-mckinsey-podcast/how-premium-leisure-travel-is-rewriting-airline-economics",
+   "youtube": "https://www.youtube.com/watch?v=ST1hgmJGJwo",
+   "guests": [],
+   "durationMin": 24,
+   "summary": "Lucia Rahilly talks with McKinsey partner Steve Saxon about airline economics: thin margins, why the industry still does not earn its cost of capital, and seasonality. The core topic is the rise of premium leisure travelers in premium cabins and how that changes product innovation, cabin design, pricing, revenue management and distribution, including the role of LLMs in booking. A short closing clip has Eric Kutcher's packing tip.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1121,6 +1174,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Meta's Muse Spark 1.2 and MuseCode harness, a Meta containment incident, ByteDance refusing distillation, Anthropic's chip design team, and Figma and Shopify earnings. The main episode examines Demis Hassabis stepping aside as DeepMind CEO and Jeff Dean leaving to found Discovery Loop, with NLW arguing the shakeup may be overdue given Google falling behind in coding agents.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-08-06-are-you-settling-for-a-b-life",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-08-06",
+   "slug": "are-you-settling-for-a-b-life",
+   "title": "Are you settling for a “B+\\\" life?",
+   "url": "https://omny.fm/shows/the-mckinsey-podcast/are-you-settling-for-a-b-life",
+   "youtube": "https://www.youtube.com/watch?v=6u9GXRhNrgE",
+   "guests": [],
+   "durationMin": 24,
+   "summary": "A rebroadcast from the McKinsey Talks Talent podcast in which NYU professor Suzy Welch, author of Becoming You, talks with McKinsey talent experts Brooke Weddle and Bryan Hancock, introduced by Lucia Rahilly. Welch explains how to escape a 'B+ life' by identifying values, aptitudes and economically viable interests, the 'four horsemen of values destruction', resilience, enterprise uses for CHROs and teams, and whether values frameworks could train AI agents.",
    "summarySource": "extraction",
    "partial": false
   },

@@ -1,6 +1,6 @@
 {
   "period": "2026-04",
-  "episodeCount": 76,
+  "episodeCount": 81,
   "headline": "April was dominated by Anthropic's withheld Claude Mythos model and a dense release cycle of GPT-5.5, Opus 4.7, the new Codex and Claude Design. Underneath it, the shows converged on the harness around the model, and the usage-based pricing and compute limits that agentic workloads now force, as the real story.",
   "themes": [
     {
@@ -72,7 +72,9 @@
         "practical-ai/2026-04-23",
         "moonshot/2026-04-29",
         "moonshot/2026-04-08",
-        "moonshots-diamandis/2026-04-14-elon-musk-vs-sam-altman"
+        "moonshots-diamandis/2026-04-14-elon-musk-vs-sam-altman",
+        "mckinsey/2026-04-16-follow-the-money-how-fdi",
+        "mckinsey/2026-04-09-can-the-us-sustain-its-c"
       ]
     },
     {
@@ -86,7 +88,10 @@
         "aidb/2026-04-12",
         "latent-space/2026-04-22",
         "no-priors/2026-04-17",
-        "pragmatic-engineer/2026-04-01-scaling-uber-with-thuan-"
+        "pragmatic-engineer/2026-04-01-scaling-uber-with-thuan-",
+        "mckinsey/2026-04-30-the-rise-of-the-human-ai",
+        "mckinsey/2026-04-23-what-great-leaders-know-",
+        "mckinsey/2026-04-02-ai-is-everywhere-the-age"
       ]
     },
     {
