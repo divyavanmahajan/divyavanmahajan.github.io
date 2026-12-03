@@ -24,7 +24,11 @@ be confused with X's The Moonshot Podcast, `moonshot`) and The Moonshot Podcast 
 moonshot factory: Astro Teller on X's moonshots in self-driving cars, drones, connectivity, AI, robotics,
 energy, climate, agriculture and health; 30 episodes 2025-03..2026-06 incl. one YouTube-only Deep Dive,
 added 2026-11-27, transcripts = YouTube captions: show-uploaded track for season 2, auto-captions for
-season 1 and most Deep Dives); their
+season 1 and most Deep Dives) and The McKinsey Podcast (`mckinsey`, McKinsey & Company's flagship podcast:
+partners, researchers and outside CEOs with cohosts Lucia Rahilly and Roberta Fusaro on strategy,
+leadership, AI, operations, the economy and the workplace; ~280 episodes from 2015-11, added 2026-12-03,
+transcripts = the mckinsey.com episode-page transcript, or McKinsey's YouTube captions when the site text
+is condensed); their
 transcripts live in the blog wiki repo (`~/projects/wiki/blog/<show>/episodes/YYYY/MM/`).
 This section publishes short per-episode summaries of those shows with the same
 shape as AIDB (listing by year/month, one page per episode, RSS, topics,
@@ -294,3 +298,9 @@ npm run build
   episodes were summarised directly with parallel `episode-workers.py` workers when the show was
   added (biology/health episodes in their own worker). Most episodes are not about AI, so topic
   tags lean on the secondary topics (science, physical-ai) and many episodes may stay untagged.
+- The McKinsey Podcast (`mckinsey`) transcript pages carry a verbatim `## Transcript` (YouTube
+  captions for recent episodes, or the mckinsey.com transcript) and, when the site text is condensed,
+  a second `## Edited transcript (speaker-labelled)`; summary quotes come only from `## Transcript`.
+  Summaries were written per stage (newest first) with the per-show `episode-queue.py`. Most episodes
+  are business topics (strategy, leadership, consumer, economics), so many get only secondary topic
+  tags or none.

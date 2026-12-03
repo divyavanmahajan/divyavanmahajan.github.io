@@ -9677,6 +9677,168 @@
   "anthropic",
   "xai"
  ],
+ "mckinsey/2025-01-16-navigating-the-new-geopolitical-uncertainty": [
+  "history-and-geopolitics"
+ ],
+ "mckinsey/2025-01-29-special-episode-debriefing-davos-2025": [
+  "jobs-and-work",
+  "open-weight-models",
+  "history-and-geopolitics"
+ ],
+ "mckinsey/2025-03-05-mckinseys-highlights-from-mobile-world-congress": [],
+ "mckinsey/2025-03-27-when-the-career-ladder-breaks-for-women-and-how-to-succeed-anyway": [
+  "jobs-and-work"
+ ],
+ "mckinsey/2025-05-22-time-to-revisit-your-m-and-a-strategy": [],
+ "mckinsey/2025-06-24-confronting-the-affordable-housing-crisis": [],
+ "mckinsey/2025-07-03-tariffs-and-trade-preparing-for-the-unpredictable": [
+  "policy-and-regulation",
+  "history-and-geopolitics"
+ ],
+ "mckinsey/2025-07-17-what-the-latest-trends-in-sporting-goods-mean-for-brands": [],
+ "mckinsey/2025-07-31-a-conversation-about-valuation": [
+  "economics-and-crypto"
+ ],
+ "mckinsey/2025-08-28-the-changing-role-of-the-cmo-and-what-it-means-for-growth": [],
+ "mckinsey/2025-09-26-the-promise-and-potential-of-rural-america": [
+  "jobs-and-work"
+ ],
+ "mckinsey/2025-10-09-what-sets-the-worlds-best-leaders-apart": [],
+ "mckinsey/2025-10-23-remanufacturing-turning-old-parts-into-new-opportunities": [],
+ "mckinsey/2025-11-06-a-more-accurate-way-to-measure-consumer-engagement": [],
+ "mckinsey/2025-11-20-productivity-first-ai-and-the-coo-agenda": [
+  "agents",
+  "jobs-and-work"
+ ],
+ "mckinsey/2025-12-04-how-agentic-ai-could-transform-travel": [
+  "agents",
+  "enterprise-adoption"
+ ],
+ "mckinsey/2025-12-19-rewinding-2025-a-year-of-the-mckinsey-podcast-insights-in-under-10-min": [
+  "agents",
+  "infrastructure-and-chips",
+  "history-and-geopolitics"
+ ],
+ "mckinsey/2025-12-22-building-leaders-from-the-ground-up": [
+  "enterprise-adoption"
+ ],
+ "mckinsey/2025-12-23-which-tech-trends-are-rising-to-the-top-of-the-business-agenda": [
+  "physical-ai",
+  "agents"
+ ],
+ "mckinsey/2025-12-24-gen-ai-is-here-but-where-are-its-users": [
+  "enterprise-adoption",
+  "agents"
+ ],
+ "mckinsey/2025-12-25-data-centers-the-race-to-power-ai": [
+  "infrastructure-and-chips",
+  "enterprise-adoption"
+ ],
+ "mckinsey/2025-12-26-the-industries-reshaping-our-global-economy": [
+  "infrastructure-and-chips"
+ ],
+ "mckinsey/2025-12-29-the-fashion-industry-faces-a-world-in-flux": [
+  "history-and-geopolitics"
+ ],
+ "mckinsey/2025-12-30-quantum-computing-game-on": [
+  "physics-and-space"
+ ],
+ "mckinsey/2025-12-31-whats-next-for-global-banking": [
+  "economics-and-crypto"
+ ],
+ "mckinsey/2026-01-01-dont-get-stuck-in-a-rut-update-how-you-operate": [],
+ "mckinsey/2026-01-02-the-future-of-work-is-agentic": [
+  "jobs-and-work",
+  "agents"
+ ],
+ "mckinsey/2026-01-09-special-episode-mckinsey-at-ces-2026": [
+  "physical-ai",
+  "enterprise-adoption"
+ ],
+ "mckinsey/2026-01-22-how-the-best-ceos-are-meeting-the-ai-moment": [
+  "enterprise-adoption",
+  "policy-and-regulation"
+ ],
+ "mckinsey/2026-01-29-special-episode-2026-davos-highlights": [
+  "enterprise-adoption",
+  "jobs-and-work",
+  "history-and-geopolitics"
+ ],
+ "mckinsey/2026-02-05-a-new-way-of-thinking-about-metabolic-health": [],
+ "mckinsey/2026-02-19-what-does-it-take-to-achieve-and-sustain-growth": [],
+ "mckinsey/2026-03-05-trust-in-the-age-of-agents": [
+  "policy-and-regulation",
+  "agents"
+ ],
+ "mckinsey/2026-03-19-leadership-lessons-from-private-equity-ceos": [],
+ "mckinsey/2026-04-02-ai-is-everywhere-the-agentic-organization-isnt-yet": [
+  "jobs-and-work",
+  "enterprise-adoption"
+ ],
+ "mckinsey/2026-04-09-can-the-us-sustain-its-competitive-edge": [
+  "infrastructure-and-chips"
+ ],
+ "mckinsey/2026-04-16-follow-the-money-how-fdi-is-redrawing-the-global-economy": [
+  "infrastructure-and-chips"
+ ],
+ "mckinsey/2026-04-23-what-great-leaders-know-about-not-knowing-it-all": [],
+ "mckinsey/2026-04-30-the-rise-of-the-human-ai-workforce": [
+  "jobs-and-work",
+  "consumer-ai"
+ ],
+ "mckinsey/2026-05-07-rewiring-for-ai-from-ambition-to-advantage": [
+  "enterprise-adoption",
+  "ai-coding"
+ ],
+ "mckinsey/2026-05-14-sell-close-or-continue-the-transfer-of-us-businesses-is-at-a-crossroad": [
+  "jobs-and-work"
+ ],
+ "mckinsey/2026-05-21-the-next-era-of-healthcare-is-personal": [
+  "jobs-and-work",
+  "physical-ai"
+ ],
+ "mckinsey/2026-05-28-move-first-or-fall-behind-how-ai-is-rewriting-the-rules-of-banking": [
+  "consumer-ai",
+  "enterprise-adoption"
+ ],
+ "mckinsey/2026-06-04-how-ceos-can-navigate-the-new-era-of-trade": [
+  "enterprise-adoption",
+  "history-and-geopolitics"
+ ],
+ "mckinsey/2026-06-11-the-world-is-changing-can-fashion-keep-up": [
+  "consumer-ai"
+ ],
+ "mckinsey/2026-06-18-ai-is-turning-every-company-into-a-software-company": [
+  "ai-coding",
+  "enterprise-adoption",
+  "mlops-and-data"
+ ],
+ "mckinsey/2026-06-25-what-it-takes-to-become-and-remain-an-effective-ceo": [],
+ "mckinsey/2026-07-02-the-serial-builder-advantage-why-repeat-innovators-win": [
+  "ai-coding"
+ ],
+ "mckinsey/2026-07-09-the-real-ai-advantage": [
+  "consumer-ai",
+  "enterprise-adoption"
+ ],
+ "mckinsey/2026-07-16-what-the-2026-world-cup-reveals-about-the-next-generation-of-sports-fa": [],
+ "mckinsey/2026-07-23-the-human-advantage-in-an-ai-economy": [
+  "history-and-geopolitics"
+ ],
+ "mckinsey/2026-07-30-the-new-advantage-in-the-age-of-ai-building-in-the-real-world": [
+  "physical-ai",
+  "enterprise-adoption"
+ ],
+ "mckinsey/2026-08-06-are-you-settling-for-a-b-life": [
+  "agents"
+ ],
+ "mckinsey/2026-08-13-how-premium-leisure-travel-is-rewriting-airline-economics": [
+  "economics-and-crypto"
+ ],
+ "mckinsey/2026-08-20-earning-and-sustaining-trust-in-the-age-of-ai": [
+  "enterprise-adoption"
+ ],
+ "mckinsey/2026-08-27-consumers-dont-trust-ai-advice-they-turn-to-it-anyway": [],
  "mckinsey/2026-09-03-made-in-america-again-rethinking-us-manufacturing-resilience": [
   "policy-and-regulation",
   "history-and-geopolitics"
