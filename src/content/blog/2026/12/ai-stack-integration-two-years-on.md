@@ -6,7 +6,7 @@ author: "Divya van Mahajan"
 categories: ["AI", "Enterprise Architecture"]
 tags: ["platform-strategy", "integration", "modularization", "ai-strategy", "aggregation-theory"]
 series: "platform_plays-002"
-draft: true
+draft: false
 linkedin: false
 ---
 
