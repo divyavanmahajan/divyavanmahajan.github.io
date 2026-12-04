@@ -1,13 +1,33 @@
 {
  "date": "2026-12-03",
- "episodeCount": 1,
- "headline": "A quiet day with one episode: on Latent Space, Octant CEO Sri Kosuri argued that AI may learn to run the scientific method, choosing which experiment to do next, before it understands how biology works.",
+ "episodeCount": 6,
+ "headline": "Frontier-model safety dominated the day: The AI Daily Brief covered Dwarkesh Patel's proposal that labs must publicly deploy a model before using it to build its successor, while Zvi Mowshowitz graded humanity's superintelligence preparation an F on The Cognitive Revolution.",
  "themes": [
   {
-   "title": "AI choosing the next experiment",
-   "body": "Octant co-founder and CEO Sri Kosuri tells Latent Space hosts Brandon Anderson and RJ Honicky that language models may get good at the scientific method before they get good at biology. His point, according to the show notes, is that AI could become useful at deciding which experiment to run next well before it understands what happens inside a cell, and he discusses what that would mean for research.",
-   "eps": ["latent-space/2026-12-03-why-llms-may-get-the-sci"]
+   "title": "Deploy before self-improvement",
+   "body": "NLW walks through Dwarkesh Patel's argument that Anthropic and OpenAI should publicly deploy any new model, for at least 90 days, before using it for recursive self-improvement. Patel's point is that a model too powerful to release is too powerful for internal use, since the data center building the successor is the riskiest place for untrusted agents. NLW thinks some version should become policy.",
+   "eps": ["aidb/2026-12-03"]
+  },
+  {
+   "title": "Grading superintelligence preparedness",
+   "body": "In a crosspost from AE Studio's AI Alignment Podcast, Zvi Mowshowitz tells James Bowler that humanity gets an F, maybe a D, and is on track to die by default. He says GPT-6 Astra performs about a third worse on safety research than on the same problems framed as capabilities work, and that even Anthropic under-invests in safety.",
+   "eps": ["cognitive-revolution/2026-12-03"]
+  },
+  {
+   "title": "Post-quantum warning and lab news",
+   "body": "The AI Daily Brief reports a December 2 NSA advisory urging immediate migration to post-quantum cryptography, backed by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle. Anthropic's cryptography finding turned out to need a quantum computer that does not yet exist. Headlines also note OpenAI models arriving in SpaceX's Grok Build, formerly Cursor.",
+   "eps": ["aidb/2026-12-03"]
+  },
+  {
+   "title": "AI on existing plants and in marketing",
+   "body": "On No Priors, Lumaril's Mark Elliot says reinforcement learning models push about 20% more grain through an elevator and lift plastics plants running at 50-70% of spec, without new capex; Ben Duffield warns veteran operators retire within about five years. McKinsey's Kelsey Robinson says only 10 percent of companies have scaled AI across an end-to-end marketing workflow.",
+   "eps": ["no-priors/2026-12-03", "mckinsey/2026-12-03"]
+  },
+  {
+   "title": "Running models locally",
+   "body": "Chris Benson explains quantization on Practical AI: uncompressed models use two bytes per weight, while 4-bit formats fit two weights per byte at lower precision. He runs NVIDIA's 120-billion-weight Nemotron 3.5 Super VL on a 128 GB DGX Spark as a smart-home persona. Latent Space hears Octant's Sri Kosuri argue AI may learn to choose experiments before it understands biology.",
+   "eps": ["practical-ai/2026-12-03", "latent-space/2026-12-03"]
   }
  ],
- "whyItMatters": "If AI proves useful at deciding what to test next before it fully understands a domain, technology leaders can apply it to planning experiments and prioritising work without waiting for complete models of the underlying system."
+ "whyItMatters": "Debate over how frontier models are tested and released is turning into concrete policy proposals and security advisories, so technology leaders should track post-quantum migration and model-release rules alongside the practical gains from local models and AI on existing operations."
 }

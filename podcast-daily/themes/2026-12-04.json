@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-04",
+ "episodeCount": 1,
+ "headline": "Latent Space marked the Grok Bot 1.0 launch with Lauren Tan and Matt Palmer of SpaceXSI, formerly Cursor, who described bots that work as multiplayer, proactive teammates.",
+ "themes": [
+  {
+   "title": "Bots as teammates",
+   "body": "Lauren Tan and Matt Palmer tell swyx and Alessio that Grok Bot 1.0 bundles multiplayer teammates, proactive teammates, more computer use and more connections. The intro says it reached 800,000 paid weekly users in October. Palmer describes three adoption levels: connect data and ask questions, hire a bot for your work, then run teams of bots.",
+   "eps": ["latent-space/2026-12-04"]
+  },
+  {
+   "title": "Multiplayer is hard for models",
+   "body": "Tan argues multiplayer is the next step for assistants, placing them in Slack or Teams, but says models do not understand identity or social cues well, which trips them up there. She connects her bots to everything from calendar to bank account and runs 10 or 15 that talk to each other. swyx calls the team an agent lab on top of a model lab.",
+   "eps": ["latent-space/2026-12-04"]
+  }
+ ],
+ "whyItMatters": "As agents move into shared team channels, identity, permissions and social context become design problems, so architects should plan how bots are connected to company data and how they behave among many users."
+}

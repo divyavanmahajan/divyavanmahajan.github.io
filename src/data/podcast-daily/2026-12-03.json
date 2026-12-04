@@ -2,24 +2,89 @@
  "date": "2026-12-03",
  "month": "2026-12",
  "weekday": "Thursday",
- "generated": "2026-12-03",
- "episodeCount": 1,
+ "generated": "2026-12-04",
+ "episodeCount": 6,
  "counts": {
-  "latent-space": 1
+  "aidb": 1,
+  "cognitive-revolution": 1,
+  "latent-space": 1,
+  "mckinsey": 1,
+  "no-priors": 1,
+  "practical-ai": 1
  },
- "headline": "A quiet day with one episode: on Latent Space, Octant CEO Sri Kosuri argued that AI may learn to run the scientific method, choosing which experiment to do next, before it understands how biology works.",
+ "headline": "Frontier-model safety dominated the day: The AI Daily Brief covered Dwarkesh Patel's proposal that labs must publicly deploy a model before using it to build its successor, while Zvi Mowshowitz graded humanity's superintelligence preparation an F on The Cognitive Revolution.",
  "themes": [
   {
-   "title": "AI choosing the next experiment",
-   "body": "Octant co-founder and CEO Sri Kosuri tells Latent Space hosts Brandon Anderson and RJ Honicky that language models may get good at the scientific method before they get good at biology. His point, according to the show notes, is that AI could become useful at deciding which experiment to run next well before it understands what happens inside a cell, and he discusses what that would mean for research.",
+   "title": "Deploy before self-improvement",
+   "body": "NLW walks through Dwarkesh Patel's argument that Anthropic and OpenAI should publicly deploy any new model, for at least 90 days, before using it for recursive self-improvement. Patel's point is that a model too powerful to release is too powerful for internal use, since the data center building the successor is the riskiest place for untrusted agents. NLW thinks some version should become policy.",
    "eps": [
+    "aidb/2026-12-03-why-openai-and-anthropic-must-release-their-secret-models"
+   ]
+  },
+  {
+   "title": "Grading superintelligence preparedness",
+   "body": "In a crosspost from AE Studio's AI Alignment Podcast, Zvi Mowshowitz tells James Bowler that humanity gets an F, maybe a D, and is on track to die by default. He says GPT-6 Astra performs about a third worse on safety research than on the same problems framed as capabilities work, and that even Anthropic under-invests in safety.",
+   "eps": [
+    "cognitive-revolution/2026-12-03-we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the"
+   ]
+  },
+  {
+   "title": "Post-quantum warning and lab news",
+   "body": "The AI Daily Brief reports a December 2 NSA advisory urging immediate migration to post-quantum cryptography, backed by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle. Anthropic's cryptography finding turned out to need a quantum computer that does not yet exist. Headlines also note OpenAI models arriving in SpaceX's Grok Build, formerly Cursor.",
+   "eps": [
+    "aidb/2026-12-03-why-openai-and-anthropic-must-release-their-secret-models"
+   ]
+  },
+  {
+   "title": "AI on existing plants and in marketing",
+   "body": "On No Priors, Lumaril's Mark Elliot says reinforcement learning models push about 20% more grain through an elevator and lift plastics plants running at 50-70% of spec, without new capex; Ben Duffield warns veteran operators retire within about five years. McKinsey's Kelsey Robinson says only 10 percent of companies have scaled AI across an end-to-end marketing workflow.",
+   "eps": [
+    "no-priors/2026-12-03-why-agi-misses-the-real-manufacturing-problem-with-lumaril-founders-be",
+    "mckinsey/2026-12-03-ai-is-changing-the-way-consumers-shop-are-cmos-ready"
+   ]
+  },
+  {
+   "title": "Running models locally",
+   "body": "Chris Benson explains quantization on Practical AI: uncompressed models use two bytes per weight, while 4-bit formats fit two weights per byte at lower precision. He runs NVIDIA's 120-billion-weight Nemotron 3.5 Super VL on a 128 GB DGX Spark as a smart-home persona. Latent Space hears Octant's Sri Kosuri argue AI may learn to choose experiments before it understands biology.",
+   "eps": [
+    "practical-ai/2026-12-03-ai-street-cred-in-4-bits-or-less-how-to-talk-quantization-at-a-holiday",
     "latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-sri-kos"
    ]
   }
  ],
- "whyItMatters": "If AI proves useful at deciding what to test next before it fully understands a domain, technology leaders can apply it to planning experiments and prioritising work without waiting for complete models of the underlying system.",
- "themesEpisodeCount": 1,
+ "whyItMatters": "Debate over how frontier models are tested and released is turning into concrete policy proposals and security advisories, so technology leaders should track post-quantum migration and model-release rules alongside the practical gains from local models and AI on existing operations.",
+ "themesEpisodeCount": 6,
  "episodes": [
+  {
+   "key": "aidb/2026-12-03-why-openai-and-anthropic-must-release-their-secret-models",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-12-03",
+   "slug": "why-openai-and-anthropic-must-release-their-secret-models",
+   "title": "Why OpenAI and Anthropic Must Release Their Secret Models",
+   "url": "https://www.patreon.com/posts/177176499",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Headlines cover OpenAI models arriving in SpaceX's Grok Build, OpenAI's Dot agent expansion, AWS AI Factories, Jeff Dean's Discovery Loop, Google Gemini's spend gains and Bernie Sanders' AI emergency speech. The main segment covers the NSA post-quantum cryptography advisory and Dwarkesh Patel's proposal that labs must publicly deploy models before using them for recursive self-improvement, with reactions from across the safety and accelerationist spectrum.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "cognitive-revolution/2026-12-03-we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-12-03",
+   "slug": "we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the",
+   "title": "We're Gonna Die By Default: Zvi Mowshowitz on ASI Preparedness, from The AI Alignment Podcast",
+   "url": "https://www.cognitiverevolution.ai/we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the-ai-alignment-podcast/",
+   "youtube": "https://www.youtube.com/watch?v=NmYzIbX00tk",
+   "guests": [],
+   "durationMin": 100,
+   "summary": "A crosspost from AE Studio's AI Alignment Podcast in which host James Bowler asks Zvi Mowshowitz to grade humanity's preparation for superintelligence. They discuss prosaic versus scalable alignment, OpenAI's report that GPT-6 Astra underperforms on safety research, neglected research bets, letter-versus-spirit safety rules and Nvidia's export-control behavior. The second half covers the AI backlash in the 2026 midterms, federal preemption, and Zvi's view of the China threat, distillation, open models and domestic policy fixes.",
+   "summarySource": "extraction",
+   "partial": false
+  },
   {
    "key": "latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-sri-kos",
    "show": "latent-space",
@@ -35,6 +100,57 @@
    "durationMin": 89,
    "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
    "summarySource": "show-notes",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-12-03-ai-is-changing-the-way-consumers-shop-are-cmos-ready",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-12-03",
+   "slug": "ai-is-changing-the-way-consumers-shop-are-cmos-ready",
+   "title": "AI is changing the way consumers shop. Are CMOs ready?",
+   "url": "https://omny.fm/shows/the-mckinsey-podcast/ai-is-changing-the-way-consumers-shop-are-cmos-ready",
+   "youtube": "https://www.youtube.com/watch?v=ha-p9NgtH7c",
+   "guests": [
+    "Kelsey Robinson",
+    "Julien Boudet"
+   ],
+   "durationMin": 25,
+   "summary": "McKinsey senior partners Kelsey Robinson and Julien Boudet talk with Lucia Rahilly about how AI is shifting marketing from campaign-centric to always-on. They walk through five capabilities of AI-first marketing (continuous insights, scaled creativity, hyperpersonalization, marketing to AI agents, always-on orchestration) and discuss where CMOs should start and what remains a durable competitive advantage.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "no-priors/2026-12-03-why-agi-misses-the-real-manufacturing-problem-with-lumaril-founders-be",
+   "show": "no-priors",
+   "showName": "No Priors",
+   "date": "2026-12-03",
+   "slug": "why-agi-misses-the-real-manufacturing-problem-with-lumaril-founders-be",
+   "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot",
+   "url": "https://www.youtube.com/watch?v=ml0IsJkoBsw",
+   "youtube": "https://www.youtube.com/watch?v=ml0IsJkoBsw",
+   "guests": [
+    "Ben Duffield",
+    "Mark Elliot"
+   ],
+   "durationMin": 38,
+   "summary": "Elad Gil interviews Lumaril co-founders Mark Elliot and Ben Duffield, former Palantir leaders, about using custom reinforcement learning models to raise throughput at existing industrial plants such as plastic recyclers and grain elevators. They discuss the retirement of expert operators, reindustrializing the US from existing and mothballed capacity, selling production rather than software, Palantir lessons, forward deployment, and why the AGI view of self-building factories misses who will operate them.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "practical-ai/2026-12-03-ai-street-cred-in-4-bits-or-less-how-to-talk-quantization-at-a-holiday",
+   "show": "practical-ai",
+   "showName": "Practical AI",
+   "date": "2026-12-03",
+   "slug": "ai-street-cred-in-4-bits-or-less-how-to-talk-quantization-at-a-holiday",
+   "title": "AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party",
+   "url": "https://share.transistor.fm/s/1d32ae52",
+   "youtube": "https://www.youtube.com/watch?v=SYGV1nAXKgc",
+   "guests": [],
+   "durationMin": 55,
+   "summary": "In a solo episode, Chris Benson explains model weights, bits and bytes, VRAM versus RAM, and how quantization lets large models fit on local hardware. He describes running NVIDIA's Nemotron 3.5 Super VL on a DGX Spark as an AI persona for his smart home, and using a smaller local model with RAG on his laptop to support research for his books.",
+   "summarySource": "extraction",
    "partial": false
   }
  ]
