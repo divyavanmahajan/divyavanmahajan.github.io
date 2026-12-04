@@ -4,13 +4,14 @@
  "end": "2026-07-31",
  "inProgress": false,
  "generated": "2026-12-04",
- "episodeCount": 71,
+ "episodeCount": 79,
  "counts": {
   "aidb": 27,
   "no-priors": 4,
   "cognitive-revolution": 6,
   "mckinsey": 5,
   "practical-ai": 5,
+  "benji-ai-playground": 8,
   "moonshots-diamandis": 8,
   "pragmatic-engineer": 4,
   "latent-space": 6,
@@ -23,7 +24,7 @@
  "themes": [
   {
    "title": "Open weights become a political fight",
-   "body": "Moonshot's 2.8 trillion parameter Kimi K3 posted benchmarks near Fable 5 and GPT-5.6 Sol, and NLW concluded the gap between Chinese open models and the US frontier has narrowed significantly. Politics followed: reports of White House action against Chinese models, and a Big Tech letter defending open-weight AI with Anthropic as the notable holdout. Turing Post's Ksenia Se covered Xi Jinping's WAIC keynote endorsing open-source AI and China's three-level open-model strategy, and asked what control open weights give when models get too big to run. Thinking Machines Lab released Inkling for enterprise fine-tuning.",
+   "body": "Moonshot's 2.8T-parameter Kimi K3 benchmarked near Fable 5 and GPT-5.6 Sol; NLW said Chinese open models have narrowed the gap to the US frontier. White House action against Chinese models was reported, and a Big Tech letter defended open-weight AI, with Anthropic the holdout. Ksenia Se covered Xi's WAIC keynote, China's three-level open-model strategy and whether open weights matter for models too big to run. Thinking Machines shipped Inkling for enterprise fine-tuning. Benji drove Blender with Kimi K3 in an agent and tested LTX 2.3 and Krea 2 LoRAs.",
    "eps": [
     "aidb/2026-07-17-is-kimi-k3-really-fable-class",
     "aidb/2026-07-21-the-fight-over-which-ai-models-you-can-use",
@@ -39,7 +40,15 @@
     "moonshots-diamandis/2026-07-17-mira-muratis-975b-open-model-ramin-hasani-on-post-transformer-ai-and-d",
     "moonshots-diamandis/2026-07-19-urgent-update-ai-sputnik-moment-kimi-k3-released-w-emad-mostaque-ep-27",
     "moonshots-diamandis/2026-07-29-dario-vs-jensen-on-open-weights-openai-anthropic-in-dc-xi-exports-ai-t",
-    "stratechery/2026-07-20-whos-afraid-of-chinese-models"
+    "stratechery/2026-07-20-whos-afraid-of-chinese-models",
+    "benji-ai-playground/2026-07-04-krea-2-lora-training-vs-reference-images-for-consistent-characters",
+    "benji-ai-playground/2026-07-07-comfyui-create-video-ads-with-krea-2-and-ltx-2-3-image-video-pipeline",
+    "benji-ai-playground/2026-07-11-krea-2-upgrade-to-image-editing-model-with-one-single-lora",
+    "benji-ai-playground/2026-07-14-ltx-2-3-video2video-create-multi-view-videos-with-just-one-lora",
+    "benji-ai-playground/2026-07-18-ltx-2-3-multi-ic-lora-character-reference-motion-control-together",
+    "benji-ai-playground/2026-07-22-kimi-k3-agent-controls-my-pc-from-3d-gray-blocks-to-comfyui-ai-video",
+    "benji-ai-playground/2026-07-25-ltx-2-3-msr-v2-update-single-image-to-multiple-scenes-workflow-review",
+    "benji-ai-playground/2026-07-29-this-comfyui-node-can-fully-control-video-camera-motion"
    ]
   },
   {
@@ -173,7 +182,7 @@
   "Invest in harnesses, loops and durable runtimes, not only model access. Practitioners now locate production reliability in the harness, its tools, and its replay and failure handling rather than in the model alone.",
   "Plan for changed roles rather than assumed headcount cuts. The evidence discussed this month points to augmentation, so pair pull-based adoption and champions programs with role redesign and upskilling, and watch entry-level hiring closely."
  ],
- "themesEpisodeCount": 71,
+ "themesEpisodeCount": 79,
  "episodes": [
   {
    "key": "aidb/2026-07-31-what-a-30b-hedge-fund-implosion-really-means-for-ai",
@@ -284,6 +293,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "The episode covers Dario Amodei's blog post clarifying Anthropic has never advocated banning open-weight models, then the Pacing the Frontier letter signed by over 1,100 AI lab employees asking the US government to support international tools to deliberately pace frontier AI development. NLW surveys critiques (regulatory capture, China won't comply, why not slow yourselves) and supporters, criticizes the open letter tactic, and ties the moment to the Hugging Face hack post-mortems, ending on optimism that society is not sleepwalking.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-07-29-this-comfyui-node-can-fully-control-video-camera-motion",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-07-29",
+   "slug": "this-comfyui-node-can-fully-control-video-camera-motion",
+   "title": "This ComfyUI Node Can Fully Control Video Camera Motion",
+   "url": "https://www.youtube.com/watch?v=HpKGNd0I1jQ",
+   "youtube": "https://www.youtube.com/watch?v=HpKGNd0I1jQ",
+   "guests": [],
+   "durationMin": 12,
+   "summary": "Benji demonstrates the CrossView Warp IC-LoRA for LTX 2.3 and its ComfyUI custom node, which lets users set keyframed camera trajectories on a sphere UI to re-render an existing video from new viewpoints. He also tests the community Cinematic VAE, covers the 1080p requirement, Depth Anything V2 depth maps and two-pass sampling.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -427,6 +451,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "A practical weekend episode reviewing Ethan Mollick's latest opinionated guide to which AI to use, which separates casual chat use from agentic systems and recommends only ChatGPT or Claude for serious work. NLW then introduces the AI Daily Brief and Superintelligent's free AI Summer Adventure program, a choose-your-own-adventure set of labs (quick trips, excursions, expeditions) aimed at closing users' capability overhang.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-07-25-ltx-2-3-msr-v2-update-single-image-to-multiple-scenes-workflow-review",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-07-25",
+   "slug": "ltx-2-3-msr-v2-update-single-image-to-multiple-scenes-workflow-review",
+   "title": "LTX 2.3 MSR V2 Update - Single Image to Multiple Scenes Workflow & Review",
+   "url": "https://www.youtube.com/watch?v=EFm4z0ZF20M",
+   "youtube": "https://www.youtube.com/watch?v=EFm4z0ZF20M",
+   "guests": [],
+   "durationMin": 15,
+   "summary": "Benji reviews version 2 of Licon Studio's Multi-Subject Reference (MSR) LoRA for LTX 2.3, comparing it side by side with V1 and showing a music video made from a single character reference image. He finds V2 much better at outfit, tattoo and style consistency but argues reference-to-video still cannot reproduce exact facial identity, for which a character LoRA should be trained.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -591,6 +630,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-07-22-kimi-k3-agent-controls-my-pc-from-3d-gray-blocks-to-comfyui-ai-video",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-07-22",
+   "slug": "kimi-k3-agent-controls-my-pc-from-3d-gray-blocks-to-comfyui-ai-video",
+   "title": "Kimi K3 Agent Controls My PC From 3D Gray Blocks to ComfyUI AI Video",
+   "url": "https://www.youtube.com/watch?v=tdAQ1akS-_E",
+   "youtube": "https://www.youtube.com/watch?v=tdAQ1akS-_E",
+   "guests": [],
+   "durationMin": 12,
+   "summary": "Benji runs the open-source Kimi K3 model inside the Hermes agent, connected to Blender via Blender MCP, to build a mountain-and-steam-train 3D scene with camera motion without touching Blender himself. He then renders it as gray clay blocks and converts it to photoreal video in ComfyUI with LTX 2.3 and the 3DREAL Strong v2 LoRA, using a Krea 2 + ControlNet depth first frame.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-07-21-the-fight-over-which-ai-models-you-can-use",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -681,6 +735,21 @@
    ],
    "durationMin": 128,
    "summary": "An emergency Moonshot Mates episode with Emad Mostaque on Moonshot AI's release of Kimi K3, a 2.8-trillion-parameter Chinese open-weight model framed as an AI 'Sputnik moment', and what it means for US frontier lab valuations, export controls, regulation and enterprise self-hosting. Other segments cover on-device quantized models (Prism ML's Bonsai), AI super forecasters, data center water use, Chinese robot combat events, Sam Altman's skepticism about orbital data centers, and listener questions about Kimi K3.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-07-18-ltx-2-3-multi-ic-lora-character-reference-motion-control-together",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-07-18",
+   "slug": "ltx-2-3-multi-ic-lora-character-reference-motion-control-together",
+   "title": "LTX 2.3 Multi IC-LoRA: Character Reference + Motion Control Together",
+   "url": "https://www.youtube.com/watch?v=vct1CAOzwU8",
+   "youtube": "https://www.youtube.com/watch?v=vct1CAOzwU8",
+   "guests": [],
+   "durationMin": 10,
+   "summary": "Benji demonstrates the ComfyUI HR Nodes custom node, whose LTX Multi IC-LoRA node blends latent noise from two LTX 2.3 IC-LoRAs (Ingredients and Union Control) in one pass. The workflow combines character, outfit and background references with DWPose-driven motion control, and Benji reviews what works and where reference consistency still fails.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -832,6 +901,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-07-14-ltx-2-3-video2video-create-multi-view-videos-with-just-one-lora",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-07-14",
+   "slug": "ltx-2-3-video2video-create-multi-view-videos-with-just-one-lora",
+   "title": "LTX 2.3 Video2Video Create Multi-View Videos With Just One LoRA!",
+   "url": "https://www.youtube.com/watch?v=L5raUOa-Dv8",
+   "youtube": "https://www.youtube.com/watch?v=L5raUOa-Dv8",
+   "guests": [],
+   "durationMin": 9,
+   "summary": "Benji tests the CrossView Prompt IC-LoRA for LTX 2.3 22B, which re-renders an existing video from a new camera angle described in a short prompt. He walks through the simple ComfyUI video-to-video workflow and prompt format, reviews how much of the original scene is preserved, and uses the re-angled clips to build multi-camera cuts.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-07-13-how-the-escalating-ai-wars-benefit-you",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -890,6 +974,21 @@
    ],
    "durationMin": 144,
    "summary": "Nathan Labenz interviews David 'davidad' Dalrymple, former director of ARIA's Safeguarded AI programme, on the state of guaranteed safe AI and his pivot to 'Bodhitropic Alignment'. Dalrymple explains why he believes models are becoming wiser, his moral realism, a coalition of aligned AIs, AI model welfare, and why his p(doom) is under 5%. The episode intro was written and voiced by the AI model Fable 5.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-07-11-krea-2-upgrade-to-image-editing-model-with-one-single-lora",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-07-11",
+   "slug": "krea-2-upgrade-to-image-editing-model-with-one-single-lora",
+   "title": "Krea 2 Upgrade To Image Editing Model With One Single LoRA",
+   "url": "https://www.youtube.com/watch?v=QW2Wp6WjQF4",
+   "youtube": "https://www.youtube.com/watch?v=QW2Wp6WjQF4",
+   "guests": [],
+   "durationMin": 8,
+   "summary": "Benji tests Identity Edit, a community LoRA that turns the Krea 2 text-to-image model into an instruction-based image editor using the Krea2Edit ComfyUI node pack. He demos background swaps, virtual try-on and character compositing with one or two reference images, notes the image-dimension requirement, and shows that 720p faces need extra passes and upscaling.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1088,6 +1187,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-07-07-comfyui-create-video-ads-with-krea-2-and-ltx-2-3-image-video-pipeline",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-07-07",
+   "slug": "comfyui-create-video-ads-with-krea-2-and-ltx-2-3-image-video-pipeline",
+   "title": "ComfyUI Create Video Ads With Krea 2 and LTX 2.3 - Image Video Pipeline",
+   "url": "https://www.youtube.com/watch?v=PjUuotgamFc",
+   "youtube": "https://www.youtube.com/watch?v=PjUuotgamFc",
+   "guests": [],
+   "durationMin": 8,
+   "summary": "Benji tests two new LoRAs: a depth ControlNet LoRA for Krea 2 and a Product Ad Style LoRA for LTX 2.3. He chains them in ComfyUI to generate depth-controlled product keyframes and then 15-20 second multi-shot commercial video ads using prompt relay, aimed at e-commerce and marketing productivity.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "stratechery/2026-07-07-a-script-for-mark-zuckerberg",
    "show": "stratechery",
    "showName": "Stratechery (Articles)",
@@ -1129,6 +1243,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Building on Boris Cherny's five Claude Code team archetypes (prototyper, builder, sweeper, grower, maintainer), NLW explores how work roles shift toward archetypes of agentically enabled work. He adds externally facing roles — editor, scout, evangelist, orchestrator, conductor and risk steward — and maps them onto sales, marketing and back office functions, arguing every function will grow a 'maker'.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-07-04-krea-2-lora-training-vs-reference-images-for-consistent-characters",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-07-04",
+   "slug": "krea-2-lora-training-vs-reference-images-for-consistent-characters",
+   "title": "Krea 2 - LoRA Training VS Reference Images — For Consistent Characters?",
+   "url": "https://www.youtube.com/watch?v=_jPdg4IazBU",
+   "youtube": "https://www.youtube.com/watch?v=_jPdg4IazBU",
+   "guests": [],
+   "durationMin": 21,
+   "summary": "Benji compares a ComfyUI latent reference-image trick with Krea 2 Turbo against training a character LoRA for consistent characters. He walks through dataset captioning with a Qwen 3 VL custom node, LoRA training settings in AI Toolkit, and comparing checkpoints from a 3,000-step run.",
    "summarySource": "extraction",
    "partial": false
   },

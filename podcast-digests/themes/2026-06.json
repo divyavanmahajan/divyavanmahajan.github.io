@@ -1,6 +1,6 @@
 {
   "period": "2026-06",
-  "episodeCount": 80,
+  "episodeCount": 89,
   "headline": "June was dominated by the US government forcing Anthropic to take Fable 5 and Mythos 5 offline, a saga that grew into what NLW calls an ad hoc AI licensing regime now covering OpenAI's GPT-5.6 too. Underneath it ran a quieter story about scarcity: tokens, compute and memory got expensive, pushing enterprises toward token efficiency, cheaper open-weight models and multi-model stacks.",
   "themes": [
     {
@@ -40,7 +40,7 @@
     },
     {
       "title": "Open weights and multi-model stacks",
-      "body": "With Fable offline, open models filled the gap. NLW compared Z.ai's GLM 5.2 to the DeepSeek R1 moment, and a WSJ report said it matched Mythos in bug-finding. Kimi K2.7 Code, Gemma 4 and Microsoft weighing DeepSeek V4 for Copilot Cowork showed the same shift, with cost caveats. Satya Nadella urged every company to build its own intelligence with open harnesses and private evals, and Databricks' Matei Zaharia and Reynold Xin argued the frontier ecosystem must stay open. A weekly recap called it Realignment Week, and Nufar laid out a five-layer local AI stack.",
+      "body": "With Fable offline, open models filled the gap. NLW likened Z.ai's GLM 5.2 to the DeepSeek R1 moment; the WSJ said it matched Mythos in bug-finding. Kimi K2.7 Code, Gemma 4 and Microsoft weighing DeepSeek V4 for Copilot Cowork fit the shift, with cost caveats. Satya Nadella urged companies to build their own intelligence with open harnesses and private evals; Databricks' Matei Zaharia and Reynold Xin said the frontier must stay open. Nufar laid out a five-layer local AI stack. Benji ran Ideogram 4.0, Krea 2 and SCAIL-2 locally.",
       "eps": [
         "aidb/2026-06-18",
         "aidb/2026-06-22",
@@ -50,7 +50,16 @@
         "aidb/2026-06-21",
         "no-priors/2026-06-04",
         "latent-space/2026-06-24",
-        "no-priors/2026-06-10"
+        "no-priors/2026-06-10",
+        "benji-ai-playground/2026-06-28-ltx-2-3-new-camera-contr",
+        "benji-ai-playground/2026-06-24-krea-2-in-comfyui-locall",
+        "benji-ai-playground/2026-06-22-boogu-image-0-1-comfyui-",
+        "benji-ai-playground/2026-06-18-ltx-2-3-ingredients-ic-l",
+        "benji-ai-playground/2026-06-14-bernini-ai-video-editing",
+        "benji-ai-playground/2026-06-11-scail-2-in-comfyui-big-i",
+        "benji-ai-playground/2026-06-08-ltx-2-3-reference-to-vid",
+        "benji-ai-playground/2026-06-04-ideogram-4-0-released-th",
+        "benji-ai-playground/2026-06-02-untwisting-rope-in-comfy"
       ]
     },
     {

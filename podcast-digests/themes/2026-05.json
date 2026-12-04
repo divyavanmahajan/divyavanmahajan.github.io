@@ -1,6 +1,6 @@
 {
   "period": "2026-05",
-  "episodeCount": 81,
+  "episodeCount": 91,
   "headline": "May was dominated by compute scarcity: Anthropic ended subsidised third-party harness usage, signed for xAI's Colossus 1 through SpaceX and posted its first profitable quarter, while inference providers described a severe GPU crunch. Underneath it, agents moved into the background and into the enterprise, which made agent security, harness design and human oversight the practical questions of the month.",
   "themes": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "title": "Background agents and better harnesses",
-      "body": "Coding agents moved into the background. Cognition's Walden Yan and Cole Murray trace the rise of cloud agents since late 2025 and debate harness-in-the-box designs, sandboxes and memory. NLW walks through Jason Liu's nine Codex practices and the /goal primitive, and describes a shift from OpenClaw autonomy to semi-synchronous harnesses. Google DeepMind's Logan Kilpatrick calls Antigravity a through line across products, Tasklet's Andrew Lee rebuilt around file-system context, and Nous Research's Jeffrey Quesnelle frames the model as brain and harness as body.",
+      "body": "Coding agents moved into the background. Cognition's Walden Yan and Cole Murray trace cloud agents' rise since late 2025 and debate harness-in-the-box designs, sandboxes and memory. NLW walks through Jason Liu's nine Codex practices and the /goal primitive, and a shift from OpenClaw autonomy to semi-synchronous harnesses. Google DeepMind's Logan Kilpatrick calls Antigravity a through line across products, Tasklet's Andrew Lee rebuilt around file-system context, and Nous Research's Jeffrey Quesnelle frames the model as brain and harness as body. Benji ran local agents: Hermes Agent and Local Deep Research.",
       "eps": [
         "latent-space/2026-05-28",
         "aidb/2026-05-19",
@@ -37,7 +37,10 @@
         "practical-ai/2026-05-21",
         "latent-space/2026-05-21",
         "pragmatic-engineer/2026-05-27-building-opencode-with-d",
-        "pragmatic-engineer/2026-05-13-typescript-c-and-turbo-p"
+        "pragmatic-engineer/2026-05-13-typescript-c-and-turbo-p",
+        "benji-ai-playground/2026-05-21-hermes-agent-ltx-2-3-loc",
+        "benji-ai-playground/2026-05-09-local-deep-research-loca",
+        "benji-ai-playground/2026-05-04-comfyui-create-your-own-"
       ]
     },
     {
@@ -106,7 +109,7 @@
     },
     {
       "title": "Models commoditise, open weights spread",
-      "body": "Daniel and Chris argue models are becoming commodities, citing Meta's shift from Llama to a closed family and China's lead in open models, so value moves to agentic systems and harnesses. Hugging Face's Clem Delangue says agents are becoming a major class of Hugging Face users and that benchmarks pitting open weights against closed APIs miss the point. Baseten's Tuhin Srivastava says custom post-trained models dominate inference. CoreWeave's Kyle Corbitt explains RL fine-tuning and reward hacking, and Tasklet went multi-model with OpenAI and open models.",
+      "body": "Daniel and Chris argue models are commoditising, citing Meta's move from Llama to a closed family and China's open-model lead, so value shifts to agents and harnesses. Hugging Face's Clem Delangue says agents are now a major class of its users and open-versus-closed benchmarks miss the point. Baseten's Tuhin Srivastava says custom post-trained models dominate inference. CoreWeave's Kyle Corbitt explains RL fine-tuning and reward hacking; Tasklet went multi-model with OpenAI and open models. Benji ran open image and video models such as Microsoft's Lens, HiDream-O1 and LTX 2.3 LoRAs.",
       "eps": [
         "practical-ai/2026-05-07",
         "turing-post/2026-05-05",
@@ -114,7 +117,14 @@
         "cognitive-revolution/2026-05-01",
         "cognitive-revolution/2026-05-15",
         "practical-ai/2026-05-21",
-        "cognitive-revolution/2026-05-06"
+        "cognitive-revolution/2026-05-06",
+        "benji-ai-playground/2026-05-28-nvidia-pid-setup-in-comf",
+        "benji-ai-playground/2026-05-26-microsoft-lens-new-image",
+        "benji-ai-playground/2026-05-23-comfyui-ltx-2-3-ai-video",
+        "benji-ai-playground/2026-05-19-bytedance-lance-hi-dream",
+        "benji-ai-playground/2026-05-16-comfyui-dramabox-ai-buil",
+        "benji-ai-playground/2026-05-13-ltx-2-3-comfyui-lipdub-j",
+        "benji-ai-playground/2026-05-11-hidream-o1-image-release"
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "period": "2026-01",
-  "episodeCount": 68,
+  "episodeCount": 83,
   "headline": "January belonged to Claude Code: after a holiday surge around Opus 4.5, hosts across shows asked whether code AGI is already functional AGI, and Claude Cowork carried the same agent into non-coding work. Underneath it ran a widening gap between the people and companies who reorganise around agents and everyone else, with jobs, capital and governance debates trying to catch up.",
   "themes": [
     {
@@ -135,6 +135,27 @@
         "aidb/2026-01-12",
         "cognitive-revolution/2026-01-09",
         "mckinsey/2026-01-09-special-episode-mckinsey"
+      ]
+    },
+    {
+      "title": "Open media models run locally",
+      "body": "Benji's AI Playground tracked a steady stream of open-weight media models runnable locally in ComfyUI. Lightricks' LTX-2 19B video model with synced audio anchored the month; Benji used it for lip sync, long talking-avatar clips and music videos, though Wan 2.1 VACE kept better pose fidelity. He also tested Qwen Image 2512, Z-Image Base, Qwen3-TTS, HeartMuLa music, Tencent's HY-Motion and Lingbot-World, and after comparing Flux 2 Klein with Qwen Image Edit 2511 concluded no single local model is best at everything.",
+      "eps": [
+        "benji-ai-playground/2026-01-07-ltx2-in-comfyui-just-tko",
+        "benji-ai-playground/2026-01-09-ltx2-ic-lora-controlnet-",
+        "benji-ai-playground/2026-01-14-ltx2-long-length-image-t",
+        "benji-ai-playground/2026-01-16-comfyui-ltx2-custom-audi",
+        "benji-ai-playground/2026-01-21-ltx2-lipsync-prompt-enha",
+        "benji-ai-playground/2026-01-27-qwen-3-tts-ltx2-in-comfy",
+        "benji-ai-playground/2026-01-01-qwen-image-2512-just-dro",
+        "benji-ai-playground/2026-01-28-z-image-base-released-ai",
+        "benji-ai-playground/2026-01-18-flux-2-klein-just-droppe",
+        "benji-ai-playground/2026-01-06-qwen-image-edit-2511-pos",
+        "benji-ai-playground/2026-01-12-new-comfyui-update-lets-",
+        "benji-ai-playground/2026-01-25-qwen-3-tts-in-comfyui-lo",
+        "benji-ai-playground/2026-01-19-heartmula-music-ai-model",
+        "benji-ai-playground/2026-01-03-hunyuan-motion-1-0-this-",
+        "benji-ai-playground/2026-01-30-lingbot-world-real-time-"
       ]
     }
   ],

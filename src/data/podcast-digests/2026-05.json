@@ -4,13 +4,14 @@
  "end": "2026-05-31",
  "inProgress": false,
  "generated": "2026-12-04",
- "episodeCount": 81,
+ "episodeCount": 91,
  "counts": {
   "aidb": 27,
   "cognitive-revolution": 8,
   "moonshots-diamandis": 8,
   "lex-fridman": 2,
   "turing-post": 3,
+  "benji-ai-playground": 10,
   "latent-space": 7,
   "mckinsey": 4,
   "no-priors": 5,
@@ -46,7 +47,7 @@
   },
   {
    "title": "Background agents and better harnesses",
-   "body": "Coding agents moved into the background. Cognition's Walden Yan and Cole Murray trace the rise of cloud agents since late 2025 and debate harness-in-the-box designs, sandboxes and memory. NLW walks through Jason Liu's nine Codex practices and the /goal primitive, and describes a shift from OpenClaw autonomy to semi-synchronous harnesses. Google DeepMind's Logan Kilpatrick calls Antigravity a through line across products, Tasklet's Andrew Lee rebuilt around file-system context, and Nous Research's Jeffrey Quesnelle frames the model as brain and harness as body.",
+   "body": "Coding agents moved into the background. Cognition's Walden Yan and Cole Murray trace cloud agents' rise since late 2025 and debate harness-in-the-box designs, sandboxes and memory. NLW walks through Jason Liu's nine Codex practices and the /goal primitive, and a shift from OpenClaw autonomy to semi-synchronous harnesses. Google DeepMind's Logan Kilpatrick calls Antigravity a through line across products, Tasklet's Andrew Lee rebuilt around file-system context, and Nous Research's Jeffrey Quesnelle frames the model as brain and harness as body. Benji ran local agents: Hermes Agent and Local Deep Research.",
    "eps": [
     "latent-space/2026-05-28-the-age-of-async-agents-cognition-s-walden-yan-openinspect-s-cole-murr",
     "aidb/2026-05-19-9-codex-tips-from-the-codex-team",
@@ -58,7 +59,10 @@
     "practical-ai/2026-05-21-hermes-agent-agents-that-grow-with-you",
     "latent-space/2026-05-21-giving-agents-computers-ivan-burazin-daytona",
     "pragmatic-engineer/2026-05-27-building-opencode-with-dax-raad",
-    "pragmatic-engineer/2026-05-13-typescript-c-and-turbo-pascal-with-anders-hejlsberg"
+    "pragmatic-engineer/2026-05-13-typescript-c-and-turbo-pascal-with-anders-hejlsberg",
+    "benji-ai-playground/2026-05-21-hermes-agent-ltx-2-3-local-ai-build-visual-storyline-pipeline-from-scr",
+    "benji-ai-playground/2026-05-09-local-deep-research-local-ai-agent-full-privacy-with-1-click-setup",
+    "benji-ai-playground/2026-05-04-comfyui-create-your-own-anime-series-with-z-anime-ltx-2-3-prompt-reply"
    ]
   },
   {
@@ -128,7 +132,7 @@
   },
   {
    "title": "Models commoditise, open weights spread",
-   "body": "Daniel and Chris argue models are becoming commodities, citing Meta's shift from Llama to a closed family and China's lead in open models, so value moves to agentic systems and harnesses. Hugging Face's Clem Delangue says agents are becoming a major class of Hugging Face users and that benchmarks pitting open weights against closed APIs miss the point. Baseten's Tuhin Srivastava says custom post-trained models dominate inference. CoreWeave's Kyle Corbitt explains RL fine-tuning and reward hacking, and Tasklet went multi-model with OpenAI and open models.",
+   "body": "Daniel and Chris argue models are commoditising, citing Meta's move from Llama to a closed family and China's open-model lead, so value shifts to agents and harnesses. Hugging Face's Clem Delangue says agents are now a major class of its users and open-versus-closed benchmarks miss the point. Baseten's Tuhin Srivastava says custom post-trained models dominate inference. CoreWeave's Kyle Corbitt explains RL fine-tuning and reward hacking; Tasklet went multi-model with OpenAI and open models. Benji ran open image and video models such as Microsoft's Lens, HiDream-O1 and LTX 2.3 LoRAs.",
    "eps": [
     "practical-ai/2026-05-07-the-myth-of-model-wars-open-vs-closed-ai-in-2026",
     "turing-post/2026-05-05-will-everyone-become-an-ai-builder-clem-delangue-on-hugging-face-agent",
@@ -136,7 +140,14 @@
     "cognitive-revolution/2026-05-01-the-rl-fine-tuning-playbook-coreweave-s-kyle-corbitt-on-grpo-rubrics-e",
     "cognitive-revolution/2026-05-15-three-kinds-of-software-survive-tasklet-s-andrew-lee-on-competing-to-b",
     "practical-ai/2026-05-21-hermes-agent-agents-that-grow-with-you",
-    "cognitive-revolution/2026-05-06-descript-isn-t-a-slop-machine-laura-burkhauser-on-the-ai-tools-creator"
+    "cognitive-revolution/2026-05-06-descript-isn-t-a-slop-machine-laura-burkhauser-on-the-ai-tools-creator",
+    "benji-ai-playground/2026-05-28-nvidia-pid-setup-in-comfyui-4k-ai-images-without-an-upscaler",
+    "benji-ai-playground/2026-05-26-microsoft-lens-new-image-model-small-but-mighty-this-is-a-surprise",
+    "benji-ai-playground/2026-05-23-comfyui-ltx-2-3-ai-video-dialogue-solved-with-multi-character-consiste",
+    "benji-ai-playground/2026-05-19-bytedance-lance-hi-dream-o1-image-comfyui-reasoning-multimodal-create",
+    "benji-ai-playground/2026-05-16-comfyui-dramabox-ai-build-a-local-tts-the-best-open-source-tts-in-2026",
+    "benji-ai-playground/2026-05-13-ltx-2-3-comfyui-lipdub-just-changed-ai-dubbing-forever-tutorial-walkth",
+    "benji-ai-playground/2026-05-11-hidream-o1-image-released-no-vae-no-text-encoder-new-way-of-unified-ai"
    ]
   },
   {
@@ -179,7 +190,7 @@
   "Shift from individual experimentation to team-level deployment. Background agents and long-running goals change how work is scoped, so define which tasks suit goals, who reviews agent output and how to manage the larger backlog agents expose.",
   "Frame AI adoption around growth and new capacity rather than headcount cuts. The pack's commentators report markets rewarding AI-driven growth and growing skepticism of AI-blamed layoffs, which matters for internal change management and workforce planning."
  ],
- "themesEpisodeCount": 81,
+ "themesEpisodeCount": 91,
  "episodes": [
   {
    "key": "aidb/2026-05-31-how-to-use-goal-to-do-more-with-ai",
@@ -306,6 +317,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "A main-only episode examining growing proposals for taxing AI tokens, from Mallory McMorrow, Elizabeth Warren, Mark Cuban, Gabriel Weinberg and Dario Amodei. NLW lays out a first-principles case that the tax base should follow productive capacity as agents replace labor, then covers critiques from David Friedman and a Brookings-sponsored paper, concluding he opposes a flat token tax for biasing firms toward known-ROI efficiency AI.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-05-28-nvidia-pid-setup-in-comfyui-4k-ai-images-without-an-upscaler",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-05-28",
+   "slug": "nvidia-pid-setup-in-comfyui-4k-ai-images-without-an-upscaler",
+   "title": "NVIDIA PiD Setup in ComfyUI - 4K AI Images Without an Upscaler",
+   "url": "https://www.youtube.com/watch?v=Be9u6zo85TE",
+   "youtube": "https://www.youtube.com/watch?v=Be9u6zo85TE",
+   "guests": [],
+   "durationMin": 12,
+   "summary": "Benji tests NVIDIA's Pixel Diffusion Decoder (PiD), a four-step diffusion-based decoder that replaces the VAE decode and outputs 4K images, set up in ComfyUI with Z-Image Turbo. He compares it against RTX Video Super Resolution and SeedVR2 on portraits, armor, a motorbike scene and a 16:9 image.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -475,6 +501,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-05-26-microsoft-lens-new-image-model-small-but-mighty-this-is-a-surprise",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-05-26",
+   "slug": "microsoft-lens-new-image-model-small-but-mighty-this-is-a-surprise",
+   "title": "Microsoft Lens New Image Model — Small But Mighty! This Is A Surprise!",
+   "url": "https://www.youtube.com/watch?v=h-WzGGoWU5E",
+   "youtube": "https://www.youtube.com/watch?v=h-WzGGoWU5E",
+   "guests": [],
+   "durationMin": 13,
+   "summary": "Benji tests Microsoft Lens, a 3.8B-parameter MIT-licensed text-to-image model trained on 800M GPT-4.1-captioned images, running Lens Turbo BF16 in ComfyUI on ninjas, Muay Thai fighters and animals. He then compares it side by side with Z-Image Turbo across anime, fantasy, landscape and photoreal prompts.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "cognitive-revolution/2026-05-26-your-biggest-lever-designing-your-ai-career-for-maximum-impact-with-80",
    "show": "cognitive-revolution",
    "showName": "The Cognitive Revolution",
@@ -554,6 +595,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-05-23-comfyui-ltx-2-3-ai-video-dialogue-solved-with-multi-character-consiste",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-05-23",
+   "slug": "comfyui-ltx-2-3-ai-video-dialogue-solved-with-multi-character-consiste",
+   "title": "ComfyUI LTX 2.3 AI Video Dialogue Solved With Multi-Character Consistency And Speech",
+   "url": "https://www.youtube.com/watch?v=RY4VJ2exMj4",
+   "youtube": "https://www.youtube.com/watch?v=RY4VJ2exMj4",
+   "guests": [],
+   "durationMin": 9,
+   "summary": "Benji builds a ComfyUI workflow for multi-character dialogue scenes with LTX 2.3 using the Dual Character IC-LoRA, combined with Prompt Relay for multi-shot camera control and LTX2-NAG negative prompting to suppress subtitle-like gibberish text. Keyframes come from Z-Image Turbo and Flux.2 Klein reference images, and he tests 10- and 15-second outputs.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "moonshots-diamandis/2026-05-23-spacex-75b-historic-ipo-gpt-5-5-outperforms-polymarket-and-ai-solves-8",
    "show": "moonshots-diamandis",
    "showName": "Moonshots with Peter Diamandis",
@@ -612,6 +668,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover OpenAI preparing a confidential IPO filing, a forthcoming AI executive order on model testing, OpenAI Guaranteed Capacity, and token deals for YC startups. The main episode covers Andrej Karpathy joining Anthropic, Anthropic's first profitable quarter, Nvidia's record earnings, and Anthropic's expanding Colossus compute deal with SpaceX.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-05-21-hermes-agent-ltx-2-3-local-ai-build-visual-storyline-pipeline-from-scr",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-05-21",
+   "slug": "hermes-agent-ltx-2-3-local-ai-build-visual-storyline-pipeline-from-scr",
+   "title": "Hermes Agent + LTX 2.3 Local AI Build Visual Storyline Pipeline From Scratch",
+   "url": "https://www.youtube.com/watch?v=6jPhOTUlPq8",
+   "youtube": "https://www.youtube.com/watch?v=6jPhOTUlPq8",
+   "guests": [],
+   "durationMin": 14,
+   "summary": "Benji introduces OmniNFT, a negative-aware fine-tuned LoRA that improves audio-video sync for LTX Video, and then demonstrates a 'visual storyline pipeline' skill for Nous Research's Hermes Agent that drives exported ComfyUI API workflows. The pipeline runs in three human-reviewed phases: narrative and character lists, image generation and keyframes, and video generation.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -799,6 +870,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-05-19-bytedance-lance-hi-dream-o1-image-comfyui-reasoning-multimodal-create",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-05-19",
+   "slug": "bytedance-lance-hi-dream-o1-image-comfyui-reasoning-multimodal-create",
+   "title": "ByteDance Lance & Hi-Dream-O1 Image ComfyUI - Reasoning Multimodal Create New Trends For 2026?",
+   "url": "https://www.youtube.com/watch?v=fvEeEW6trXA",
+   "youtube": "https://www.youtube.com/watch?v=fvEeEW6trXA",
+   "guests": [],
+   "durationMin": 17,
+   "summary": "Benji tests two unified multimodal models in ComfyUI: ByteDance's 3B-parameter Lance, via his own ComfyUI-Lance custom nodes, and HiDream-O1 Image, now native in ComfyUI, in a 3-in-1 workflow for text-to-image, image editing/virtual try-on and multi-reference generation with a Z-Image refiner. He concludes Lance's image and video reasoning is its real point, with generation quality only a proof of concept.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-05-18-the-autonomous-drone-tech-stack-economics-of-drones-yaroslav-azhnyuk-t",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -827,6 +913,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW reads Anton Leicht's essay 'Cut Off', which argues that security concerns, compute scarcity and US government involvement will make frontier AI access scarce and selective, splitting the world into AI haves and have-nots. NLW connects this to Anthropic's Mythos limited release, Claude Code pricing changes, Microsoft's AI diffusion data, and argues Bernie Sanders' proposed data center moratorium would worsen AI inequality.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-05-16-comfyui-dramabox-ai-build-a-local-tts-the-best-open-source-tts-in-2026",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-05-16",
+   "slug": "comfyui-dramabox-ai-build-a-local-tts-the-best-open-source-tts-in-2026",
+   "title": "ComfyUI DramaBox AI Build a Local TTS - The Best Open Source TTS in 2026?",
+   "url": "https://www.youtube.com/watch?v=geCQXgFVGeI",
+   "youtube": "https://www.youtube.com/watch?v=geCQXgFVGeI",
+   "guests": [],
+   "durationMin": 11,
+   "summary": "Benji covers Resemble AI's DramaBox, a voice-cloning text-to-speech model spun off from the LTX 2.3 audio pipeline, and installs it in ComfyUI via a community custom node with Unsloth's quantized Gemma 3 12B as text encoder. He tests emotional cloned speech and then uses DramaBox dialogue in an LTX prompt-relay video pipeline for a two-character short story.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -995,6 +1096,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-05-13-ltx-2-3-comfyui-lipdub-just-changed-ai-dubbing-forever-tutorial-walkth",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-05-13",
+   "slug": "ltx-2-3-comfyui-lipdub-just-changed-ai-dubbing-forever-tutorial-walkth",
+   "title": "LTX 2.3 ComfyUI LipDub Just Changed AI Dubbing Forever — Tutorial Walkthrough",
+   "url": "https://www.youtube.com/watch?v=pF9wv-yqnhI",
+   "youtube": "https://www.youtube.com/watch?v=pF9wv-yqnhI",
+   "guests": [],
+   "durationMin": 13,
+   "summary": "Benji walks through Lightricks' LipDub IC-LoRA for LTX 2.3 in ComfyUI, which regenerates lip and lower-face movement so an existing video speaks another language. He covers the two-stage distilled workflow, the new LTX Set Audio Reference Tokens node, prompt formatting and Whisper transcription, and tests French, Spanish, Korean and German dubs.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "moonshot/2026-05-13-neurons-and-networks",
    "show": "moonshot",
    "showName": "The Moonshot Podcast",
@@ -1060,6 +1176,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-05-11-hidream-o1-image-released-no-vae-no-text-encoder-new-way-of-unified-ai",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-05-11",
+   "slug": "hidream-o1-image-released-no-vae-no-text-encoder-new-way-of-unified-ai",
+   "title": "HIDream O1 Image Released! No VAE, No Text Encoder New Way Of Unified AI Image Model",
+   "url": "https://www.youtube.com/watch?v=zhnMtgQx4QI",
+   "youtube": "https://www.youtube.com/watch?v=zhnMtgQx4QI",
+   "guests": [],
+   "durationMin": 21,
+   "summary": "Benji tests HiDream-O1 Image, an open-weight pixel-level unified transformer image model that uses no VAE or dedicated text encoder and pairs with an external language model as prompt planner. He covers its architecture, full and dev variants, local setup, text rendering, editing and multi-reference tests, and demos OmniUI, his own chat-style interface for it.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "no-priors/2026-05-11-amex-global-business-travel-the-world-s-first-ai-take-private-with-lon",
    "show": "no-priors",
    "showName": "No Priors",
@@ -1118,6 +1249,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "A bonus operators conversation, in partnership with Atlassian around its Team 26 event, with Atlassian co-founder and CEO Mike Cannon-Brookes. He discusses how Atlassian adopts AI internally, why enterprise context (the Teamwork Graph, its CLI and MCP server) is core to enterprise AI, what distinguishes leading enterprise AI adopters, and why 2026 is when AI moves beyond chat.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-05-09-local-deep-research-local-ai-agent-full-privacy-with-1-click-setup",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-05-09",
+   "slug": "local-deep-research-local-ai-agent-full-privacy-with-1-click-setup",
+   "title": "Local Deep Research - Local AI Agent Full Privacy with 1-Click Setup",
+   "url": "https://www.youtube.com/watch?v=nMr2zZcVVWw",
+   "youtube": "https://www.youtube.com/watch?v=nMr2zZcVVWw",
+   "guests": [],
+   "durationMin": 14,
+   "summary": "Benji installs Local Deep Research, an open-source LangGraph-based research agent that runs fully locally with SearXNG search, Ollama models and a local SQLite knowledge base, using his own one-click Windows BAT installer. He runs a research task on local AI agent frameworks with Qwen 3.6 27B and shows the report, citations, export and RAG indexing.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1401,6 +1547,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW explores a possible vibe shift away from AI doom, citing Ezra Klein's NYT piece arguing the AI job apocalypse probably won't happen, job and startup data, and market signals that AI revenue is catching up to capex. He also notes Atlassian's earnings and Sam Altman's messaging pivot, while cautioning not to overstate the shift.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-05-04-comfyui-create-your-own-anime-series-with-z-anime-ltx-2-3-prompt-reply",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-05-04",
+   "slug": "comfyui-create-your-own-anime-series-with-z-anime-ltx-2-3-prompt-reply",
+   "title": "Comfyui Create Your Own Anime Series With Z- Anime, LTX 2.3 Prompt Reply & AI Agent",
+   "url": "https://www.youtube.com/watch?v=jMf1lMdNY-o",
+   "youtube": "https://www.youtube.com/watch?v=jMf1lMdNY-o",
+   "guests": [],
+   "durationMin": 16,
+   "summary": "Benji tests Z-Anime, a community full fine-tune of Z-Image base for anime styles, against Z-Image Turbo in ComfyUI, then builds a keyframe pipeline compositing green-screened characters into scenes with Flux 2 Klein. He animates the keyframes in LTX 2.3 with the new Prompt Relay Timeline node and shows a LangGraph agent script run via OpenClaw that automates image generation while he keeps video generation manual.",
    "summarySource": "extraction",
    "partial": false
   },

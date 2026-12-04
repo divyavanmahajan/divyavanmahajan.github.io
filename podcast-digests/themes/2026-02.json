@@ -1,6 +1,6 @@
 {
   "period": "2026-02",
-  "episodeCount": 69,
+  "episodeCount": 81,
   "headline": "February was the month coding agents went from demo to default: Claude Opus 4.6 and GPT-5.3 Codex launched almost simultaneously, OpenClaw popularized personal agent teams, and software stocks sold off on the prospect. Underneath it ran a fight over who controls frontier AI, from the Anthropic-Pentagon standoff to the capital, chips and power needed to keep scaling.",
   "themes": [
     {
@@ -22,7 +22,7 @@
     },
     {
       "title": "OpenClaw and personal agent teams",
-      "body": "OpenClaw was the month's breakout open-source agent. Lex Fridman's guest Peter Steinberger recounts its one-hour origin, the rename saga, security concerns and acquisition talks with Meta and OpenAI; he then joined OpenAI while OpenClaw moved to a foundation. NLW built a 10-agent OpenClaw team on a Mac Mini and argues products like Claude Code Remote Control, Perplexity Computer and Notion Custom Agents copy its primitives. Malware in its skills library and the Moltbook agent network showed the security risks.",
+      "body": "OpenClaw was the month's breakout open-source agent. Lex Fridman's guest Peter Steinberger recounts its one-hour origin, the rename saga, security concerns and acquisition talks with Meta and OpenAI; he then joined OpenAI while OpenClaw moved to a foundation. NLW built a 10-agent OpenClaw team on a Mac Mini and argues products like Claude Code Remote Control, Perplexity Computer and Notion Custom Agents copy its primitives. Malware in its skills library and the Moltbook agent network showed the security risks. Benji ran Qwen3 Coder Next locally via OpenCode for non-coding tasks.",
       "eps": [
         "lex-fridman/2026-02-12",
         "aidb/2026-02-16-openclaw-goes-to-openai",
@@ -33,7 +33,8 @@
         "aidb/2026-02-19",
         "practical-ai/2026-02-02",
         "moonshots-diamandis/2026-02-05-agi-debate",
-        "moonshots-diamandis/2026-02-18-openai-acquires-openclaw"
+        "moonshots-diamandis/2026-02-18-openai-acquires-openclaw",
+        "benji-ai-playground/2026-02-10-qwen-3-coder-next-with-o"
       ]
     },
     {
@@ -72,7 +73,7 @@
     },
     {
       "title": "Who controls frontier AI",
-      "body": "The Anthropic-Pentagon dispute escalated all month and ended with President Trump ordering agencies to stop using Anthropic and Hegseth designating it a supply chain risk, while OpenAI signed a classified deal with the Department of War. NLW surveys debates on corporate red lines and democratic control. Dario Amodei discusses state laws and export controls, Sam Hammond covers US policy and Gulf compute deals, and Jeremie Harris addresses US-China dynamics and export controls.",
+      "body": "The Anthropic-Pentagon dispute escalated all month and ended with President Trump ordering agencies to stop using Anthropic and Hegseth designating it a supply chain risk, while OpenAI signed a classified deal with the Department of War. NLW surveys debates on corporate red lines and democratic control. Dario Amodei discusses state laws and export controls, Sam Hammond covers US policy and Gulf compute deals, and Jeremie Harris covers US-China dynamics. Outside the labs, Benji ran open models like FireRed Image Edit, BitDance, ACE-Step 1.5 and Qwen3-ASR locally in ComfyUI.",
       "eps": [
         "aidb/2026-02-28-who-controls-ai",
         "aidb/2026-02-26",
@@ -81,7 +82,16 @@
         "aidb/2026-02-11",
         "cognitive-revolution/2026-02-13",
         "cognitive-revolution/2026-02-14",
-        "lex-fridman/2026-02-01"
+        "lex-fridman/2026-02-01",
+        "benji-ai-playground/2026-02-18-firered-image-edit-1-0-w",
+        "benji-ai-playground/2026-02-22-bitdance-image-model-int",
+        "benji-ai-playground/2026-02-04-ace-step-1-5-in-comfyui-",
+        "benji-ai-playground/2026-02-01-qwen3-asr-vs-vibevoice-a",
+        "benji-ai-playground/2026-02-26-ai-video-unified-persona",
+        "benji-ai-playground/2026-02-24-video-reason-with-wan-2-",
+        "benji-ai-playground/2026-02-12-comfyui-with-qwen-image-",
+        "benji-ai-playground/2026-02-07-comfyui-updates-create-m",
+        "benji-ai-playground/2026-02-03-cache-dit-in-comfyui-a-b"
       ]
     },
     {
@@ -143,7 +153,7 @@
     },
     {
       "title": "Public backlash against AI",
-      "body": "Time's 'The People vs. AI' cover prompted NLW to sort anti-AI sentiment into groups, from safety advocates and bubble skeptics to data center opponents and job displacement concerns; he argues many concerns are good-faith and solvable. AI Super Bowl ads from Anthropic, OpenAI, Google and others ran against polling that shows American skepticism. Hollywood pushed back on ByteDance's Seedance 2.0, and data center politics drew a White House community pact.",
+      "body": "Time's 'The People vs. AI' cover prompted NLW to sort anti-AI sentiment into groups, from safety advocates and bubble skeptics to data center opponents and job displacement concerns; he argues many concerns are good-faith and solvable. AI Super Bowl ads from Anthropic, OpenAI, Google and others ran against polling that shows American skepticism. Hollywood pushed back on ByteDance's Seedance 2.0, which Benji tested for reference-to-video and lip sync and used for a sci-fi short, and data center politics drew a White House community pact.",
       "eps": [
         "aidb/2026-02-24",
         "aidb/2026-02-09",
@@ -152,7 +162,9 @@
         "aidb/2026-02-10",
         "aidb/2026-02-11",
         "practical-ai/2026-02-02",
-        "moonshots-diamandis/2026-02-19-ben-horowitz"
+        "moonshots-diamandis/2026-02-19-ben-horowitz",
+        "benji-ai-playground/2026-02-14-seedance-2-0-the-next-le",
+        "benji-ai-playground/2026-02-22-seedance-2-0-sci-fi-stor"
       ]
     }
   ],

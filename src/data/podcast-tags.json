@@ -12742,6 +12742,303 @@
   "meta",
   "anthropic"
  ],
+ "benji-ai-playground/2026-01-01-qwen-image-2512-just-dropped3-huge-upgrades-you-need-to-see": [
+  "generative-media",
+  "models-and-benchmarks"
+ ],
+ "benji-ai-playground/2026-01-03-hunyuan-motion-1-0-this-free-and-open-source-ai-creates-3d-animation-i": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-01-06-qwen-image-edit-2511-pose-transfer-and-anime-stylize-loras-made-it-eas": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-01-07-ltx2-in-comfyui-just-tko-every-other-open-source-ai-video-full-hd-vide": [
+  "open-weight-models",
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-01-09-ltx2-ic-lora-controlnet-vs-wan-vace-who-is-actually-the-powerhouse": [
+  "generative-media",
+  "models-and-benchmarks"
+ ],
+ "benji-ai-playground/2026-01-12-new-comfyui-update-lets-you-generate-multi-angle-images-videosno-3d-re": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-01-14-ltx2-long-length-image-to-video-talking-avatars-narrationno-extra-plug": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-01-16-comfyui-ltx2-custom-audio-perfect-lip-sync-motion-you-can-make-your-ow": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-01-18-flux-2-klein-just-droppedthis-image-editing-model-isnt-just-about-spee": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-01-19-heartmula-music-ai-model-in-comfyui-the-next-level-ai-music-and-its-fu": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-01-21-ltx2-lipsync-prompt-enhancer-with-heartmula-transcript-ai-video-some-l": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-01-25-qwen-3-tts-in-comfyui-local-ai-that-handles-long-dialogs-with-emotion": [
+  "nlp-and-speech"
+ ],
+ "benji-ai-playground/2026-01-27-qwen-3-tts-ltx2-in-comfyui-next-level-ai-talking-avatars-tutorial-guid": [
+  "generative-media",
+  "nlp-and-speech"
+ ],
+ "benji-ai-playground/2026-01-28-z-image-base-released-ai-that-nails-hands-textures-human-emotions": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-01-30-lingbot-world-real-time-world-model-and-movas-video-audio-ai-video-rel": [
+  "generative-media",
+  "physical-ai"
+ ],
+ "benji-ai-playground/2026-02-01-qwen3-asr-vs-vibevoice-asr-whos-the-ai-transcription-king": [
+  "generative-media",
+  "nlp-and-speech"
+ ],
+ "benji-ai-playground/2026-02-03-cache-dit-in-comfyui-a-blazing-fast-ai-video-an-image-generation": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-02-04-ace-step-1-5-in-comfyui-free-local-ai-music-generate-full-ai-songs-in": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-02-07-comfyui-updates-create-multi-shot-ai-video-with-background-music-z-ima": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-02-10-qwen-3-coder-next-with-opencode-a-local-agentic-ai-that-does-way-more": [
+  "agents",
+  "ai-coding"
+ ],
+ "benji-ai-playground/2026-02-12-comfyui-with-qwen-image-edit-one-image-infinite-poses-using-pose-studi": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-02-14-seedance-2-0-the-next-level-of-ai-video-and-what-it-means-for-local-ai": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-02-18-firered-image-edit-1-0-with-z-image-turbo-upscale-better-than-qwen-ima": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-02-22-bitdance-image-model-interesting-approach-image-using-autoregressive-l": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-02-22-seedance-2-0-sci-fi-story-the-neural-nexus-act-1-the-sacrifice": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-02-24-video-reason-with-wan-2-2-this-shows-a-breakthrough-of-ai-video-with-t": [
+  "generative-media",
+  "models-and-benchmarks"
+ ],
+ "benji-ai-playground/2026-02-26-ai-video-unified-personalized-reward-model-why-reward-model-helps-with": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-03-03-skyreels-v3-comfyui-local-ai-video-with-r2v-v2v-talking-avatar": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-03-06-ltx-2-3-released-comfyui-workflow-a-new-tool-i-built-to-run-ai": [
+  "generative-media",
+  "ai-coding"
+ ],
+ "benji-ai-playground/2026-03-10-ltx-2-3-ic-lora-new-cool-features-v2v-controlnet-motion-track-in-comfy": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-03-12-helios-a-14b-bytedance-real-time-long-video-generation-model-run-local": [
+  "generative-media",
+  "infrastructure-and-chips"
+ ],
+ "benji-ai-playground/2026-03-15-flux-2-klein-kv-firered-1-1-ai-image-editing-models-update": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-03-17-fish-speech-s2-pro-sota-tts-i-modded-it-to-run-long-form-audio-locally": [
+  "nlp-and-speech"
+ ],
+ "benji-ai-playground/2026-03-20-comfyui-with-dreamid-omni-create-single-dual-character-audio-video-gen": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-03-23-langgraph-ai-agents-with-comfyui-muse-studio-agentic-ai-workspace-loca": [
+  "generative-media",
+  "agents"
+ ],
+ "benji-ai-playground/2026-03-25-ltx-2-3-id-lora-comfyui-native-update-create-consistent-ai-character-v": [
+  "generative-media",
+  "nlp-and-speech"
+ ],
+ "benji-ai-playground/2026-03-29-comfyui-with-mcp-build-your-own-agentic-multi-modal-system-locally": [
+  "generative-media",
+  "agents",
+  "context-engineering"
+ ],
+ "benji-ai-playground/2026-03-31-longcat-audiodit-in-comfyui-tts-with-multi-speaker-voice-cloning-featu": [
+  "generative-media",
+  "models-and-benchmarks",
+  "nlp-and-speech"
+ ],
+ "benji-ai-playground/2026-04-03-comfyui-davinci-magihuman-new-ai-video-model-create-realistic-talking": [
+  "generative-media",
+  "models-and-benchmarks"
+ ],
+ "benji-ai-playground/2026-04-06-hunyuan-omniweaving-new-multimodal-ai-video-an-open-source-breakthroug": [
+  "agents",
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-04-10-ltx-2-3-reference2video-v2v-video-editing-lora-comfyui-examples-and-us": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-04-13-ltx-2-3-video-reasoning-released-vbvr-framework-that-helps-video-gener": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-04-16-ernie-image-ai-comfyui-finally-ai-images-with-better-aesthetics-perfec": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-04-20-ltx-2-3-edit-anything-sony-woosh-guide-next-gen-ai-video-editing": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-04-23-ltx-2-3-prompt-relay-multi-shot-advance-prompt-turn-video-into-a-dynam": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-04-27-comfyui-with-sam-3-1-segmentation-native-support-no-custom-nodes": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-04-29-llada-2-0-uni-in-comfyui-the-ai-model-that-understands-and-generates-i": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-05-04-comfyui-create-your-own-anime-series-with-z-anime-ltx-2-3-prompt-reply": [
+  "generative-media",
+  "agents"
+ ],
+ "benji-ai-playground/2026-05-09-local-deep-research-local-ai-agent-full-privacy-with-1-click-setup": [
+  "agents"
+ ],
+ "benji-ai-playground/2026-05-11-hidream-o1-image-released-no-vae-no-text-encoder-new-way-of-unified-ai": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-05-13-ltx-2-3-comfyui-lipdub-just-changed-ai-dubbing-forever-tutorial-walkth": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-05-16-comfyui-dramabox-ai-build-a-local-tts-the-best-open-source-tts-in-2026": [
+  "generative-media",
+  "nlp-and-speech"
+ ],
+ "benji-ai-playground/2026-05-19-bytedance-lance-hi-dream-o1-image-comfyui-reasoning-multimodal-create": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-05-21-hermes-agent-ltx-2-3-local-ai-build-visual-storyline-pipeline-from-scr": [
+  "generative-media",
+  "agents"
+ ],
+ "benji-ai-playground/2026-05-23-comfyui-ltx-2-3-ai-video-dialogue-solved-with-multi-character-consiste": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-05-26-microsoft-lens-new-image-model-small-but-mighty-this-is-a-surprise": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-05-28-nvidia-pid-setup-in-comfyui-4k-ai-images-without-an-upscaler": [
+  "generative-media",
+  "infrastructure-and-chips"
+ ],
+ "benji-ai-playground/2026-06-02-untwisting-rope-in-comfyui-one-style-transfer-framework-for-most-dit-i": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-06-04-ideogram-4-0-released-the-new-open-model-that-finally-gets-text-right": [
+  "generative-media",
+  "models-and-benchmarks"
+ ],
+ "benji-ai-playground/2026-06-08-ltx-2-3-reference-to-video-complete-setup-guide-liconstudio-msr-lora": [
+  "generative-media",
+  "agents"
+ ],
+ "benji-ai-playground/2026-06-11-scail-2-in-comfyui-big-improve-from-last-version-character-animation-w": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-06-14-bernini-ai-video-editing-model-in-comfyui-which-is-actually-works-bett": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-06-18-ltx-2-3-ingredients-ic-lora-the-new-reference-to-video-model": [
+  "generative-media",
+  "agents"
+ ],
+ "benji-ai-playground/2026-06-22-boogu-image-0-1-comfyui-tutorial-base-turbo-edit-walkthrough": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-06-24-krea-2-in-comfyui-locally-this-12b-t2i-model-is-a-beast": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-06-28-ltx-2-3-new-camera-control-using-ic-lora-krea-2-boogu-edit-mix-models": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-07-04-krea-2-lora-training-vs-reference-images-for-consistent-characters": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-07-07-comfyui-create-video-ads-with-krea-2-and-ltx-2-3-image-video-pipeline": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-07-11-krea-2-upgrade-to-image-editing-model-with-one-single-lora": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-07-14-ltx-2-3-video2video-create-multi-view-videos-with-just-one-lora": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-07-18-ltx-2-3-multi-ic-lora-character-reference-motion-control-together": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-07-22-kimi-k3-agent-controls-my-pc-from-3d-gray-blocks-to-comfyui-ai-video": [
+  "agents",
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-07-25-ltx-2-3-msr-v2-update-single-image-to-multiple-scenes-workflow-review": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-07-29-this-comfyui-node-can-fully-control-video-camera-motion": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-08-03-minimax-h3-might-be-the-best-local-ai-video-now-multimodal-reference2v": [
+  "generative-media",
+  "agents"
+ ],
+ "benji-ai-playground/2026-08-06-minimax-h3-turbo-lora-faster-sampling-steps-prompt-agent-skill": [
+  "generative-media",
+  "agents"
+ ],
+ "benji-ai-playground/2026-08-10-minimax-h3-video-to-video-in-comfyui-all-in-1-video-editing-omni-modal": [
+  "generative-media",
+  "agents"
+ ],
+ "benji-ai-playground/2026-08-12-ltx-2-5-open-weights-running-in-comfyui-with-is-this-better": [
+  "generative-media",
+  "context-engineering"
+ ],
+ "benji-ai-playground/2026-08-14-minimax-h3-music-3-in-comfyui-full-music-video-pipeline-locally": [
+  "generative-media",
+  "agents"
+ ],
+ "benji-ai-playground/2026-08-19-minimax-h3-and-krea-2-i-created-this-ai-app-for-idea-to-video": [
+  "generative-media",
+  "agents"
+ ],
+ "benji-ai-playground/2026-08-21-comfyui-new-built-in-comfy-kitchen-attention-mode-speed-and-quality-to": [
+  "generative-media",
+  "models-and-benchmarks"
+ ],
+ "benji-ai-playground/2026-08-25-minimax-h3-latent-upscale-in-comfyui-multi-stage-sampling": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-08-30-minimax-h3-video-extend-create-continuous-motion-long-length-video": [
+  "generative-media",
+  "agents"
+ ],
  "benji-ai-playground/2026-09-01-minimax-h3-just-got-fast-ai-video-generate-in-comfyui": [
   "generative-media",
   "open-weight-models",

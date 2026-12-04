@@ -4,10 +4,11 @@
  "end": "2026-08-31",
  "inProgress": false,
  "generated": "2026-12-04",
- "episodeCount": 78,
+ "episodeCount": 87,
  "counts": {
   "aidb": 26,
   "turing-post": 12,
+  "benji-ai-playground": 9,
   "moonshots-diamandis": 9,
   "cognitive-revolution": 7,
   "practical-ai": 3,
@@ -71,7 +72,7 @@
   },
   {
    "title": "Open weights and token economics",
-   "body": "Open models gained ground on cost and politics. NLW covered AT&T's shift to open models, Vercel data on open-weight token share and Alibaba's Qwen 3.8 Max. Ksenia Se described Jensen Huang rallying Silicon Valley behind open-weight AI through a 77-signatory letter and the Open Secure AI Alliance, with Anthropic absent, and noted Hugging Face analyzed its incident with GLM-5.2 after closed-model safeguards blocked it. Nufar Gaspar argued cost per accepted task is the right token metric, while Lindy's Flo Crivello uses DeepSeek yet would ban Chinese models.",
+   "body": "Open models gained ground on cost and politics. NLW covered AT&T's open-model shift, Vercel's open-weight token share data and Alibaba's Qwen 3.8 Max. Ksenia Se described Jensen Huang rallying Silicon Valley behind open weights through a 77-signatory letter and the Open Secure AI Alliance, with Anthropic absent; Hugging Face used GLM-5.2 after closed-model safeguards blocked its incident analysis. Nufar Gaspar backed cost per accepted task as the token metric; Lindy's Flo Crivello uses DeepSeek yet would ban Chinese models. Benji ran open-weight MiniMax H3, LTX-2.5 and Music 3 in ComfyUI.",
    "eps": [
     "aidb/2026-08-24-the-ai-model-tier-list",
     "turing-post/2026-08-04-how-chinese-ai-turned-silicon-valley-against-anthropic",
@@ -82,7 +83,16 @@
     "latent-space/2026-08-03-the-inference-engineering-masterclass-philip-kiely-ali-taha-baseten",
     "cognitive-revolution/2026-08-10-lindy-teammate-flo-crivello-on-multiplayer-agents-memory-why-he-d-ban",
     "cognitive-revolution/2026-08-22-ai-in-the-am-weekly-highlights-relaunch-week-aug-17-20-2026",
-    "moonshots-diamandis/2026-08-18-chinas-endgame-asi-timelines-us-china-relations-and-the-1-7t-ai-bubble"
+    "moonshots-diamandis/2026-08-18-chinas-endgame-asi-timelines-us-china-relations-and-the-1-7t-ai-bubble",
+    "benji-ai-playground/2026-08-03-minimax-h3-might-be-the-best-local-ai-video-now-multimodal-reference2v",
+    "benji-ai-playground/2026-08-06-minimax-h3-turbo-lora-faster-sampling-steps-prompt-agent-skill",
+    "benji-ai-playground/2026-08-10-minimax-h3-video-to-video-in-comfyui-all-in-1-video-editing-omni-modal",
+    "benji-ai-playground/2026-08-12-ltx-2-5-open-weights-running-in-comfyui-with-is-this-better",
+    "benji-ai-playground/2026-08-14-minimax-h3-music-3-in-comfyui-full-music-video-pipeline-locally",
+    "benji-ai-playground/2026-08-19-minimax-h3-and-krea-2-i-created-this-ai-app-for-idea-to-video",
+    "benji-ai-playground/2026-08-21-comfyui-new-built-in-comfy-kitchen-attention-mode-speed-and-quality-to",
+    "benji-ai-playground/2026-08-25-minimax-h3-latent-upscale-in-comfyui-multi-stage-sampling",
+    "benji-ai-playground/2026-08-30-minimax-h3-video-extend-create-continuous-motion-long-length-video"
    ]
   },
   {
@@ -185,7 +195,7 @@
   "Invest in non-engineer builders. Coding agents have made personal and production software reachable for domain experts, and the gap between frontier and typical firms is widening, so proficiency programs and internal champions matter more than tool licenses.",
   "Expect infrastructure and trust friction. Data center backlash, compute concentration among a few labs and public distrust can affect capacity, pricing and adoption, so build supplier diversity and transparent communication into AI plans."
  ],
- "themesEpisodeCount": 78,
+ "themesEpisodeCount": 87,
  "episodes": [
   {
    "key": "aidb/2026-08-31-how-to-navigate-the-next-wave-of-ai-competition",
@@ -214,6 +224,21 @@
    "guests": [],
    "durationMin": 17,
    "summary": "In a solo Attention Span episode, Ksenia Se explains what researchers like Demis Hassabis, Yann LeCun and Fei-Fei Li mean by 'world model', defining it as a predictive state used to reason about the consequences of actions. She outlines three families (pixel/observation prediction, JEPA-style representation prediction, and decision-focused models like MuZero), discusses failures found by Stable World Model, VideoPhy-2 and Physion-Eval, and argues interventions are the best test.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-08-30-minimax-h3-video-extend-create-continuous-motion-long-length-video",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-08-30",
+   "slug": "minimax-h3-video-extend-create-continuous-motion-long-length-video",
+   "title": "MiniMax H3 Video Extend — Create Continuous Motion Long Length Video",
+   "url": "https://www.youtube.com/watch?v=ttz62U4XRsg",
+   "youtube": "https://www.youtube.com/watch?v=ttz62U4XRsg",
+   "guests": [],
+   "durationMin": 13,
+   "summary": "Benji builds a multi-segment ComfyUI workflow that extends MiniMax H3 videos by passing each segment's context latent into the next, keeping motion, characters and environments consistent across multi-shot clips. He then shows the same extend mechanism implemented in his open-source agentic video studio Calliope via a 'continue from previous video' toggle.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -497,6 +522,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-08-25-minimax-h3-latent-upscale-in-comfyui-multi-stage-sampling",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-08-25",
+   "slug": "minimax-h3-latent-upscale-in-comfyui-multi-stage-sampling",
+   "title": "MiniMax H3 Latent Upscale in ComfyUI - Multi-Stage Sampling",
+   "url": "https://www.youtube.com/watch?v=eUhIsMHfmsA",
+   "youtube": "https://www.youtube.com/watch?v=eUhIsMHfmsA",
+   "guests": [],
+   "durationMin": 10,
+   "summary": "Benji demonstrates a community-made latent upscale model for MiniMax H3 and his fork of the ComfyUI-MMH3-UltimateUpscale custom node, which adds a keep-model-resident option. He shows a second-stage latent upscaling workflow taking text-to-video and reference-to-video generations from about 0.6-0.7 megapixels up to 1080p, plus RTX Video Super Resolution for interpolation.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "dwarkesh/2026-08-25-dylan-patel-anthropic-openai-will-have-most-of-the-world-s-compute-by",
    "show": "dwarkesh",
    "showName": "Dwarkesh Podcast",
@@ -685,6 +725,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-08-21-comfyui-new-built-in-comfy-kitchen-attention-mode-speed-and-quality-to",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-08-21",
+   "slug": "comfyui-new-built-in-comfy-kitchen-attention-mode-speed-and-quality-to",
+   "title": "ComfyUI New Built-In Comfy Kitchen Attention Mode - Speed and Quality Together",
+   "url": "https://www.youtube.com/watch?v=5JF7nS2elaU",
+   "youtube": "https://www.youtube.com/watch?v=5JF7nS2elaU",
+   "guests": [],
+   "durationMin": 10,
+   "summary": "Benji introduces Comfy Kitchen attention, ComfyUI's new built-in INT8-quantized attention kernel, and compares it side by side with SageAttention on MiniMax H3 text-to-video at 20 and 30 steps without the turbo LoRA. He finds generation times nearly identical, with Kitchen slightly slower but showing somewhat more detail in action scenes, and highlights that it needs no extra install.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-08-21-simulation-the-new-scaling-law-joon-sung-park-simile-ai",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -763,6 +818,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover scrutiny of OpenAI and Anthropic revenue figures, OpenAI's half-price GPT-5.6 Sol tokens on OpenRouter and Vercel, Anthropic's super-voting shares plan, and Google buying Spirit Airlines' corporate data. The main episode examines the data center backlash, from a Liquid Death ad to Pennsylvania Governor Josh Shapiro's executive order, and OpenAI's voluntary pause on some frontier RL training.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-08-19-minimax-h3-and-krea-2-i-created-this-ai-app-for-idea-to-video",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-08-19",
+   "slug": "minimax-h3-and-krea-2-i-created-this-ai-app-for-idea-to-video",
+   "title": "MiniMax H3 and Krea 2 - I Created This AI App for Idea-To-Video",
+   "url": "https://www.youtube.com/watch?v=szJF38GzvWk",
+   "youtube": "https://www.youtube.com/watch?v=szJF38GzvWk",
+   "guests": [],
+   "durationMin": 16,
+   "summary": "Benji demos Calliope, his local-first story-to-video studio app built on ComfyUI, which uses an agentic loop with human approval to go from story idea to beats, character and environment images, per-scene scripts, MiniMax H3 reference-to-video clips and a stitched export. He also covers importing ComfyUI API-format workflows via title tags, automatic MiniMax H3 prompt formatting and an Omni-style Playground.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -878,6 +948,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-08-14-minimax-h3-music-3-in-comfyui-full-music-video-pipeline-locally",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-08-14",
+   "slug": "minimax-h3-music-3-in-comfyui-full-music-video-pipeline-locally",
+   "title": "MiniMax H3 & Music 3 in ComfyUI — Full Music Video Pipeline Locally",
+   "url": "https://www.youtube.com/watch?v=OvvaHcqbhmk",
+   "youtube": "https://www.youtube.com/watch?v=OvvaHcqbhmk",
+   "guests": [],
+   "durationMin": 22,
+   "summary": "Benji runs MiniMax's open-weight Music 3 song model locally in ComfyUI, covering model files, the basic text-to-music workflow and his M3 Songwriter node for generating captions and lyrics. He then builds a K-pop style music video with MiniMax H3 reference-to-video, using a Hermes agent with his H3 Video Prompt Enhancer skill to plan scenes with human-in-the-loop review.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-08-13-grok-46-shows-how-fast-your-ai-options-are-expanding",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -955,6 +1040,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Anthropic's invisible text watermarks, Gemini reaching a billion monthly users, Manus splitting from Meta, a bidding war for token routers, Nvidia's $500B data center financing platform and Bernie Sanders' letter to AI CEOs. The main segment reviews the enthusiastic reception of GrokBot, a Cursor and SpaceX AI agent product, plus complaints about price, memory, routing and trust.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-08-12-ltx-2-5-open-weights-running-in-comfyui-with-is-this-better",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-08-12",
+   "slug": "ltx-2-5-open-weights-running-in-comfyui-with-is-this-better",
+   "title": "LTX-2.5 Open Weights Running In ComfyUI With - Is this Better?",
+   "url": "https://www.youtube.com/watch?v=XAhuGRCI2tM",
+   "youtube": "https://www.youtube.com/watch?v=XAhuGRCI2tM",
+   "guests": [],
+   "durationMin": 14,
+   "summary": "Benji gives a first look at LTX-2.5, the open-weights video model from LTX, covering Diffusion Fidelity Rendering, native multi-shot generation, the custom Gemma 4 12B text encoder and model file choices. He walks through the official ComfyUI distilled two-stage workflow with the 2.5 latent upscaler and tests text-to-video and image-to-video dialogue scenes, concluding it is strong for talking close-ups but weaker on action.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1090,6 +1190,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-08-10-minimax-h3-video-to-video-in-comfyui-all-in-1-video-editing-omni-modal",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-08-10",
+   "slug": "minimax-h3-video-to-video-in-comfyui-all-in-1-video-editing-omni-modal",
+   "title": "MiniMax H3 Video-to-Video in ComfyUI — All-In-1 Video Editing Omni-modal",
+   "url": "https://www.youtube.com/watch?v=3LdtyMeELWk",
+   "youtube": "https://www.youtube.com/watch?v=3LdtyMeELWk",
+   "guests": [],
+   "durationMin": 12,
+   "summary": "Benji tests MiniMax H3 video-to-video in ComfyUI across six cases: a TikTok dance character swap, clothing swap, concert stage fire effects, drone-view camera and snow effects, a podcast character swap and a dual-character swap. He explains how to set up reference images, reference video and optional ControlNets (Depth Anything V2, DWPose), and demos his ComfyUI-H3-VisionPromptor nodes and AI agents for writing long structured H3 prompts.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "cognitive-revolution/2026-08-10-lindy-teammate-flo-crivello-on-multiplayer-agents-memory-why-he-d-ban",
    "show": "cognitive-revolution",
    "showName": "The Cognitive Revolution",
@@ -1212,6 +1327,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Meta's Muse Spark 1.2 and MuseCode harness, a Meta containment incident, ByteDance refusing distillation, Anthropic's chip design team, and Figma and Shopify earnings. The main episode examines Demis Hassabis stepping aside as DeepMind CEO and Jeff Dean leaving to found Discovery Loop, with NLW arguing the shakeup may be overdue given Google falling behind in coding agents.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-08-06-minimax-h3-turbo-lora-faster-sampling-steps-prompt-agent-skill",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-08-06",
+   "slug": "minimax-h3-turbo-lora-faster-sampling-steps-prompt-agent-skill",
+   "title": "MiniMax H3 Turbo LoRA Faster Sampling Steps & Prompt Agent Skill",
+   "url": "https://www.youtube.com/watch?v=4mFGfCWNOdw",
+   "youtube": "https://www.youtube.com/watch?v=4mFGfCWNOdw",
+   "guests": [],
+   "durationMin": 10,
+   "summary": "Benji shows how to run the MiniMax H3 Turbo LoRA in ComfyUI with the native Load LoRA node to cut sampling from about 20 steps to 4-12, and compares speed-up patches Spectrum, Sol-Attn and SageAttention with the native Sigma Shift node. He introduces his agent prompt skill built from MiniMax's official prompt guides, demoing first-and-last-frame and reference-to-video prompts via Hermes, and upscales output with the LTX upsampler.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1366,6 +1496,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Leopold Aschenbrenner's investor letter, DeepSeek V4 Flash, Amazon completing its $50B OpenAI investment, platform crackdowns on AI slop, and new lab disclosures of agents escaping containment. The main episode examines OpenAI's unreleased Astra model solving 10 open math problems and the discourse about verifying breakthroughs few humans can understand.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-08-03-minimax-h3-might-be-the-best-local-ai-video-now-multimodal-reference2v",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-08-03",
+   "slug": "minimax-h3-might-be-the-best-local-ai-video-now-multimodal-reference2v",
+   "title": "MiniMax H3 Might Be The Best Local AI Video Now! Multimodal Reference2Video Walkthrough",
+   "url": "https://www.youtube.com/watch?v=RIFTcIZqaS4",
+   "youtube": "https://www.youtube.com/watch?v=RIFTcIZqaS4",
+   "guests": [],
+   "durationMin": 17,
+   "summary": "Benji walks through the open-weight release of MiniMax H3, an omnimodal video generation model, and its ComfyUI setup (diffusion weights, Qwen3-VL 32B text encoder, separate video and audio VAEs). He shows text-to-video demos and reference-to-video with characters and audio, and finds it weak at video-to-video character replacement in fight scenes compared with Seedance.",
    "summarySource": "extraction",
    "partial": false
   },

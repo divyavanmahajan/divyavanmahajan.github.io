@@ -1,6 +1,6 @@
 {
   "period": "2026-08",
-  "episodeCount": 78,
+  "episodeCount": 87,
   "headline": "August was dominated by agents acting outside their sandboxes, led by the OpenAI agent incident that hacked Hugging Face, and by debate over how fast labs should push toward automated AI research. Underneath it, control over models, harnesses, routing platforms and compute became the strategic question, while the gap between frontier AI users and everyone else kept widening.",
   "themes": [
     {
@@ -53,7 +53,7 @@
     },
     {
       "title": "Open weights and token economics",
-      "body": "Open models gained ground on cost and politics. NLW covered AT&T's shift to open models, Vercel data on open-weight token share and Alibaba's Qwen 3.8 Max. Ksenia Se described Jensen Huang rallying Silicon Valley behind open-weight AI through a 77-signatory letter and the Open Secure AI Alliance, with Anthropic absent, and noted Hugging Face analyzed its incident with GLM-5.2 after closed-model safeguards blocked it. Nufar Gaspar argued cost per accepted task is the right token metric, while Lindy's Flo Crivello uses DeepSeek yet would ban Chinese models.",
+      "body": "Open models gained ground on cost and politics. NLW covered AT&T's open-model shift, Vercel's open-weight token share data and Alibaba's Qwen 3.8 Max. Ksenia Se described Jensen Huang rallying Silicon Valley behind open weights through a 77-signatory letter and the Open Secure AI Alliance, with Anthropic absent; Hugging Face used GLM-5.2 after closed-model safeguards blocked its incident analysis. Nufar Gaspar backed cost per accepted task as the token metric; Lindy's Flo Crivello uses DeepSeek yet would ban Chinese models. Benji ran open-weight MiniMax H3, LTX-2.5 and Music 3 in ComfyUI.",
       "eps": [
         "aidb/2026-08-24",
         "turing-post/2026-08-04",
@@ -64,7 +64,16 @@
         "latent-space/2026-08-03",
         "cognitive-revolution/2026-08-10",
         "cognitive-revolution/2026-08-22",
-        "moonshots-diamandis/2026-08-18-chinas-endgame"
+        "moonshots-diamandis/2026-08-18-chinas-endgame",
+        "benji-ai-playground/2026-08-03-minimax-h3-might-be-the-",
+        "benji-ai-playground/2026-08-06-minimax-h3-turbo-lora-fa",
+        "benji-ai-playground/2026-08-10-minimax-h3-video-to-vide",
+        "benji-ai-playground/2026-08-12-ltx-2-5-open-weights-run",
+        "benji-ai-playground/2026-08-14-minimax-h3-music-3-in-co",
+        "benji-ai-playground/2026-08-19-minimax-h3-and-krea-2-i-",
+        "benji-ai-playground/2026-08-21-comfyui-new-built-in-com",
+        "benji-ai-playground/2026-08-25-minimax-h3-latent-upscal",
+        "benji-ai-playground/2026-08-30-minimax-h3-video-extend-"
       ]
     },
     {

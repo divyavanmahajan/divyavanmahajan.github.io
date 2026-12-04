@@ -4,10 +4,11 @@
  "end": "2026-02-28",
  "inProgress": false,
  "generated": "2026-12-04",
- "episodeCount": 69,
+ "episodeCount": 81,
  "counts": {
   "aidb": 25,
   "latent-space": 9,
+  "benji-ai-playground": 12,
   "no-priors": 4,
   "cognitive-revolution": 8,
   "moonshots-diamandis": 9,
@@ -39,7 +40,7 @@
   },
   {
    "title": "OpenClaw and personal agent teams",
-   "body": "OpenClaw was the month's breakout open-source agent. Lex Fridman's guest Peter Steinberger recounts its one-hour origin, the rename saga, security concerns and acquisition talks with Meta and OpenAI; he then joined OpenAI while OpenClaw moved to a foundation. NLW built a 10-agent OpenClaw team on a Mac Mini and argues products like Claude Code Remote Control, Perplexity Computer and Notion Custom Agents copy its primitives. Malware in its skills library and the Moltbook agent network showed the security risks.",
+   "body": "OpenClaw was the month's breakout open-source agent. Lex Fridman's guest Peter Steinberger recounts its one-hour origin, the rename saga, security concerns and acquisition talks with Meta and OpenAI; he then joined OpenAI while OpenClaw moved to a foundation. NLW built a 10-agent OpenClaw team on a Mac Mini and argues products like Claude Code Remote Control, Perplexity Computer and Notion Custom Agents copy its primitives. Malware in its skills library and the Moltbook agent network showed the security risks. Benji ran Qwen3 Coder Next locally via OpenCode for non-coding tasks.",
    "eps": [
     "lex-fridman/2026-02-12-peter-steinberger-openclaw-the-viral-ai-agent-that-broke-the-internet",
     "aidb/2026-02-16-openclaw-goes-to-openai",
@@ -50,7 +51,8 @@
     "aidb/2026-02-19-how-people-actually-use-ai-agents",
     "practical-ai/2026-02-02-inside-an-ai-run-company",
     "moonshots-diamandis/2026-02-05-agi-debate-is-it-finally-here-ep-227",
-    "moonshots-diamandis/2026-02-18-openai-acquires-openclaw-400x-cost-collapse-why-india-wins-the-talent"
+    "moonshots-diamandis/2026-02-18-openai-acquires-openclaw-400x-cost-collapse-why-india-wins-the-talent",
+    "benji-ai-playground/2026-02-10-qwen-3-coder-next-with-opencode-a-local-agentic-ai-that-does-way-more"
    ]
   },
   {
@@ -89,7 +91,7 @@
   },
   {
    "title": "Who controls frontier AI",
-   "body": "The Anthropic-Pentagon dispute escalated all month and ended with President Trump ordering agencies to stop using Anthropic and Hegseth designating it a supply chain risk, while OpenAI signed a classified deal with the Department of War. NLW surveys debates on corporate red lines and democratic control. Dario Amodei discusses state laws and export controls, Sam Hammond covers US policy and Gulf compute deals, and Jeremie Harris addresses US-China dynamics and export controls.",
+   "body": "The Anthropic-Pentagon dispute escalated all month and ended with President Trump ordering agencies to stop using Anthropic and Hegseth designating it a supply chain risk, while OpenAI signed a classified deal with the Department of War. NLW surveys debates on corporate red lines and democratic control. Dario Amodei discusses state laws and export controls, Sam Hammond covers US policy and Gulf compute deals, and Jeremie Harris covers US-China dynamics. Outside the labs, Benji ran open models like FireRed Image Edit, BitDance, ACE-Step 1.5 and Qwen3-ASR locally in ComfyUI.",
    "eps": [
     "aidb/2026-02-28-who-controls-ai",
     "aidb/2026-02-26-the-openclaw-ification-of-ai",
@@ -98,7 +100,16 @@
     "aidb/2026-02-11-how-the-global-ai-race-has-shifted",
     "cognitive-revolution/2026-02-13-approaching-the-ai-event-horizon-part-1-w-james-zou-sam-hammond-shosha",
     "cognitive-revolution/2026-02-14-approaching-the-ai-event-horizon-part-2-w-abhi-mahajan-helen-toner-jer",
-    "lex-fridman/2026-02-01-ai-sota-2026-state-of-ai-in-2026-llms-coding-scaling-laws-china-agents"
+    "lex-fridman/2026-02-01-ai-sota-2026-state-of-ai-in-2026-llms-coding-scaling-laws-china-agents",
+    "benji-ai-playground/2026-02-18-firered-image-edit-1-0-with-z-image-turbo-upscale-better-than-qwen-ima",
+    "benji-ai-playground/2026-02-22-bitdance-image-model-interesting-approach-image-using-autoregressive-l",
+    "benji-ai-playground/2026-02-04-ace-step-1-5-in-comfyui-free-local-ai-music-generate-full-ai-songs-in",
+    "benji-ai-playground/2026-02-01-qwen3-asr-vs-vibevoice-asr-whos-the-ai-transcription-king",
+    "benji-ai-playground/2026-02-26-ai-video-unified-personalized-reward-model-why-reward-model-helps-with",
+    "benji-ai-playground/2026-02-24-video-reason-with-wan-2-2-this-shows-a-breakthrough-of-ai-video-with-t",
+    "benji-ai-playground/2026-02-12-comfyui-with-qwen-image-edit-one-image-infinite-poses-using-pose-studi",
+    "benji-ai-playground/2026-02-07-comfyui-updates-create-multi-shot-ai-video-with-background-music-z-ima",
+    "benji-ai-playground/2026-02-03-cache-dit-in-comfyui-a-blazing-fast-ai-video-an-image-generation"
    ]
   },
   {
@@ -160,7 +171,7 @@
   },
   {
    "title": "Public backlash against AI",
-   "body": "Time's 'The People vs. AI' cover prompted NLW to sort anti-AI sentiment into groups, from safety advocates and bubble skeptics to data center opponents and job displacement concerns; he argues many concerns are good-faith and solvable. AI Super Bowl ads from Anthropic, OpenAI, Google and others ran against polling that shows American skepticism. Hollywood pushed back on ByteDance's Seedance 2.0, and data center politics drew a White House community pact.",
+   "body": "Time's 'The People vs. AI' cover prompted NLW to sort anti-AI sentiment into groups, from safety advocates and bubble skeptics to data center opponents and job displacement concerns; he argues many concerns are good-faith and solvable. AI Super Bowl ads from Anthropic, OpenAI, Google and others ran against polling that shows American skepticism. Hollywood pushed back on ByteDance's Seedance 2.0, which Benji tested for reference-to-video and lip sync and used for a sci-fi short, and data center politics drew a White House community pact.",
    "eps": [
     "aidb/2026-02-24-the-rise-of-the-anti-ai-movement",
     "aidb/2026-02-09-did-the-super-bowl-make-americans-like-ai-any-more",
@@ -169,7 +180,9 @@
     "aidb/2026-02-10-why-ai-leads-to-more-work-not-less",
     "aidb/2026-02-11-how-the-global-ai-race-has-shifted",
     "practical-ai/2026-02-02-inside-an-ai-run-company",
-    "moonshots-diamandis/2026-02-19-ben-horowitz-xai-executive-exodus-apples-ai-crisis-the-pace-of-ai-232"
+    "moonshots-diamandis/2026-02-19-ben-horowitz-xai-executive-exodus-apples-ai-crisis-the-pace-of-ai-232",
+    "benji-ai-playground/2026-02-14-seedance-2-0-the-next-level-of-ai-video-and-what-it-means-for-local-ai",
+    "benji-ai-playground/2026-02-22-seedance-2-0-sci-fi-story-the-neural-nexus-act-1-the-sacrifice"
    ]
   }
  ],
@@ -180,7 +193,7 @@
   "Vendor access can change for political reasons, as the Anthropic-Pentagon dispute showed. Keep a multi-model strategy with tested fallbacks and contract terms that address usage restrictions and sudden policy shifts.",
   "Evidence on productivity is mixed: output and new capabilities rise, but work can intensify. Measure outcomes rather than time saved, and plan for the cognitive load and role changes that come with supervising agents."
  ],
- "themesEpisodeCount": 69,
+ "themesEpisodeCount": 81,
  "episodes": [
   {
    "key": "aidb/2026-02-28-are-40-staff-cuts-the-new-ai-normal",
@@ -239,6 +252,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW argues products like Claude Code Remote Control, Cowork Scheduled Tasks, Perplexity Computer and Notion Custom Agents reflect new agentic primitives popularized by OpenClaw. Headlines cover the Pentagon's ultimatum to Anthropic, reports that Stargate has stalled, and NVIDIA's record earnings.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-02-26-ai-video-unified-personalized-reward-model-why-reward-model-helps-with",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-02-26",
+   "slug": "ai-video-unified-personalized-reward-model-why-reward-model-helps-with",
+   "title": "AI Video Unified Personalized Reward Model - Why Reward Model Helps With Local AI Model?",
+   "url": "https://www.youtube.com/watch?v=5p1p3lRxZaY",
+   "youtube": "https://www.youtube.com/watch?v=5p1p3lRxZaY",
+   "guests": [],
+   "durationMin": 19,
+   "summary": "Benji tests the Unified Personalized Reward Model (UnifiedReward-Flex), released as high- and low-noise LoRAs for Wan 2.2 text-to-video, in ComfyUI. He compares outputs against the plain Wan 2.2 base model at different LoRA strengths and against the HPS 2.1 reward LoRA from Wan 2.2 Fun Reward LoRA. He concludes UnifiedReward refines motion and alignment while staying close to the base model, whereas HPS shifts style.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -359,6 +387,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-02-24-video-reason-with-wan-2-2-this-shows-a-breakthrough-of-ai-video-with-t",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-02-24",
+   "slug": "video-reason-with-wan-2-2-this-shows-a-breakthrough-of-ai-video-with-t",
+   "title": "Video-Reason With Wan 2.2 - This Shows A Breakthrough Of AI Video With Thinking",
+   "url": "https://www.youtube.com/watch?v=kFgU0tgYUl8",
+   "youtube": "https://www.youtube.com/watch?v=kFgU0tgYUl8",
+   "guests": [],
+   "durationMin": 16,
+   "summary": "Benji introduces Video Reason, a multi-university research project and dataset that aims to give video models reasoning across perception, abstraction, spatiality, transformations and knowledge. He runs the VBVR Wan 2.2 LoRA locally in ComfyUI with first/last-frame image-to-video on box reordering, bouncing-ball physics, maze navigation and shape-fitting tasks. He finds the LoRA produces logical step-by-step motion and calls it a baseline improvement for physical realism.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-02-24-claude-code-for-finance-the-global-memory-shortage-doug-o-laughlin-sem",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -437,6 +480,36 @@
    "summary": "A big-think episode reading FilterBuy CEO David Hacker's Fortune op-ed arguing AI gives operational leverage to blue-collar and non-tech businesses. NLW then surveys data on Gen Z's shift toward skilled trades, blue-collar labor demand from the AI build-out, and how agents and cheaper software could help trade entrepreneurs.",
    "summarySource": "extraction",
    "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-02-22-bitdance-image-model-interesting-approach-image-using-autoregressive-l",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-02-22",
+   "slug": "bitdance-image-model-interesting-approach-image-using-autoregressive-l",
+   "title": "BitDance Image Model - Interesting Approach Image Using Autoregressive Like LLM",
+   "url": "https://www.youtube.com/watch?v=KKXp2MqQW0Q",
+   "youtube": "https://www.youtube.com/watch?v=KKXp2MqQW0Q",
+   "guests": [],
+   "durationMin": 14,
+   "summary": "Benji explains BitDance, an open-source 14B autoregressive image model that predicts binary visual tokens and uses a binary diffusion head and next-patch diffusion for speed. He covers setup from GitHub and the Hugging Face Gradio demo, then compares BitDance-14B-64x with Z-Image Turbo on portraits, a two-person selfie and a text-rendering scene. He concludes BitDance is fast and architecturally interesting but behind Z-Image Turbo on realism and text legibility.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-02-22-seedance-2-0-sci-fi-story-the-neural-nexus-act-1-the-sacrifice",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-02-22",
+   "slug": "seedance-2-0-sci-fi-story-the-neural-nexus-act-1-the-sacrifice",
+   "title": "SeeDance 2.0 - Sci-fi Story - The Neural Nexus - Act 1 The Sacrifice",
+   "url": "https://www.youtube.com/watch?v=tC0fIQk_9zQ",
+   "youtube": "https://www.youtube.com/watch?v=tC0fIQk_9zQ",
+   "guests": [],
+   "durationMin": 4,
+   "summary": "A roughly four-minute sci-fi short film, 'The Neural Nexus, Act 1: The Sacrifice', that Benji made for fun with Seedance 2.0. The transcript is only the story's dialogue: in Sector 12 a girl, Kira Voss, volunteers as tribute in place of her brother Jax and meets a Syndicate liaison and a mentor, Orion. There is no commentary or technical discussion.",
+   "summarySource": "extraction",
+   "partial": true
   },
   {
    "key": "cognitive-revolution/2026-02-22-intelligence-with-everyone-rl-minimax-with-olive-song-from-aie-nyc-inf",
@@ -570,6 +643,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-02-18-firered-image-edit-1-0-with-z-image-turbo-upscale-better-than-qwen-ima",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-02-18",
+   "slug": "firered-image-edit-1-0-with-z-image-turbo-upscale-better-than-qwen-ima",
+   "title": "FireRed Image Edit 1.0 With Z-Image Turbo Upscale - Better Than Qwen Image Edit?",
+   "url": "https://www.youtube.com/watch?v=YsbMdIN1t28",
+   "youtube": "https://www.youtube.com/watch?v=YsbMdIN1t28",
+   "guests": [],
+   "durationMin": 14,
+   "summary": "Benji tests FireRed Image Edit 1.0, an open-source image edit model from the RedNote team that shares Qwen Image Edit's text encoder and VAE, in a ComfyUI workflow. He shows outfit-swap edits, fixes plastic skin artifacts with iterative Z-Image Turbo passes and SeedVR2 upscaling, and finds better prompt adherence than Qwen Image Edit but no multi-angle LoRA compatibility.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "cognitive-revolution/2026-02-18-mathematical-superintelligence-harmonic-s-vlad-tudor-on-imo-gold-theor",
    "show": "cognitive-revolution",
    "showName": "The Cognitive Revolution",
@@ -676,6 +764,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW excerpts Matt Shumer's viral essay 'Something Big Is Happening', which argues AI's impact on coding is about to hit all knowledge work. He also covers critiques, notably Will Manidis's 'Tool-Shaped Objects', plus responses from Ethan Mollick, Derek Thompson, Pat Grady and Connor Boyack.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-02-14-seedance-2-0-the-next-level-of-ai-video-and-what-it-means-for-local-ai",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-02-14",
+   "slug": "seedance-2-0-the-next-level-of-ai-video-and-what-it-means-for-local-ai",
+   "title": "SeeDance 2.0: The Next Level of AI Video — And What It Means for Local AI Users?",
+   "url": "https://www.youtube.com/watch?v=G1Ad4a8sdJU",
+   "youtube": "https://www.youtube.com/watch?v=G1Ad4a8sdJU",
+   "guests": [],
+   "durationMin": 14,
+   "summary": "Benji tests ByteDance's closed Seedance 2.0 video model on the Chinese CapCut platform, focusing on its all-round reference-to-video feature, video-to-video motion transfer and audio-driven lip sync. He traces its lineage to ByteDance's open-source Phantom project, covers the possibly-open Alive model, and argues open-source releases often serve as testing grounds before commercialization while local AI remains useful alongside closed platforms.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -795,6 +898,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW, a self-described non-technical builder, explains how he built a 10-agent OpenClaw team on a Mac Mini with Claude as build partner. He covers OpenClaw's architecture (markdown config files, heartbeats, cron jobs), his builder, research, project manager, chief of staff and task agents, and lessons on value and ROI.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-02-12-comfyui-with-qwen-image-edit-one-image-infinite-poses-using-pose-studi",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-02-12",
+   "slug": "comfyui-with-qwen-image-edit-one-image-infinite-poses-using-pose-studi",
+   "title": "ComfyUI With Qwen Image Edit - One Image, Infinite Poses Using Pose Studio Node",
+   "url": "https://www.youtube.com/watch?v=y0A-qgd1dBA",
+   "youtube": "https://www.youtube.com/watch?v=y0A-qgd1dBA",
+   "guests": [],
+   "durationMin": 20,
+   "summary": "Benji walks through the ComfyUI VNCCS Utils custom node pack, focusing on Pose Studio, a 3D rig poser that feeds a pose image and generated prompt into Qwen Image Edit, plus its lighting controls and pose library. He integrates it into an existing native-node workflow, fixes hands and faces with Qwen Detailer using Ultralytics YOLO models, refines with Z-Image Turbo, and combines Pose Studio with the VNCCS Visual Camera Control node.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -929,6 +1047,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-02-10-qwen-3-coder-next-with-opencode-a-local-agentic-ai-that-does-way-more",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-02-10",
+   "slug": "qwen-3-coder-next-with-opencode-a-local-agentic-ai-that-does-way-more",
+   "title": "Qwen 3 Coder Next with OpenCode - A Local Agentic AI That Does Way More Than Just Code",
+   "url": "https://www.youtube.com/watch?v=CjR_o8nNIm4",
+   "youtube": "https://www.youtube.com/watch?v=CjR_o8nNIm4",
+   "guests": [],
+   "durationMin": 11,
+   "summary": "Benji sets up Alibaba's Qwen3 Coder Next locally with Ollama and the OpenCode CLI and desktop app. He demonstrates using it beyond coding, having it scrape the Hugging Face daily papers page and generate a styled HTML report summarizing image and video diffusion papers.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-02-09-did-the-super-bowl-make-americans-like-ai-any-more",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -1002,6 +1135,21 @@
    ],
    "durationMin": 76,
    "summary": "Nathan Labenz interviews Alexis Carlier, founder and CEO of Asymmetric Security, on the cyber threat landscape (criminals, ransomware gangs, nation states including North Korea's remote worker scheme) and how AI could make digital forensics continuous and proactive. Carlier explains a services-first, insurer-distributed approach to business email compromise investigations, current model accuracy, data and evaluation bottlenecks, and the case for differentially accelerating defensive AI capabilities.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-02-07-comfyui-updates-create-multi-shot-ai-video-with-background-music-z-ima",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-02-07",
+   "slug": "comfyui-updates-create-multi-shot-ai-video-with-background-music-z-ima",
+   "title": "ComfyUI Updates Create Multi-Shot AI Video With Background Music Z-Image, Qwen , LTX2, Ace-Step 1.5",
+   "url": "https://www.youtube.com/watch?v=zqHJLUzftEs",
+   "youtube": "https://www.youtube.com/watch?v=zqHJLUzftEs",
+   "guests": [],
+   "durationMin": 16,
+   "summary": "Benji covers the ComfyUI 0.12.3 update (tiled audio VAE decode, improved ACE-Step 1.5 text encoding) and then chains several recent open models into one pipeline. Z-Image Base and Turbo create characters, Flux 2 Klein and Qwen Image Edit 2511 with a multi-angle camera node produce shots, LTX2 animates them, and ACE-Step 1.5 music is stitched in as the soundtrack.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1136,6 +1284,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-02-04-ace-step-1-5-in-comfyui-free-local-ai-music-generate-full-ai-songs-in",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-02-04",
+   "slug": "ace-step-1-5-in-comfyui-free-local-ai-music-generate-full-ai-songs-in",
+   "title": "Ace Step 1.5 in ComfyUI: Free & Local AI Music Generate Full AI Songs in 4 Seconds!",
+   "url": "https://www.youtube.com/watch?v=ho30R7W01I4",
+   "youtube": "https://www.youtube.com/watch?v=ho30R7W01I4",
+   "guests": [],
+   "durationMin": 17,
+   "summary": "Benji introduces ACE-Step 1.5, an open-source music generation model, and shows how to run it locally in ComfyUI using either the all-in-one checkpoint or split text encoder, VAE and diffusion files. He generates several songs, testing prompt and lyric adherence, seeds and sampling steps, and notes the model's LoRA training support.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "cognitive-revolution/2026-02-04-infinite-code-context-ai-coding-at-enterprise-scale-w-blitzy-ceo-brian",
    "show": "cognitive-revolution",
    "showName": "The Cognitive Revolution",
@@ -1182,6 +1345,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "A double-main episode. First, SpaceX's acquisition of xAI at a combined $1.25 trillion valuation and Musk's vision of orbital data centers, with skeptical and optimistic reactions. Second, OpenAI's Codex desktop app as a bet on an agent-orchestration interface and its gains against Claude Code.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-02-03-cache-dit-in-comfyui-a-blazing-fast-ai-video-an-image-generation",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-02-03",
+   "slug": "cache-dit-in-comfyui-a-blazing-fast-ai-video-an-image-generation",
+   "title": "Cache-DiT In ComfyUI - A Blazing-Fast AI Video An Image Generation!",
+   "url": "https://www.youtube.com/watch?v=nbhxqRu21js",
+   "youtube": "https://www.youtube.com/watch?v=nbhxqRu21js",
+   "guests": [],
+   "durationMin": 18,
+   "summary": "Benji installs the ComfyUI-CacheDiT custom node, which caches diffusion transformer computations to speed up inference, and tests it on Z-Image Turbo, Wan 2.2, LTX2 and Qwen Image 2512. He shows speedups of roughly 1.2x to 2x, explains that sampling steps must exceed warm-up steps for caching to activate, and finds no visible quality loss.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1261,6 +1439,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Google's Genie 3 public release, Sora app decline, Perplexity's Microsoft cloud deal, and Anthropic's dispute with the Pentagon. The main episode surveys the AI race: Apple's Q.ai acquisition, Amazon's possible $50B OpenAI investment and layoffs, OpenAI's accelerated IPO plans, and SpaceX-xAI merger talks.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-02-01-qwen3-asr-vs-vibevoice-asr-whos-the-ai-transcription-king",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-02-01",
+   "slug": "qwen3-asr-vs-vibevoice-asr-whos-the-ai-transcription-king",
+   "title": "Qwen3 ASR vs VibeVoice ASR – Who’s the AI Transcription King?",
+   "url": "https://www.youtube.com/watch?v=ZXzuMx-iv1M",
+   "youtube": "https://www.youtube.com/watch?v=ZXzuMx-iv1M",
+   "guests": [],
+   "durationMin": 17,
+   "summary": "Benji installs ComfyUI custom nodes for Alibaba's Qwen3-ASR and Microsoft's VibeVoice-ASR and compares them, plus OpenAI Whisper, on transcribing an old song clip. He finds Qwen3-ASR 1.7B with its forced aligner gives more accurate lyrics and word-level timestamps than the 7B VibeVoice-ASR, and covers install pitfalls such as VibeVoice downloading to the Hugging Face cache.",
    "summarySource": "extraction",
    "partial": false
   },

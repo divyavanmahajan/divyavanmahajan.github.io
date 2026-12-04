@@ -1,6 +1,6 @@
 {
   "period": "2026-04",
-  "episodeCount": 83,
+  "episodeCount": 92,
   "headline": "April was dominated by Anthropic's withheld Claude Mythos model and a dense release cycle of GPT-5.5, Opus 4.7, the new Codex and Claude Design. Underneath it, the shows converged on the harness around the model, and the usage-based pricing and compute limits that agentic workloads now force, as the real story.",
   "themes": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "title": "GPT-5.5, Opus 4.7 and the release wave",
-      "body": "The month brought Claude Opus 4.7, OpenAI's new Codex app with Mac computer use, Anthropic's Claude Design, ChatGPT Images 2.0 and GPT-5.5. NLW tested GPT-5.5 in Codex and noted Anthropic's post-mortem confirming Claude Code quality issues. He called Images 2.0 the first image model for the agentic era and argued coding tools are converging. Andon Labs reported Vending-Bench results for GPT-5.5 and Opus 4.7 on Cognitive Revolution. Earlier, Meta's Muse Spark and Z.ai's open-source GLM 5.1 arrived.",
+      "body": "The month brought Claude Opus 4.7, OpenAI's new Codex app with Mac computer use, Anthropic's Claude Design, ChatGPT Images 2.0 and GPT-5.5. NLW tested GPT-5.5 in Codex and noted Anthropic's post-mortem confirming Claude Code quality issues. He called Images 2.0 the first agentic-era image model and argued coding tools are converging. Andon Labs reported Vending-Bench results for both on Cognitive Revolution. Meta's Muse Spark and Z.ai's open-source GLM 5.1 also arrived, and Benji tested open Ernie Image, Hunyuan OmniWeaving, daVinci-MagiHuman, LLaDA 2.0-Uni and LTX 2.3 editing tools.",
       "eps": [
         "aidb/2026-04-24-what-i-learned-testing-g",
         "aidb/2026-04-17",
@@ -44,7 +44,15 @@
         "aidb/2026-04-15-vibe-coding-gets-an-upgr",
         "cognitive-revolution/2026-04-26",
         "aidb/2026-04-09",
-        "moonshots-diamandis/2026-04-23-irans-ai-supply-chain"
+        "moonshots-diamandis/2026-04-23-irans-ai-supply-chain",
+        "benji-ai-playground/2026-04-16-ernie-image-ai-comfyui-f",
+        "benji-ai-playground/2026-04-06-hunyuan-omniweaving-new-",
+        "benji-ai-playground/2026-04-03-comfyui-davinci-magihuma",
+        "benji-ai-playground/2026-04-29-llada-2-0-uni-in-comfyui",
+        "benji-ai-playground/2026-04-20-ltx-2-3-edit-anything-so",
+        "benji-ai-playground/2026-04-10-ltx-2-3-reference2video-",
+        "benji-ai-playground/2026-04-23-ltx-2-3-prompt-relay-mul",
+        "benji-ai-playground/2026-04-27-comfyui-with-sam-3-1-seg"
       ]
     },
     {
@@ -123,7 +131,7 @@
     },
     {
       "title": "Physical AI, world models and science",
-      "body": "Applied Intuition's Qasar Younis and Peter Ludwig described autonomy models for cars, trucks, mining and defense, and Comma AI's Harald Schäfer explained training driving policies inside a learned world-model simulator. NVIDIA's Sanja Fidler told Turing Post that transformers and world models are not competing, and traced driving simulation toward the interactive Alpa Dreams model. Moonlake's Chris Manning argued for multimodal, interactive world models. Liam Fedus said AI science needs closed-loop physical experiments, and Noetik described a $50M model licensing deal with GSK. The Moonshot Podcast covered X's science moonshots: an AI 'virtual cell' for biomanufacturing and ML-programmed crops, AI software that prices building designs in seconds, and water-from-air and seawater-fuel projects ended by kill criteria.",
+      "body": "Applied Intuition's Qasar Younis and Peter Ludwig described autonomy models for cars, trucks, mining and defense, and Comma AI's Harald Schäfer explained training driving policies inside a learned world-model simulator. NVIDIA's Sanja Fidler told Turing Post transformers and world models are not competing, tracing driving simulation toward the interactive Alpa Dreams model, and Benji showed a VBVR video-reasoning LoRA improving physics in LTX 2.3. Moonlake's Chris Manning argued for multimodal, interactive world models. Liam Fedus said AI science needs closed-loop physical experiments, and Noetik described a $50M model licensing deal with GSK. The Moonshot Podcast covered X's science moonshots: an AI 'virtual cell' for biomanufacturing and ML-programmed crops, AI software that prices building designs in seconds, and water-from-air and seawater-fuel projects ended by kill criteria.",
       "eps": [
         "latent-space/2026-04-27",
         "practical-ai/2026-04-16",
@@ -139,7 +147,8 @@
         "moonshots-diamandis/2026-04-02-ubers-robotaxi-playbook",
         "moonshots-diamandis/2026-04-07-how-ai-is-bringing-extinct",
         "moonshots-diamandis/2026-04-27-david-sinclair",
-        "moonshots-diamandis/2026-04-28-david-sinclair"
+        "moonshots-diamandis/2026-04-28-david-sinclair",
+        "benji-ai-playground/2026-04-13-ltx-2-3-video-reasoning-"
       ]
     }
   ],

@@ -4,10 +4,11 @@
  "end": "2026-04-30",
  "inProgress": false,
  "generated": "2026-12-04",
- "episodeCount": 83,
+ "episodeCount": 92,
  "counts": {
   "aidb": 29,
   "mckinsey": 5,
+  "benji-ai-playground": 9,
   "dwarkesh": 3,
   "moonshot": 5,
   "pragmatic-engineer": 4,
@@ -54,7 +55,7 @@
   },
   {
    "title": "GPT-5.5, Opus 4.7 and the release wave",
-   "body": "The month brought Claude Opus 4.7, OpenAI's new Codex app with Mac computer use, Anthropic's Claude Design, ChatGPT Images 2.0 and GPT-5.5. NLW tested GPT-5.5 in Codex and noted Anthropic's post-mortem confirming Claude Code quality issues. He called Images 2.0 the first image model for the agentic era and argued coding tools are converging. Andon Labs reported Vending-Bench results for GPT-5.5 and Opus 4.7 on Cognitive Revolution. Earlier, Meta's Muse Spark and Z.ai's open-source GLM 5.1 arrived.",
+   "body": "The month brought Claude Opus 4.7, OpenAI's new Codex app with Mac computer use, Anthropic's Claude Design, ChatGPT Images 2.0 and GPT-5.5. NLW tested GPT-5.5 in Codex and noted Anthropic's post-mortem confirming Claude Code quality issues. He called Images 2.0 the first agentic-era image model and argued coding tools are converging. Andon Labs reported Vending-Bench results for both on Cognitive Revolution. Meta's Muse Spark and Z.ai's open-source GLM 5.1 also arrived, and Benji tested open Ernie Image, Hunyuan OmniWeaving, daVinci-MagiHuman, LLaDA 2.0-Uni and LTX 2.3 editing tools.",
    "eps": [
     "aidb/2026-04-24-what-i-learned-testing-gpt-55",
     "aidb/2026-04-17-how-to-use-opus-47-and-the-new-codex",
@@ -63,7 +64,15 @@
     "aidb/2026-04-15-vibe-coding-gets-an-upgrade",
     "cognitive-revolution/2026-04-26-ai-in-the-am-99-off-search-gpt-5-5-is-clean-model-welfare-analysis-eff",
     "aidb/2026-04-09-all-of-ais-new-models-and-tools",
-    "moonshots-diamandis/2026-04-23-irans-ai-supply-chain-threat-claude-vs-saas-and-elons-60b-cursor-bet-e"
+    "moonshots-diamandis/2026-04-23-irans-ai-supply-chain-threat-claude-vs-saas-and-elons-60b-cursor-bet-e",
+    "benji-ai-playground/2026-04-16-ernie-image-ai-comfyui-finally-ai-images-with-better-aesthetics-perfec",
+    "benji-ai-playground/2026-04-06-hunyuan-omniweaving-new-multimodal-ai-video-an-open-source-breakthroug",
+    "benji-ai-playground/2026-04-03-comfyui-davinci-magihuman-new-ai-video-model-create-realistic-talking",
+    "benji-ai-playground/2026-04-29-llada-2-0-uni-in-comfyui-the-ai-model-that-understands-and-generates-i",
+    "benji-ai-playground/2026-04-20-ltx-2-3-edit-anything-sony-woosh-guide-next-gen-ai-video-editing",
+    "benji-ai-playground/2026-04-10-ltx-2-3-reference2video-v2v-video-editing-lora-comfyui-examples-and-us",
+    "benji-ai-playground/2026-04-23-ltx-2-3-prompt-relay-multi-shot-advance-prompt-turn-video-into-a-dynam",
+    "benji-ai-playground/2026-04-27-comfyui-with-sam-3-1-segmentation-native-support-no-custom-nodes"
    ]
   },
   {
@@ -142,7 +151,7 @@
   },
   {
    "title": "Physical AI, world models and science",
-   "body": "Applied Intuition's Qasar Younis and Peter Ludwig described autonomy models for cars, trucks, mining and defense, and Comma AI's Harald Schäfer explained training driving policies inside a learned world-model simulator. NVIDIA's Sanja Fidler told Turing Post that transformers and world models are not competing, and traced driving simulation toward the interactive Alpa Dreams model. Moonlake's Chris Manning argued for multimodal, interactive world models. Liam Fedus said AI science needs closed-loop physical experiments, and Noetik described a $50M model licensing deal with GSK. The Moonshot Podcast covered X's science moonshots: an AI 'virtual cell' for biomanufacturing and ML-programmed crops, AI software that prices building designs in seconds, and water-from-air and seawater-fuel projects ended by kill criteria.",
+   "body": "Applied Intuition's Qasar Younis and Peter Ludwig described autonomy models for cars, trucks, mining and defense, and Comma AI's Harald Schäfer explained training driving policies inside a learned world-model simulator. NVIDIA's Sanja Fidler told Turing Post transformers and world models are not competing, tracing driving simulation toward the interactive Alpa Dreams model, and Benji showed a VBVR video-reasoning LoRA improving physics in LTX 2.3. Moonlake's Chris Manning argued for multimodal, interactive world models. Liam Fedus said AI science needs closed-loop physical experiments, and Noetik described a $50M model licensing deal with GSK. The Moonshot Podcast covered X's science moonshots: an AI 'virtual cell' for biomanufacturing and ML-programmed crops, AI software that prices building designs in seconds, and water-from-air and seawater-fuel projects ended by kill criteria.",
    "eps": [
     "latent-space/2026-04-27-physical-ai-that-moves-the-world-qasar-younis-peter-ludwig-applied-int",
     "practical-ai/2026-04-16-open-source-self-driving-with-comma-ai",
@@ -158,7 +167,8 @@
     "moonshots-diamandis/2026-04-02-ubers-robotaxi-playbook-the-end-of-human-driving-10b-bet-on-robots-dar",
     "moonshots-diamandis/2026-04-07-how-ai-is-bringing-extinct-animals-back-and-what-comes-next-ben-lamm-c",
     "moonshots-diamandis/2026-04-27-david-sinclair-on-the-longevity-pill-age-reversal-timelines-and-update",
-    "moonshots-diamandis/2026-04-28-david-sinclair-the-glp-1-side-effect-no-one-talks-about-what-ai-found"
+    "moonshots-diamandis/2026-04-28-david-sinclair-the-glp-1-side-effect-no-one-talks-about-what-ai-found",
+    "benji-ai-playground/2026-04-13-ltx-2-3-video-reasoning-released-vbvr-framework-that-helps-video-gener"
    ]
   }
  ],
@@ -169,7 +179,7 @@
   "Invest in people and shared platforms, not only licences. The adoption studies point to gaps in leadership, training, data and outcome measurement, and organization-level platforms like Ramp's Glass raise the floor more than individual tool access does.",
   "Standardize skills, context and memory as reusable assets. Skill libraries, portable context files and MCP servers reduce lock-in across converging agent tools, but they need governance, testing and ownership like any other shared enterprise component."
  ],
- "themesEpisodeCount": 83,
+ "themesEpisodeCount": 92,
  "episodes": [
   {
    "key": "aidb/2026-04-30-how-harness-as-a-service-will-change-agents",
@@ -217,6 +227,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover the amended Microsoft–OpenAI agreement, OpenAI models arriving on AWS Bedrock, Amazon Quick, and pushback on a WSJ report on OpenAI's missed targets. The main segment presents NLW's first AI Lab Power Rankings across nine weighted categories, comparing AI-generated scores with his own.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-04-29-llada-2-0-uni-in-comfyui-the-ai-model-that-understands-and-generates-i",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-04-29",
+   "slug": "llada-2-0-uni-in-comfyui-the-ai-model-that-understands-and-generates-i",
+   "title": "LLaDA 2.0-Uni In ComfyUI - The AI Model That Understands AND Generates Images",
+   "url": "https://www.youtube.com/watch?v=00F9Cr8ZTRQ",
+   "youtube": "https://www.youtube.com/watch?v=00F9Cr8ZTRQ",
+   "guests": [],
+   "durationMin": 14,
+   "summary": "Benji tests LLaDA 2.0-Uni, Inclusion AI's unified diffusion large language model that combines image understanding, text-to-image generation, image editing and reasoning. He walks through his own ComfyUI custom node and FP8-quantized weights, then stress-tests generation, editing and understanding, finding prompt adherence decent but speed, image quality and editing consistency weak.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -317,6 +342,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Google's up-to-$40 billion investment in Anthropic, Amazon's compute-for-equity deal, Meta renting Graviton CPUs, the AI trade's return and Nvidia hitting $5 trillion. The main episode links the White House invoking the Defense Production Act for grid infrastructure with the release of DeepSeek V4, near-frontier at a fraction of the price, and Beijing's moves to curb US investment and block Meta's Manus acquisition.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-04-27-comfyui-with-sam-3-1-segmentation-native-support-no-custom-nodes",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-04-27",
+   "slug": "comfyui-with-sam-3-1-segmentation-native-support-no-custom-nodes",
+   "title": "ComfyUI With SAM 3.1 Segmentation Native Support! No Custom Nodes",
+   "url": "https://www.youtube.com/watch?v=b5aGCaYBtCU",
+   "youtube": "https://www.youtube.com/watch?v=b5aGCaYBtCU",
+   "guests": [],
+   "durationMin": 10,
+   "summary": "Benji walks through the native SAM 3.1 nodes in ComfyUI for text-prompted image segmentation and video object tracking, including isolating specific characters by tracking ID and inverting masks for background replacement. He then swaps a custom SAM 3 node for the native one in an LTX reference-to-video inpainting LoRA workflow and reviews mixed character-swap results.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -429,6 +469,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW reviews OpenAI's GPT-5.5 ('Spud'): benchmarks versus Opus 4.7 and Mythos, pricing and token efficiency, first reactions on coding, long-running tasks, design and planning, and OpenAI's humbler, democratization-focused communications. He shares his own tests in Codex across writing, strategy, web apps, research art books and data analysis, and notes Anthropic's post-mortem confirming Claude Code quality issues.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-04-23-ltx-2-3-prompt-relay-multi-shot-advance-prompt-turn-video-into-a-dynam",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-04-23",
+   "slug": "ltx-2-3-prompt-relay-multi-shot-advance-prompt-turn-video-into-a-dynam",
+   "title": "LTX 2.3 Prompt Relay Multi-Shot Advance Prompt - Turn Video Into A Dynamic Video!",
+   "url": "https://www.youtube.com/watch?v=Ni02fbF3cec",
+   "youtube": "https://www.youtube.com/watch?v=Ni02fbF3cec",
+   "guests": [],
+   "durationMin": 13,
+   "summary": "Benji demonstrates Prompt Relay, a training-free method that routes global and per-segment local prompts through temporal cross-attention to create multi-shot, multi-event videos. He runs it on LTX 2.3 via Kijai's ComfyUI-PromptRelay node, explains segment lengths and the epsilon transition setting, and shows selfie-vlog and UGC examples, plus a workflow that uses Qwen 3 VL to generate the segment prompts automatically.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -660,6 +715,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-04-20-ltx-2-3-edit-anything-sony-woosh-guide-next-gen-ai-video-editing",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-04-20",
+   "slug": "ltx-2-3-edit-anything-sony-woosh-guide-next-gen-ai-video-editing",
+   "title": "LTX 2.3 Edit Anything & Sony Woosh Guide Next Gen AI Video Editing",
+   "url": "https://www.youtube.com/watch?v=_7G8RWW_GqQ",
+   "youtube": "https://www.youtube.com/watch?v=_7G8RWW_GqQ",
+   "guests": [],
+   "durationMin": 17,
+   "summary": "Benji covers two open-source AI video tools: Sony AI's Woosh, a sound-effect foundation model that generates time-synchronized audio from video, and the LTX 2.3 Edit Anything LoRA, which turns LTX into a text-instruction video editor (add, remove, replace, convert style) without masks. He shows ComfyUI workflows, including using Qwen 3 VL to write sound keywords and layering Woosh effects under LTX dialogue.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-04-20-training-transformers-to-solve-95-failure-rate-of-cancer-trials-ron-al",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -783,6 +853,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Allbirds' pivot to an AI neocloud, OpenAI's Agents SDK sandbox update, pay-per-click ChatGPT ads, the chilling effect of China's Manus investigation, and Jensen Huang's call for US-China dialogue on the Dwarkesh podcast. The main episode examines divergence in AI via the Stanford AI Index (expert vs public optimism, jagged frontier, entry-level jobs) and a PwC study finding the top fifth of companies capture about 75% of AI's economic gains.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-04-16-ernie-image-ai-comfyui-finally-ai-images-with-better-aesthetics-perfec",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-04-16",
+   "slug": "ernie-image-ai-comfyui-finally-ai-images-with-better-aesthetics-perfec",
+   "title": "Ernie Image AI + ComfyUI: Finally, AI Images with Better Aesthetics & Perfect Text Rendering!",
+   "url": "https://www.youtube.com/watch?v=8yP1uf33NC8",
+   "youtube": "https://www.youtube.com/watch?v=8yP1uf33NC8",
+   "guests": [],
+   "durationMin": 13,
+   "summary": "Benji tests Ernie Image, Baidu's open-source 8B diffusion-transformer image model, in ComfyUI, covering the base vs Turbo variants and the four required model files. He finds it strong at text rendering, comic layouts and anime styles but weak on photorealistic skin texture, compares it side by side with Z-Image Turbo, and shows a multi-stage 4K upscaling workflow.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -949,6 +1034,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-04-13-ltx-2-3-video-reasoning-released-vbvr-framework-that-helps-video-gener",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-04-13",
+   "slug": "ltx-2-3-video-reasoning-released-vbvr-framework-that-helps-video-gener",
+   "title": "LTX 2.3 Video Reasoning Released - VBVR Framework That Helps Video Generation!",
+   "url": "https://www.youtube.com/watch?v=wPAImw9XaW8",
+   "youtube": "https://www.youtube.com/watch?v=wPAImw9XaW8",
+   "guests": [],
+   "durationMin": 10,
+   "summary": "Benji tests a LoRA for LTX 2.3 image-to-video trained by Licon Studio on the VBVR video-reasoning dataset. Through side-by-side ComfyUI comparisons (tunnel walk, glass door, rolling ball, sprinter, tracking shot) he shows the LoRA improving physics, object trajectories and spatial relationships versus standard generation.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "stratechery/2026-04-13-mythos-muse-and-the-opportunity-cost-of-compute",
    "show": "stratechery",
    "showName": "Stratechery (Articles)",
@@ -1023,6 +1123,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines: the SaaSpocalypse narrative fades, Anthropic's tender offer undersubscribed, Anthropic hires Eric Boyd and a Workday executive, Musk amends his OpenAI suit, and Intel joins Musk's Terafab. The main segment compares enterprise AI studies from a16z, KPMG, Writer, and WalkMe, arguing enterprise AI faces a leadership problem and underinvestment in people.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-04-10-ltx-2-3-reference2video-v2v-video-editing-lora-comfyui-examples-and-us",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-04-10",
+   "slug": "ltx-2-3-reference2video-v2v-video-editing-lora-comfyui-examples-and-us",
+   "title": "LTX 2.3 Reference2Video V2V Video Editing LoRA - ComfyUI Examples and Usage Walkthrough",
+   "url": "https://www.youtube.com/watch?v=E_XRBRykDwE",
+   "youtube": "https://www.youtube.com/watch?v=E_XRBRykDwE",
+   "guests": [],
+   "durationMin": 15,
+   "summary": "Benji tests community LTX 2.3 LoRAs by Alissonerdx for mask-based reference-to-video inpainting and anime-to-real style transfer, without ControlNet. He walks through his customized ComfyUI workflow (SAM 3 text-prompted segmentation, two-pass sampling with upscaling, IC LoRA detailer, GGUF option) and shows character swaps, a car replacement and anime-to-realistic conversion, with their failure modes.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1271,6 +1386,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-04-06-hunyuan-omniweaving-new-multimodal-ai-video-an-open-source-breakthroug",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-04-06",
+   "slug": "hunyuan-omniweaving-new-multimodal-ai-video-an-open-source-breakthroug",
+   "title": "Hunyuan OmniWeaving - New Multimodal AI Video An Open Source Breakthrough - Walkthrough Guide",
+   "url": "https://www.youtube.com/watch?v=Mz3zP2yUFpI",
+   "youtube": "https://www.youtube.com/watch?v=Mz3zP2yUFpI",
+   "guests": [],
+   "durationMin": 19,
+   "summary": "Benji introduces Tencent Hunyuan's OmniWeaving, a unified open video model built on Hunyuan Video 1.5 that handles text/image-to-video, multi-image reference-to-video, instruction-based video editing and an LLM-driven thinking mode. He presents his own forked repo (Windows and single-GPU support, Gradio web UI, 4-bit option) and FP8 weights, and demonstrates generation times, VRAM use, multi-reference results and video editing.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-04-05-6-questions-shaping-ai",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -1329,6 +1459,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW proposes a personal context portfolio: a modular set of ten markdown files describing a person so any agent can use them, avoiding context lock-in. He shares GitHub templates, an Opus 4.6-powered interview app, and walks through building and deploying an MCP server for the portfolio with Claude's help.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-04-03-comfyui-davinci-magihuman-new-ai-video-model-create-realistic-talking",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-04-03",
+   "slug": "comfyui-davinci-magihuman-new-ai-video-model-create-realistic-talking",
+   "title": "ComfyUI daVinci-MagiHuman - New AI Video Model Create Realistic Talking Heads?",
+   "url": "https://www.youtube.com/watch?v=QzXFaMGn6n0",
+   "youtube": "https://www.youtube.com/watch?v=QzXFaMGn6n0",
+   "guests": [],
+   "durationMin": 17,
+   "summary": "Benji tests daVinci-MagiHuman, a 15B single-stream audio-video model from Sand AI and GAIR for human-centric talking-head video, running it locally in ComfyUI via a community custom node he forked and patched. He covers installation with the MAGI Compiler, attention modes, text encoder quantization, text-to-video and image-to-video tests, RTX super resolution upscaling, and audio input for voice mimicry.",
    "summarySource": "extraction",
    "partial": false
   },

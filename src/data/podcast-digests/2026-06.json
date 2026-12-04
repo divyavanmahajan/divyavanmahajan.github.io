@@ -4,12 +4,13 @@
  "end": "2026-06-30",
  "inProgress": false,
  "generated": "2026-12-04",
- "episodeCount": 80,
+ "episodeCount": 89,
  "counts": {
   "aidb": 30,
   "dwarkesh": 3,
   "lex-fridman": 1,
   "moonshots-diamandis": 8,
+  "benji-ai-playground": 9,
   "cognitive-revolution": 9,
   "no-priors": 4,
   "mckinsey": 4,
@@ -59,7 +60,7 @@
   },
   {
    "title": "Open weights and multi-model stacks",
-   "body": "With Fable offline, open models filled the gap. NLW compared Z.ai's GLM 5.2 to the DeepSeek R1 moment, and a WSJ report said it matched Mythos in bug-finding. Kimi K2.7 Code, Gemma 4 and Microsoft weighing DeepSeek V4 for Copilot Cowork showed the same shift, with cost caveats. Satya Nadella urged every company to build its own intelligence with open harnesses and private evals, and Databricks' Matei Zaharia and Reynold Xin argued the frontier ecosystem must stay open. A weekly recap called it Realignment Week, and Nufar laid out a five-layer local AI stack.",
+   "body": "With Fable offline, open models filled the gap. NLW likened Z.ai's GLM 5.2 to the DeepSeek R1 moment; the WSJ said it matched Mythos in bug-finding. Kimi K2.7 Code, Gemma 4 and Microsoft weighing DeepSeek V4 for Copilot Cowork fit the shift, with cost caveats. Satya Nadella urged companies to build their own intelligence with open harnesses and private evals; Databricks' Matei Zaharia and Reynold Xin said the frontier must stay open. Nufar laid out a five-layer local AI stack. Benji ran Ideogram 4.0, Krea 2 and SCAIL-2 locally.",
    "eps": [
     "aidb/2026-06-18-the-models-trying-to-fill-the-fable-gap",
     "aidb/2026-06-22-why-ai-users-are-raving-about-glm-52",
@@ -69,7 +70,16 @@
     "aidb/2026-06-21-why-local-ai-matters-and-how-to-use-it",
     "no-priors/2026-06-04-we-need-an-ecosystem-in-ai-and-every-company-can-win-a-place-in-it",
     "latent-space/2026-06-24-why-the-frontier-ecosystem-must-be-open-matei-zaharia-and-reynold-xin",
-    "no-priors/2026-06-10-biohub-the-future-of-biology-is-open-source-with-co-founders-mark-zuck"
+    "no-priors/2026-06-10-biohub-the-future-of-biology-is-open-source-with-co-founders-mark-zuck",
+    "benji-ai-playground/2026-06-28-ltx-2-3-new-camera-control-using-ic-lora-krea-2-boogu-edit-mix-models",
+    "benji-ai-playground/2026-06-24-krea-2-in-comfyui-locally-this-12b-t2i-model-is-a-beast",
+    "benji-ai-playground/2026-06-22-boogu-image-0-1-comfyui-tutorial-base-turbo-edit-walkthrough",
+    "benji-ai-playground/2026-06-18-ltx-2-3-ingredients-ic-lora-the-new-reference-to-video-model",
+    "benji-ai-playground/2026-06-14-bernini-ai-video-editing-model-in-comfyui-which-is-actually-works-bett",
+    "benji-ai-playground/2026-06-11-scail-2-in-comfyui-big-improve-from-last-version-character-animation-w",
+    "benji-ai-playground/2026-06-08-ltx-2-3-reference-to-video-complete-setup-guide-liconstudio-msr-lora",
+    "benji-ai-playground/2026-06-04-ideogram-4-0-released-the-new-open-model-that-finally-gets-text-right",
+    "benji-ai-playground/2026-06-02-untwisting-rope-in-comfyui-one-style-transfer-framework-for-most-dit-i"
    ]
   },
   {
@@ -172,7 +182,7 @@
   "Count the human oversight cost. Bot-sitting can absorb individual time savings, so measure AI at team and process level, give executives explicit ownership of ROI, and invest in training that moves staff from assisted to agentic use.",
   "Keep harnesses, context and evals portable. Vendors are bundling agents into chat, Slack and coding tools; owning your context, skills and private evals preserves the option to switch models as prices and access shift."
  ],
- "themesEpisodeCount": 80,
+ "themesEpisodeCount": 89,
  "episodes": [
   {
    "key": "aidb/2026-06-30-how-big-is-the-ai-economy",
@@ -267,6 +277,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "A weekend how-to episode arguing that a forced AI model pause — with GPT-5.6, Gemini 3.5 Pro and Fable 5 delayed — is a chance to close the capability overhang. NLW offers a playbook: personal learning agendas, personal evals and portable context, trying harnesses and building agents, exploring model independence, organizational training/incentives/measurement, and advanced patterns like agent loops, MCP and skills.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-06-28-ltx-2-3-new-camera-control-using-ic-lora-krea-2-boogu-edit-mix-models",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-06-28",
+   "slug": "ltx-2-3-new-camera-control-using-ic-lora-krea-2-boogu-edit-mix-models",
+   "title": "LTX 2.3 New Camera Control Using IC-LoRA + Krea 2 + Boogu Edit Mix Models Play Time!",
+   "url": "https://www.youtube.com/watch?v=Lp9-o3cEVRQ",
+   "youtube": "https://www.youtube.com/watch?v=Lp9-o3cEVRQ",
+   "guests": [],
+   "durationMin": 8,
+   "summary": "Benji demonstrates the IC-LoRA Cameraman V2 for LTX Video 2.3 22B, which transfers camera movement from a reference video onto keyframes in a ComfyUI video-to-video workflow. Keyframes are built with Krea 2 for character and background, composited with Boogu Image 0.1 Edit, then refined with a second Krea 2 pass.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -423,6 +448,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-06-24-krea-2-in-comfyui-locally-this-12b-t2i-model-is-a-beast",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-06-24",
+   "slug": "krea-2-in-comfyui-locally-this-12b-t2i-model-is-a-beast",
+   "title": "Krea 2 In ComfyUI Locally - This 12B T2I Model Is A Beast!",
+   "url": "https://www.youtube.com/watch?v=k8-9qGbPfpM",
+   "youtube": "https://www.youtube.com/watch?v=k8-9qGbPfpM",
+   "guests": [],
+   "durationMin": 14,
+   "summary": "Benji introduces Krea 2, a 12B open-weight text-to-image model from Krea released as Raw and Turbo variants, and sets it up in ComfyUI. He compares samplers, tests realism, cartoon, 3D, anime and product styles, builds a two-pass sampling workflow reaching 4K without an upscaler, and summarizes the license terms.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-06-24-why-the-frontier-ecosystem-must-be-open-matei-zaharia-and-reynold-xin",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -501,6 +541,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines separate fact from innuendo around a resurfaced claim that Mythos broke into NSA classified systems, cover Trump's conciliatory Axios interview about Anthropic, John Jumper leaving DeepMind for Anthropic amid reported DeepMind morale problems, and rumors of a new Mythos, Sonnet 5 and GPT-5.6. The main episode examines second impressions of Z.ai's open-weight GLM 5.2, compared to the DeepSeek R1 moment, including its design strengths, cost caveats and implications for multi-model AI stacks.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-06-22-boogu-image-0-1-comfyui-tutorial-base-turbo-edit-walkthrough",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-06-22",
+   "slug": "boogu-image-0-1-comfyui-tutorial-base-turbo-edit-walkthrough",
+   "title": "Boogu-Image-0.1 ComfyUI Tutorial — Base, Turbo & Edit Walkthrough",
+   "url": "https://www.youtube.com/watch?v=m4fK-IAoFd0",
+   "youtube": "https://www.youtube.com/watch?v=m4fK-IAoFd0",
+   "guests": [],
+   "durationMin": 17,
+   "summary": "Benji introduces Boogu Image 0.1, a 10B Apache-2.0 image model family with Base, Turbo and Edit variants, and sets it up in ComfyUI. He compares Base and Turbo on skin, multi-character and poster-text prompts, shows a two-pass image-to-image refinement workflow, and tests the Edit model's texture retention against Qwen Image Edit.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -636,6 +691,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover the G7 meeting where AI CEOs and leaders discussed international AI cooperation amid the US Fable/Mythos ban, Noam Shazeer leaving Google for OpenAI, and ChatGPT sunsetting Pulse. The main episode surveys alternatives filling the Fable 5 gap: open Chinese models like GLM 5.2 and Kimi K2.7 Code, tiny VibeThinker 3B, Microsoft weighing DeepSeek V4 for Copilot Cowork, Cursor's Composer 2.5, OpenRouter's Fusion compound API, and Harvey's worker-advisor routing.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-06-18-ltx-2-3-ingredients-ic-lora-the-new-reference-to-video-model",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-06-18",
+   "slug": "ltx-2-3-ingredients-ic-lora-the-new-reference-to-video-model",
+   "title": "LTX 2.3 Ingredients IC-LoRA — The NEW Reference-to-Video Model",
+   "url": "https://www.youtube.com/watch?v=P-nRo5muRCM",
+   "youtube": "https://www.youtube.com/watch?v=P-nRo5muRCM",
+   "guests": [],
+   "durationMin": 10,
+   "summary": "Benji covers Lightricks' rebuilt LTX 2.3 trainer (with IC-LoRA support and agent skill files) and tests the new Ingredients IC-LoRA for reference-to-video generation from a single reference sheet. He builds reference sheets with Ideogram 4 and LLM-generated JSON prompts, auto-writes Ingredients prompts with Gemma 3 in ComfyUI, and compares results with Lykon Studio's MSR LoRA, noting Prompt Relay does not work with Ingredients.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -851,6 +921,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-06-14-bernini-ai-video-editing-model-in-comfyui-which-is-actually-works-bett",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-06-14",
+   "slug": "bernini-ai-video-editing-model-in-comfyui-which-is-actually-works-bett",
+   "title": "Bernini AI Video Editing Model In ComfyUI - Which Is Actually Works Better?",
+   "url": "https://www.youtube.com/watch?v=G4GMJBQZiVQ",
+   "youtube": "https://www.youtube.com/watch?v=G4GMJBQZiVQ",
+   "guests": [],
+   "durationMin": 14,
+   "summary": "Benji tests ByteDance's Bernini-R, a unified video editing model built on the Wan 2.2 dual-transformer architecture, in ComfyUI, covering setup, a custom task system prompt selector, clothing swaps and multi-reference video generation. He compares its reference-guided character swap against SCAIL-2, finding Bernini better at multi-reference and style transfer and SCAIL-2 better at character fidelity.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-06-13-fable-5-shut-down-by-us-government",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -915,6 +1000,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Trump's renewed call for an AI-equity sovereign wealth fund, OpenAI's $500B 10GW Ohio data center lease, growing data center moratoriums, Broadcom's $35B compute fund, and Oracle's cost overruns. The main episode details the backlash to Anthropic's Fable 5 over trigger-happy safety classifiers, a 30-day data retention policy, and silent degradation of frontier LLM development requests, which Anthropic reversed within 24 hours.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-06-11-scail-2-in-comfyui-big-improve-from-last-version-character-animation-w",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-06-11",
+   "slug": "scail-2-in-comfyui-big-improve-from-last-version-character-animation-w",
+   "title": "SCAIL 2 In ComfyUI - Big Improve from Last Version! Character Animation Without ControlNet!",
+   "url": "https://www.youtube.com/watch?v=jtIsLWP3DdM",
+   "youtube": "https://www.youtube.com/watch?v=jtIsLWP3DdM",
+   "guests": [],
+   "durationMin": 15,
+   "summary": "Benji sets up SCAIL-2, a character animation model from Tsinghua University and Z.AI built on Wan 2.1 14B, in ComfyUI, covering model downloads, the native SCAIL-2 node, replacement mode with SAM 3 color masks, multi-character swaps and for-loop video extension past 81 frames. He argues RoPE-based motion transfer is replacing ControlNet pose/depth conditioning.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1064,6 +1164,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-06-08-ltx-2-3-reference-to-video-complete-setup-guide-liconstudio-msr-lora",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-06-08",
+   "slug": "ltx-2-3-reference-to-video-complete-setup-guide-liconstudio-msr-lora",
+   "title": "LTX 2.3 Reference-to-Video Complete Setup Guide - LiconStudio MSR LoRA",
+   "url": "https://www.youtube.com/watch?v=Mt17uHPT3wI",
+   "youtube": "https://www.youtube.com/watch?v=Mt17uHPT3wI",
+   "guests": [],
+   "durationMin": 10,
+   "summary": "Benji walks through local multi-subject reference-to-video in LTX 2.3 using LiconStudio's MSR LoRA with Prompt Relay in ComfyUI, demonstrated on a cyberpunk music video. He covers the three-LoRA stack, the recommended 50 FPS, global vs segment prompts and negative prompts, compares the approach with ByteDance's Bernini, and argues for human-in-the-loop automation with Hermes agents.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "moonshots-diamandis/2026-06-08-emerging-situation-anthropics-global-pause-recursive-self-improvement",
    "show": "moonshots-diamandis",
    "showName": "Moonshots with Peter Diamandis",
@@ -1189,6 +1304,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover ChatGPT reaching a billion monthly users, bots overtaking human web traffic per Cloudflare, and Meta's WhatsApp business agent for small businesses. The main episode explores token efficiency as the defining AI theme: benchmarks measuring tokens used, price per task versus per token, model routing (Harvey, Factory Router, Perplexity hybrid inference), cheaper Chinese models, and Glean's architectural levers.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-06-04-ideogram-4-0-released-the-new-open-model-that-finally-gets-text-right",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-06-04",
+   "slug": "ideogram-4-0-released-the-new-open-model-that-finally-gets-text-right",
+   "title": "Ideogram 4.0 Released! The New Open Model That FINALLY Gets Text Right",
+   "url": "https://www.youtube.com/watch?v=HY_e5CZfJfQ",
+   "youtube": "https://www.youtube.com/watch?v=HY_e5CZfJfQ",
+   "guests": [],
+   "durationMin": 11,
+   "summary": "Benji introduces Ideogram 4.0, Ideogram's first open-weight 9.3B text-to-image model, covering its benchmark standing, JSON prompting with bounding boxes, and ComfyUI setup with dual models and a dedicated scheduler. He demos posters, character scenes, multilingual text and product shots, and shares prompting tips.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1406,6 +1536,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Nvidia's RTX Spark chip and Vera Rubin, Meta's AI pendant plans and an AI-support exploit hijacking Instagram accounts, a Bain survey on AI ROI, and Walmart ending unlimited tokens. The main episode covers Anthropic's confidential IPO filing, Google's $80B equity raise, the semiconductor rally, and policy proposals to give the public a stake in AI, including Bernie Sanders's AI Sovereign Wealth Fund Act.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-06-02-untwisting-rope-in-comfyui-one-style-transfer-framework-for-most-dit-i",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-06-02",
+   "slug": "untwisting-rope-in-comfyui-one-style-transfer-framework-for-most-dit-i",
+   "title": "Untwisting RoPE in ComfyUI - One Style Transfer Framework for Most DiT Image Models",
+   "url": "https://www.youtube.com/watch?v=XspNd80PADY",
+   "youtube": "https://www.youtube.com/watch?v=XspNd80PADY",
+   "guests": [],
+   "durationMin": 13,
+   "summary": "Benji demonstrates Untwisting RoPE, a training-free frequency-control framework for shared attention that brings IP-Adapter-like style transfer to DiT image models in ComfyUI. He walks through Z-Image Turbo, Flux.2 Klein 9B and Qwen Image Edit workflows and explains the difference between style transfer latents and object-reference conditioning.",
    "summarySource": "extraction",
    "partial": false
   },

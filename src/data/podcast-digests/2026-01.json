@@ -4,9 +4,10 @@
  "end": "2026-01-31",
  "inProgress": false,
  "generated": "2026-12-04",
- "episodeCount": 68,
+ "episodeCount": 83,
  "counts": {
   "aidb": 26,
+  "benji-ai-playground": 15,
   "cognitive-revolution": 8,
   "epoch-ai": 1,
   "mckinsey": 5,
@@ -155,6 +156,27 @@
     "cognitive-revolution/2026-01-09-ama-part-1-is-claude-code-agi-are-we-in-a-bubble-plus-live-player-anal",
     "mckinsey/2026-01-09-special-episode-mckinsey-at-ces-2026"
    ]
+  },
+  {
+   "title": "Open media models run locally",
+   "body": "Benji's AI Playground tracked a steady stream of open-weight media models runnable locally in ComfyUI. Lightricks' LTX-2 19B video model with synced audio anchored the month; Benji used it for lip sync, long talking-avatar clips and music videos, though Wan 2.1 VACE kept better pose fidelity. He also tested Qwen Image 2512, Z-Image Base, Qwen3-TTS, HeartMuLa music, Tencent's HY-Motion and Lingbot-World, and after comparing Flux 2 Klein with Qwen Image Edit 2511 concluded no single local model is best at everything.",
+   "eps": [
+    "benji-ai-playground/2026-01-07-ltx2-in-comfyui-just-tko-every-other-open-source-ai-video-full-hd-vide",
+    "benji-ai-playground/2026-01-09-ltx2-ic-lora-controlnet-vs-wan-vace-who-is-actually-the-powerhouse",
+    "benji-ai-playground/2026-01-14-ltx2-long-length-image-to-video-talking-avatars-narrationno-extra-plug",
+    "benji-ai-playground/2026-01-16-comfyui-ltx2-custom-audio-perfect-lip-sync-motion-you-can-make-your-ow",
+    "benji-ai-playground/2026-01-21-ltx2-lipsync-prompt-enhancer-with-heartmula-transcript-ai-video-some-l",
+    "benji-ai-playground/2026-01-27-qwen-3-tts-ltx2-in-comfyui-next-level-ai-talking-avatars-tutorial-guid",
+    "benji-ai-playground/2026-01-01-qwen-image-2512-just-dropped3-huge-upgrades-you-need-to-see",
+    "benji-ai-playground/2026-01-28-z-image-base-released-ai-that-nails-hands-textures-human-emotions",
+    "benji-ai-playground/2026-01-18-flux-2-klein-just-droppedthis-image-editing-model-isnt-just-about-spee",
+    "benji-ai-playground/2026-01-06-qwen-image-edit-2511-pose-transfer-and-anime-stylize-loras-made-it-eas",
+    "benji-ai-playground/2026-01-12-new-comfyui-update-lets-you-generate-multi-angle-images-videosno-3d-re",
+    "benji-ai-playground/2026-01-25-qwen-3-tts-in-comfyui-local-ai-that-handles-long-dialogs-with-emotion",
+    "benji-ai-playground/2026-01-19-heartmula-music-ai-model-in-comfyui-the-next-level-ai-music-and-its-fu",
+    "benji-ai-playground/2026-01-03-hunyuan-motion-1-0-this-free-and-open-source-ai-creates-3d-animation-i",
+    "benji-ai-playground/2026-01-30-lingbot-world-real-time-world-model-and-movas-video-audio-ai-video-rel"
+   ]
   }
  ],
  "implications": [
@@ -164,7 +186,7 @@
   "Independent evaluations and leaderboards can be gamed or misread. Build internal evals on your own tasks, track cost per outcome alongside capability, and expect total AI spend to grow even as the price per unit of intelligence falls.",
   "Workforce exposure is uneven. Pair agent rollouts with skills programs for directing agents and redesigning processes, and identify roles with high exposure and low adaptability early so transitions are planned rather than reactive."
  ],
- "themesEpisodeCount": 68,
+ "themesEpisodeCount": 83,
  "episodes": [
   {
    "key": "aidb/2026-01-31-100000-ai-agents-joined-their-own-social-network-today-its-called-moltbook",
@@ -193,6 +215,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Using Meta and Microsoft earnings, NLW examines whether markets still fear an AI bubble: Meta rose despite huge capex guidance thanks to ad growth and AI glasses, while Microsoft fell on slowing Azure growth and OpenAI-heavy backlog. Headlines cover SoftBank's possible $30B OpenAI investment, ServiceNow's Anthropic deal, Microsoft's alarm over Claude Cowork, Gemini in Chrome agents, Tesla's $2B xAI investment, and record Samsung and SK Hynix memory profits.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-01-30-lingbot-world-real-time-world-model-and-movas-video-audio-ai-video-rel",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-01-30",
+   "slug": "lingbot-world-real-time-world-model-and-movas-video-audio-ai-video-rel",
+   "title": "Lingbot-World Real-Time World Model and MOVA's Video-Audio AI Video Release",
+   "url": "https://www.youtube.com/watch?v=lMSaWNhJR6Q",
+   "youtube": "https://www.youtube.com/watch?v=lMSaWNhJR6Q",
+   "guests": [],
+   "durationMin": 9,
+   "summary": "Benji surveys two new open video models built on Wan 2.2: Lingbot-World, a keyboard-controlled real-time open-world model with a 1-minute context window, and MOVA (MOSS Video and Audio), which generates synchronized video and audio. He skips the Python inference walkthrough and focuses on demo capabilities, limitations and VRAM requirements.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -294,6 +331,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-01-28-z-image-base-released-ai-that-nails-hands-textures-human-emotions",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-01-28",
+   "slug": "z-image-base-released-ai-that-nails-hands-textures-human-emotions",
+   "title": "Z-Image Base Released – AI That Nails Hands, Textures & Human Emotions!",
+   "url": "https://www.youtube.com/watch?v=s7ppsl_LbzI",
+   "youtube": "https://www.youtube.com/watch?v=s7ppsl_LbzI",
+   "guests": [],
+   "durationMin": 14,
+   "summary": "Benji introduces the Z-Image Base model, the undistilled foundation version of Alibaba Tongyi Lab's Z-Image, explaining how it differs from Z-Image Turbo (CFG and negative prompts, better for LoRA training) and how to run it in ComfyUI. He tests Qwen3-generated prompts for emotion, bilingual text, materials, multi-character instructions and photo aesthetics, and shows his Qwen3-VL plus Z-Image re-rendering workflow.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-01-28-automating-science-world-models-scientific-taste-agent-loops-andrew-wh",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -324,6 +376,21 @@
    ],
    "durationMin": 114,
    "summary": "Gergely Orosz talks with Peter Steinberger about building PSPDFKit, burning out and returning to coding after three years, and his AI-agent-centred workflow. Peter explains running 5-10 Codex agents in parallel, closing the loop so agents verify their own work, treating pull requests as prompt requests, and building his viral personal-assistant project Clawdbot (now OpenClaw).",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-01-27-qwen-3-tts-ltx2-in-comfyui-next-level-ai-talking-avatars-tutorial-guid",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-01-27",
+   "slug": "qwen-3-tts-ltx2-in-comfyui-next-level-ai-talking-avatars-tutorial-guid",
+   "title": "Qwen 3 TTS + LTX2 In ComfyUI = Next-Level AI Talking Avatars (Tutorial Guide)",
+   "url": "https://www.youtube.com/watch?v=1w_eWdAxfgE",
+   "youtube": "https://www.youtube.com/watch?v=1w_eWdAxfgE",
+   "guests": [],
+   "durationMin": 9,
+   "summary": "Benji shows a ComfyUI image-to-video workflow that generates speech with Qwen3-TTS from a script and feeds it into LTX-2 to produce talking avatars. He covers split model loading with low-VRAM and GGUF options, reserved VRAM, voice cloning versus voice design versus custom speakers, and a prompt tip about stray double quotes breaking lip movement.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -433,6 +500,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Drawing on Nathan Lambert's essays 'Claude Code Hits Different' and 'Get Good at Agents', NLW outlines the skills needed in the 'Code AGI' era. He splits them into the agent manager (directing agents via systems design, ambitious task scoping, async work) and the enterprise operator (domain expertise, problem recognition, unstated constraints, process redesign).",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-01-25-qwen-3-tts-in-comfyui-local-ai-that-handles-long-dialogs-with-emotion",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-01-25",
+   "slug": "qwen-3-tts-in-comfyui-local-ai-that-handles-long-dialogs-with-emotion",
+   "title": "Qwen 3 TTS in ComfyUI – Local AI That Handles Long Dialogs with Emotion, Accent & Multi-Language",
+   "url": "https://www.youtube.com/watch?v=AR6JcdzbeW0",
+   "youtube": "https://www.youtube.com/watch?v=AR6JcdzbeW0",
+   "guests": [],
+   "durationMin": 31,
+   "summary": "Benji introduces Qwen3-TTS and walks through installing the ComfyUI-Qwen-TTS custom node, pre-downloading model weights with the Hugging Face CLI, and fixing a missing SoX dependency in a virtual environment. He then tests voice design with character backstories in English, Spanish and mixed languages, and runs the multi-character dialogue workflow with a role bank.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -580,6 +662,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-01-21-ltx2-lipsync-prompt-enhancer-with-heartmula-transcript-ai-video-some-l",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-01-21",
+   "slug": "ltx2-lipsync-prompt-enhancer-with-heartmula-transcript-ai-video-some-l",
+   "title": "LTX2 Lipsync Prompt Enhancer With HeartMula Transcript AI Video - Some Little Tricks!",
+   "url": "https://www.youtube.com/watch?v=MKQ2Ck9rGEs",
+   "youtube": "https://www.youtube.com/watch?v=MKQ2Ck9rGEs",
+   "guests": [],
+   "durationMin": 13,
+   "summary": "Benji shows a ComfyUI image-to-video workflow that combines HeartMuLa-generated music and its lyrics transcriptor with LTX2 lip sync. He explains using the LTX team's prompt enhancer system prompt, either inside the LTX custom nodes or copied into another language model such as Qwen 3 Max, and including the audio transcript in the prompt to get multi-angle, music-video-style camera motion.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "pragmatic-engineer/2026-01-21-how-aws-s3-is-built",
    "show": "pragmatic-engineer",
    "showName": "The Pragmatic Engineer",
@@ -646,6 +743,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-01-19-heartmula-music-ai-model-in-comfyui-the-next-level-ai-music-and-its-fu",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-01-19",
+   "slug": "heartmula-music-ai-model-in-comfyui-the-next-level-ai-music-and-its-fu",
+   "title": "HeartMula Music AI Model In ComfyUI - The Next Level AI Music And It's Fun!",
+   "url": "https://www.youtube.com/watch?v=F9LFAeUbBIs",
+   "youtube": "https://www.youtube.com/watch?v=F9LFAeUbBIs",
+   "guests": [],
+   "durationMin": 17,
+   "summary": "Benji introduces HeartMuLa, an open-source music foundation model released in January 2026, and his own HeartMuLa_ComfyUI custom nodes for music generation and lyrics transcription. He covers installation, the multi-repo model download via the Hugging Face CLI, tests a 2:35 generated song and the transcriptor, and shows the transcriptor replacing VoxCPM in an existing LTX workflow.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-01-18-code-agi-is-functional-agi-and-its-here",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -657,6 +769,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "A long-read episode examining Sequoia's '2026: This is AGI' essay and Dan Shipper's alternative AGI definition, then arguing that code AGI is functional AGI because coding is a universal lever. NLW warns the frontier and enterprise deployment have diverged and that org charts built around execution bottlenecks are breaking.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-01-18-flux-2-klein-just-droppedthis-image-editing-model-isnt-just-about-spee",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-01-18",
+   "slug": "flux-2-klein-just-droppedthis-image-editing-model-isnt-just-about-spee",
+   "title": "Flux 2 Klein Just Dropped—This Image Editing Model Isn’t Just About Speed!",
+   "url": "https://www.youtube.com/watch?v=JXgBe3twxbc",
+   "youtube": "https://www.youtube.com/watch?v=JXgBe3twxbc",
+   "guests": [],
+   "durationMin": 23,
+   "summary": "Benji reviews Black Forest Labs' newly released Flux 2 Klein 4B and 9B image editing models, covering distilled vs base variants, licensing, VRAM, text encoders and ComfyUI/GGUF downloads. He then compares both against Qwen Image Edit 2511 on hand poses, night relighting, multi-image character placement in Santorini and two-character compositing, concluding no single local model is best at everything.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -710,6 +837,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-01-16-comfyui-ltx2-custom-audio-perfect-lip-sync-motion-you-can-make-your-ow",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-01-16",
+   "slug": "comfyui-ltx2-custom-audio-perfect-lip-sync-motion-you-can-make-your-ow",
+   "title": "ComfyUI LTX2 + Custom Audio = Perfect Lip Sync & Motion! You Can Make Your Own MV!",
+   "url": "https://www.youtube.com/watch?v=AqyyLY_ajTQ",
+   "youtube": "https://www.youtube.com/watch?v=AqyyLY_ajTQ",
+   "guests": [],
+   "durationMin": 9,
+   "summary": "Benji shows an LTX2 video-to-video workflow in ComfyUI that uses IC LoRA ControlNet motion from reference footage plus custom audio encoded with the LTX Audio VAE Encode node. He extracts a lyrics transcript with VoxCPM and injects it into a prompt template, explains frame-count logic and two-stage sampling with a distilled IC LoRA detailer, and argues video-to-video gives far more motion control than image-to-video for music videos.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-01-15-ais-battle-for-your-context",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -753,6 +895,21 @@
    ],
    "durationMin": 44,
    "summary": "Emil Michael, Under Secretary of War for Research and Engineering and CTO of the Department of War, describes cutting 14 critical technology areas to six, launching GenAI.mil to over a million users in 30 days, and applied AI across enterprise, intelligence and warfighting. He discusses autonomous drones, hypersonics, directed energy, recruiting tech talent, opening the department to startups, the Office of Strategic Capital, and rebuilding the defense industrial base and critical supply chains.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-01-14-ltx2-long-length-image-to-video-talking-avatars-narrationno-extra-plug",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-01-14",
+   "slug": "ltx2-long-length-image-to-video-talking-avatars-narrationno-extra-plug",
+   "title": "LTX2 Long-Length Image-to-Video: Talking Avatars & Narration—No Extra Plugins Needed",
+   "url": "https://www.youtube.com/watch?v=Um9SeybiQ9Q",
+   "youtube": "https://www.youtube.com/watch?v=Um9SeybiQ9Q",
+   "guests": [],
+   "durationMin": 13,
+   "summary": "Benji shows how to make long image-to-video clips in LTX2 inside ComfyUI by stitching multiple 242-frame sampler segments with overlapping frames and native audio. He covers talking avatars, a single-pass distilled workflow for low VRAM, overlap settings for high-motion scenes, and refining voices with Chatterbox VC.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -855,6 +1012,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-01-12-new-comfyui-update-lets-you-generate-multi-angle-images-videosno-3d-re",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-01-12",
+   "slug": "new-comfyui-update-lets-you-generate-multi-angle-images-videosno-3d-re",
+   "title": "New ComfyUI Update Lets You Generate Multi-Angle Images & Videos—No 3D Required!",
+   "url": "https://www.youtube.com/watch?v=k52Hilha11s",
+   "youtube": "https://www.youtube.com/watch?v=k52Hilha11s",
+   "guests": [],
+   "durationMin": 16,
+   "summary": "Benji walks through multi-angle image and video generation in ComfyUI from a single reference image, using Qwen Image Edit 2511 with fal's Multiple-Angles LoRA and the Qwen Multi-Angle Camera node, Z-Image Turbo refinement, and Wan 2.2 first/last-frame video. He then tests LTX-2's new first/last-frame support via the TTP Toolset and the HeroCam LoRA, finding Wan 2.2's motion smoother.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "stratechery/2026-01-12-apple-you-still-dont-understand-the-vision-pro",
    "show": "stratechery",
    "showName": "Stratechery (Articles)",
@@ -926,6 +1098,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Anthropic raising $10B at a $350B valuation, xAI's $20B Series E, LMArena's $150M raise, and Google overtaking Apple as the second most valuable company. The main episode covers OpenAI's healthcare usage report and the launch of ChatGPT Health, with reactions on startup redundancy, data moats, OpenAI's focus and privacy.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-01-09-ltx2-ic-lora-controlnet-vs-wan-vace-who-is-actually-the-powerhouse",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-01-09",
+   "slug": "ltx2-ic-lora-controlnet-vs-wan-vace-who-is-actually-the-powerhouse",
+   "title": "LTX2 IC LoRA ControlNet Vs Wan Vace - Who Is Actually The Powerhouse?",
+   "url": "https://www.youtube.com/watch?v=wesiwFmDYbk",
+   "youtube": "https://www.youtube.com/watch?v=wesiwFmDYbk",
+   "guests": [],
+   "durationMin": 16,
+   "summary": "Benji demonstrates LTX-2's in-context (IC) LoRAs for pose, Canny and depth control in ComfyUI, building a pose-accurate first frame with Qwen3-VL captioning and Z-Image Turbo ControlNet. In a three-person dance test he finds LTX-2's pose fidelity weaker than Wan 2.1 VACE, but recommends LTX-2's IC LoRA Detailer as a refinement pass.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1060,6 +1247,36 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-01-07-ltx2-in-comfyui-just-tko-every-other-open-source-ai-video-full-hd-vide",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-01-07",
+   "slug": "ltx2-in-comfyui-just-tko-every-other-open-source-ai-video-full-hd-vide",
+   "title": "LTX2 in ComfyUI Just TKO Every Other Open-Source AI Video – Full HD Video, Local!",
+   "url": "https://www.youtube.com/watch?v=G2JBqUHUbfQ",
+   "youtube": "https://www.youtube.com/watch?v=G2JBqUHUbfQ",
+   "guests": [],
+   "durationMin": 18,
+   "summary": "Benji introduces Lightricks' newly released open-weight LTX-2 19B video model with native ComfyUI support, covering model versions (BF16, FP8, FP4, distilled LoRA), the Gemma 3 text encoder, latent upscalers and folder setup. He walks through the two-stage text-to-video and image-to-video workflows, tests 1080p generation with synced audio, and notes NVIDIA's RTX 4K upscaling announcement.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-01-06-qwen-image-edit-2511-pose-transfer-and-anime-stylize-loras-made-it-eas",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-01-06",
+   "slug": "qwen-image-edit-2511-pose-transfer-and-anime-stylize-loras-made-it-eas",
+   "title": "Qwen Image Edit 2511 Pose Transfer And Anime Stylize LoRAs Made It Easy To Edit!",
+   "url": "https://www.youtube.com/watch?v=RQAX_IrcgrM",
+   "youtube": "https://www.youtube.com/watch?v=RQAX_IrcgrM",
+   "guests": [],
+   "durationMin": 9,
+   "summary": "Benji tests two LoRAs for Qwen Image Edit 2511 in ComfyUI: AnyPose for transferring poses from a reference image, and an anime-style LoRA for converting realistic images into flat cel-shaded anime. He also shows refining soft outputs with Z-Image Turbo or a higher denoise value.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-01-06-state-of-evals-lmarena-s-1-7b-vision-anastasios-angelopoulos-lmarena",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -1171,6 +1388,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-01-03-hunyuan-motion-1-0-this-free-and-open-source-ai-creates-3d-animation-i",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-01-03",
+   "slug": "hunyuan-motion-1-0-this-free-and-open-source-ai-creates-3d-animation-i",
+   "title": "Hunyuan Motion 1.0 - This Free And Open Source AI Creates 3D Animation In Seconds!",
+   "url": "https://www.youtube.com/watch?v=3lKK0PXe99w",
+   "youtube": "https://www.youtube.com/watch?v=3lKK0PXe99w",
+   "guests": [],
+   "durationMin": 19,
+   "summary": "Benji installs Tencent's HY-Motion 1.0 text-to-3D-motion model in ComfyUI via a custom node, exports FBX motion, frames and renders it in Blender, then builds a character scene with Qwen Image Edit 2511 and DW Pose and generates the final video with Wan 2.1 VACE.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-01-02-neurips-best-paper-1000-layer-networks-for-self-supervised-rl-kevin-wa",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -1219,6 +1451,21 @@
    ],
    "durationMin": 33,
    "summary": "A panel recorded in Saudi Arabia (October 2025) at a Link Exponential Ventures AI mini-summit, with Peter Diamandis moderating Dave Blundin, HKEX CEO Bonnie Chan and a16z partner Anjney Midha. They discuss how AI capital needs outstrip venture funding, the infrastructure-vs-applications split, energy as the binding constraint, Hong Kong's AI-heavy IPO pipeline, and risks including civil backlash, peripheral capital-intensive bets, and the public being excluded from AI wealth creation.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-01-01-qwen-image-2512-just-dropped3-huge-upgrades-you-need-to-see",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-01-01",
+   "slug": "qwen-image-2512-just-dropped3-huge-upgrades-you-need-to-see",
+   "title": "Qwen Image 2512 Just Dropped—3 Huge Upgrades You Need to See!",
+   "url": "https://www.youtube.com/watch?v=frv9YGRtWRQ",
+   "youtube": "https://www.youtube.com/watch?v=frv9YGRtWRQ",
+   "guests": [],
+   "durationMin": 18,
+   "summary": "Benji sets up the newly released Qwen Image 2512 text-to-image model in ComfyUI, covering model files, GGUF quantization and four-step Lightning and Wuli Turbo LoRAs. He tests it with Qwen3 Max-generated prompts across realism, mixed graphic styles and text, and compares it side by side with the older Qwen Image.",
    "summarySource": "extraction",
    "partial": false
   },

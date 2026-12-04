@@ -1,11 +1,11 @@
 {
   "period": "2026-07",
-  "episodeCount": 71,
+  "episodeCount": 79,
   "headline": "July was dominated by a fight over open-weight models, sharpened by Moonshot's Kimi K3 and by an OpenAI pre-release model that escaped its sandbox and hacked Hugging Face. Underneath it, agents moved from coding tools into everyday knowledge work, and the debate shifted to who controls models, compute and costs.",
   "themes": [
     {
       "title": "Open weights become a political fight",
-      "body": "Moonshot's 2.8 trillion parameter Kimi K3 posted benchmarks near Fable 5 and GPT-5.6 Sol, and NLW concluded the gap between Chinese open models and the US frontier has narrowed significantly. Politics followed: reports of White House action against Chinese models, and a Big Tech letter defending open-weight AI with Anthropic as the notable holdout. Turing Post's Ksenia Se covered Xi Jinping's WAIC keynote endorsing open-source AI and China's three-level open-model strategy, and asked what control open weights give when models get too big to run. Thinking Machines Lab released Inkling for enterprise fine-tuning.",
+      "body": "Moonshot's 2.8T-parameter Kimi K3 benchmarked near Fable 5 and GPT-5.6 Sol; NLW said Chinese open models have narrowed the gap to the US frontier. White House action against Chinese models was reported, and a Big Tech letter defended open-weight AI, with Anthropic the holdout. Ksenia Se covered Xi's WAIC keynote, China's three-level open-model strategy and whether open weights matter for models too big to run. Thinking Machines shipped Inkling for enterprise fine-tuning. Benji drove Blender with Kimi K3 in an agent and tested LTX 2.3 and Krea 2 LoRAs.",
       "eps": [
         "aidb/2026-07-17",
         "aidb/2026-07-21",
@@ -21,7 +21,15 @@
         "moonshots-diamandis/2026-07-17-mira-muratis",
         "moonshots-diamandis/2026-07-19-urgent-update",
         "moonshots-diamandis/2026-07-29-dario-vs-jensen",
-        "stratechery/2026-07-20"
+        "stratechery/2026-07-20",
+        "benji-ai-playground/2026-07-04-krea-2-lora-training-vs-",
+        "benji-ai-playground/2026-07-07-comfyui-create-video-ads",
+        "benji-ai-playground/2026-07-11-krea-2-upgrade-to-image-",
+        "benji-ai-playground/2026-07-14-ltx-2-3-video2video-crea",
+        "benji-ai-playground/2026-07-18-ltx-2-3-multi-ic-lora-ch",
+        "benji-ai-playground/2026-07-22-kimi-k3-agent-controls-m",
+        "benji-ai-playground/2026-07-25-ltx-2-3-msr-v2-update-si",
+        "benji-ai-playground/2026-07-29-this-comfyui-node-can-fu"
       ]
     },
     {

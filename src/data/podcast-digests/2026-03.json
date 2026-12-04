@@ -4,9 +4,10 @@
  "end": "2026-03-31",
  "inProgress": false,
  "generated": "2026-12-04",
- "episodeCount": 82,
+ "episodeCount": 93,
  "counts": {
   "aidb": 28,
+  "benji-ai-playground": 11,
   "moonshots-diamandis": 10,
   "stratechery": 3,
   "turing-post": 7,
@@ -68,7 +69,7 @@
   },
   {
    "title": "Agent plumbing: skills, CLIs, governed access",
-   "body": "Several guests focused on what agents need to work safely. Box CEO Aaron Levie argued agents need governed workspaces, identities and access controls over enterprise content. Composio CTO Karan Vaidya described just-in-time tool discovery, managed auth and skills as a hedge against model lock-in. NLW argued the Google Workspace CLI matters because CLIs are the lowest-friction agent interface, amid an MCP 'abstraction tax' debate. Cisco's Vijoy Pandey proposed task-based access control and new network layers for collaborating agents.",
+   "body": "Box CEO Aaron Levie argued agents need governed workspaces, identities and access controls over enterprise content. Composio CTO Karan Vaidya described just-in-time tool discovery, managed auth and skills as a hedge against model lock-in. NLW argued the Google Workspace CLI matters because CLIs are the lowest-friction agent interface, amid an MCP 'abstraction tax' debate. Cisco's Vijoy Pandey proposed task-based access control and new network layers for collaborating agents. Benji exposed local ComfyUI as an MCP server for LM Studio and built Muse Studio, a LangGraph agent workspace.",
    "eps": [
     "latent-space/2026-03-05-every-agent-needs-a-box-aaron-levie-box",
     "cognitive-revolution/2026-03-22-your-agent-s-self-improving-swiss-army-knife-composio-cto-karan-vaidya",
@@ -77,7 +78,9 @@
     "cognitive-revolution/2026-03-25-scaling-intelligence-out-cisco-s-vision-for-the-internet-of-cognition",
     "latent-space/2026-03-10-nvidia-s-ai-engineers-agent-inference-at-planetary-scale-and-speed-of",
     "latent-space/2026-03-12-retrieval-after-rag-hybrid-search-agents-and-database-design-simon-h-r",
-    "mckinsey/2026-03-05-trust-in-the-age-of-agents"
+    "mckinsey/2026-03-05-trust-in-the-age-of-agents",
+    "benji-ai-playground/2026-03-29-comfyui-with-mcp-build-your-own-agentic-multi-modal-system-locally",
+    "benji-ai-playground/2026-03-23-langgraph-ai-agents-with-comfyui-muse-studio-agentic-ai-workspace-loca"
    ]
   },
   {
@@ -116,7 +119,7 @@
   },
   {
    "title": "Open weights versus closed labs",
-   "body": "Turing Post ran a series of interviews on open models. Reflection AI CTO Ioannis Antonoglou explained the pivot from coding agents to a frontier open-weight agentic model, backed by a $2B Series B, and cited Chinese open labs as validation. Ai2's Nathan Lambert argued the US needs open models, said Chinese labs lead the open ecosystem and expects open models to trail closed ones by six to nine months. MiniMax's Olive Song discussed where open models fail in production. NLW noted Alibaba and Z.AI shifting toward closed models.",
+   "body": "Reflection AI CTO Ioannis Antonoglou told Turing Post about pivoting from coding agents to a frontier open-weight agentic model, backed by a $2B Series B, citing Chinese open labs as validation. Ai2's Nathan Lambert argued the US needs open models, said Chinese labs lead open models and expects them to trail closed ones by six to nine months. MiniMax's Olive Song covered open-model failures in production. NLW noted Alibaba and Z.AI shifting toward closed models. Benji ran LTX 2.3 with its LoRAs, SkyReels V3, Helios and FireRed 1.1 in ComfyUI.",
    "eps": [
     "turing-post/2026-03-11-why-reflection-ai-bets-their-business-on-open-weights-ioannis-antonogl",
     "turing-post/2026-03-11-what-reflection-ai-offers-to-beat-closed-labs",
@@ -124,7 +127,13 @@
     "turing-post/2026-03-11-inside-minimax-how-they-build-open-models",
     "aidb/2026-03-17-the-race-to-put-ai-agents-everywhere",
     "no-priors/2026-03-20-andrej-karpathy-on-code-agents-autoresearch-and-the-loopy-era-of-ai",
-    "latent-space/2026-03-30-mistral-voxtral-tts-forge-leanstral-what-s-next-for-mistral-4-w-pavan"
+    "latent-space/2026-03-30-mistral-voxtral-tts-forge-leanstral-what-s-next-for-mistral-4-w-pavan",
+    "benji-ai-playground/2026-03-06-ltx-2-3-released-comfyui-workflow-a-new-tool-i-built-to-run-ai",
+    "benji-ai-playground/2026-03-10-ltx-2-3-ic-lora-new-cool-features-v2v-controlnet-motion-track-in-comfy",
+    "benji-ai-playground/2026-03-25-ltx-2-3-id-lora-comfyui-native-update-create-consistent-ai-character-v",
+    "benji-ai-playground/2026-03-03-skyreels-v3-comfyui-local-ai-video-with-r2v-v2v-talking-avatar",
+    "benji-ai-playground/2026-03-12-helios-a-14b-bytedance-real-time-long-video-generation-model-run-local",
+    "benji-ai-playground/2026-03-15-flux-2-klein-kv-firered-1-1-ai-image-editing-models-update"
    ]
   },
   {
@@ -142,7 +151,7 @@
   },
   {
    "title": "Compute, chips and power limits",
-   "body": "SemiAnalysis CEO Dylan Patel told Dwarkesh that ASML EUV tool supply is the binding constraint by 2030, with a memory crunch looming, while US power can be scaled. Jensen Huang discussed four scaling laws and power and supply chain blockers with Lex Fridman. NVIDIA's Dynamo team described data-center-scale inference with prefill/decode disaggregation. Ben Buchanan argued computing power, not data, drives AI. At the other end, Edge Impulse's Brandon Shibley covered small models and cascades under edge constraints.",
+   "body": "SemiAnalysis CEO Dylan Patel told Dwarkesh that ASML EUV tool supply is the binding constraint by 2030, with a memory crunch looming, while US power can be scaled. Jensen Huang discussed four scaling laws and power and supply chain blockers with Lex Fridman. NVIDIA's Dynamo team described data-center-scale inference with prefill/decode disaggregation. Ben Buchanan argued computing power, not data, drives AI. Edge Impulse's Brandon Shibley covered small models and cascades under edge constraints, and Benji ran DreamID-Omni, Fish Speech S2 Pro and LongCat-AudioDiT locally.",
    "eps": [
     "dwarkesh/2026-03-13-dylan-patel-deep-dive-on-the-3-big-bottlenecks-to-scaling-ai-compute",
     "lex-fridman/2026-03-23-jensen-huang-nvidia-the-4-trillion-company-the-ai-revolution",
@@ -153,7 +162,10 @@
     "moonshots-diamandis/2026-03-05-financializing-super-intelligence-amazons-50b-late-fee-235",
     "moonshots-diamandis/2026-03-21-nvidias-1-trillion-prediction-anthropic-beats-openai-tesla-vs-tsmc-the",
     "moonshots-diamandis/2026-03-24-eric-schmidt-singularitys-arrival-the-92-gigawatt-problem-and-recursiv",
-    "stratechery/2026-03-16-agents-over-bubbles"
+    "stratechery/2026-03-16-agents-over-bubbles",
+    "benji-ai-playground/2026-03-20-comfyui-with-dreamid-omni-create-single-dual-character-audio-video-gen",
+    "benji-ai-playground/2026-03-17-fish-speech-s2-pro-sota-tts-i-modded-it-to-run-long-form-audio-locally",
+    "benji-ai-playground/2026-03-31-longcat-audiodit-in-comfyui-tts-with-multi-speaker-voice-cloning-featu"
    ]
   },
   {
@@ -182,7 +194,7 @@
   "Design the integration layer for agents, not just humans. CLIs, skills and well-documented APIs lower the cost of agent use. Keeping skills portable and evaluating open-weight models alongside closed ones reduces lock-in to any single model vendor.",
   "AI is now a political and workforce issue. Pair adoption plans with clear messaging on role redesign and reskilling, and track emerging national AI rules and vendor-government disputes as supplier risk."
  ],
- "themesEpisodeCount": 82,
+ "themesEpisodeCount": 92,
  "episodes": [
   {
    "key": "aidb/2026-03-31-the-ultimate-ai-catch-up-guide",
@@ -196,6 +208,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "A beginner-focused episode explaining AI fundamentals (assistants vs. agents, models, context), rebutting common misconceptions about quality, slop, hallucination and prompting, and mapping the AI tool landscape. NLW suggests starting with research, analysis, strategy, writing and images, building software with vibe coding tools, and watching for confidence, sycophancy, steerability, outsourced judgment, work slop and addictiveness.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-03-31-longcat-audiodit-in-comfyui-tts-with-multi-speaker-voice-cloning-featu",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-03-31",
+   "slug": "longcat-audiodit-in-comfyui-tts-with-multi-speaker-voice-cloning-featu",
+   "title": "LongCat AudioDiT in ComfyUI - TTS With Multi-Speaker Voice Cloning Features",
+   "url": "https://www.youtube.com/watch?v=eglZrI5EaYk",
+   "youtube": "https://www.youtube.com/watch?v=eglZrI5EaYk",
+   "guests": [],
+   "durationMin": 16,
+   "summary": "Benji introduces LongCat-AudioDiT, Meituan's open diffusion-based text-to-speech model that works directly in waveform latent space, and runs it locally in ComfyUI via a custom node wrapper. He covers model sizes and precisions, installation, basic TTS, zero-shot voice cloning with Whisper-transcribed reference text, and multi-speaker dialogue generation.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -298,6 +325,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-03-29-comfyui-with-mcp-build-your-own-agentic-multi-modal-system-locally",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-03-29",
+   "slug": "comfyui-with-mcp-build-your-own-agentic-multi-modal-system-locally",
+   "title": "ComfyUI With MCP - Build Your Own Agentic Multi-modal System Locally",
+   "url": "https://www.youtube.com/watch?v=Yk7y56Kk-LI",
+   "youtube": "https://www.youtube.com/watch?v=Yk7y56Kk-LI",
+   "guests": [],
+   "durationMin": 13,
+   "summary": "Benji shows how to expose a local ComfyUI instance as a Model Context Protocol (MCP) server using the open-source ComfyUI MCP Server repo, and connect it to LM Studio so a tool-calling language model can generate batches of images with a Z-Image Turbo workflow. He also explains how to convert workflows to API format with dynamic parameter placeholders so agents can set prompts, width and height at runtime.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-03-28-how-ai-can-help-democracy-work-better",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -384,6 +426,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover OpenAI risk disclosures, SpaceX/xAI's planned $75B IPO, a Fundrise pre-IPO fund trading at a huge premium, SoftBank stretching borrowing limits for OpenAI, OpenAI–Helion, and a judge criticizing the Pentagon over Anthropic. The main episode covers OpenAI's refocus: Altman narrowing his role, the product team renamed AGI Deployment, the Spud model, shutting down Sora, and debates over what AGI means, arguing work AGI is what labs care about.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-03-25-ltx-2-3-id-lora-comfyui-native-update-create-consistent-ai-character-v",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-03-25",
+   "slug": "ltx-2-3-id-lora-comfyui-native-update-create-consistent-ai-character-v",
+   "title": "LTX 2.3 ID-LoRA ComfyUI Native Update - Create Consistent AI Character Voices",
+   "url": "https://www.youtube.com/watch?v=ct9V0THepLs",
+   "youtube": "https://www.youtube.com/watch?v=ct9V0THepLs",
+   "guests": [],
+   "durationMin": 15,
+   "summary": "Benji covers ID-LoRA, an identity-driven in-context LoRA for LTX 2.3 that clones a character's voice from a short reference audio clip, now natively supported in ComfyUI. He compares the two pre-made LoRAs (TalkVid 3K and CelebVHQ 3K), explains the prompt structure and workflow, and compares outputs with and without ID-LoRA, noting consistent voices but occasionally weaker lip sync.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -506,6 +563,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-03-23-langgraph-ai-agents-with-comfyui-muse-studio-agentic-ai-workspace-loca",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-03-23",
+   "slug": "langgraph-ai-agents-with-comfyui-muse-studio-agentic-ai-workspace-loca",
+   "title": "LangGraph AI Agents With ComfyUI - Muse Studio Agentic AI Workspace Locally",
+   "url": "https://www.youtube.com/watch?v=N9FTtNYHzIU",
+   "youtube": "https://www.youtube.com/watch?v=N9FTtNYHzIU",
+   "guests": [],
+   "durationMin": 42,
+   "summary": "Benji walks through Muse Studio, his open-source local-first web app that combines LangGraph agents, ComfyUI workflows and Remotion video editing into a Kanban-style pipeline from story outline to exported film. He covers setup, importing ComfyUI API JSON workflows, AI-generated storylines and scenes, character sheets, keyframe and video generation, and agent-assisted final editing with human review.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "lex-fridman/2026-03-23-jensen-huang-nvidia-the-4-trillion-company-the-ai-revolution",
    "show": "lex-fridman",
    "showName": "Lex Fridman Podcast",
@@ -581,6 +653,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Jensen Huang urging AI leaders to stop scaring people, Jeff Bezos' $100B manufacturing fund, upcoming federal AI rules and Marsha Blackburn's draft bill, and Apple's App Store crackdown on vibe coding apps. The main episode argues AI product convergence (Google AI Studio, Lovable, Replit Agent 4, OpenAI's desktop super app, Claude Code Channels) reflects that coding capability underpins all knowledge work.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-03-20-comfyui-with-dreamid-omni-create-single-dual-character-audio-video-gen",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-03-20",
+   "slug": "comfyui-with-dreamid-omni-create-single-dual-character-audio-video-gen",
+   "title": "ComfyUI With DreamID-Omni Create Single & Dual Character Audio-Video Generation",
+   "url": "https://www.youtube.com/watch?v=nFB3pJDse_o",
+   "youtube": "https://www.youtube.com/watch?v=nFB3pJDse_o",
+   "guests": [],
+   "durationMin": 19,
+   "summary": "Benji tests DreamID-Omni, a Tsinghua University and ByteDance research model for reference-based human-centric audio-video generation built on Wan 2.2 5B. He converts the 46 GB FP32 weights to BF16 and FP8, modifies RunningHub's ComfyUI custom nodes for local use with selectable attention backends, and tests single- and two-character speaking videos, concluding it is research-grade, not production-ready.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -733,6 +820,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-03-17-fish-speech-s2-pro-sota-tts-i-modded-it-to-run-long-form-audio-locally",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-03-17",
+   "slug": "fish-speech-s2-pro-sota-tts-i-modded-it-to-run-long-form-audio-locally",
+   "title": "Fish Speech S2 Pro - SOTA TTS: I Modded It to Run Long-Form Audio Locally",
+   "url": "https://www.youtube.com/watch?v=ST6vKFDJ9NU",
+   "youtube": "https://www.youtube.com/watch?v=ST6vKFDJ9NU",
+   "guests": [],
+   "durationMin": 21,
+   "summary": "Benji installs Fish Audio's open-source FishSpeech S2 Pro text-to-speech model locally and demos voice cloning with Whisper transcription and emotion tags. He then shows his forked repo with a second web UI that splits long scripts into word chunks, generating thousands of words of audio in one session.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-03-17-why-anthropic-thinks-ai-should-have-its-own-computer-felix-rieseberg-o",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -880,6 +982,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-03-15-flux-2-klein-kv-firered-1-1-ai-image-editing-models-update",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-03-15",
+   "slug": "flux-2-klein-kv-firered-1-1-ai-image-editing-models-update",
+   "title": "Flux 2 Klein KV & FireRed 1.1 - AI Image-Editing Models Update!",
+   "url": "https://www.youtube.com/watch?v=l_XjmEYisr0",
+   "youtube": "https://www.youtube.com/watch?v=l_XjmEYisr0",
+   "guests": [],
+   "durationMin": 14,
+   "summary": "Benji tests two image-editing model updates in ComfyUI: FireRed Image Edit 1.1 and Black Forest Labs' Flux.2 Klein 9B KV. He finds FireRed stronger at multi-element outfit referencing and Flux.2 Klein stronger at out-of-the-box photorealism, and suggests combining them with a Z-Image Turbo refinement pass and RTX Video Super Resolution upscaling. He also compares the KV variant against the standard Flux.2 Klein 9B.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-03-14-the-coolest-agents-ive-built-so-far",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -938,6 +1055,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Ramp and Stripe agent payment cards, Ramp's AI Index showing Anthropic winning business adoption, Sora folding into ChatGPT, Tesla–xAI's Macrohard, Netflix buying Ben Affleck's Interpositive and Lovable's ARR jump. The main episode examines Perplexity Computer for Enterprise, Personal Computer and Replit Agent 4 as signs vibe coding is evolving into multiplayer, multi-agent canvases for all knowledge work.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-03-12-helios-a-14b-bytedance-real-time-long-video-generation-model-run-local",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-03-12",
+   "slug": "helios-a-14b-bytedance-real-time-long-video-generation-model-run-local",
+   "title": "Helios - A 14B ByteDance Real-Time Long Video Generation Model Run Locally.",
+   "url": "https://www.youtube.com/watch?v=AvFniggt6qg",
+   "youtube": "https://www.youtube.com/watch?v=AvFniggt6qg",
+   "guests": [],
+   "durationMin": 11,
+   "summary": "Benji tests Helios Distilled, a 14B real-time long video generation model credited to ByteDance, running it locally via his own Gradio UI and CLI scripts built on Diffusers. He generates videos over a minute long with chunk-based 33-frame generation, evaluates color and character consistency, and upscales outputs to 4K with NVIDIA's RTX Video Super Resolution node in ComfyUI.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1125,6 +1257,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-03-10-ltx-2-3-ic-lora-new-cool-features-v2v-controlnet-motion-track-in-comfy",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-03-10",
+   "slug": "ltx-2-3-ic-lora-new-cool-features-v2v-controlnet-motion-track-in-comfy",
+   "title": "LTX 2.3 IC-LoRA New Cool Features: V2V ControlNet & Motion Track in ComfyUI",
+   "url": "https://www.youtube.com/watch?v=Jf1QzQKTH1w",
+   "youtube": "https://www.youtube.com/watch?v=Jf1QzQKTH1w",
+   "guests": [],
+   "durationMin": 34,
+   "summary": "Benji walks through the new LTX 2.3 IC-LoRAs from the LTX team: Motion Track Control (spline trajectory control) and Union Control (combined pose, depth and Canny ControlNet for video-to-video). He uses the official ComfyUI custom-node workflows, adds a GGUF low-VRAM switch, recommends the res_2s sampler over Euler, and refines low-resolution outputs with a second pass using the LTX 2.0 IC-LoRA detailer.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-03-10-nvidia-s-ai-engineers-agent-inference-at-planetary-scale-and-speed-of",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -1265,6 +1412,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Covers OpenAI's GPT-5.4 release: its framing as a professional-work model with 1M context, computer use, tool search and token efficiency, plus benchmark results (OSWorld, GDPval, ARC-AGI-2) and community reactions. NLW reports his own test building a prototype with GPT-5.4 and Codex, finding it verbose and weak at UI design but strong at error-free deployment.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-03-06-ltx-2-3-released-comfyui-workflow-a-new-tool-i-built-to-run-ai",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-03-06",
+   "slug": "ltx-2-3-released-comfyui-workflow-a-new-tool-i-built-to-run-ai",
+   "title": "LTX 2.3 Released - ComfyUI Workflow & A New Tool I Built To Run AI😃😃😃",
+   "url": "https://www.youtube.com/watch?v=IpDTneyFC1o",
+   "youtube": "https://www.youtube.com/watch?v=IpDTneyFC1o",
+   "guests": [],
+   "durationMin": 26,
+   "summary": "Benji reviews the LTX 2.3 release: the 22B checkpoint, distilled models, new 1.5x and temporal upscalers, FP8 and GGUF options, and the official ComfyUI subgraph templates with Gemma 3 prompt enhancement and two-stage sampling. He tests image-to-video, text-to-video and lip sync against LTX 2.0, then demos Muse Studio, his own web app that drives ComfyUI workflows for AI storytelling.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1411,6 +1573,21 @@
    ],
    "durationMin": 97,
    "summary": "Gergely Orosz talks with Boris Cherny, creator and head of Claude Code at Anthropic, about his path from startups through Meta, where he led code quality, to building Claude Code as a side project. They cover his parallel-agent workflow shipping 20-30 PRs a day, AI and deterministic code review, Claude Code's simple architecture, agentic search, permissions and safety layers, prototyping instead of PRDs, Claude Cowork, agent teams, and his printing-press analogy for the future of software engineering.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-03-03-skyreels-v3-comfyui-local-ai-video-with-r2v-v2v-talking-avatar",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-03-03",
+   "slug": "skyreels-v3-comfyui-local-ai-video-with-r2v-v2v-talking-avatar",
+   "title": "SkyReels V3 ComfyUI - Local AI Video With R2V V2V Talking Avatar!",
+   "url": "https://www.youtube.com/watch?v=jI_WNV5nJ-Y",
+   "youtube": "https://www.youtube.com/watch?v=jI_WNV5nJ-Y",
+   "guests": [],
+   "durationMin": 21,
+   "summary": "Benji tests SkyReels V3, an open-weight video model fine-tuned from Wan Video, locally in ComfyUI using Kijai's FP8 files. He covers video-to-video shot switching, multi-subject reference-to-video, looped video extension and an audio-driven talking avatar, and notes that SkyReels V4 has been announced as an all-in-one omni model.",
    "summarySource": "extraction",
    "partial": false
   },
