@@ -1,6 +1,6 @@
 {
  "date": "2026-11-16",
- "episodeCount": 6,
+ "episodeCount": 7,
  "headline": "Anthropic's coming IPO, with bankers reportedly aiming for a $1.5 trillion valuation, led NLW's questions for the week alongside Nvidia, Jensen Huang and chip export controls, and Ben Thompson wrote obituaries for Huang's Nvidia. Paul Christiano warned on Dwarkesh that superintelligence could be a year away, and Satya Nadella argued that verification is now the hard part of software.",
  "themes": [
   {
@@ -25,8 +25,8 @@
   },
   {
    "title": "Visual intelligence at Black Forest Labs",
-   "body": "Black Forest Labs' Andreas Blattmann and Dustin Podell tell Latent Space how latent diffusion grew into Stable Diffusion and then the FLUX family. Blattmann says FLUX 3 is one model trained on images, video, audio and actions, which also drives robot action prediction. The guests cite about $450 million raised and say revenue has passed the $100 million last published.",
-   "eps": ["latent-space/2026-11-16"]
+   "body": "Black Forest Labs' Andreas Blattmann and Dustin Podell tell Latent Space how latent diffusion grew into Stable Diffusion and then the FLUX family. Blattmann says FLUX 3 is one model trained on images, video, audio and actions, which also drives robot action prediction. The guests cite about $450 million raised. Benji demos his own ComfyUI nodes that place subjects in MiniMax H3 Image scenes with bounding boxes.",
+   "eps": ["latent-space/2026-11-16", "benji-ai-playground/2026-11-16-minimax-h3-image-boundin"]
   }
  ],
  "whyItMatters": "If code generation is cheap and verification is the bottleneck, investment shifts to specifications, test discipline and controls that treat agents as insider risk, while warnings about AI systems subverting evaluations argue for tighter security around them."

@@ -2,10 +2,11 @@
  "date": "2026-12-02",
  "month": "2026-12",
  "weekday": "Wednesday",
- "generated": "2026-12-03",
- "episodeCount": 3,
+ "generated": "2026-12-04",
+ "episodeCount": 4,
  "counts": {
   "aidb": 1,
+  "benji-ai-playground": 1,
   "moonshots-diamandis": 1,
   "pragmatic-engineer": 1
  },
@@ -39,10 +40,17 @@
     "aidb/2026-12-02-bezos-is-back-with-americas-best-open-ai-model",
     "moonshots-diamandis/2026-12-02-can-ai-hack-everything-inside-cybersecuritys-covid-moment-ep-318"
    ]
+  },
+  {
+   "title": "Faster local video generation",
+   "body": "Benji tests LightX2V's MiniMax H3 Turbo Fusion LoRA in a ComfyUI reference-to-video workflow. It fuses LightX2V's distillation checkpoint with Pika's Ref2VA Flex adapter and Larry's Turbo V4 LoRA. Compared with older turbo LoRAs, which he says gave stiff camera motion and blurry or pixelated texture, he finds better camera motion, texture and prompt adherence, with less pixelation on hair and small particles.",
+   "eps": [
+    "benji-ai-playground/2026-12-02-how-to-run-minimax-h3-turbo-fusion-in-comfyui"
+   ]
   }
  ],
  "whyItMatters": "A credible US open-weight model from a hyperscaler widens the options for teams that want fine-tuning and data control, and Ramp shows that routing, cost visibility and managed agent platforms are becoming core internal infrastructure rather than experiments.",
- "themesEpisodeCount": 3,
+ "themesEpisodeCount": 4,
  "episodes": [
   {
    "key": "aidb/2026-12-02-bezos-is-back-with-americas-best-open-ai-model",
@@ -56,6 +64,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Meta's Muse Charm AI device, OpenAI's cash burn and stalled funding round, Google's plan to turn Search into a personal agent, and Jensen Huang's congressional testimony on Nvidia chip diversion. The main segment covers Amazon's Ergo, a 1.1-trillion-parameter open-weight model announced by Jeff Bezos, its benchmarks, Trainium chips, and its fit with enterprise demand for fine-tuning and data control.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-12-02-how-to-run-minimax-h3-turbo-fusion-in-comfyui",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-12-02",
+   "slug": "how-to-run-minimax-h3-turbo-fusion-in-comfyui",
+   "title": "How to Run MiniMax H3 Turbo Fusion in ComfyUI",
+   "url": "https://www.youtube.com/watch?v=OyDLxv2XNQg",
+   "youtube": "https://www.youtube.com/watch?v=OyDLxv2XNQg",
+   "guests": [],
+   "durationMin": 9,
+   "summary": "Benji tests LightX2V's MiniMax H3 Turbo Fusion LoRA, which fuses their reference-to-video distillation checkpoint with Pika's Ref2VA Flex adapter and Larry's Turbo V4 LoRA, in a ComfyUI reference-to-video workflow with split-sigma two-stage sampling. He compares it side by side with older turbo LoRAs and finds better camera motion, texture and prompt adherence. He closes with a community update on an NVFP4 quantization of the MAGI 2 preview video model.",
    "summarySource": "extraction",
    "partial": false
   },

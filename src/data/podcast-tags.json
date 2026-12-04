@@ -971,7 +971,7 @@
  ],
  "practical-ai/2023-11-21-generating-product-imagery-at-shopify": [
   "context-engineering",
-  "open-weight-models"
+  "generative-media"
  ],
  "practical-ai/2023-11-29-the-openai-debacle-a-retrospective": [
   "consumer-ai",
@@ -1058,8 +1058,8 @@
   "infrastructure-and-chips"
  ],
  "practical-ai/2024-05-08-autonomous-fighter-jets": [
+  "generative-media",
   "jobs-and-work",
-  "open-weight-models",
   "software-engineering"
  ],
  "practical-ai/2024-05-15-full-stack-approach-for-effective-ai-agents": [
@@ -1758,8 +1758,8 @@
   "software-engineering"
  ],
  "latent-space/2023-12-20-the-ai-first-graphics-editor-with-suhail-doshi-of-playground-ai": [
-  "models-and-benchmarks",
-  "ai-safety"
+  "generative-media",
+  "models-and-benchmarks"
  ],
  "latent-space/2023-12-23-neurips-2023-recap-best-papers": [
   "models-and-benchmarks",
@@ -1816,6 +1816,7 @@
   "openai"
  ],
  "latent-space/2024-03-14-making-transformers-sing-with-mikey-shulman-of-suno": [
+  "generative-media",
   "models-and-benchmarks"
  ],
  "latent-space/2024-03-22-why-google-failed-to-make-gpt-3-why-multimodal-agents-are-the-path-to": [
@@ -2022,6 +2023,7 @@
   "openai"
  ],
  "latent-space/2025-01-04-ai-engineering-for-art-with-comfyanonymous-of-comfyui": [
+  "generative-media",
   "models-and-benchmarks"
  ],
  "latent-space/2025-01-10-beating-google-at-search-with-neural-pagerank-and-5m-of-h200s-with-wil": [
@@ -2278,7 +2280,7 @@
  ],
  "latent-space/2026-01-06-state-of-evals-lmarena-s-1-7b-vision-anastasios-angelopoulos-lmarena": [
   "models-and-benchmarks",
-  "ai-coding"
+  "generative-media"
  ],
  "latent-space/2026-01-08-artificial-analysis-independent-llm-evals-as-a-service-with-george-cam": [
   "models-and-benchmarks",
@@ -3092,6 +3094,7 @@
   "science"
  ],
  "cognitive-revolution/2024-02-13-ai-abundance-a16z-partners-justine-moore-and-anish-acharya-forecast-a": [
+  "generative-media",
   "policy-and-regulation"
  ],
  "cognitive-revolution/2024-02-16-ai-friends-real-relationships-with-eugenia-kuyda-replika-s-founder-ceo": [],
@@ -6854,6 +6857,7 @@
  ],
  "no-priors/2023-11-30-open-ai-leadership-shuffle-new-diffusion-models-and-starting-the-cult": [
   "policy-and-regulation",
+  "generative-media",
   "openai"
  ],
  "no-priors/2023-12-07-ai-is-the-new-enterprise-ui-with-clara-shih-ceo-salesforce-ai": [
@@ -6947,6 +6951,7 @@
   "apple"
  ],
  "no-priors/2024-05-16-music-consumers-are-becoming-the-creators-with-suno-ceo-mikey-shulman": [
+  "generative-media",
   "models-and-benchmarks"
  ],
  "no-priors/2024-05-22-the-data-foundry-for-ai-with-alexandr-wang-from-scale": [
@@ -9206,7 +9211,7 @@
  ],
  "moonshots-diamandis/2026-02-19-ben-horowitz-xai-executive-exodus-apples-ai-crisis-the-pace-of-ai-232": [
   "ai-safety",
-  "agents",
+  "generative-media",
   "economics-and-crypto",
   "xai"
  ],
@@ -12736,5 +12741,126 @@
   "economics-and-crypto",
   "meta",
   "anthropic"
+ ],
+ "benji-ai-playground/2026-09-01-minimax-h3-just-got-fast-ai-video-generate-in-comfyui": [
+  "generative-media",
+  "open-weight-models",
+  "training-and-rl"
+ ],
+ "benji-ai-playground/2026-09-04-video-deltanet-minimax-h3-in-comfyui-faster-base-model-without-losing": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-09-08-minimax-h3-making-combat-fast-motion-scenes-with-local-ai": [
+  "generative-media",
+  "agents"
+ ],
+ "benji-ai-playground/2026-09-12-minimax-h3-fix-blurry-faces-actually-by-segment-video-refinement-trick": [
+  "generative-media",
+  "computer-vision"
+ ],
+ "benji-ai-playground/2026-09-14-yue2-generate-full-songs-in-comfyui-locally-open-source-suno-alternati": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-09-16-taomate-h3-comfyui-3-step-streaming-audio-video-ultra-fast": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-09-20-make-ai-micro-dramas-from-script-to-video-locally-using-calliope-1-5": [
+  "agents",
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-09-21-qwen-image-2-1-release-text-to-image-and-image-edit-in-comfyui": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-09-23-qwen-image-2-1-upscale-to-4k-without-upscaler-models": [
+  "generative-media",
+  "infrastructure-and-chips"
+ ],
+ "benji-ai-playground/2026-09-28-minimax-h3-singularity-new-sampling-settings-for-fast-motion": [
+  "generative-media",
+  "agents"
+ ],
+ "benji-ai-playground/2026-10-03-minimax-h3-swap-any-character-in-video-no-masking-need": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-10-07-qwen-image-2-1-comfyui-new-play-turn-anime-into-realism": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-10-10-minimax-h3-in-comfyui-3x-faster-with-veda-sparse-attention": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-10-14-minimax-h3-local-ai-video-character-swap-lora-with-facial-expressions": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-10-16-fishaudio-drama3-a-very-emotive-text-to-speech-model-running-locally": [
+  "generative-media",
+  "nlp-and-speech"
+ ],
+ "benji-ai-playground/2026-10-18-flux-3-image-klein-in-comfyui-setup-and-test-against-qwen-image-2-1": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-10-23-fibo-2-0-and-moss-image-in-comfyui-2-new-better-open-weight-image-mode": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-10-26-minimax-h3-new-videotovideo-animation-pipeline-using-solarrenderer-fas": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-10-29-minimax-h3-video-to-2k-with-nvidia-open-h3-regenerate-2k-in-comfyui": [
+  "generative-media",
+  "infrastructure-and-chips"
+ ],
+ "benji-ai-playground/2026-11-02-minimax-h3-pika-h3-flex-nvidia-regen-2k-upscale-comfyui-walkthrough": [
+  "generative-media",
+  "infrastructure-and-chips"
+ ],
+ "benji-ai-playground/2026-11-04-hy-nomas-video-world-model-in-comfyui-running-long-video-easily": [
+  "generative-media",
+  "physical-ai",
+  "history-and-geopolitics"
+ ],
+ "benji-ai-playground/2026-11-07-relayvsr-in-comfyui-a-fast-upscale-ai-video": [
+  "generative-media",
+  "infrastructure-and-chips"
+ ],
+ "benji-ai-playground/2026-11-11-minimax-h3-image-release-sota-open-weights-model-you-can-run-locally": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-11-16-minimax-h3-image-bounding-box-layout-custom-node-in-comfyui": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-11-19-pan2-a-local-world-video-model-know-about-physics-try-it-in-comfyui": [
+  "generative-media",
+  "physical-ai",
+  "physics-and-space"
+ ],
+ "benji-ai-playground/2026-11-23-minimax-h3-rediverse-bring-back-h3-turbo-model-like-full-steps-and-i-c": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-11-25-inkling-2-mini-loop-transformer-local-test-3d-game-writing-and-math": [
+  "ai-coding",
+  "models-and-benchmarks"
+ ],
+ "benji-ai-playground/2026-11-27-minimax-h3-pi-h3-in-comfyui-gen-without-a-vae-decoder-speed-vs-quality": [
+  "generative-media",
+  "open-weight-models"
+ ],
+ "benji-ai-playground/2026-11-29-minimax-h3-super-resolution-create-ai-video-locally-is-not-difficult-a": [
+  "generative-media"
+ ],
+ "benji-ai-playground/2026-12-02-how-to-run-minimax-h3-turbo-fusion-in-comfyui": [
+  "generative-media",
+  "open-weight-models",
+  "training-and-rl"
+ ],
+ "benji-ai-playground/2026-12-04-qwen4-35b-a3b-agent-test-fully-local-using-dsh": [
+  "models-and-benchmarks",
+  "agents",
+  "ai-coding"
  ]
 }

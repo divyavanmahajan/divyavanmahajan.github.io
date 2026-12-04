@@ -2,10 +2,11 @@
  "date": "2026-11-11",
  "month": "2026-11",
  "weekday": "Wednesday",
- "generated": "2026-11-28",
- "episodeCount": 3,
+ "generated": "2026-12-04",
+ "episodeCount": 4,
  "counts": {
   "aidb": 1,
+  "benji-ai-playground": 1,
   "cognitive-revolution": 1,
   "moonshots-diamandis": 1
  },
@@ -40,10 +41,17 @@
    "eps": [
     "moonshots-diamandis/2026-11-11-can-jensen-huang-remain-ceo-inside-nvidias-next-steps-moonshots-310"
    ]
+  },
+  {
+   "title": "Open-weights MiniMax H3 Image",
+   "body": "Benji runs the new open-weights MiniMax H3 Image model locally in ComfyUI. He describes it as a 33B diffusion transformer with a 32B text encoder in one checkpoint, and relays MiniMax's claim of a 4K image in under 10 seconds. In his edit tests, adding a person to a room left the furniture in place, and multi-reference edits kept the lighting locked.",
+   "eps": [
+    "benji-ai-playground/2026-11-11-minimax-h3-image-release-sota-open-weights-model-you-can-run-locally"
+   ]
   }
  ],
  "whyItMatters": "Multi-agent systems compound small misunderstandings into large failures, so architects deploying them need shared definitions of terms, observability of handoffs and agreed outcomes, not just connectivity between agents.",
- "themesEpisodeCount": 3,
+ "themesEpisodeCount": 4,
  "episodes": [
   {
    "key": "aidb/2026-11-11-wall-street-has-no-idea-what-anthropic-is-worth",
@@ -57,6 +65,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Google's public release of Gemini 4 Carbon, new revelations in the Nvidia/Megaspeed spy scandal, and OpenAI's record Q3 revenue, Odessia acquisition and business agents for advertisers. The main episode examines Anthropic's IPO pricing range, investor debate over its valuation, compute commitments including a troubled Lambda deal, and its new productivity suite competing with Microsoft.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-11-11-minimax-h3-image-release-sota-open-weights-model-you-can-run-locally",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-11-11",
+   "slug": "minimax-h3-image-release-sota-open-weights-model-you-can-run-locally",
+   "title": "Minimax H3 Image Release SOTA Open Weights Model! You Can Run Locally!",
+   "url": "https://www.youtube.com/watch?v=1gNpW57EE2k",
+   "youtube": "https://www.youtube.com/watch?v=1gNpW57EE2k",
+   "guests": [],
+   "durationMin": 18,
+   "summary": "Benji runs the newly released open-weights MiniMax H3 Image model locally in ComfyUI with native nodes and INT8 weights, covering model files, resolution and distilled-model sampler settings, and the prompt-enhancement (PE) option. He stress tests prompt adherence, text rendering, bilingual signage, logic and mirror physics, then reference-based and multi-reference editing and a two-stage 4K upscale workflow.",
    "summarySource": "extraction",
    "partial": false
   },

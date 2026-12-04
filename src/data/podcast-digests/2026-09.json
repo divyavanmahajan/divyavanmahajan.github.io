@@ -4,13 +4,14 @@
  "end": "2026-09-30",
  "inProgress": false,
  "generated": "2026-12-04",
- "episodeCount": 88,
+ "episodeCount": 98,
  "counts": {
   "aidb": 26,
   "latent-space": 9,
   "moonshots-diamandis": 15,
   "pragmatic-engineer": 4,
   "cognitive-revolution": 11,
+  "benji-ai-playground": 10,
   "stratechery": 3,
   "mckinsey": 4,
   "no-priors": 4,
@@ -63,7 +64,7 @@
   },
   {
    "title": "A crowded month of model launches",
-   "body": "OpenAI's GPT-6 Astra led on computer use and drew viral 3D and game demos but mixed coding reviews; AI:AM hosts flagged its reduced chain-of-thought monitorability. Anthropic shipped Claude Fable 5.1 and Mythos 5.1, then Opus 5.5 on the same day as OpenAI's GPT-6 Sol and Luna. NLW says Opus 5.5 won the discourse on writing and personality while OpenAI stressed cost efficiency. Gemini 3.8 Flash and Muse Spark 1.3 also landed, and Grok 4.7 was poorly received.",
+   "body": "OpenAI's GPT-6 Astra led on computer use and drew viral 3D and game demos but mixed coding reviews; AI:AM hosts flagged its reduced chain-of-thought monitorability. Anthropic shipped Claude Fable 5.1 and Mythos 5.1, then Opus 5.5 on the same day as OpenAI's GPT-6 Sol and Luna. NLW says Opus 5.5 won the discourse on writing and personality while OpenAI stressed cost efficiency. Gemini 3.8 Flash and Muse Spark 1.3 also landed, and Grok 4.7 was poorly received. Benji ran the open-weights 7B Qwen Image 2.1 locally in ComfyUI.",
    "eps": [
     "aidb/2026-09-08-why-gpt-6-astra-is-so-significant-and-so-confounding",
     "aidb/2026-09-02-why-fable-51-is-worth-the-upgrade",
@@ -73,7 +74,9 @@
     "cognitive-revolution/2026-09-05-ai-am-highlights-welcome-to-the-agi-era",
     "cognitive-revolution/2026-09-12-ai-am-highlights-astra-as-agi-openai-s-pause-mythos-mozilla-human-agen",
     "latent-space/2026-09-30-why-dwarkesh-is-wrong-about-computer-use-how-openai-shipped-its-jev-co",
-    "moonshots-diamandis/2026-09-05-gpt-6-astra-saturates-arc-agi-3-teslas-30k-cybercab-floods-austin-anth"
+    "moonshots-diamandis/2026-09-05-gpt-6-astra-saturates-arc-agi-3-teslas-30k-cybercab-floods-austin-anth",
+    "benji-ai-playground/2026-09-21-qwen-image-2-1-release-text-to-image-and-image-edit-in-comfyui",
+    "benji-ai-playground/2026-09-23-qwen-image-2-1-upscale-to-4k-without-upscaler-models"
    ]
   },
   {
@@ -172,7 +175,7 @@
   },
   {
    "title": "Compute, inference and open-source economics",
-   "body": "Arm CEO Rene Haas described selling Arm's own AGI CPU, built first for Meta, and argued CPUs stay central for agents. Inception's Stefano Ermon says diffusion models scale better at inference than autoregressive LLMs. OpenAI's Tillet and Matthew Ferrari cited a 20% serving-cost cut for GPT-5.6 Sol and the custom chip Jalapeno. OpenRouter grew to over 10 million developers before Stripe acquired it, and Ksenia Se argues NVIDIA's reported $12.9B Hugging Face deal turns open models into workloads for its hardware. NLW flagged stress in data center debt.",
+   "body": "Arm CEO Rene Haas described selling Arm's own AGI CPU and argued CPUs stay central for agents. Inception's Stefano Ermon says diffusion models scale better at inference than autoregressive LLMs. OpenAI's Tillet and Matthew Ferrari cited a 20% serving-cost cut for GPT-5.6 Sol. OpenRouter passed 10 million developers before Stripe acquired it, and Ksenia Se argues NVIDIA's reported $12.9B Hugging Face deal turns open models into hardware workloads. NLW flagged data center debt stress. Benji tested faster MiniMax H3 video and the open YuE2 music model locally in ComfyUI.",
    "eps": [
     "no-priors/2026-09-03-redefining-chip-architecture-with-arm-ceo-rene-haas",
     "no-priors/2026-09-18-why-diffusion-will-win-ai-inference-with-inception-co-founder-and-ceo",
@@ -184,7 +187,15 @@
     "aidb/2026-09-04-how-ai-changed-this-summer",
     "cognitive-revolution/2026-09-27-ai-am-what-if-it-works-too-well-colluding-agents-200m-safety-orgs-virt",
     "moonshots-diamandis/2026-09-29-cathie-wood-on-tesla-spacex-merger-1m-bitcoin-more-ais-than-humans-ep",
-    "mckinsey/2026-09-24-democratized-superintelligence-is-coming-the-world-needs-to-get-ready"
+    "mckinsey/2026-09-24-democratized-superintelligence-is-coming-the-world-needs-to-get-ready",
+    "benji-ai-playground/2026-09-01-minimax-h3-just-got-fast-ai-video-generate-in-comfyui",
+    "benji-ai-playground/2026-09-04-video-deltanet-minimax-h3-in-comfyui-faster-base-model-without-losing",
+    "benji-ai-playground/2026-09-08-minimax-h3-making-combat-fast-motion-scenes-with-local-ai",
+    "benji-ai-playground/2026-09-12-minimax-h3-fix-blurry-faces-actually-by-segment-video-refinement-trick",
+    "benji-ai-playground/2026-09-14-yue2-generate-full-songs-in-comfyui-locally-open-source-suno-alternati",
+    "benji-ai-playground/2026-09-16-taomate-h3-comfyui-3-step-streaming-audio-video-ultra-fast",
+    "benji-ai-playground/2026-09-20-make-ai-micro-dramas-from-script-to-video-locally-using-calliope-1-5",
+    "benji-ai-playground/2026-09-28-minimax-h3-singularity-new-sampling-settings-for-fast-motion"
    ]
   }
  ],
@@ -195,7 +206,7 @@
   "Shared team agents with common knowledge, memory and configuration are becoming a product category. Decide early who owns each agent, what it knows, what it can touch and how it is run, because those choices are hard to retrofit.",
   "Cheap calibrated judgment models suit triage, rule checks and scoring inside workflows. Many high-volume decisions may be better served by these small, code-consumed calls than by a general chat model, which changes cost and testing approaches."
  ],
- "themesEpisodeCount": 88,
+ "themesEpisodeCount": 98,
  "episodes": [
   {
    "key": "aidb/2026-09-30-the-most-important-new-ai-tools-from-openai-devday",
@@ -341,6 +352,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover the Trump–Xi summit ending without an AI safety deal, Trump's dinner with Dario Amodei, Google's agent features and Microsoft's Copilot Super App. The main episode examines OpenAI's agent security incidents, Meta Muse vulnerabilities, and how agents removing economic friction (bank deposits, healthcare billing) could cause disruption, framed as 'AI realism'.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-09-28-minimax-h3-singularity-new-sampling-settings-for-fast-motion",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-09-28",
+   "slug": "minimax-h3-singularity-new-sampling-settings-for-fast-motion",
+   "title": "MiniMax H3 Singularity: New Sampling Settings for Fast Motion",
+   "url": "https://www.youtube.com/watch?v=RXZtimmlrng",
+   "youtube": "https://www.youtube.com/watch?v=RXZtimmlrng",
+   "guests": [],
+   "durationMin": 16,
+   "summary": "Benji tests a new split-sigma multi-sampling workflow for the MiniMax H3 Singularity fine-tune in ComfyUI against the traditional two-pass sampling with latent upscale. Using the same prompts and characters, he finds the split-sigma method gives sharper, smoother fast-motion and fight scenes despite a lower-resolution first pass. He also covers LoRA stacking (Combat V2, Motion Repair, LMS, turbo) and tips for avoiding plasticky textures.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -644,6 +670,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-09-23-qwen-image-2-1-upscale-to-4k-without-upscaler-models",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-09-23",
+   "slug": "qwen-image-2-1-upscale-to-4k-without-upscaler-models",
+   "title": "Qwen Image 2.1 Upscale To 4K Without Upscaler Models",
+   "url": "https://www.youtube.com/watch?v=Q0GsBOIJotY",
+   "youtube": "https://www.youtube.com/watch?v=Q0GsBOIJotY",
+   "guests": [],
+   "durationMin": 14,
+   "summary": "Benji shows a ComfyUI workflow that upscales Qwen Image 2.1 generations from 1 megapixel to 2K and 4K using a second KSampler pass driven by the model's own image edit mode, with no upscaler models, followed by an NVIDIA DLSS5 refinement pass for texture and lighting. Demos include a fisherman, a rainy cyberpunk scene, character sheet generation for MiniMax H3 references, hand-pose image editing and multi-reference composition.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-09-23-bio-security-is-an-ai-arms-race-eric-nguyen-ceo-radical-numerics",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -736,6 +777,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-09-21-qwen-image-2-1-release-text-to-image-and-image-edit-in-comfyui",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-09-21",
+   "slug": "qwen-image-2-1-release-text-to-image-and-image-edit-in-comfyui",
+   "title": "Qwen Image 2.1 Release! Text To Image and Image Edit in ComfyUI",
+   "url": "https://www.youtube.com/watch?v=F7VeVDunaok",
+   "youtube": "https://www.youtube.com/watch?v=F7VeVDunaok",
+   "guests": [],
+   "durationMin": 17,
+   "summary": "Benji introduces Qwen Image 2.1, a 7B open-weights model doing text-to-image, image editing, native RGBA transparency and up to ten reference images, and runs it locally in ComfyUI with the official workflow and his own prompt enhancer node. He stress-tests it with complex diagram and text prompts, try-on, interior design and camera angle edits, noting limits such as nonsensical numbers and unreliable spatial sizing.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-09-21-jev-system-one-models-for-prod-not-god-with-diogo-almeida-ceo-typesafe",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -779,6 +835,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW outlines seven shifts in AI interaction patterns: product simplification, monothreads, chatbots as agent fleet managers, voice interfaces, goals and loops instead of prompts, multi-model personal stacks, and shared/multiplayer agents. Examples include Meta Muse, Claude's merged Chat/Cowork and Projects, Codex compaction, Cursor, Grokbot voice and Claude Tag.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-09-20-make-ai-micro-dramas-from-script-to-video-locally-using-calliope-1-5",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-09-20",
+   "slug": "make-ai-micro-dramas-from-script-to-video-locally-using-calliope-1-5",
+   "title": "Make AI Micro Dramas From Script to Video Locally Using Calliope 1.5",
+   "url": "https://www.youtube.com/watch?v=JcGqt3DYn6c",
+   "youtube": "https://www.youtube.com/watch?v=JcGqt3DYn6c",
+   "guests": [],
+   "durationMin": 20,
+   "summary": "Benji walks through Calliope 1.5, his local AI app for turning stories into video, focused on producing micro dramas. Key features are multi-shot scene breakdown, an AI Canvas story bible, reference-to-video extend for motion continuity using MiniMax H3 via ComfyUI, and configurable multi-agent LLM settings with memory, skills and a human-in-the-loop gate for batch generation.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1004,6 +1075,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-09-16-taomate-h3-comfyui-3-step-streaming-audio-video-ultra-fast",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-09-16",
+   "slug": "taomate-h3-comfyui-3-step-streaming-audio-video-ultra-fast",
+   "title": "TaoMate H3 ComfyUI 3-Step Streaming Audio Video Ultra Fast!",
+   "url": "https://www.youtube.com/watch?v=qTKp3vs3hBI",
+   "youtube": "https://www.youtube.com/watch?v=qTKp3vs3hBI",
+   "guests": [],
+   "durationMin": 9,
+   "summary": "Benji introduces TaoMate H3, a streaming runtime from Alibaba's TaoLive AIGC team distilled into a 3-step LoRA for MiniMax H3 audio-video generation. He installs the community ComfyUI conversion, tests it in a reference-to-video music-video workflow, compares it with the 4-step turbo LoRA, and adds latent upscaling to 1080p.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-09-16-underwriting-superintelligence-backing-agents-you-can-sue-rune-kvist-a",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -1085,6 +1171,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-09-14-yue2-generate-full-songs-in-comfyui-locally-open-source-suno-alternati",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-09-14",
+   "slug": "yue2-generate-full-songs-in-comfyui-locally-open-source-suno-alternati",
+   "title": "YuE2 Generate Full Songs In ComfyUI Locally - Open Source Suno Alternative",
+   "url": "https://www.youtube.com/watch?v=kzTo8pLUKJY",
+   "youtube": "https://www.youtube.com/watch?v=kzTo8pLUKJY",
+   "guests": [],
+   "durationMin": 12,
+   "summary": "Benji tests YuE2, an open-source ~3.6B-parameter music generation model that writes an editable ABC notation score before generating full songs with vocals. He walks through a ComfyUI workflow, editing the ABC score to change key, and cover/reference mode using SheetSage 2 audio-to-ABC transcription.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-09-14-humanity-s-last-invention-richard-socher-of-recursive",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -1158,6 +1259,21 @@
    "guests": [],
    "durationMin": 17,
    "summary": "In a solo Attention Span episode, Ksenia Se examines the security architecture of Meta's new personal agent Muse: its Secure VM, the separate Sentinel permission system, surrogate credential tokens and tainted-egress tracking. She links it to 1975 security principles, notes unresolved problems like permission fatigue and Meta's own access, and contrasts it with DeepSeek Harness.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-09-12-minimax-h3-fix-blurry-faces-actually-by-segment-video-refinement-trick",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-09-12",
+   "slug": "minimax-h3-fix-blurry-faces-actually-by-segment-video-refinement-trick",
+   "title": "MiniMax H3 Fix Blurry Faces (Actually By Segment) - Video Refinement Tricks",
+   "url": "https://www.youtube.com/watch?v=zmSeO6GjBBM",
+   "youtube": "https://www.youtube.com/watch?v=zmSeO6GjBBM",
+   "guests": [],
+   "durationMin": 9,
+   "summary": "Benji demonstrates ComfyUI-H3-FaceRefine, a custom node pack that detects faces per frame with YOLO, crops them, re-samples them through MiniMax H3 and stitches them back to fix blurry mid/far-shot faces. He tests face versus full-person detection at 960x544 and recommends denoise between 0.35 and 0.45.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1379,6 +1495,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-09-08-minimax-h3-making-combat-fast-motion-scenes-with-local-ai",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-09-08",
+   "slug": "minimax-h3-making-combat-fast-motion-scenes-with-local-ai",
+   "title": "Minimax H3 - Making Combat , Fast Motion Scenes With Local AI",
+   "url": "https://www.youtube.com/watch?v=uhG307gPHco",
+   "youtube": "https://www.youtube.com/watch?v=uhG307gPHco",
+   "guests": [],
+   "durationMin": 15,
+   "summary": "Benji compares two ways to generate martial-arts fight scenes locally in ComfyUI with MiniMax H3: a stack of three LoRAs (JoJoCodex Wushu Action, Combat Base V2, General Motion Continuity Repair) versus the fully fine-tuned Singularity diffusion model. He covers two-stage sampling, Turbo LoRA, DLSS 5 enhancement, and concludes Singularity wins on impact physics and texture.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "stratechery/2026-09-08-write-things-down",
    "show": "stratechery",
    "showName": "Stratechery (Articles)",
@@ -1470,6 +1601,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "A retrospective on summer 2026 in AI: the Fable 5/Mythos 5 export-control shutdown and Washington as a release gate, Kimi K3 and open weights, token efficiency and routers, harness and loop engineering, markets and IPOs, data center opposition in the midterms, and cyber risk after the Hugging Face incident.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-09-04-video-deltanet-minimax-h3-in-comfyui-faster-base-model-without-losing",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-09-04",
+   "slug": "video-deltanet-minimax-h3-in-comfyui-faster-base-model-without-losing",
+   "title": "Video DeltaNet Minimax H3 in ComfyUI — Faster Base Model Without Losing Quality",
+   "url": "https://www.youtube.com/watch?v=kqyPTv77j3g",
+   "youtube": "https://www.youtube.com/watch?v=kqyPTv77j3g",
+   "guests": [],
+   "durationMin": 10,
+   "summary": "Benji installs the ComfyUI-VDN-H3 custom node, which patches MiniMax H3 with Video DeltaNet hybrid linear attention, and compares it with the FastVideo fine-tune and Turbo LoRA plus Sage Attention or Comfy Kitchen attention. He reports VDN is slightly slower than the Turbo LoRA setups on 10-second clips but keeps fast-motion areas cleaner.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1600,6 +1746,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Obliteration.ai's guardrail-stripped GLM 5.3 cyber model, Anthropic's alignment and security update, Chinese state media attacking Anthropic, OpenAI's ads hitting a $1 billion run rate, and Trump's data center post. The main episode covers the ground-up OpenClaw 2.0 rework, Hermes' Pantheon release, and OpenClaw's move to multiplayer shared agents.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-09-01-minimax-h3-just-got-fast-ai-video-generate-in-comfyui",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-09-01",
+   "slug": "minimax-h3-just-got-fast-ai-video-generate-in-comfyui",
+   "title": "MiniMax H3 Just Got Fast - AI Video Generate in ComfyUI",
+   "url": "https://www.youtube.com/watch?v=Y9J-dXJhz-M",
+   "youtube": "https://www.youtube.com/watch?v=Y9J-dXJhz-M",
+   "guests": [],
+   "durationMin": 12,
+   "summary": "Benji tests FastVideo's distilled 4-step MiniMax H3 model in ComfyUI using Kijai's INT8 safetensors, generating 5-second clips in about 30 seconds at 0.7 MP with 8 steps. He uses the Hermes AI agent to write 20 structured prompts with consistent characters, queues them in ComfyUI, and discusses near real-time uses such as Reactor's interactive AI livestream.",
    "summarySource": "extraction",
    "partial": false
   },

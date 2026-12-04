@@ -1,6 +1,6 @@
 {
   "period": "2026-11",
-  "episodeCount": 62,
+  "episodeCount": 72,
   "headline": "November was dominated by Jensen Huang's ouster from Nvidia over an alleged Chinese spy affair and by Anthropic's record IPO, which pulled chip export controls and AI valuations into Washington politics. Underneath, enterprise AI spend and coding-agent use kept climbing while warnings about recursive self-improvement grew louder.",
   "themes": [
     {
@@ -76,7 +76,7 @@
     },
     {
       "title": "Model releases and the jagged frontier",
-      "body": "Anthropic's Fable 5.2 and Mythos 5.2 set benchmark records, but NLW finds them jagged and notes many users still prefer Opus 5.5, which he calls a step change for agentic video. OpenAI's GPT-6.2 Astra and Sol drew harsh early reactions over coding regressions. Google released Gemini 4 Carbon and later Gemini 4 Neon, which NLW recommends for its different perspective. Simon Willison discusses how he evaluates models. Black Forest Labs presents FLUX 3 as one multimodal model, and Handshake AI explains how labs buy expert data.",
+      "body": "Anthropic's Fable 5.2 and Mythos 5.2 set benchmark records, but NLW finds them jagged; many users still prefer Opus 5.5, which he calls a step change for agentic video. OpenAI's GPT-6.2 Astra and Sol drew harsh reactions over coding regressions. Google released Gemini 4 Carbon, then Gemini 4 Neon, which NLW recommends for its different perspective. Simon Willison discusses how he evaluates models, Black Forest Labs presents FLUX 3 as one multimodal model, Handshake AI explains how labs buy expert data and Benji runs the open-weight Inkling 2 Mini locally.",
       "eps": [
         "aidb/2026-11-10",
         "aidb/2026-11-18",
@@ -85,7 +85,24 @@
         "latent-space/2026-11-16",
         "latent-space/2026-11-09",
         "aidb/2026-11-20",
-        "turing-post/2026-11-19"
+        "turing-post/2026-11-19",
+        "benji-ai-playground/2026-11-25-inkling-2-mini-loop-tran"
+      ]
+    },
+    {
+      "title": "Open media models on local hardware",
+      "body": "Benji tests open-weights media models locally in ComfyUI. He stress tests the MiniMax H3 Image release on text rendering, mirror physics and multi-reference editing, builds bounding-box layout nodes for it, and tries Pika's H3 Flex, the ReDiverse LoRA and the fast pi-H3 drafter for MiniMax H3 video. Tencent's Hy-Nomas world model extends scenes to 40 seconds and MBZUAI's PAN 2 models physics, though he sees it suiting robotics more than creators, while RelayVSR and Kandinsky SR 2.0 handle upscaling. Black Forest Labs presents FLUX 3 as one multimodal model.",
+      "eps": [
+        "benji-ai-playground/2026-11-11-minimax-h3-image-release",
+        "benji-ai-playground/2026-11-16-minimax-h3-image-boundin",
+        "benji-ai-playground/2026-11-02-minimax-h3-pika-h3-flex-",
+        "benji-ai-playground/2026-11-23-minimax-h3-rediverse-bri",
+        "benji-ai-playground/2026-11-27-minimax-h3-pi-h3-in-comf",
+        "benji-ai-playground/2026-11-04-hy-nomas-video-world-mod",
+        "benji-ai-playground/2026-11-19-pan2-a-local-world-video",
+        "benji-ai-playground/2026-11-07-relayvsr-in-comfyui-a-fa",
+        "benji-ai-playground/2026-11-29-minimax-h3-super-resolut",
+        "latent-space/2026-11-16"
       ]
     },
     {

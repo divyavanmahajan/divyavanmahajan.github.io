@@ -1,6 +1,6 @@
 {
  "date": "2026-11-25",
- "episodeCount": 3,
+ "episodeCount": 4,
  "headline": "Two engineering conversations showed how AI labs now build software with their own models: Anthropic's Katelyn Lesse described a Rust rewrite of the Messages API, and Thariq Shihipar, leaving Anthropic for OpenAI, argued for keeping humans in the loop. NLW offered a guide to the AI questions likely at Thanksgiving dinner.",
  "themes": [
   {
@@ -22,6 +22,11 @@
    "title": "Answering AI skeptics",
    "body": "NLW walks through roughly 15 questions family members may ask about AI, from jobs and cheating to the bubble and the US-China race. He says he does not believe AI will take all jobs, citing institutional inertia, and frames the bubble as demand and pricing against infrastructure spending. He flags concentration risk, with much Anthropic and OpenAI revenue coming from a handful of buyers.",
    "eps": ["aidb/2026-11-25"]
+  },
+  {
+   "title": "Testing a looped open model",
+   "body": "Benji presents Thinking Machines Lab's Inkling 2 Mini, a 26.4B-parameter open-weight looped MoE model whose 12-layer core runs three times per token. He argues looping breaks the rule that depth, parameters and compute scale together. Running it locally on a DGX Spark, he says it one-shot a Counter-Strike-style browser game from a short instruction, then tests long-form writing and trap math questions.",
+   "eps": ["benji-ai-playground/2026-11-25-inkling-2-mini-loop-tran"]
   }
  ],
  "whyItMatters": "If model-assisted teams can rewrite core services in an unfamiliar language and restructure review, on-call and hiring around agents, technology leaders should revisit language choices, architecture decisions and role design, while keeping human feedback loops in place to limit low-quality output."

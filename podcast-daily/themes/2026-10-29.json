@@ -1,13 +1,14 @@
 {
  "date": "2026-10-29",
- "episodeCount": 5,
+ "episodeCount": 6,
  "headline": "Practitioners on No Priors, Practical AI and The Pragmatic Engineer made the same point from different angles: agents in the enterprise need deterministic guardrails and tooling, not better prompts. NLW, meanwhile, covered Artificial Analysis's reworked Intelligence Index, which puts Google's Gemini 4 Carbon in first place.",
  "themes": [
   {
    "title": "Benchmark rankings reshuffled",
-   "body": "NLW explains Artificial Analysis's Intelligence Index V5, which for the first time builds most benchmarks on private datasets and weights four categories equally. Google's Gemini 4 Carbon scored 59, a 9-point jump that puts it ahead of Opus 5.5 in first, at $7.76 per task. NLW argues benchmarks are limited but important; critics note leaderboards run at max settings nobody uses in practice.",
+   "body": "NLW explains Artificial Analysis's Intelligence Index V5, which builds most benchmarks on private datasets. Google's Gemini 4 Carbon scored 59, a 9-point jump that puts it first, ahead of Opus 5.5. NLW argues benchmarks are limited but important; critics note leaderboards use max settings nobody runs. In a hands-on test, Benji shows NVIDIA's open-source Open-H3-Regenerate-2K, whose research page reports better results than the official 2K API.",
    "eps": [
-    "aidb/2026-10-29"
+    "aidb/2026-10-29",
+    "benji-ai-playground/2026-10-29-minimax-h3-video-to-2k-w"
    ]
   },
   {

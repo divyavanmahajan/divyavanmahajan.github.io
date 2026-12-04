@@ -2,10 +2,11 @@
  "date": "2026-11-25",
  "month": "2026-11",
  "weekday": "Wednesday",
- "generated": "2026-11-28",
- "episodeCount": 3,
+ "generated": "2026-12-04",
+ "episodeCount": 4,
  "counts": {
   "aidb": 1,
+  "benji-ai-playground": 1,
   "latent-space": 1,
   "pragmatic-engineer": 1
  },
@@ -39,10 +40,17 @@
    "eps": [
     "aidb/2026-11-25-how-to-talk-about-ai-at-thanksgiving"
    ]
+  },
+  {
+   "title": "Testing a looped open model",
+   "body": "Benji presents Thinking Machines Lab's Inkling 2 Mini, a 26.4B-parameter open-weight looped MoE model whose 12-layer core runs three times per token. He argues looping breaks the rule that depth, parameters and compute scale together. Running it locally on a DGX Spark, he says it one-shot a Counter-Strike-style browser game from a short instruction, then tests long-form writing and trap math questions.",
+   "eps": [
+    "benji-ai-playground/2026-11-25-inkling-2-mini-loop-transformer-local-test-3d-game-writing-and-math"
+   ]
   }
  ],
  "whyItMatters": "If model-assisted teams can rewrite core services in an unfamiliar language and restructure review, on-call and hiring around agents, technology leaders should revisit language choices, architecture decisions and role design, while keeping human feedback loops in place to limit low-quality output.",
- "themesEpisodeCount": 3,
+ "themesEpisodeCount": 4,
  "episodes": [
   {
    "key": "aidb/2026-11-25-how-to-talk-about-ai-at-thanksgiving",
@@ -56,6 +64,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW walks through roughly 15 questions skeptical family members are likely to ask about AI at Thanksgiving, from jobs, cheating, kids and chatbots, the environment and the AI bubble to who controls AI, doom risk and the US–China race. He frames the moment as a phase transition in which broader society gains a say in AI's future and urges listeners to invite skeptics into the conversation.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-11-25-inkling-2-mini-loop-transformer-local-test-3d-game-writing-and-math",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-11-25",
+   "slug": "inkling-2-mini-loop-transformer-local-test-3d-game-writing-and-math",
+   "title": "Inkling 2 Mini - Loop Transformer Local Test 3D Game, Writing, and Math",
+   "url": "https://www.youtube.com/watch?v=UK6ZxI9wCas",
+   "youtube": "https://www.youtube.com/watch?v=UK6ZxI9wCas",
+   "guests": [],
+   "durationMin": 15,
+   "summary": "Benji explains loop transformers (reusing a shared core of layers several times per token) and their history, then presents Thinking Machines Lab's Inkling 2 Mini, a 26.4B-parameter open-weight looped MoE model. He runs it locally on a DGX Spark via the DeepSeek Harness and llama.cpp on three tests: one-shot building a Counter-Strike-style 3D browser game, writing a 5,000-word blog post, and solving four math and logic questions with traps.",
    "summarySource": "extraction",
    "partial": false
   },

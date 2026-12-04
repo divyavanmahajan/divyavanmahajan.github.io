@@ -2,9 +2,10 @@
  "date": "2026-11-07",
  "month": "2026-11",
  "weekday": "Saturday",
- "generated": "2026-11-28",
- "episodeCount": 2,
+ "generated": "2026-12-04",
+ "episodeCount": 3,
  "counts": {
+  "benji-ai-playground": 1,
   "cognitive-revolution": 1,
   "moonshots-diamandis": 1
  },
@@ -40,11 +41,33 @@
    "eps": [
     "cognitive-revolution/2026-11-07-ai-am-is-this-the-ai-we-want-alarming-acceleration-ai-election-bets-gp"
    ]
+  },
+  {
+   "title": "Fast AI video upscaling",
+   "body": "Benji walks through RelayVSR, a USTC video super-resolution model with native ComfyUI nodes. He explains it runs one step of a Wan 2.2 5B model to paint a keyframe every 15 frames, with a small decoder filling the gaps, and cites almost 30 fps at 1080p on about 14 GB of VRAM. He recommends upscaling x2 or x4, then downsizing.",
+   "eps": [
+    "benji-ai-playground/2026-11-07-relayvsr-in-comfyui-a-fast-upscale-ai-video"
+   ]
   }
  ],
  "whyItMatters": "If AI labs report AI speeding up their own research while local politics restricts data center build-out, technology leaders should expect fast model turnover and constrained compute, and plan for switching models and securing capacity early.",
- "themesEpisodeCount": 2,
+ "themesEpisodeCount": 3,
  "episodes": [
+  {
+   "key": "benji-ai-playground/2026-11-07-relayvsr-in-comfyui-a-fast-upscale-ai-video",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-11-07",
+   "slug": "relayvsr-in-comfyui-a-fast-upscale-ai-video",
+   "title": "RelayVSR in ComfyUI - A Fast Upscale AI Video",
+   "url": "https://www.youtube.com/watch?v=Urdt5ibVijM",
+   "youtube": "https://www.youtube.com/watch?v=Urdt5ibVijM",
+   "guests": [],
+   "durationMin": 15,
+   "summary": "Benji introduces RelayVSR, a USTC video super-resolution model with native ComfyUI support, and walks through downloading the x2/x4 files and wiring the RelayVSR Conditioning and VSR Decode nodes. He chains it with NVIDIA RTX frame interpolation, DLSS 5 enhancement and HDR, and compares upscaled MiniMax H3 720p outputs against the sources.",
+   "summarySource": "extraction",
+   "partial": false
+  },
   {
    "key": "cognitive-revolution/2026-11-07-ai-am-is-this-the-ai-we-want-alarming-acceleration-ai-election-bets-gp",
    "show": "cognitive-revolution",

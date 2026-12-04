@@ -1,6 +1,6 @@
 {
  "date": "2026-11-07",
- "episodeCount": 2,
+ "episodeCount": 3,
  "headline": "A METR report on AI-accelerated R&D at Anthropic led both shows, read as a sign of recursive self-improvement ahead of the company's IPO. Moonshots also tied the Democratic midterm sweep to a backlash against data centers, while The Cognitive Revolution looked at election-forecasting agents and the GPU server market.",
  "themes": [
   {
@@ -22,6 +22,11 @@
    "title": "Agents forecasting and investing",
    "body": "Brian Zhou says BallotBench gave nine agents, the best from each lab, a sandbox, seven days and $500 each to forecast the election, and they performed about as well as the best human forecasters. Bryan Bischof says Theory Ventures runs thousands of agents, and that builders moved to closed models because fast releases make pinning production to open-source models more work.",
    "eps": ["cognitive-revolution/2026-11-07"]
+  },
+  {
+   "title": "Fast AI video upscaling",
+   "body": "Benji walks through RelayVSR, a USTC video super-resolution model with native ComfyUI nodes. He explains it runs one step of a Wan 2.2 5B model to paint a keyframe every 15 frames, with a small decoder filling the gaps, and cites almost 30 fps at 1080p on about 14 GB of VRAM. He recommends upscaling x2 or x4, then downsizing.",
+   "eps": ["benji-ai-playground/2026-11-07-relayvsr-in-comfyui-a-fa"]
   }
  ],
  "whyItMatters": "If AI labs report AI speeding up their own research while local politics restricts data center build-out, technology leaders should expect fast model turnover and constrained compute, and plan for switching models and securing capacity early."

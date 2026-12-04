@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "episodeCount": 2,
+ "episodeCount": 3,
  "headline": "NLW surveyed the personal software people are building with AI, finding that six of 14 cases were home-built CRMs. On Turing Post, Google DeepMind's Alex Imas argued that coders are becoming managers of agents and that demand for them is still rising.",
  "themes": [
   {
@@ -17,6 +17,11 @@
    "title": "What AI abundance means for jobs",
    "body": "Imas, director of AGI economics at Google DeepMind, defines abundance as plentiful supply plus people having enough money to buy what they need, and argues AI enables it because expertise can be replicated at the cost of compute. He says data so far show AI has not wiped out coding jobs, and that his AGI levels are defined by economic tasks rather than test scores.",
    "eps": ["turing-post/2026-11-29"]
+  },
+  {
+   "title": "Local AI video upscaling",
+   "body": "Benji tests Kandinsky SR 2.0 through ComfyUI custom nodes, upscaling MiniMax H3 video clips to 2K and comparing them with Relay VSR, which runs natively in ComfyUI. He found Relay VSR slightly sharper with more face detail but more aggressive on edges, and the distilled Kandinsky video model similarly fast. He argues source footage below about 720p cannot be rescued by any upscaler.",
+   "eps": ["benji-ai-playground/2026-11-29"]
   }
  ],
  "whyItMatters": "As teams build their own tools and agents on shared systems such as CRMs and code bases, technology leaders should decide which agents serve individuals and which tend shared assets, and govern the shared ones like any other enterprise system."

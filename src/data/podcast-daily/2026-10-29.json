@@ -2,10 +2,11 @@
  "date": "2026-10-29",
  "month": "2026-10",
  "weekday": "Thursday",
- "generated": "2026-12-03",
- "episodeCount": 5,
+ "generated": "2026-12-04",
+ "episodeCount": 6,
  "counts": {
   "aidb": 1,
+  "benji-ai-playground": 1,
   "mckinsey": 1,
   "no-priors": 1,
   "practical-ai": 1,
@@ -15,9 +16,10 @@
  "themes": [
   {
    "title": "Benchmark rankings reshuffled",
-   "body": "NLW explains Artificial Analysis's Intelligence Index V5, which for the first time builds most benchmarks on private datasets and weights four categories equally. Google's Gemini 4 Carbon scored 59, a 9-point jump that puts it ahead of Opus 5.5 in first, at $7.76 per task. NLW argues benchmarks are limited but important; critics note leaderboards run at max settings nobody uses in practice.",
+   "body": "NLW explains Artificial Analysis's Intelligence Index V5, which builds most benchmarks on private datasets. Google's Gemini 4 Carbon scored 59, a 9-point jump that puts it first, ahead of Opus 5.5. NLW argues benchmarks are limited but important; critics note leaderboards use max settings nobody runs. In a hands-on test, Benji shows NVIDIA's open-source Open-H3-Regenerate-2K, whose research page reports better results than the official 2K API.",
    "eps": [
-    "aidb/2026-10-29-the-ai-rankings-just-got-reshuffled"
+    "aidb/2026-10-29-the-ai-rankings-just-got-reshuffled",
+    "benji-ai-playground/2026-10-29-minimax-h3-video-to-2k-with-nvidia-open-h3-regenerate-2k-in-comfyui"
    ]
   },
   {
@@ -53,7 +55,7 @@
   }
  ],
  "whyItMatters": "Guardrails enforced in code rather than prompts, least-privilege access and AI-written deterministic tooling are emerging as the practical pattern for putting agents into enterprise workflows, while benchmark rankings move too fast to anchor model choices on their own.",
- "themesEpisodeCount": 5,
+ "themesEpisodeCount": 6,
  "episodes": [
   {
    "key": "aidb/2026-10-29-the-ai-rankings-just-got-reshuffled",
@@ -67,6 +69,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Google's Gemini 4 Carbon launch, Microsoft and Google cloud earnings with signs of a CapEx slowdown, and a broadening DOJ antitrust probe of Nvidia. The main episode explains Artificial Analysis's Intelligence Index V5, its shift to private and agentic benchmarks, the resulting reshuffled rankings and a widening open-weights gap.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-10-29-minimax-h3-video-to-2k-with-nvidia-open-h3-regenerate-2k-in-comfyui",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-10-29",
+   "slug": "minimax-h3-video-to-2k-with-nvidia-open-h3-regenerate-2k-in-comfyui",
+   "title": "MiniMax H3 Video to 2K With Nvidia Open-H3-Regenerate-2K In ComfyUI",
+   "url": "https://www.youtube.com/watch?v=eiJbJMFU52M",
+   "youtube": "https://www.youtube.com/watch?v=eiJbJMFU52M",
+   "guests": [],
+   "durationMin": 16,
+   "summary": "Benji introduces NVIDIA's open-source Open-H3-Regenerate-2K framework for regenerating low-resolution MiniMax H3 video at 2K in three steps, and shows which repo files work in ComfyUI. He compares his two-stage latent upscale method using Kijai's extracted rank-384 LoRA against the ComfyUI-Open-H3-Regenerate custom node path with the 12 GB LoRA, preferring the former, and covers SOL attention, the StreamRender VAE and the sharp curve branches LoRA.",
    "summarySource": "extraction",
    "partial": false
   },

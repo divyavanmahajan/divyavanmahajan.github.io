@@ -3199,7 +3199,38 @@
   "stratechery/2026-11-04-ai-on-the-ballot": "extraction",
   "stratechery/2026-11-16-obituaries": "extraction",
   "stratechery/2026-11-24-the-individual-exception": "extraction",
-  "stratechery/2026-11-30-agentic-commerce-and-cart-construction": "extraction"
+  "stratechery/2026-11-30-agentic-commerce-and-cart-construction": "extraction",
+  "benji-ai-playground/2026-09-01-minimax-h3-just-got-fast-ai-video-generate-in-comfyui": "extraction",
+  "benji-ai-playground/2026-09-04-video-deltanet-minimax-h3-in-comfyui-faster-base-model-without-losing": "extraction",
+  "benji-ai-playground/2026-09-08-minimax-h3-making-combat-fast-motion-scenes-with-local-ai": "extraction",
+  "benji-ai-playground/2026-09-12-minimax-h3-fix-blurry-faces-actually-by-segment-video-refinement-trick": "extraction",
+  "benji-ai-playground/2026-09-14-yue2-generate-full-songs-in-comfyui-locally-open-source-suno-alternati": "extraction",
+  "benji-ai-playground/2026-09-16-taomate-h3-comfyui-3-step-streaming-audio-video-ultra-fast": "extraction",
+  "benji-ai-playground/2026-09-20-make-ai-micro-dramas-from-script-to-video-locally-using-calliope-1-5": "extraction",
+  "benji-ai-playground/2026-09-21-qwen-image-2-1-release-text-to-image-and-image-edit-in-comfyui": "extraction",
+  "benji-ai-playground/2026-09-23-qwen-image-2-1-upscale-to-4k-without-upscaler-models": "extraction",
+  "benji-ai-playground/2026-09-28-minimax-h3-singularity-new-sampling-settings-for-fast-motion": "extraction",
+  "benji-ai-playground/2026-10-03-minimax-h3-swap-any-character-in-video-no-masking-need": "extraction",
+  "benji-ai-playground/2026-10-07-qwen-image-2-1-comfyui-new-play-turn-anime-into-realism": "extraction",
+  "benji-ai-playground/2026-10-10-minimax-h3-in-comfyui-3x-faster-with-veda-sparse-attention": "extraction",
+  "benji-ai-playground/2026-10-14-minimax-h3-local-ai-video-character-swap-lora-with-facial-expressions": "extraction",
+  "benji-ai-playground/2026-10-16-fishaudio-drama3-a-very-emotive-text-to-speech-model-running-locally": "extraction",
+  "benji-ai-playground/2026-10-18-flux-3-image-klein-in-comfyui-setup-and-test-against-qwen-image-2-1": "extraction",
+  "benji-ai-playground/2026-10-23-fibo-2-0-and-moss-image-in-comfyui-2-new-better-open-weight-image-mode": "extraction",
+  "benji-ai-playground/2026-10-26-minimax-h3-new-videotovideo-animation-pipeline-using-solarrenderer-fas": "extraction",
+  "benji-ai-playground/2026-10-29-minimax-h3-video-to-2k-with-nvidia-open-h3-regenerate-2k-in-comfyui": "extraction",
+  "benji-ai-playground/2026-11-02-minimax-h3-pika-h3-flex-nvidia-regen-2k-upscale-comfyui-walkthrough": "extraction",
+  "benji-ai-playground/2026-11-04-hy-nomas-video-world-model-in-comfyui-running-long-video-easily": "extraction",
+  "benji-ai-playground/2026-11-07-relayvsr-in-comfyui-a-fast-upscale-ai-video": "extraction",
+  "benji-ai-playground/2026-11-11-minimax-h3-image-release-sota-open-weights-model-you-can-run-locally": "extraction",
+  "benji-ai-playground/2026-11-16-minimax-h3-image-bounding-box-layout-custom-node-in-comfyui": "extraction",
+  "benji-ai-playground/2026-11-19-pan2-a-local-world-video-model-know-about-physics-try-it-in-comfyui": "extraction",
+  "benji-ai-playground/2026-11-23-minimax-h3-rediverse-bring-back-h3-turbo-model-like-full-steps-and-i-c": "extraction",
+  "benji-ai-playground/2026-11-25-inkling-2-mini-loop-transformer-local-test-3d-game-writing-and-math": "extraction",
+  "benji-ai-playground/2026-11-27-minimax-h3-pi-h3-in-comfyui-gen-without-a-vae-decoder-speed-vs-quality": "extraction",
+  "benji-ai-playground/2026-11-29-minimax-h3-super-resolution-create-ai-video-locally-is-not-difficult-a": "extraction",
+  "benji-ai-playground/2026-12-02-how-to-run-minimax-h3-turbo-fusion-in-comfyui": "extraction",
+  "benji-ai-playground/2026-12-04-qwen4-35b-a3b-agent-test-fully-local-using-dsh": "extraction"
  },
  "topics": {
   "machine-learning": {
@@ -3731,6 +3762,29 @@
       "kind": "concept",
       "central": 8,
       "mentions": 16
+     }
+    ]
+   },
+   "benji-ai-playground": {
+    "extractionEpisodes": 4,
+    "related": [
+     {
+      "name": "MiniMax H3",
+      "kind": "model",
+      "central": 2,
+      "mentions": 4
+     },
+     {
+      "name": "Video upscaling",
+      "kind": "concept",
+      "central": 2,
+      "mentions": 3
+     },
+     {
+      "name": "ComfyUI",
+      "kind": "product",
+      "central": 1,
+      "mentions": 3
      }
     ]
    },
@@ -4266,6 +4320,29 @@
       "mentions": 1
      }
     ]
+   },
+   "benji-ai-playground": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "ComfyUI-PAN2-PromptWriter",
+      "kind": "product",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "PAN 2",
+      "kind": "model",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Physics simulation",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
    }
   },
   "computer-vision": {
@@ -4425,6 +4502,29 @@
      {
       "name": "Marc Lore",
       "kind": "person",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
+   "benji-ai-playground": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "ComfyUI-H3-FaceRefine",
+      "kind": "product",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Face refinement",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "MiniMax H3",
+      "kind": "model",
       "central": 1,
       "mentions": 1
      }
@@ -4734,7 +4834,7 @@
     ]
    },
    "latent-space": {
-    "extractionEpisodes": 26,
+    "extractionEpisodes": 25,
     "related": [
      {
       "name": "Simon Willison",
@@ -6075,6 +6175,29 @@
      }
     ]
    },
+   "benji-ai-playground": {
+    "extractionEpisodes": 2,
+    "related": [
+     {
+      "name": "Agentic coding",
+      "kind": "concept",
+      "central": 2,
+      "mentions": 2
+     },
+     {
+      "name": "Inkling 2 Mini",
+      "kind": "model",
+      "central": 1,
+      "mentions": 2
+     },
+     {
+      "name": "AI agents",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
    "ai-daily-brief": {
     "extractionEpisodes": 57,
     "related": [
@@ -6516,6 +6639,29 @@
      }
     ]
    },
+   "benji-ai-playground": {
+    "extractionEpisodes": 2,
+    "related": [
+     {
+      "name": "ComfyUI-Hy-Nomas",
+      "kind": "product",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "ComfyUI-PAN2-PromptWriter",
+      "kind": "product",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Hy-Nomas",
+      "kind": "model",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
    "ai-daily-brief": {
     "extractionEpisodes": 7,
     "related": [
@@ -6789,6 +6935,29 @@
      {
       "name": "AI cybersecurity",
       "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
+   "benji-ai-playground": {
+    "extractionEpisodes": 2,
+    "related": [
+     {
+      "name": "MiniMax H3",
+      "kind": "model",
+      "central": 2,
+      "mentions": 2
+     },
+     {
+      "name": "FastVideo",
+      "kind": "organization",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "FastVideo H3",
+      "kind": "model",
       "central": 1,
       "mentions": 1
      }
@@ -7654,7 +7823,7 @@
   },
   "open-weight-models": {
    "practical-ai": {
-    "extractionEpisodes": 54,
+    "extractionEpisodes": 52,
     "related": [
      {
       "name": "Model deployment",
@@ -7883,6 +8052,29 @@
      }
     ]
    },
+   "benji-ai-playground": {
+    "extractionEpisodes": 10,
+    "related": [
+     {
+      "name": "MiniMax H3",
+      "kind": "model",
+      "central": 5,
+      "mentions": 6
+     },
+     {
+      "name": "Image editing",
+      "kind": "concept",
+      "central": 3,
+      "mentions": 4
+     },
+     {
+      "name": "Qwen Image 2.1",
+      "kind": "model",
+      "central": 2,
+      "mentions": 3
+     }
+    ]
+   },
    "ai-daily-brief": {
     "extractionEpisodes": 51,
     "related": [
@@ -8019,6 +8211,29 @@
       "name": "Cartesia",
       "kind": "company",
       "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
+   "benji-ai-playground": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "ComfyUI-Drama3",
+      "kind": "product",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Drama 3",
+      "kind": "model",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "ComfyUI",
+      "kind": "product",
+      "central": 0,
       "mentions": 1
      }
     ]
@@ -9460,6 +9675,29 @@
       "mentions": 9
      }
     ]
+   },
+   "benji-ai-playground": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "ComfyUI-Hy-Nomas",
+      "kind": "product",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Hy-Nomas",
+      "kind": "model",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Long video generation",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
    }
   },
   "interpretability": {
@@ -9650,13 +9888,13 @@
     ]
    },
    "latent-space": {
-    "extractionEpisodes": 76,
+    "extractionEpisodes": 75,
     "related": [
      {
       "name": "Model evaluation",
       "kind": "concept",
-      "central": 8,
-      "mentions": 20
+      "central": 7,
+      "mentions": 19
      },
      {
       "name": "AI agents",
@@ -9896,6 +10134,29 @@
      },
      {
       "name": "AI anthropomorphism",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
+   "benji-ai-playground": {
+    "extractionEpisodes": 2,
+    "related": [
+     {
+      "name": "Benchmarks",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 2
+     },
+     {
+      "name": "Inkling 2 Mini",
+      "kind": "model",
+      "central": 1,
+      "mentions": 2
+     },
+     {
+      "name": "AI agents",
       "kind": "concept",
       "central": 1,
       "mentions": 1
@@ -10994,13 +11255,13 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 26,
+    "extractionEpisodes": 25,
     "related": [
      {
       "name": "AI and jobs",
       "kind": "concept",
       "central": 7,
-      "mentions": 11
+      "mentions": 10
      },
      {
       "name": "Emad Mostaque",
@@ -11059,6 +11320,29 @@
       "kind": "concept",
       "central": 2,
       "mentions": 3
+     }
+    ]
+   },
+   "benji-ai-playground": {
+    "extractionEpisodes": 4,
+    "related": [
+     {
+      "name": "MiniMax H3",
+      "kind": "model",
+      "central": 2,
+      "mentions": 3
+     },
+     {
+      "name": "MiniMax H3 Singularity",
+      "kind": "model",
+      "central": 2,
+      "mentions": 2
+     },
+     {
+      "name": "LoRA",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 2
      }
     ]
    },
@@ -11343,7 +11627,7 @@
   },
   "generative-media": {
    "practical-ai": {
-    "extractionEpisodes": 8,
+    "extractionEpisodes": 10,
     "related": [
      {
       "name": "Video generation",
@@ -11366,7 +11650,7 @@
     ]
    },
    "latent-space": {
-    "extractionEpisodes": 16,
+    "extractionEpisodes": 20,
     "related": [
      {
       "name": "Video generation",
@@ -11375,13 +11659,13 @@
       "mentions": 3
      },
      {
-      "name": "AI agents",
+      "name": "Model evaluation",
       "kind": "concept",
-      "central": 1,
-      "mentions": 2
+      "central": 2,
+      "mentions": 6
      },
      {
-      "name": "AI for science",
+      "name": "AI agents",
       "kind": "concept",
       "central": 1,
       "mentions": 2
@@ -11389,7 +11673,7 @@
     ]
    },
    "cognitive-revolution": {
-    "extractionEpisodes": 13,
+    "extractionEpisodes": 14,
     "related": [
      {
       "name": "Open-weight models",
@@ -11398,13 +11682,13 @@
       "mentions": 4
      },
      {
-      "name": "AI agents",
-      "kind": "concept",
+      "name": "Runway",
+      "kind": "company",
       "central": 1,
-      "mentions": 2
+      "mentions": 3
      },
      {
-      "name": "Mechanistic interpretability",
+      "name": "AI agents",
       "kind": "concept",
       "central": 1,
       "mentions": 2
@@ -11458,7 +11742,7 @@
     ]
    },
    "no-priors": {
-    "extractionEpisodes": 8,
+    "extractionEpisodes": 10,
     "related": [
      {
       "name": "Dylan Field",
@@ -11467,14 +11751,14 @@
       "mentions": 2
      },
      {
-      "name": "Andrej Karpathy",
-      "kind": "person",
-      "central": 1,
-      "mentions": 2
-     },
-     {
       "name": "Model evaluation",
       "kind": "concept",
+      "central": 1,
+      "mentions": 3
+     },
+     {
+      "name": "Andrej Karpathy",
+      "kind": "person",
       "central": 1,
       "mentions": 2
      }
@@ -11504,8 +11788,14 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 4,
+    "extractionEpisodes": 5,
     "related": [
+     {
+      "name": "AI and jobs",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 2
+     },
      {
       "name": "Data centers and power",
       "kind": "concept",
@@ -11517,12 +11807,6 @@
       "kind": "concept",
       "central": 1,
       "mentions": 2
-     },
-     {
-      "name": "1X Technologies",
-      "kind": "company",
-      "central": 1,
-      "mentions": 1
      }
     ]
    },
@@ -11546,6 +11830,29 @@
       "kind": "concept",
       "central": 1,
       "mentions": 2
+     }
+    ]
+   },
+   "benji-ai-playground": {
+    "extractionEpisodes": 29,
+    "related": [
+     {
+      "name": "Qwen Image 2.1",
+      "kind": "model",
+      "central": 4,
+      "mentions": 8
+     },
+     {
+      "name": "Inference speed",
+      "kind": "concept",
+      "central": 3,
+      "mentions": 4
+     },
+     {
+      "name": "Model distillation",
+      "kind": "concept",
+      "central": 2,
+      "mentions": 7
      }
     ]
    },

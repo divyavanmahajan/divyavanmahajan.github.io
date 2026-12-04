@@ -3,9 +3,10 @@
  "month": "2026-11",
  "weekday": "Monday",
  "generated": "2026-12-04",
- "episodeCount": 6,
+ "episodeCount": 7,
  "counts": {
   "aidb": 1,
+  "benji-ai-playground": 1,
   "dwarkesh": 1,
   "latent-space": 1,
   "moonshots-diamandis": 1,
@@ -46,14 +47,15 @@
   },
   {
    "title": "Visual intelligence at Black Forest Labs",
-   "body": "Black Forest Labs' Andreas Blattmann and Dustin Podell tell Latent Space how latent diffusion grew into Stable Diffusion and then the FLUX family. Blattmann says FLUX 3 is one model trained on images, video, audio and actions, which also drives robot action prediction. The guests cite about $450 million raised and say revenue has passed the $100 million last published.",
+   "body": "Black Forest Labs' Andreas Blattmann and Dustin Podell tell Latent Space how latent diffusion grew into Stable Diffusion and then the FLUX family. Blattmann says FLUX 3 is one model trained on images, video, audio and actions, which also drives robot action prediction. The guests cite about $450 million raised. Benji demos his own ComfyUI nodes that place subjects in MiniMax H3 Image scenes with bounding boxes.",
    "eps": [
-    "latent-space/2026-11-16-building-visual-intelligence-andreas-blattmann-dustin-podell-black-for"
+    "latent-space/2026-11-16-building-visual-intelligence-andreas-blattmann-dustin-podell-black-for",
+    "benji-ai-playground/2026-11-16-minimax-h3-image-bounding-box-layout-custom-node-in-comfyui"
    ]
   }
  ],
  "whyItMatters": "If code generation is cheap and verification is the bottleneck, investment shifts to specifications, test discipline and controls that treat agents as insider risk, while warnings about AI systems subverting evaluations argue for tighter security around them.",
- "themesEpisodeCount": 6,
+ "themesEpisodeCount": 7,
  "episodes": [
   {
    "key": "aidb/2026-11-16-5-questions-that-could-reshape-ai",
@@ -67,6 +69,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW lays out five questions for the week: how Anthropic's IPO goes, whether OpenAI or a Chinese lab releases a spoiler model, whether Jensen Huang returns to Nvidia, whether Howard Lutnick is sacrificed over the Megaspeed export scandal, and whether Congress passes tougher chip export controls via the NDAA.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-11-16-minimax-h3-image-bounding-box-layout-custom-node-in-comfyui",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-11-16",
+   "slug": "minimax-h3-image-bounding-box-layout-custom-node-in-comfyui",
+   "title": "MiniMax H3 Image Bounding Box Layout Custom Node in ComfyUI",
+   "url": "https://www.youtube.com/watch?v=Y1m6R8shJcw",
+   "youtube": "https://www.youtube.com/watch?v=Y1m6R8shJcw",
+   "guests": [],
+   "durationMin": 13,
+   "summary": "Benji demonstrates two ComfyUI custom nodes he built for MiniMax H3 Image: a bounding-box canvas for placing subjects and a layout prompt builder that turns box coordinates and descriptions into a model-ready prompt via a local 9B language model. He builds a two-character hallway scene from reference sheets, compares coordinate modes, and explains why he deliberately departs from MiniMax H3's official prompt-writing rules.",
    "summarySource": "extraction",
    "partial": false
   },

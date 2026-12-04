@@ -3,8 +3,9 @@
  "month": "2026-12",
  "weekday": "Friday",
  "generated": "2026-12-04",
- "episodeCount": 1,
+ "episodeCount": 2,
  "counts": {
+  "benji-ai-playground": 1,
   "latent-space": 1
  },
  "headline": "Latent Space marked the Grok Bot 1.0 launch with Lauren Tan and Matt Palmer of SpaceXSI, formerly Cursor, who described bots that work as multiplayer, proactive teammates.",
@@ -22,11 +23,33 @@
    "eps": [
     "latent-space/2026-12-04-deep-dive-on-grok-bot-1-0-lauren-tan-matt-palmer-spacexsi"
    ]
+  },
+  {
+   "title": "Qwen4 35B A3B tested locally",
+   "body": "Benji reviews Qwen's self-reported benchmarks for Qwen4 35B A3B, the first open-weight Qwen4 model. Nine of the 12 tests are agent, software or professional work, with the biggest gains over Qwen3.8 27B on Terminal Bench and Deep SWE. Run locally on a DGX Spark, it one-shot a WebGL landing page in 25 minutes; he calls it fit for daily and agentic tasks but not top-tier.",
+   "eps": [
+    "benji-ai-playground/2026-12-04-qwen4-35b-a3b-agent-test-fully-local-using-dsh"
+   ]
   }
  ],
  "whyItMatters": "As agents move into shared team channels, identity, permissions and social context become design problems, so architects should plan how bots are connected to company data and how they behave among many users.",
- "themesEpisodeCount": 1,
+ "themesEpisodeCount": 2,
  "episodes": [
+  {
+   "key": "benji-ai-playground/2026-12-04-qwen4-35b-a3b-agent-test-fully-local-using-dsh",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-12-04",
+   "slug": "qwen4-35b-a3b-agent-test-fully-local-using-dsh",
+   "title": "Qwen4 35B A3B Agent Test Fully Local Using DSH",
+   "url": "https://www.youtube.com/watch?v=wG5R7PXfJPc",
+   "youtube": "https://www.youtube.com/watch?v=wG5R7PXfJPc",
+   "guests": [],
+   "durationMin": 12,
+   "summary": "Benji reviews Qwen's self-reported benchmarks for Qwen4 35B A3B, the first open-weight Qwen4 model, against Qwen3.8 27B and Flash Next, and explains its hybrid attention architecture. He then runs it locally on a DGX Spark with a modified Basalt engine and DeepSeek Harness to one-shot a WebGL landing page for his DocIndex project, concluding it suits daily and agentic tasks but is not production-grade or top-tier.",
+   "summarySource": "extraction",
+   "partial": false
+  },
   {
    "key": "latent-space/2026-12-04-deep-dive-on-grok-bot-1-0-lauren-tan-matt-palmer-spacexsi",
    "show": "latent-space",

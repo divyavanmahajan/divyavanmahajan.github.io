@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "episodeCount": 1,
+ "episodeCount": 2,
  "headline": "Latent Space marked the Grok Bot 1.0 launch with Lauren Tan and Matt Palmer of SpaceXSI, formerly Cursor, who described bots that work as multiplayer, proactive teammates.",
  "themes": [
   {
@@ -12,6 +12,11 @@
    "title": "Multiplayer is hard for models",
    "body": "Tan argues multiplayer is the next step for assistants, placing them in Slack or Teams, but says models do not understand identity or social cues well, which trips them up there. She connects her bots to everything from calendar to bank account and runs 10 or 15 that talk to each other. swyx calls the team an agent lab on top of a model lab.",
    "eps": ["latent-space/2026-12-04"]
+  },
+  {
+   "title": "Qwen4 35B A3B tested locally",
+   "body": "Benji reviews Qwen's self-reported benchmarks for Qwen4 35B A3B, the first open-weight Qwen4 model. Nine of the 12 tests are agent, software or professional work, with the biggest gains over Qwen3.8 27B on Terminal Bench and Deep SWE. Run locally on a DGX Spark, it one-shot a WebGL landing page in 25 minutes; he calls it fit for daily and agentic tasks but not top-tier.",
+   "eps": ["benji-ai-playground/2026-12-04"]
   }
  ],
  "whyItMatters": "As agents move into shared team channels, identity, permissions and social context become design problems, so architects should plan how bots are connected to company data and how they behave among many users."

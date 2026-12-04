@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "episodeCount": 3,
+ "episodeCount": 4,
  "headline": "Amazon's return to frontier models led the day: NLW covered Ergo, a 1.1-trillion-parameter open-weight model announced by Jeff Bezos. Moonshots turned to AI and cybersecurity and Dario Amodei's call for slowdowns, while Ramp's CTO explained how the fintech built its own agent tooling.",
  "themes": [
   {
@@ -22,6 +22,11 @@
    "title": "The money and hardware behind AI",
    "body": "NLW cites The Information: OpenAI expects to burn $45 billion this year on $35 billion of revenue and forecasts another $40 billion in losses next year. On Moonshots, Diamandis says the FCC authorized SpaceX to launch a million Starmind orbital data centers by 2040, and Blundin claims that fleet would hold 30 times the compute of every computer on Earth.",
    "eps": ["aidb/2026-12-02", "moonshots-diamandis/2026-12-02"]
+  },
+  {
+   "title": "Faster local video generation",
+   "body": "Benji tests LightX2V's MiniMax H3 Turbo Fusion LoRA in a ComfyUI reference-to-video workflow. It fuses LightX2V's distillation checkpoint with Pika's Ref2VA Flex adapter and Larry's Turbo V4 LoRA. Compared with older turbo LoRAs, which he says gave stiff camera motion and blurry or pixelated texture, he finds better camera motion, texture and prompt adherence, with less pixelation on hair and small particles.",
+   "eps": ["benji-ai-playground/2026-12-02"]
   }
  ],
  "whyItMatters": "A credible US open-weight model from a hyperscaler widens the options for teams that want fine-tuning and data control, and Ramp shows that routing, cost visibility and managed agent platforms are becoming core internal infrastructure rather than experiments."

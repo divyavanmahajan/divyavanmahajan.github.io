@@ -2,10 +2,11 @@
  "date": "2026-11-29",
  "month": "2026-11",
  "weekday": "Sunday",
- "generated": "2026-11-30",
- "episodeCount": 2,
+ "generated": "2026-12-04",
+ "episodeCount": 3,
  "counts": {
   "aidb": 1,
+  "benji-ai-playground": 1,
   "turing-post": 1
  },
  "headline": "NLW surveyed the personal software people are building with AI, finding that six of 14 cases were home-built CRMs. On Turing Post, Google DeepMind's Alex Imas argued that coders are becoming managers of agents and that demand for them is still rising.",
@@ -31,10 +32,17 @@
    "eps": [
     "turing-post/2026-11-29-what-does-ai-abundance-actually-mean-google-deepmind-s-alex-imas-on-jo"
    ]
+  },
+  {
+   "title": "Local AI video upscaling",
+   "body": "Benji tests Kandinsky SR 2.0 through ComfyUI custom nodes, upscaling MiniMax H3 video clips to 2K and comparing them with Relay VSR, which runs natively in ComfyUI. He found Relay VSR slightly sharper with more face detail but more aggressive on edges, and the distilled Kandinsky video model similarly fast. He argues source footage below about 720p cannot be rescued by any upscaler.",
+   "eps": [
+    "benji-ai-playground/2026-11-29-minimax-h3-super-resolution-create-ai-video-locally-is-not-difficult-a"
+   ]
   }
  ],
  "whyItMatters": "As teams build their own tools and agents on shared systems such as CRMs and code bases, technology leaders should decide which agents serve individuals and which tend shared assets, and govern the shared ones like any other enterprise system.",
- "themesEpisodeCount": 2,
+ "themesEpisodeCount": 3,
  "episodes": [
   {
    "key": "aidb/2026-11-29-the-personal-software-people-are-actually-building-with-ai",
@@ -48,6 +56,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW revisits whether people will use AI to build custom personal software, using Nicholas Sherrier's butler-versus-gardener agent framework. He surveys about 14 examples, many of them self-built CRMs, and covers problems with speed, maintenance, sharing, cost and security. He concludes SaaS will persist but custom software experimentation by individuals and small teams will flourish.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-11-29-minimax-h3-super-resolution-create-ai-video-locally-is-not-difficult-a",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-11-29",
+   "slug": "minimax-h3-super-resolution-create-ai-video-locally-is-not-difficult-a",
+   "title": "Minimax H3 + Super Resolution Create AI Video Locally Is Not Difficult Anymore!",
+   "url": "https://www.youtube.com/watch?v=ARioN1kwRIc",
+   "youtube": "https://www.youtube.com/watch?v=ARioN1kwRIc",
+   "guests": [],
+   "durationMin": 12,
+   "summary": "Benji tests Kandinsky SR 2.0 (Video SR 2.0 and Image SR 2.0) through the ComfyUI-KandinskySR custom nodes, upscaling MiniMax H3 video clips and comparing them side by side with Relay VSR. He also upscales a deliberately low-resolution 480p MiniMax H3 image to 2K and 4K and argues that source footage below about 720p cannot be rescued by any upscaler.",
    "summarySource": "extraction",
    "partial": false
   },

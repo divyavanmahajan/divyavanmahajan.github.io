@@ -1,6 +1,6 @@
 {
   "period": "2026-10",
-  "episodeCount": 91,
+  "episodeCount": 100,
   "headline": "October was dominated by Anthropic's IPO filing and the money questions around it, from a 400-page S-1 to neocloud distress and GPU credit. Underneath, AI agents moved onto both sides of the ledger: finding vulnerabilities, producing mathematical results and running whole companies.",
   "themes": [
     {
@@ -74,7 +74,7 @@
     },
     {
       "title": "Frontier releases and how to judge them",
-      "body": "Google's Gemini 4 Argon arrived with strong knowledge-work benchmarks but harness-dependent coding results, and Meta's Muse Wonder posted strong scores to mixed user reception. Artificial Analysis's Intelligence Index V5 moved to private, agentic benchmarks and reshuffled the rankings. NLW argues personality is becoming a competitive axis, Nufar Gaspar shows how to build a blind-scored personal benchmark, and Anthropic's Katelyn Lesse and Angela Jiang discuss the Opus 5.5 launch. Ksenia Se tested TypeSafe AI's Jev decision model with Codex, citing early uses at Vercel and OpenCode.",
+      "body": "Google's Gemini 4 Argon showed strong knowledge-work benchmarks but harness-dependent coding, and Meta's Muse Wonder drew mixed user reception despite strong scores. Artificial Analysis's Intelligence Index V5 moved to private, agentic benchmarks, reshuffling rankings. NLW argues personality is now a competitive axis, Nufar Gaspar shows how to build blind-scored personal benchmarks, and Anthropic's Katelyn Lesse and Angela Jiang discuss the Opus 5.5 launch. Ksenia Se tested TypeSafe AI's Jev decision model with Codex, citing early uses at Vercel and OpenCode. Benji tests Flux 3 Image Klein against Qwen Image 2.1.",
       "eps": [
         "aidb/2026-10-01",
         "aidb/2026-10-14",
@@ -84,12 +84,13 @@
         "aidb/2026-10-20",
         "turing-post/2026-10-05",
         "latent-space/2026-10-27",
-        "cognitive-revolution/2026-10-31"
+        "cognitive-revolution/2026-10-31",
+        "benji-ai-playground/2026-10-18-flux-3-image-klein-in-co"
       ]
     },
     {
       "title": "Open weights and owned intelligence",
-      "body": "ReflectionAI's Misha Laskin launched Beam, a 500B-parameter open-weight reasoning model, and describes enterprises moving from renting to owning intelligence. NLW covers sovereignty arguments from Alex Karp and Satya Nadella, and calls Microsoft's MAI Base 2 and Meta's Muse Spark Open overlooked options on cost and sovereignty. NVIDIA's Ming-Yu Liu explains why the company promotes open models, and George Kurtz sees enterprises moving to open weights. Artificial Analysis still reports a widening open-weights gap, and the AI:AM hosts debate keeping dangerous capabilities out of open models.",
+      "body": "ReflectionAI's Misha Laskin launched Beam, a 500B-parameter open-weight reasoning model, and describes enterprises moving from renting to owning intelligence. NLW covers sovereignty arguments from Alex Karp and Satya Nadella and calls Microsoft's MAI Base 2 and Meta's Muse Spark Open overlooked options. NVIDIA's Ming-Yu Liu explains why NVIDIA promotes open models. Artificial Analysis reports a widening open-weights gap, and the AI:AM hosts debate keeping dangerous capabilities out of open models. Benji runs Fish Audio's Drama 3, Fibo 2.0, MOSS Image and Qwen Image 2.1 locally in ComfyUI.",
       "eps": [
         "no-priors/2026-10-09",
         "aidb/2026-10-05",
@@ -97,12 +98,15 @@
         "practical-ai/2026-10-01",
         "no-priors/2026-10-22",
         "aidb/2026-10-29",
-        "cognitive-revolution/2026-10-31"
+        "cognitive-revolution/2026-10-31",
+        "benji-ai-playground/2026-10-16-fishaudio-drama3-a-very-",
+        "benji-ai-playground/2026-10-23-fibo-2-0-and-moss-image-",
+        "benji-ai-playground/2026-10-07-qwen-image-2-1-comfyui-n"
       ]
     },
     {
       "title": "Compute markets and chip supply",
-      "body": "SF Compute's Evan Conrad argues credit is the AI bottleneck and explains why Nvidia and the clouds can't run a neutral compute exchange. Modal's Erik Bernhardsson buys GPU capacity across about 25 clouds amid long-term 'rectangular' contracts, and Silicon Data's Steve Ho says hyperscalers charge 2-3x more. Fractile's Walter Goodwin says memory bandwidth limits fast long-running agents. Intel CTO Pushkar Ranade tells Dwarkesh that tool supply limits the response to AI chip demand, while Microsoft and Google earnings show signs of a CapEx slowdown.",
+      "body": "SF Compute's Evan Conrad calls credit the AI bottleneck and says Nvidia and the clouds can't run a neutral compute exchange. Modal's Erik Bernhardsson buys GPU capacity across about 25 clouds amid long-term 'rectangular' contracts, and Silicon Data's Steve Ho says hyperscalers charge 2-3x more. Fractile's Walter Goodwin says memory bandwidth limits fast long-running agents, and Benji finds Veda sparse attention speeds MiniMax H3 renders. Intel CTO Pushkar Ranade tells Dwarkesh tool supply limits the response to AI chip demand, while Microsoft and Google earnings hint at a CapEx slowdown.",
       "eps": [
         "cognitive-revolution/2026-10-24",
         "latent-space/2026-10-20",
@@ -112,7 +116,8 @@
         "dwarkesh/2026-10-22",
         "aidb/2026-10-29",
         "aidb/2026-10-11",
-        "moonshots-diamandis/2026-10-23-spacexs-ai-business"
+        "moonshots-diamandis/2026-10-23-spacexs-ai-business",
+        "benji-ai-playground/2026-10-10-minimax-h3-in-comfyui-3x"
       ]
     },
     {
@@ -148,7 +153,7 @@
     },
     {
       "title": "World models and physical AI",
-      "body": "Google DeepMind's Keerthana Gopalakrishnan describes Gemini Robotics 2, a three-model stack with whole-body humanoid control. Dyna Robotics' Jason Ma presents Dyna-2, a world action model pretrained on over a million hours of data and deployed at Din Tai Fung and Best Western. NVIDIA's Ming-Yu Liu calls Cosmos 3 an omni model but says robots are not yet commercially ready. Peter Norvig tells Turing Post that language models are already world models, disagreeing with Yann LeCun, and NLW examines Genie 4's real-time world generation.",
+      "body": "DeepMind's Keerthana Gopalakrishnan describes Gemini Robotics 2, a three-model stack with whole-body humanoid control. Dyna Robotics' Jason Ma presents Dyna-2, a world action model pretrained on over a million hours and deployed at Din Tai Fung and Best Western. NVIDIA's Ming-Yu Liu calls Cosmos 3 an omni model but says robots are not yet commercially ready. Peter Norvig tells Turing Post that language models are already world models, against Yann LeCun, and NLW examines Genie 4's real-time world generation. Benji tests MiniMax H3 character swap, video-to-video and 2K regeneration pipelines.",
       "eps": [
         "cognitive-revolution/2026-10-03",
         "latent-space/2026-10-13",
@@ -157,7 +162,11 @@
         "turing-post/2026-10-06",
         "aidb/2026-10-28",
         "moonshots-diamandis/2026-10-05-google-xs-astro-teller",
-        "moonshots-diamandis/2026-10-17-flying-tesla-car"
+        "moonshots-diamandis/2026-10-17-flying-tesla-car",
+        "benji-ai-playground/2026-10-03-minimax-h3-swap-any-char",
+        "benji-ai-playground/2026-10-14-minimax-h3-local-ai-vide",
+        "benji-ai-playground/2026-10-26-minimax-h3-new-videotovi",
+        "benji-ai-playground/2026-10-29-minimax-h3-video-to-2k-w"
       ]
     }
   ],

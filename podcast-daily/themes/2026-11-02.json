@@ -1,7 +1,7 @@
 {
  "date": "2026-11-02",
- "episodeCount": 2,
- "headline": "Quality of AI-assisted work ran through both shows: on The AI Daily Brief, Nufar laid out how to stop producing AI slop, while Legora CTO Jacob Lauritzen told Latent Space how his legal AI company runs evals without ever seeing its customers' confidential data.",
+ "episodeCount": 3,
+ "headline": "Quality of AI-assisted work ran through two of the day's shows: on The AI Daily Brief, Nufar laid out how to stop producing AI slop, while Legora CTO Jacob Lauritzen told Latent Space how his legal AI company runs evals without ever seeing its customers' confidential data.",
  "themes": [
   {
    "title": "Fighting AI slop at work",
@@ -17,6 +17,11 @@
    "title": "Human judgment as the premium",
    "body": "Nufar predicts handmade work will become premium, with people paying more for a human fingerprint, and NLW describes how he splits human and AI roles on his new show How We Got Here. Lauritzen makes a related point about workflow design: Legora's Tabular Review runs the first 10 rows first so users can check and iterate before running at scale.",
    "eps": ["aidb/2026-11-02", "latent-space/2026-11-02"]
+  },
+  {
+   "title": "Local AI video tests",
+   "body": "Benji tests Pika's H3 Flex fine-tune of MiniMax H3 in ComfyUI. He says Pika distilled the sampler from 50 steps to six, so a 5-second clip finishes in about a minute on a single card. Side by side, he prefers the LightX2V turbo LoRA for talking scenes, uses split-sigma sampling for action, and prefers a latent upscale to 1080p over NVIDIA Regenerate 2K.",
+   "eps": ["benji-ai-playground/2026-11-02-minimax-h3-pika-h3-flex-"]
   }
  ],
  "whyItMatters": "Evaluating AI output is now core engineering work: teams need review checkpoints before scaling, per-task model evals that catch regressions, and ways to test against sensitive data they cannot inspect."

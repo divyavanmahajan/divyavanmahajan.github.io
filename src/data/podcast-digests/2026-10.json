@@ -4,13 +4,14 @@
  "end": "2026-10-31",
  "inProgress": false,
  "generated": "2026-12-04",
- "episodeCount": 91,
+ "episodeCount": 100,
  "counts": {
   "cognitive-revolution": 11,
   "latent-space": 12,
   "moonshots-diamandis": 10,
   "aidb": 26,
   "dwarkesh": 3,
+  "benji-ai-playground": 9,
   "mckinsey": 4,
   "no-priors": 6,
   "practical-ai": 5,
@@ -92,7 +93,7 @@
   },
   {
    "title": "Frontier releases and how to judge them",
-   "body": "Google's Gemini 4 Argon arrived with strong knowledge-work benchmarks but harness-dependent coding results, and Meta's Muse Wonder posted strong scores to mixed user reception. Artificial Analysis's Intelligence Index V5 moved to private, agentic benchmarks and reshuffled the rankings. NLW argues personality is becoming a competitive axis, Nufar Gaspar shows how to build a blind-scored personal benchmark, and Anthropic's Katelyn Lesse and Angela Jiang discuss the Opus 5.5 launch. Ksenia Se tested TypeSafe AI's Jev decision model with Codex, citing early uses at Vercel and OpenCode.",
+   "body": "Google's Gemini 4 Argon showed strong knowledge-work benchmarks but harness-dependent coding, and Meta's Muse Wonder drew mixed user reception despite strong scores. Artificial Analysis's Intelligence Index V5 moved to private, agentic benchmarks, reshuffling rankings. NLW argues personality is now a competitive axis, Nufar Gaspar shows how to build blind-scored personal benchmarks, and Anthropic's Katelyn Lesse and Angela Jiang discuss the Opus 5.5 launch. Ksenia Se tested TypeSafe AI's Jev decision model with Codex, citing early uses at Vercel and OpenCode. Benji tests Flux 3 Image Klein against Qwen Image 2.1.",
    "eps": [
     "aidb/2026-10-01-gemini-4-argon-sonnet-55-and-what-matters-with-ai-models",
     "aidb/2026-10-14-what-gemini-4-argon-is-actually-good-for",
@@ -102,12 +103,13 @@
     "aidb/2026-10-20-why-ai-companies-are-betting-personality-beats-intelligence",
     "turing-post/2026-10-05-is-jev-what-ai-has-been-missing-i-tested-it",
     "latent-space/2026-10-27-how-anthropic-ships-the-1-llm-in-the-world-safely-separating-the-brain",
-    "cognitive-revolution/2026-10-31-ai-am-carbon-in-the-arena-mistral-s-le-chonk-the-agent-run-economy-fer"
+    "cognitive-revolution/2026-10-31-ai-am-carbon-in-the-arena-mistral-s-le-chonk-the-agent-run-economy-fer",
+    "benji-ai-playground/2026-10-18-flux-3-image-klein-in-comfyui-setup-and-test-against-qwen-image-2-1"
    ]
   },
   {
    "title": "Open weights and owned intelligence",
-   "body": "ReflectionAI's Misha Laskin launched Beam, a 500B-parameter open-weight reasoning model, and describes enterprises moving from renting to owning intelligence. NLW covers sovereignty arguments from Alex Karp and Satya Nadella, and calls Microsoft's MAI Base 2 and Meta's Muse Spark Open overlooked options on cost and sovereignty. NVIDIA's Ming-Yu Liu explains why the company promotes open models, and George Kurtz sees enterprises moving to open weights. Artificial Analysis still reports a widening open-weights gap, and the AI:AM hosts debate keeping dangerous capabilities out of open models.",
+   "body": "ReflectionAI's Misha Laskin launched Beam, a 500B-parameter open-weight reasoning model, and describes enterprises moving from renting to owning intelligence. NLW covers sovereignty arguments from Alex Karp and Satya Nadella and calls Microsoft's MAI Base 2 and Meta's Muse Spark Open overlooked options. NVIDIA's Ming-Yu Liu explains why NVIDIA promotes open models. Artificial Analysis reports a widening open-weights gap, and the AI:AM hosts debate keeping dangerous capabilities out of open models. Benji runs Fish Audio's Drama 3, Fibo 2.0, MOSS Image and Qwen Image 2.1 locally in ComfyUI.",
    "eps": [
     "no-priors/2026-10-09-beam-the-great-american-open-model-with-reflectionai-co-founder-and-ce",
     "aidb/2026-10-05-why-companies-want-ai-they-can-own",
@@ -115,12 +117,15 @@
     "practical-ai/2026-10-01-open-models-and-the-future-of-physical-ai-with-nvidia",
     "no-priors/2026-10-22-the-new-apex-predator-crowdstrike-ceo-george-kurtz-on-adversaries-arme",
     "aidb/2026-10-29-the-ai-rankings-just-got-reshuffled",
-    "cognitive-revolution/2026-10-31-ai-am-carbon-in-the-arena-mistral-s-le-chonk-the-agent-run-economy-fer"
+    "cognitive-revolution/2026-10-31-ai-am-carbon-in-the-arena-mistral-s-le-chonk-the-agent-run-economy-fer",
+    "benji-ai-playground/2026-10-16-fishaudio-drama3-a-very-emotive-text-to-speech-model-running-locally",
+    "benji-ai-playground/2026-10-23-fibo-2-0-and-moss-image-in-comfyui-2-new-better-open-weight-image-mode",
+    "benji-ai-playground/2026-10-07-qwen-image-2-1-comfyui-new-play-turn-anime-into-realism"
    ]
   },
   {
    "title": "Compute markets and chip supply",
-   "body": "SF Compute's Evan Conrad argues credit is the AI bottleneck and explains why Nvidia and the clouds can't run a neutral compute exchange. Modal's Erik Bernhardsson buys GPU capacity across about 25 clouds amid long-term 'rectangular' contracts, and Silicon Data's Steve Ho says hyperscalers charge 2-3x more. Fractile's Walter Goodwin says memory bandwidth limits fast long-running agents. Intel CTO Pushkar Ranade tells Dwarkesh that tool supply limits the response to AI chip demand, while Microsoft and Google earnings show signs of a CapEx slowdown.",
+   "body": "SF Compute's Evan Conrad calls credit the AI bottleneck and says Nvidia and the clouds can't run a neutral compute exchange. Modal's Erik Bernhardsson buys GPU capacity across about 25 clouds amid long-term 'rectangular' contracts, and Silicon Data's Steve Ho says hyperscalers charge 2-3x more. Fractile's Walter Goodwin says memory bandwidth limits fast long-running agents, and Benji finds Veda sparse attention speeds MiniMax H3 renders. Intel CTO Pushkar Ranade tells Dwarkesh tool supply limits the response to AI chip demand, while Microsoft and Google earnings hint at a CapEx slowdown.",
    "eps": [
     "cognitive-revolution/2026-10-24-ai-am-highlights-clean-neurons-black-october-the-gpu-credit-crunch-and",
     "latent-space/2026-10-20-the-programmable-data-center-evan-conrad-sf-compute",
@@ -130,7 +135,8 @@
     "dwarkesh/2026-10-22-what-will-computer-chips-look-like-in-2045",
     "aidb/2026-10-29-the-ai-rankings-just-got-reshuffled",
     "aidb/2026-10-11-the-5-debates-shaping-ai",
-    "moonshots-diamandis/2026-10-23-spacexs-ai-business-up-830-openai-agents-lie-and-startup-turns-mercury"
+    "moonshots-diamandis/2026-10-23-spacexs-ai-business-up-830-openai-agents-lie-and-startup-turns-mercury",
+    "benji-ai-playground/2026-10-10-minimax-h3-in-comfyui-3x-faster-with-veda-sparse-attention"
    ]
   },
   {
@@ -166,7 +172,7 @@
   },
   {
    "title": "World models and physical AI",
-   "body": "Google DeepMind's Keerthana Gopalakrishnan describes Gemini Robotics 2, a three-model stack with whole-body humanoid control. Dyna Robotics' Jason Ma presents Dyna-2, a world action model pretrained on over a million hours of data and deployed at Din Tai Fung and Best Western. NVIDIA's Ming-Yu Liu calls Cosmos 3 an omni model but says robots are not yet commercially ready. Peter Norvig tells Turing Post that language models are already world models, disagreeing with Yann LeCun, and NLW examines Genie 4's real-time world generation.",
+   "body": "DeepMind's Keerthana Gopalakrishnan describes Gemini Robotics 2, a three-model stack with whole-body humanoid control. Dyna Robotics' Jason Ma presents Dyna-2, a world action model pretrained on over a million hours and deployed at Din Tai Fung and Best Western. NVIDIA's Ming-Yu Liu calls Cosmos 3 an omni model but says robots are not yet commercially ready. Peter Norvig tells Turing Post that language models are already world models, against Yann LeCun, and NLW examines Genie 4's real-time world generation. Benji tests MiniMax H3 character swap, video-to-video and 2K regeneration pipelines.",
    "eps": [
     "cognitive-revolution/2026-10-03-one-brain-any-body-google-deepmind-s-keerthana-on-gemini-robotics-2-cr",
     "latent-space/2026-10-13-dyna-2-general-purpose-physical-agents-with-hour-long-autonomy-jason-m",
@@ -175,7 +181,11 @@
     "turing-post/2026-10-06-ai-that-acts-odyssey-3-helix-2-5-jev-deepmind-s-new-institute",
     "aidb/2026-10-28-ai-can-now-create-worlds-you-can-change-in-real-time",
     "moonshots-diamandis/2026-10-05-google-xs-astro-teller-the-1b-bet-no-ceo-will-back-moonshots-3x-cheape",
-    "moonshots-diamandis/2026-10-17-flying-tesla-car-robot-brains-halving-in-cost-every-3-weeks-and-why-in"
+    "moonshots-diamandis/2026-10-17-flying-tesla-car-robot-brains-halving-in-cost-every-3-weeks-and-why-in",
+    "benji-ai-playground/2026-10-03-minimax-h3-swap-any-character-in-video-no-masking-need",
+    "benji-ai-playground/2026-10-14-minimax-h3-local-ai-video-character-swap-lora-with-facial-expressions",
+    "benji-ai-playground/2026-10-26-minimax-h3-new-videotovideo-animation-pipeline-using-solarrenderer-fas",
+    "benji-ai-playground/2026-10-29-minimax-h3-video-to-2k-with-nvidia-open-h3-regenerate-2k-in-comfyui"
    ]
   }
  ],
@@ -186,7 +196,7 @@
   "Agent-run workflows in these accounts succeed when determinism surrounds them: agent registries and identities, approvals, audit trails, verifiers and evals built from staff feedback. Build these controls into the platform before scaling agent autonomy across teams.",
   "Watch the financial health of AI vendors. Neocloud distress, compute debt and IPO scrutiny of the labs mean contracts, data portability and exit plans deserve the same attention as model capability."
  ],
- "themesEpisodeCount": 91,
+ "themesEpisodeCount": 100,
  "episodes": [
   {
    "key": "cognitive-revolution/2026-10-31-ai-am-carbon-in-the-arena-mistral-s-le-chonk-the-agent-run-economy-fer",
@@ -284,6 +294,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Google's Gemini 4 Carbon launch, Microsoft and Google cloud earnings with signs of a CapEx slowdown, and a broadening DOJ antitrust probe of Nvidia. The main episode explains Artificial Analysis's Intelligence Index V5, its shift to private and agentic benchmarks, the resulting reshuffled rankings and a widening open-weights gap.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-10-29-minimax-h3-video-to-2k-with-nvidia-open-h3-regenerate-2k-in-comfyui",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-10-29",
+   "slug": "minimax-h3-video-to-2k-with-nvidia-open-h3-regenerate-2k-in-comfyui",
+   "title": "MiniMax H3 Video to 2K With Nvidia Open-H3-Regenerate-2K In ComfyUI",
+   "url": "https://www.youtube.com/watch?v=eiJbJMFU52M",
+   "youtube": "https://www.youtube.com/watch?v=eiJbJMFU52M",
+   "guests": [],
+   "durationMin": 16,
+   "summary": "Benji introduces NVIDIA's open-source Open-H3-Regenerate-2K framework for regenerating low-resolution MiniMax H3 video at 2K in three steps, and shows which repo files work in ComfyUI. He compares his two-stage latent upscale method using Kijai's extracted rank-384 LoRA against the ComfyUI-Open-H3-Regenerate custom node path with the 12 GB LoRA, preferring the former, and covers SOL attention, the StreamRender VAE and the sharp curve branches LoRA.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -471,6 +496,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-10-26-minimax-h3-new-videotovideo-animation-pipeline-using-solarrenderer-fas",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-10-26",
+   "slug": "minimax-h3-new-videotovideo-animation-pipeline-using-solarrenderer-fas",
+   "title": "Minimax H3 New VideoToVideo Animation Pipeline Using SolarRenderer + FastH3-Omni + Singularity V2",
+   "url": "https://www.youtube.com/watch?v=1tETo9M6OrQ",
+   "youtube": "https://www.youtube.com/watch?v=1tETo9M6OrQ",
+   "guests": [],
+   "durationMin": 16,
+   "summary": "Benji builds a ComfyUI video-to-video pipeline around SolarRenderer, a control LoRA and four-step LoRA pair for MiniMax H3 that renders grey-box, normal-map or skeleton structure videos into finished clips. He combines it with FastH3-Omni, MiniMax H3 Singularity V2, the SelfLift progressive sampler and NVIDIA RTX VFX nodes, and finds that descriptive prompts are needed when the camera turns away from the first frame.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "lex-fridman/2026-10-26-math-ai-crisis-ai-crisis-in-math-navier-stokes-riemann-hypothesis-comp",
    "show": "lex-fridman",
    "showName": "Lex Fridman Podcast",
@@ -550,6 +590,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW reviews the AI bubble warning signs that have resurfaced ahead of Anthropic's IPO: neocloud distress, Amazon's warehoused GPUs, data center debt held by insurers and pensions, too-big-to-fail concerns, and revenue concentration. For each, he assesses how worrying it is now and what developments would make him more concerned, concluding that AI demand is the core question and the Anthropic IPO will be a key test.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-10-23-fibo-2-0-and-moss-image-in-comfyui-2-new-better-open-weight-image-mode",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-10-23",
+   "slug": "fibo-2-0-and-moss-image-in-comfyui-2-new-better-open-weight-image-mode",
+   "title": "Fibo 2.0 and MOSS Image in ComfyUI - 2 New Better Open Weight Image Models!",
+   "url": "https://www.youtube.com/watch?v=E7lD3oP4TCA",
+   "youtube": "https://www.youtube.com/watch?v=E7lD3oP4TCA",
+   "guests": [],
+   "durationMin": 26,
+   "summary": "Benji sets up Bria's Fibo 2.0 and OpenMOSS's MOSS Image in ComfyUI and compares them with Flux 3 Image Klein on the same prompts and seeds, covering multi-character scenes, Chinese text rendering, realism and JSON bounding-box layout prompts. He then tests image editing with the MOSS Image Edit LoRA and Fibo 2.0 Edit Turbo, finding MOSS Image better for text and layout and Fibo 2.0 better for editing.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -882,6 +937,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-10-18-flux-3-image-klein-in-comfyui-setup-and-test-against-qwen-image-2-1",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-10-18",
+   "slug": "flux-3-image-klein-in-comfyui-setup-and-test-against-qwen-image-2-1",
+   "title": "Flux 3 Image Klein In ComfyUI - Setup And Test Against Qwen Image 2.1",
+   "url": "https://www.youtube.com/watch?v=VtA9vfOVWnU",
+   "youtube": "https://www.youtube.com/watch?v=VtA9vfOVWnU",
+   "guests": [],
+   "durationMin": 22,
+   "summary": "Benji sets up Black Forest Labs' Flux 3 Image Klein, a 5.6B distilled image model with a separate prompt upsampler, in ComfyUI and tests it raw against Qwen Image 2.1 with the same prompts and seeds. Tests cover short versus long prompts, water and rain textures, anatomy, text rendering and single and multi-reference image editing; Qwen Image 2.1 generally wins on structure and detail while Flux 3 Klein does better on some text rendering and font styling.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "cognitive-revolution/2026-10-17-ai-am-where-s-the-steering-wheel-my-agent-set-the-password-hidden-vale",
    "show": "cognitive-revolution",
    "showName": "The Cognitive Revolution",
@@ -932,6 +1002,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "The episode argues that Microsoft's MAI Base 2 pre-trained model (with its Frontier Tuning business model) and Meta's open-weight Muse Spark Open matter most for enterprise AI, offering cost and sovereignty options. Headlines cover Anthropic embedding METR evaluators, Cognition's dynamic token budgets for Devin, the White House AI task force's first meeting, a rumored Tesla–SpaceX merger, and a vibe-coded battle royale game.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-10-16-fishaudio-drama3-a-very-emotive-text-to-speech-model-running-locally",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-10-16",
+   "slug": "fishaudio-drama3-a-very-emotive-text-to-speech-model-running-locally",
+   "title": "FishAudio Drama3 - A VERY Emotive Text To Speech Model! Running Locally",
+   "url": "https://www.youtube.com/watch?v=4kN2ACxJ8AY",
+   "youtube": "https://www.youtube.com/watch?v=4kN2ACxJ8AY",
+   "guests": [],
+   "durationMin": 15,
+   "summary": "Benji installs Fish Audio's 35B open-weight Drama 3 text-to-speech model in ComfyUI with a new community node pack, covering weights, codec, Qwen3-ASR and experts-in-RAM offloading. He clones and saves reusable character voices, generates a two-speaker dramatic dialogue with emotion tags, fixes a line-skipping issue caused by ellipses, and animates the result with MiniMax H3.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1027,6 +1112,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "The episode assesses Google's newly available Gemini 4 Argon: strong knowledge-work benchmarks, mixed coding results heavily dependent on harness, impressive multimodal/3D demos, and praise as a writing partner. Headlines cover an OpenAI employee arrested for planting a recording device, JPMorgan blocking third-party agents, Shopify opening to all agents, and Character AI's bankruptcy.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-10-14-minimax-h3-local-ai-video-character-swap-lora-with-facial-expressions",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-10-14",
+   "slug": "minimax-h3-local-ai-video-character-swap-lora-with-facial-expressions",
+   "title": "Minimax H3 Local AI Video Character Swap LoRA With Facial Expressions",
+   "url": "https://www.youtube.com/watch?v=CxfuCZNDb4o",
+   "youtube": "https://www.youtube.com/watch?v=CxfuCZNDb4o",
+   "guests": [],
+   "durationMin": 5,
+   "summary": "Benji tests an updated MiniMax H3 character swap LoRA in ComfyUI that now follows facial expressions from the reference video. He runs video-to-video swaps with the Singularity model and Veda sparse attention, including faces with overlapping objects and eye contact at different angles, using a single sampler at 0.5-0.7 megapixels.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1140,6 +1240,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW revisits his 'five debates' format a year later. The debates: whether AI money math works against record capex, whether AI is a mass market or power-user market, whether sovereign AI or just cheap AI matters to businesses, self-regulation versus government regulation, and whether data centers can win over their neighbors.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-10-10-minimax-h3-in-comfyui-3x-faster-with-veda-sparse-attention",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-10-10",
+   "slug": "minimax-h3-in-comfyui-3x-faster-with-veda-sparse-attention",
+   "title": "MiniMax H3 in ComfyUI 3X Faster With Veda Sparse Attention",
+   "url": "https://www.youtube.com/watch?v=r39Ej4L2dO4",
+   "youtube": "https://www.youtube.com/watch?v=r39Ej4L2dO4",
+   "guests": [],
+   "durationMin": 15,
+   "summary": "Benji explains Veda, a learned sparse attention method for MiniMax H3 that uses a small predictor to skip about 90% of attention tiles, and shows how to install its ComfyUI custom node and predictor files. He compares reference-to-video generation with Veda plus Sage Attention against Sage Attention alone, finding faster renders with comparable quality for talking scenes but weaker handling of complex, high-action motion.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1342,6 +1457,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-10-07-qwen-image-2-1-comfyui-new-play-turn-anime-into-realism",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-10-07",
+   "slug": "qwen-image-2-1-comfyui-new-play-turn-anime-into-realism",
+   "title": "Qwen Image 2.1 ComfyUI New Play - Turn Anime Into Realism",
+   "url": "https://www.youtube.com/watch?v=j5HUp1DJe-g",
+   "youtube": "https://www.youtube.com/watch?v=j5HUp1DJe-g",
+   "guests": [],
+   "durationMin": 9,
+   "summary": "Benji tests two Qwen Image 2.1 LoRAs in ComfyUI: Anything to Real Characters, which converts anime, 2D and 3D characters into photorealistic style, and AnyAngle, which re-renders a character from a new camera angle using a 3D mesh from TripoSplat or Pixal3D. He recommends multi-pass sampling and upscaling for texture and walks through the native ComfyUI image-to-3D blueprint.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "cognitive-revolution/2026-10-07-software-that-never-breaks-outsystems-ceo-woodson-martin-on-building-e",
    "show": "cognitive-revolution",
    "showName": "The Cognitive Revolution",
@@ -1513,6 +1643,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW reads excerpts from Ethan Mollick's essay 'The Dot and the Swarm' on agents self-organizing, then offers a framework for choosing among eight personal agents (Dots, Gemini Spark, Grokbot, Hermes, Muse, OpenClaw, Poke, Instinct) based on work vs. personal use, model control, UX vs. model power, and data privacy. He demos an interactive quiz that recommends Grokbot for him.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-10-03-minimax-h3-swap-any-character-in-video-no-masking-need",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-10-03",
+   "slug": "minimax-h3-swap-any-character-in-video-no-masking-need",
+   "title": "MiniMax H3 Swap Any Character in Video - No Masking Need",
+   "url": "https://www.youtube.com/watch?v=koI_VOTe0nM",
+   "youtube": "https://www.youtube.com/watch?v=koI_VOTe0nM",
+   "guests": [],
+   "durationMin": 10,
+   "summary": "Benji walks through the MiniMax H3 Character Swap LoRA in ComfyUI, which replaces a person in footage with a character from a reference image using the reference-to-video node and a one-sentence prompt template, without SAM masking. He covers sampler and scheduler choices, latent upscaling, tests on walking, kick and backflip footage, adding energy effects, and limits such as swapping more than one character.",
    "summarySource": "extraction",
    "partial": false
   },

@@ -1,6 +1,6 @@
 {
  "date": "2026-11-04",
- "episodeCount": 3,
+ "episodeCount": 4,
  "headline": "The US midterms set the agenda: NLW argues AI companies lost the data center campaign issue, and Ben Thompson calls political permission the final constraint on AI. Moonshots focused on Anthropic's filing showing Claude writes over 90% of the company's code and on $3 trillion of Big Tech infrastructure commitments.",
  "themes": [
   {
@@ -22,6 +22,11 @@
    "title": "Federal AI rules after the vote",
    "body": "NLW thinks a comprehensive federal AI regulatory framework is unlikely after the midterms. He expects incremental, bipartisan measures instead, such as whistleblower protection for employees of AI labs, along with more state-level hurdles for data center projects. He also sketches a disaster scenario for the industry and argues the results show AI companies lost the narrative war over data centers.",
    "eps": ["aidb/2026-11-04"]
+  },
+  {
+   "title": "World models for long video",
+   "body": "Benji runs Tencent's open-weights Hy-Nomas world model locally in ComfyUI. He argues world models differ from earlier AI video models because the environment keeps a memory instead of forgetting it every 5-10 seconds, with each segment continuing from history frames. He extends one world across four segments into a 40-second one-shot video and expects AI video to move toward world models.",
+   "eps": ["benji-ai-playground/2026-11-04-hy-nomas-video-world-mod"]
   }
  ],
  "whyItMatters": "Local opposition to data centers and tight compute supply can constrain capacity plans, while AI-written code at the scale Anthropic reports signals how quickly software delivery practices and controls may need to change."

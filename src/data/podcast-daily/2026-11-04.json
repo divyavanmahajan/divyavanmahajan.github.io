@@ -3,9 +3,10 @@
  "month": "2026-11",
  "weekday": "Wednesday",
  "generated": "2026-12-04",
- "episodeCount": 3,
+ "episodeCount": 4,
  "counts": {
   "aidb": 1,
+  "benji-ai-playground": 1,
   "moonshots-diamandis": 1,
   "stratechery": 1
  },
@@ -39,10 +40,17 @@
    "eps": [
     "aidb/2026-11-04-how-the-midterm-results-change-ai"
    ]
+  },
+  {
+   "title": "World models for long video",
+   "body": "Benji runs Tencent's open-weights Hy-Nomas world model locally in ComfyUI. He argues world models differ from earlier AI video models because the environment keeps a memory instead of forgetting it every 5-10 seconds, with each segment continuing from history frames. He extends one world across four segments into a 40-second one-shot video and expects AI video to move toward world models.",
+   "eps": [
+    "benji-ai-playground/2026-11-04-hy-nomas-video-world-model-in-comfyui-running-long-video-easily"
+   ]
   }
  ],
  "whyItMatters": "Local opposition to data centers and tight compute supply can constrain capacity plans, while AI-written code at the scale Anthropic reports signals how quickly software delivery practices and controls may need to change.",
- "themesEpisodeCount": 3,
+ "themesEpisodeCount": 4,
  "episodes": [
   {
    "key": "aidb/2026-11-04-how-the-midterm-results-change-ai",
@@ -56,6 +64,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW analyzes the 2026 US midterm blue wave and what it means for AI, focusing on data center politics as a campaign issue in races in California, Ohio, Texas, Georgia and Michigan. He predicts incremental federal AI rules rather than a comprehensive framework, more state-level data center hurdles, and sketches a disaster scenario.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-11-04-hy-nomas-video-world-model-in-comfyui-running-long-video-easily",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-11-04",
+   "slug": "hy-nomas-video-world-model-in-comfyui-running-long-video-easily",
+   "title": "Hy-Nomas Video World Model in ComfyUI - Running Long Video Easily!",
+   "url": "https://www.youtube.com/watch?v=JMDPignEbP0",
+   "youtube": "https://www.youtube.com/watch?v=JMDPignEbP0",
+   "guests": [],
+   "durationMin": 20,
+   "summary": "Benji walks through the ComfyUI-Hy-Nomas custom node pack for running Tencent's open-weights Hy-Nomas video world model locally, covering the three model files, example workflows, the interactive drive mode, start frames and the timestamped JSON prompt format. He extends worlds across four segments into a 40-second one-shot video and shows pre-recorded WASD camera control, contrasting world models' memory with standard AI video models.",
    "summarySource": "extraction",
    "partial": false
   },

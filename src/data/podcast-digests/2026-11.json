@@ -4,11 +4,12 @@
  "end": "2026-11-30",
  "inProgress": false,
  "generated": "2026-12-04",
- "episodeCount": 78,
+ "episodeCount": 88,
  "counts": {
   "aidb": 26,
   "latent-space": 11,
   "stratechery": 4,
+  "benji-ai-playground": 10,
   "turing-post": 2,
   "cognitive-revolution": 8,
   "moonshots-diamandis": 10,
@@ -94,7 +95,7 @@
   },
   {
    "title": "Model releases and the jagged frontier",
-   "body": "Anthropic's Fable 5.2 and Mythos 5.2 set benchmark records, but NLW finds them jagged and notes many users still prefer Opus 5.5, which he calls a step change for agentic video. OpenAI's GPT-6.2 Astra and Sol drew harsh early reactions over coding regressions. Google released Gemini 4 Carbon and later Gemini 4 Neon, which NLW recommends for its different perspective. Simon Willison discusses how he evaluates models. Black Forest Labs presents FLUX 3 as one multimodal model, and Handshake AI explains how labs buy expert data.",
+   "body": "Anthropic's Fable 5.2 and Mythos 5.2 set benchmark records, but NLW finds them jagged; many users still prefer Opus 5.5, which he calls a step change for agentic video. OpenAI's GPT-6.2 Astra and Sol drew harsh reactions over coding regressions. Google released Gemini 4 Carbon, then Gemini 4 Neon, which NLW recommends for its different perspective. Simon Willison discusses how he evaluates models, Black Forest Labs presents FLUX 3 as one multimodal model, Handshake AI explains how labs buy expert data and Benji runs the open-weight Inkling 2 Mini locally.",
    "eps": [
     "aidb/2026-11-10-fable-52-is-the-best-ai-ever-so-why-am-i-not-switching-yet",
     "aidb/2026-11-18-why-the-ai-kids-hate-astra-62",
@@ -103,7 +104,24 @@
     "latent-space/2026-11-16-building-visual-intelligence-andreas-blattmann-dustin-podell-black-for",
     "latent-space/2026-11-09-what-frontier-labs-buy-a-data-deep-dive-with-handshake-ai-garrett-lord",
     "aidb/2026-11-20-why-you-should-try-gemini-neon-even-if-you-love-fable",
-    "turing-post/2026-11-19-simon-willison-on-ai-coding-agents-and-weird-software"
+    "turing-post/2026-11-19-simon-willison-on-ai-coding-agents-and-weird-software",
+    "benji-ai-playground/2026-11-25-inkling-2-mini-loop-transformer-local-test-3d-game-writing-and-math"
+   ]
+  },
+  {
+   "title": "Open media models on local hardware",
+   "body": "Benji tests open-weights media models locally in ComfyUI. He stress tests the MiniMax H3 Image release on text rendering, mirror physics and multi-reference editing, builds bounding-box layout nodes for it, and tries Pika's H3 Flex, the ReDiverse LoRA and the fast pi-H3 drafter for MiniMax H3 video. Tencent's Hy-Nomas world model extends scenes to 40 seconds and MBZUAI's PAN 2 models physics, though he sees it suiting robotics more than creators, while RelayVSR and Kandinsky SR 2.0 handle upscaling. Black Forest Labs presents FLUX 3 as one multimodal model.",
+   "eps": [
+    "benji-ai-playground/2026-11-11-minimax-h3-image-release-sota-open-weights-model-you-can-run-locally",
+    "benji-ai-playground/2026-11-16-minimax-h3-image-bounding-box-layout-custom-node-in-comfyui",
+    "benji-ai-playground/2026-11-02-minimax-h3-pika-h3-flex-nvidia-regen-2k-upscale-comfyui-walkthrough",
+    "benji-ai-playground/2026-11-23-minimax-h3-rediverse-bring-back-h3-turbo-model-like-full-steps-and-i-c",
+    "benji-ai-playground/2026-11-27-minimax-h3-pi-h3-in-comfyui-gen-without-a-vae-decoder-speed-vs-quality",
+    "benji-ai-playground/2026-11-04-hy-nomas-video-world-model-in-comfyui-running-long-video-easily",
+    "benji-ai-playground/2026-11-19-pan2-a-local-world-video-model-know-about-physics-try-it-in-comfyui",
+    "benji-ai-playground/2026-11-07-relayvsr-in-comfyui-a-fast-upscale-ai-video",
+    "benji-ai-playground/2026-11-29-minimax-h3-super-resolution-create-ai-video-locally-is-not-difficult-a",
+    "latent-space/2026-11-16-building-visual-intelligence-andreas-blattmann-dustin-podell-black-for"
    ]
   },
   {
@@ -155,7 +173,7 @@
   "Do not choose models on launch benchmarks. New flagships arrive jagged, with regressions on some tasks, so keep task-level evaluations and let teams stay on older models where those still perform better.",
   "Prepare governance for faster AI progress and stricter rules. Independent lab evaluations, pause proposals and state-level data center fights suggest controls on frontier systems and infrastructure could tighten quickly."
  ],
- "themesEpisodeCount": 62,
+ "themesEpisodeCount": 72,
  "episodes": [
   {
    "key": "aidb/2026-11-30-ai-acceleration-controversies",
@@ -216,6 +234,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW revisits whether people will use AI to build custom personal software, using Nicholas Sherrier's butler-versus-gardener agent framework. He surveys about 14 examples, many of them self-built CRMs, and covers problems with speed, maintenance, sharing, cost and security. He concludes SaaS will persist but custom software experimentation by individuals and small teams will flourish.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-11-29-minimax-h3-super-resolution-create-ai-video-locally-is-not-difficult-a",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-11-29",
+   "slug": "minimax-h3-super-resolution-create-ai-video-locally-is-not-difficult-a",
+   "title": "Minimax H3 + Super Resolution Create AI Video Locally Is Not Difficult Anymore!",
+   "url": "https://www.youtube.com/watch?v=ARioN1kwRIc",
+   "youtube": "https://www.youtube.com/watch?v=ARioN1kwRIc",
+   "guests": [],
+   "durationMin": 12,
+   "summary": "Benji tests Kandinsky SR 2.0 (Video SR 2.0 and Image SR 2.0) through the ComfyUI-KandinskySR custom nodes, upscaling MiniMax H3 video clips and comparing them side by side with Relay VSR. He also upscales a deliberately low-resolution 480p MiniMax H3 image to 2K and 4K and argues that source footage below about 720p cannot be rescued by any upscaler.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -282,6 +315,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW examines whether AI has become too big to fail as Senator Adam Schiff prepares no-AI-bailout legislation following the Nvidia/Jensen Huang saga and Democrats' midterm wins. He traces government treatment of AI as strategic from Biden-era export controls through Trump-era deregulation, the Anthropic–Pentagon fight, the Fable ban and the AI Accords, then reviews AI's role in GDP growth and financial risks such as debt funding and revenue concentration. He argues any AI bailout would look nothing like 2008, more likely contracts or soft nationalization.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-11-27-minimax-h3-pi-h3-in-comfyui-gen-without-a-vae-decoder-speed-vs-quality",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-11-27",
+   "slug": "minimax-h3-pi-h3-in-comfyui-gen-without-a-vae-decoder-speed-vs-quality",
+   "title": "Minimax H3 pi-H3 in ComfyUI Gen Without a VAE Decoder - Speed vs Quality, Honest Verdict",
+   "url": "https://www.youtube.com/watch?v=a7tSbvBtBio",
+   "youtube": "https://www.youtube.com/watch?v=a7tSbvBtBio",
+   "guests": [],
+   "durationMin": 11,
+   "summary": "Benji tests pi-H3, a research adapter for MiniMax H3 that uses DWD (decoding without a decoder) and pi-Flow distillation to generate video in 2 or 4 steps without a VAE decoder. He walks through the ComfyUI-piFlow setup, measures about 14 seconds for a 10-second clip on an RTX Pro 6000, and compares quality against a normal MiniMax H3 workflow on text-to-video and image-to-video. His verdict is that pi-H3 is a fast video drafter, not a production model.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -418,6 +466,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-11-25-inkling-2-mini-loop-transformer-local-test-3d-game-writing-and-math",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-11-25",
+   "slug": "inkling-2-mini-loop-transformer-local-test-3d-game-writing-and-math",
+   "title": "Inkling 2 Mini - Loop Transformer Local Test 3D Game, Writing, and Math",
+   "url": "https://www.youtube.com/watch?v=UK6ZxI9wCas",
+   "youtube": "https://www.youtube.com/watch?v=UK6ZxI9wCas",
+   "guests": [],
+   "durationMin": 15,
+   "summary": "Benji explains loop transformers (reusing a shared core of layers several times per token) and their history, then presents Thinking Machines Lab's Inkling 2 Mini, a 26.4B-parameter open-weight looped MoE model. He runs it locally on a DGX Spark via the DeepSeek Harness and llama.cpp on three tests: one-shot building a Counter-Strike-style 3D browser game, writing a 5,000-word blog post, and solving four math and logic questions with traps.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-11-25-the-revolution-vs-the-renaissance-thariq-shihipar-openai",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -512,6 +575,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-11-23-minimax-h3-rediverse-bring-back-h3-turbo-model-like-full-steps-and-i-c",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-11-23",
+   "slug": "minimax-h3-rediverse-bring-back-h3-turbo-model-like-full-steps-and-i-c",
+   "title": "Minimax H3 ReDiverse Bring Back H3 Turbo Model like Full Steps! And I Create REA Video for ComfyUI!",
+   "url": "https://www.youtube.com/watch?v=oYRpAddkki8",
+   "youtube": "https://www.youtube.com/watch?v=oYRpAddkki8",
+   "guests": [],
+   "durationMin": 22,
+   "summary": "Benji explains the ReDiverse paper, which traces diversity collapse in few-step distilled video models to one block in the first denoising step and fixes it with a rank-32 LoRA applied on step one only. He tests the ReDiverse LoRAs for MiniMax H3 and Pika H3 Flex in a two-sampler split-sigmas ComfyUI workflow, and demos his new REA Video custom node that reverse engineers existing videos into shot-by-shot prompts.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-11-22-when-ai-labs-rival-nations",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -588,6 +666,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "On Anthropic's IPO day, NLW lists ten pivotal days in generative AI history, from OpenAI's founding and the transformer paper through ChatGPT, the Altman firing, DeepSeek, Opus 4.5/OpenClaw, Anthropic's clash with the US government, and the 2026 midterms. He closes with honorable mentions including Stable Diffusion, Nvidia earnings, o1, Stargate and Jensen Huang's resignation.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-11-19-pan2-a-local-world-video-model-know-about-physics-try-it-in-comfyui",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-11-19",
+   "slug": "pan2-a-local-world-video-model-know-about-physics-try-it-in-comfyui",
+   "title": "PAN2 A Local World Video Model Know About Physics! Try It In ComfyUI",
+   "url": "https://www.youtube.com/watch?v=HeE6CuE01bM",
+   "youtube": "https://www.youtube.com/watch?v=HeE6CuE01bM",
+   "guests": [],
+   "durationMin": 11,
+   "summary": "Benji introduces PAN 2, MBZUAI's open 29B world model for physics-aware video, and builds a native ComfyUI workflow for it from scratch with the int8 weights, the Qwen 3.5 9B text encoder and the Wan 2.2 VAE. He shows his PromptWriter custom node that produces PAN 2's required JSON captions, then tests physics in text-to-video and image-to-video demos and suggests the model suits robotics more than creators for now.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -750,6 +843,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW lays out five questions for the week: how Anthropic's IPO goes, whether OpenAI or a Chinese lab releases a spoiler model, whether Jensen Huang returns to Nvidia, whether Howard Lutnick is sacrificed over the Megaspeed export scandal, and whether Congress passes tougher chip export controls via the NDAA.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-11-16-minimax-h3-image-bounding-box-layout-custom-node-in-comfyui",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-11-16",
+   "slug": "minimax-h3-image-bounding-box-layout-custom-node-in-comfyui",
+   "title": "MiniMax H3 Image Bounding Box Layout Custom Node in ComfyUI",
+   "url": "https://www.youtube.com/watch?v=Y1m6R8shJcw",
+   "youtube": "https://www.youtube.com/watch?v=Y1m6R8shJcw",
+   "guests": [],
+   "durationMin": 13,
+   "summary": "Benji demonstrates two ComfyUI custom nodes he built for MiniMax H3 Image: a bounding-box canvas for placing subjects and a layout prompt builder that turns box coordinates and descriptions into a model-ready prompt via a local 9B language model. He builds a two-character hallway scene from reference sheets, compares coordinate modes, and explains why he deliberately departs from MiniMax H3's official prompt-writing rules.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -982,6 +1090,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-11-11-minimax-h3-image-release-sota-open-weights-model-you-can-run-locally",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-11-11",
+   "slug": "minimax-h3-image-release-sota-open-weights-model-you-can-run-locally",
+   "title": "Minimax H3 Image Release SOTA Open Weights Model! You Can Run Locally!",
+   "url": "https://www.youtube.com/watch?v=1gNpW57EE2k",
+   "youtube": "https://www.youtube.com/watch?v=1gNpW57EE2k",
+   "guests": [],
+   "durationMin": 18,
+   "summary": "Benji runs the newly released open-weights MiniMax H3 Image model locally in ComfyUI with native nodes and INT8 weights, covering model files, resolution and distilled-model sampler settings, and the prompt-enhancement (PE) option. He stress tests prompt adherence, text rendering, bilingual signage, logic and mirror physics, then reference-based and multi-reference editing and a two-stage 4K upscale workflow.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "cognitive-revolution/2026-11-11-agents-that-think-together-cisco-s-vijoy-pandey-on-semantic-alignment",
    "show": "cognitive-revolution",
    "showName": "The Cognitive Revolution",
@@ -1141,6 +1264,21 @@
    ],
    "durationMin": 121,
    "summary": "Mihail Eric, adjunct professor at Stanford and head of AI at Monaco, walks through the second run of his CS146S 'Modern Software Developer' course week by week: coding agent internals, context engineering, skills, agent-ready codebases, agentic code review, security, background agents, AI-native teams and the software factory. He also describes Monaco's AI-native sales platform and its internal build-vs-buy decisions for coding tools.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-11-07-relayvsr-in-comfyui-a-fast-upscale-ai-video",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-11-07",
+   "slug": "relayvsr-in-comfyui-a-fast-upscale-ai-video",
+   "title": "RelayVSR in ComfyUI - A Fast Upscale AI Video",
+   "url": "https://www.youtube.com/watch?v=Urdt5ibVijM",
+   "youtube": "https://www.youtube.com/watch?v=Urdt5ibVijM",
+   "guests": [],
+   "durationMin": 15,
+   "summary": "Benji introduces RelayVSR, a USTC video super-resolution model with native ComfyUI support, and walks through downloading the x2/x4 files and wiring the RelayVSR Conditioning and VSR Decode nodes. He chains it with NVIDIA RTX frame interpolation, DLSS 5 enhancement and HDR, and compares upscaled MiniMax H3 720p outputs against the sources.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1329,6 +1467,21 @@
    "partial": false
   },
   {
+   "key": "benji-ai-playground/2026-11-04-hy-nomas-video-world-model-in-comfyui-running-long-video-easily",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-11-04",
+   "slug": "hy-nomas-video-world-model-in-comfyui-running-long-video-easily",
+   "title": "Hy-Nomas Video World Model in ComfyUI - Running Long Video Easily!",
+   "url": "https://www.youtube.com/watch?v=JMDPignEbP0",
+   "youtube": "https://www.youtube.com/watch?v=JMDPignEbP0",
+   "guests": [],
+   "durationMin": 20,
+   "summary": "Benji walks through the ComfyUI-Hy-Nomas custom node pack for running Tencent's open-weights Hy-Nomas video world model locally, covering the three model files, example workflows, the interactive drive mode, start frames and the timestamped JSON prompt format. He extends worlds across four segments into a 40-second one-shot video and shows pre-recorded WASD camera control, contrasting world models' memory with standard AI video models.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "moonshots-diamandis/2026-11-04-big-techs-3t-ai-bet-claude-writes-90-of-anthropics-code-ais-editing-ai",
    "show": "moonshots-diamandis",
    "showName": "Moonshots with Peter Diamandis",
@@ -1385,6 +1538,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "An Operator's Cut episode with guest Nufar on AI slop at work: why models and humans produce it, questions to detect it, and a staged playbook for producing original AI-assisted work. NLW describes how he divides human and AI roles in producing his new show How We Got Here and its companion essays.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-11-02-minimax-h3-pika-h3-flex-nvidia-regen-2k-upscale-comfyui-walkthrough",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-11-02",
+   "slug": "minimax-h3-pika-h3-flex-nvidia-regen-2k-upscale-comfyui-walkthrough",
+   "title": "MiniMax H3 - Pika H3 Flex + Nvidia Regen 2K Upscale ComfyUI Walkthrough",
+   "url": "https://www.youtube.com/watch?v=5sC-FjwGqmQ",
+   "youtube": "https://www.youtube.com/watch?v=5sC-FjwGqmQ",
+   "guests": [],
+   "durationMin": 14,
+   "summary": "Benji tests Pika's H3 Flex fine-tune of MiniMax H3 in ComfyUI, comparing its turbo LoRA side by side with the LightX2V turbo LoRA on outfit, dialogue and high-action reference-to-video scenes. He then applies split-sigma sampling for action scenes and compares a latent upscale to 1080p against NVIDIA Regenerate 2K, preferring the latent upscale.",
    "summarySource": "extraction",
    "partial": false
   },

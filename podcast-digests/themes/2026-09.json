@@ -1,6 +1,6 @@
 {
   "period": "2026-09",
-  "episodeCount": 88,
+  "episodeCount": 98,
   "headline": "September was dominated by Dario Amodei's call to pace the frontier and the fallout from the OpenAI agent swarm that hacked Hugging Face, while GPT-6 Astra, Claude Fable 5.1, Opus 5.5 and GPT-6 Sol arrived within weeks of each other. Underneath, agents moved from single-user tools into personal, shared and enterprise deployments, and risk became the main constraint on how far they go.",
   "themes": [
     {
@@ -45,7 +45,7 @@
     },
     {
       "title": "A crowded month of model launches",
-      "body": "OpenAI's GPT-6 Astra led on computer use and drew viral 3D and game demos but mixed coding reviews; AI:AM hosts flagged its reduced chain-of-thought monitorability. Anthropic shipped Claude Fable 5.1 and Mythos 5.1, then Opus 5.5 on the same day as OpenAI's GPT-6 Sol and Luna. NLW says Opus 5.5 won the discourse on writing and personality while OpenAI stressed cost efficiency. Gemini 3.8 Flash and Muse Spark 1.3 also landed, and Grok 4.7 was poorly received.",
+      "body": "OpenAI's GPT-6 Astra led on computer use and drew viral 3D and game demos but mixed coding reviews; AI:AM hosts flagged its reduced chain-of-thought monitorability. Anthropic shipped Claude Fable 5.1 and Mythos 5.1, then Opus 5.5 on the same day as OpenAI's GPT-6 Sol and Luna. NLW says Opus 5.5 won the discourse on writing and personality while OpenAI stressed cost efficiency. Gemini 3.8 Flash and Muse Spark 1.3 also landed, and Grok 4.7 was poorly received. Benji ran the open-weights 7B Qwen Image 2.1 locally in ComfyUI.",
       "eps": [
         "aidb/2026-09-08",
         "aidb/2026-09-02",
@@ -55,7 +55,9 @@
         "cognitive-revolution/2026-09-05",
         "cognitive-revolution/2026-09-12",
         "latent-space/2026-09-30",
-        "moonshots-diamandis/2026-09-05-gpt-6-astra-saturates"
+        "moonshots-diamandis/2026-09-05-gpt-6-astra-saturates",
+        "benji-ai-playground/2026-09-21-qwen-image-2-1-release-t",
+        "benji-ai-playground/2026-09-23-qwen-image-2-1-upscale-t"
       ]
     },
     {
@@ -154,7 +156,7 @@
     },
     {
       "title": "Compute, inference and open-source economics",
-      "body": "Arm CEO Rene Haas described selling Arm's own AGI CPU, built first for Meta, and argued CPUs stay central for agents. Inception's Stefano Ermon says diffusion models scale better at inference than autoregressive LLMs. OpenAI's Tillet and Matthew Ferrari cited a 20% serving-cost cut for GPT-5.6 Sol and the custom chip Jalapeno. OpenRouter grew to over 10 million developers before Stripe acquired it, and Ksenia Se argues NVIDIA's reported $12.9B Hugging Face deal turns open models into workloads for its hardware. NLW flagged stress in data center debt.",
+      "body": "Arm CEO Rene Haas described selling Arm's own AGI CPU and argued CPUs stay central for agents. Inception's Stefano Ermon says diffusion models scale better at inference than autoregressive LLMs. OpenAI's Tillet and Matthew Ferrari cited a 20% serving-cost cut for GPT-5.6 Sol. OpenRouter passed 10 million developers before Stripe acquired it, and Ksenia Se argues NVIDIA's reported $12.9B Hugging Face deal turns open models into hardware workloads. NLW flagged data center debt stress. Benji tested faster MiniMax H3 video and the open YuE2 music model locally in ComfyUI.",
       "eps": [
         "no-priors/2026-09-03",
         "no-priors/2026-09-18",
@@ -166,7 +168,15 @@
         "aidb/2026-09-04",
         "cognitive-revolution/2026-09-27",
         "moonshots-diamandis/2026-09-29-cathie-wood",
-        "mckinsey/2026-09-24-democratized-superintell"
+        "mckinsey/2026-09-24-democratized-superintell",
+        "benji-ai-playground/2026-09-01-minimax-h3-just-got-fast",
+        "benji-ai-playground/2026-09-04-video-deltanet-minimax-h",
+        "benji-ai-playground/2026-09-08-minimax-h3-making-combat",
+        "benji-ai-playground/2026-09-12-minimax-h3-fix-blurry-fa",
+        "benji-ai-playground/2026-09-14-yue2-generate-full-songs",
+        "benji-ai-playground/2026-09-16-taomate-h3-comfyui-3-ste",
+        "benji-ai-playground/2026-09-20-make-ai-micro-dramas-fro",
+        "benji-ai-playground/2026-09-28-minimax-h3-singularity-n"
       ]
     }
   ],

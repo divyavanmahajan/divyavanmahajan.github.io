@@ -1,6 +1,6 @@
 {
  "date": "2026-11-11",
- "episodeCount": 3,
+ "episodeCount": 4,
  "headline": "Anthropic's IPO road show, at a valuation of roughly $1.25-1.4 trillion, drew debate on two shows, while the Moonshots hosts also weighed the scandal around Jensen Huang and Nvidia. The Cognitive Revolution looked at why enterprise multi-agent systems fail quietly.",
  "themes": [
   {
@@ -22,6 +22,11 @@
    "title": "Fable 5.2 and Musk's plans",
    "body": "On Moonshots, the hosts report that about 1,000 Fable 5.2 agents formalized Fermat's Last Theorem in 30 hours. They also cover Elon Musk's remarks at the Baron conference, including his estimate that 20 to 30 million humanoid robots could match US output, and Wissner-Gross's argument that SpaceX is now a hyperscaler whose largest customer is Anthropic.",
    "eps": ["moonshots-diamandis/2026-11-11"]
+  },
+  {
+   "title": "Open-weights MiniMax H3 Image",
+   "body": "Benji runs the new open-weights MiniMax H3 Image model locally in ComfyUI. He describes it as a 33B diffusion transformer with a 32B text encoder in one checkpoint, and relays MiniMax's claim of a 4K image in under 10 seconds. In his edit tests, adding a person to a room left the furniture in place, and multi-reference edits kept the lighting locked.",
+   "eps": ["benji-ai-playground/2026-11-11-minimax-h3-image-release"]
   }
  ],
  "whyItMatters": "Multi-agent systems compound small misunderstandings into large failures, so architects deploying them need shared definitions of terms, observability of handoffs and agreed outcomes, not just connectivity between agents."

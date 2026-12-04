@@ -2,10 +2,11 @@
  "date": "2026-11-27",
  "month": "2026-11",
  "weekday": "Friday",
- "generated": "2026-11-28",
- "episodeCount": 3,
+ "generated": "2026-12-04",
+ "episodeCount": 4,
  "counts": {
   "aidb": 1,
+  "benji-ai-playground": 1,
   "dwarkesh": 1,
   "latent-space": 1
  },
@@ -39,10 +40,17 @@
    "eps": [
     "latent-space/2026-11-27-inside-the-ai-training-data-market-gabe-greenberg-g2i"
    ]
+  },
+  {
+   "title": "Video generation without a decoder",
+   "body": "Benji tests pi-H3, a research adapter for MiniMax H3 that skips the VAE decoder so pixels come directly out of the diffusion transformer, generating video in 2 or 4 steps. He measures about 14 seconds for a 10-second clip on an RTX Pro 6000, but finds quality below normal MiniMax H3 output. His verdict: a fast drafter, not a production model.",
+   "eps": [
+    "benji-ai-playground/2026-11-27-minimax-h3-pi-h3-in-comfyui-gen-without-a-vae-decoder-speed-vs-quality"
+   ]
   }
  ],
  "whyItMatters": "If governments treat leading AI suppliers as strategic assets and lab revenues keep concentrating, technology leaders should plan for policy-driven supplier risk and keep alternatives open rather than assume today's vendors and terms stay stable.",
- "themesEpisodeCount": 3,
+ "themesEpisodeCount": 4,
  "episodes": [
   {
    "key": "aidb/2026-11-27-ai-is-too-big-to-fail",
@@ -56,6 +64,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW examines whether AI has become too big to fail as Senator Adam Schiff prepares no-AI-bailout legislation following the Nvidia/Jensen Huang saga and Democrats' midterm wins. He traces government treatment of AI as strategic from Biden-era export controls through Trump-era deregulation, the Anthropic–Pentagon fight, the Fable ban and the AI Accords, then reviews AI's role in GDP growth and financial risks such as debt funding and revenue concentration. He argues any AI bailout would look nothing like 2008, more likely contracts or soft nationalization.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-11-27-minimax-h3-pi-h3-in-comfyui-gen-without-a-vae-decoder-speed-vs-quality",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-11-27",
+   "slug": "minimax-h3-pi-h3-in-comfyui-gen-without-a-vae-decoder-speed-vs-quality",
+   "title": "Minimax H3 pi-H3 in ComfyUI Gen Without a VAE Decoder - Speed vs Quality, Honest Verdict",
+   "url": "https://www.youtube.com/watch?v=a7tSbvBtBio",
+   "youtube": "https://www.youtube.com/watch?v=a7tSbvBtBio",
+   "guests": [],
+   "durationMin": 11,
+   "summary": "Benji tests pi-H3, a research adapter for MiniMax H3 that uses DWD (decoding without a decoder) and pi-Flow distillation to generate video in 2 or 4 steps without a VAE decoder. He walks through the ComfyUI-piFlow setup, measures about 14 seconds for a 10-second clip on an RTX Pro 6000, and compares quality against a normal MiniMax H3 workflow on text-to-video and image-to-video. His verdict is that pi-H3 is a fast video drafter, not a production model.",
    "summarySource": "extraction",
    "partial": false
   },

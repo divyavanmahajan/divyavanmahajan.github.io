@@ -1,6 +1,6 @@
 {
  "date": "2026-11-27",
- "episodeCount": 3,
+ "episodeCount": 4,
  "headline": "NLW asked whether AI has become too big to fail as Senator Adam Schiff prepares a no-AI-bailout resolution after the Nvidia and Jensen Huang affair. Dwarkesh hosted a debate on superintelligence timelines and whether to slow AI, and Latent Space looked inside the market for human training data.",
  "themes": [
   {
@@ -22,6 +22,11 @@
    "title": "Inside the training data market",
    "body": "G2i CEO Gabe Greenberg tells Latent Space that human data work has moved from thousands of mid-level gig engineers in 2023-24 to staff-level engineers building RL environments. Labs buy without competitive RFPs, he says, and a researcher can spend $10 million in 60 seconds. He says G2i will do about $100 million this year, up from $15 million, and sees growth in robotics, 3D and CAD.",
    "eps": ["latent-space/2026-11-27"]
+  },
+  {
+   "title": "Video generation without a decoder",
+   "body": "Benji tests pi-H3, a research adapter for MiniMax H3 that skips the VAE decoder so pixels come directly out of the diffusion transformer, generating video in 2 or 4 steps. He measures about 14 seconds for a 10-second clip on an RTX Pro 6000, but finds quality below normal MiniMax H3 output. His verdict: a fast drafter, not a production model.",
+   "eps": ["benji-ai-playground/2026-11-27-minimax-h3-pi-h3-in-comf"]
   }
  ],
  "whyItMatters": "If governments treat leading AI suppliers as strategic assets and lab revenues keep concentrating, technology leaders should plan for policy-driven supplier risk and keep alternatives open rather than assume today's vendors and terms stay stable."

@@ -32,7 +32,12 @@ is condensed) and Stratechery (`stratechery`, labelled "Stratechery (Articles)":
 Articles on tech strategy, Aggregation Theory, platforms, media, regulation and AI; ~615 written essays from
 2013 (plus 3 Tumblr reposts from 2009-2010), added 2026-12-04; these are TEXT articles, not a podcast: the
 full article text is the "transcript", from the public WordPress Articles category and the free article
-pages; the paywalled Updates, Interviews and Sharp Tech/Dithering/Sharp China podcasts are out of scope); their
+pages; the paywalled Updates, Interviews and Sharp Tech/Dithering/Sharp China podcasts are out of scope) and
+Benji's AI Playground (`benji-ai-playground`, labelled "Benji's AI Playground (Innovate Futures)": Benji's
+single-speaker, screen-recorded YouTube tests and tutorials of AI video/image models, ComfyUI workflows,
+upscalers and local open models and agents; ~264 videos from 2025-01, added 2026-12-04; a video channel,
+not a podcast: transcripts = YouTube auto-captions, the video description is kept in the page header; his
+Patreon "Innovate Futures @ Benji" posts the same videos and is locked/unused); their
 transcripts live in the blog wiki repo (`~/projects/wiki/blog/<show>/episodes/YYYY/MM/`).
 This section publishes short per-episode summaries of those shows with the same
 shape as AIDB (listing by year/month, one page per episode, RSS, topics,
@@ -326,3 +331,16 @@ npm run build
   society-and-culture = Media disruption, Streaming wars, Attention economy, Cord-cutting, Creator
   economy, Tech regulation, Antitrust, Net neutrality. Untagged Stratechery articles fell from 167 to 27;
   primary (AI) tags of every show unchanged; 14 other-show episodes gained a secondary tag.
+- Benji's AI Playground (`benji-ai-playground`) is a YouTube tutorial channel (each video is an
+  "episode", host Benji, no guests). Transcripts are YouTube auto-captions that garble model names
+  ("Laura" = LoRA, "comfy UI" = ComfyUI, "Quen" = Qwen): summaries spell names from the page's
+  `## Video description` and copy quotes exactly. Speechless music/short-drama demos are listed in the
+  wiki's `benji-ai-playground/no_transcript.json` and get no summary. Summaries written per stage
+  (newest first) with the per-show `episode-queue.py` (`--words 9000`, 3 videos per worker). Most videos
+  are about generative video/image models, which the vocabulary barely covered, so these extraction
+  names were mapped to the existing primary topic `generative-media` (2026-12-04): AI video generation,
+  Image generation, Text-to-video, Image-to-video, Video-to-video, Video upscaling, Image editing,
+  ComfyUI, ComfyUI workflows, AI music generation, MiniMax H3, Wan 2.2, Hunyuan Video, Character
+  consistency, Motion control, Text-to-image (not LoRA, which other shows use for LLM fine-tuning);
+  10 other-show episodes (Suno, ComfyUI, Playground AI, Shopify product imagery, ...) gained
+  `generative-media`.

@@ -2,10 +2,11 @@
  "date": "2026-11-23",
  "month": "2026-11",
  "weekday": "Monday",
- "generated": "2026-11-28",
- "episodeCount": 1,
+ "generated": "2026-12-04",
+ "episodeCount": 2,
  "counts": {
-  "aidb": 1
+  "aidb": 1,
+  "benji-ai-playground": 1
  },
  "headline": "Jensen Huang was reinstated as Nvidia CEO 11 days after resigning, with input from the White House, and NLW argues the episode marks a new kind of 'too big to fail' for AI and a shift in the balance between state and private power.",
  "themes": [
@@ -22,10 +23,17 @@
    "eps": [
     "aidb/2026-11-23-too-big-to-fire-jensen-huang-is-back-as-nvidia-ceo"
    ]
+  },
+  {
+   "title": "Restoring variety in fast video models",
+   "body": "Benji explains the ReDiverse paper, which traces diversity collapse in few-step distilled video models to one block in the first denoising step and fixes it with a rank-32 LoRA applied on that step only. He tests the LoRAs for MiniMax H3 and Pika H3 Flex in ComfyUI, and demos his REA Video node that reverse engineers videos into shot-by-shot prompts.",
+   "eps": [
+    "benji-ai-playground/2026-11-23-minimax-h3-rediverse-bring-back-h3-turbo-model-like-full-steps-and-i-c"
+   ]
   }
  ],
  "whyItMatters": "When governments step in to protect the leadership of a critical AI supplier, technology leaders should treat vendor concentration and political exposure in their AI supply chain as strategic risks, not only commercial ones.",
- "themesEpisodeCount": 1,
+ "themesEpisodeCount": 2,
  "episodes": [
   {
    "key": "aidb/2026-11-23-too-big-to-fire-jensen-huang-is-back-as-nvidia-ceo",
@@ -39,6 +47,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "The episode recaps the scandal that forced Jensen Huang to resign as Nvidia CEO (affairs, a suspected Chinese spy, Megaspeed and export controls) and the campaign that led to his reinstatement 11 days later after White House input. It covers the market surge on the news and argues the episode raises deep questions about state versus private power and a new form of 'too big to fail' for AI.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-11-23-minimax-h3-rediverse-bring-back-h3-turbo-model-like-full-steps-and-i-c",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-11-23",
+   "slug": "minimax-h3-rediverse-bring-back-h3-turbo-model-like-full-steps-and-i-c",
+   "title": "Minimax H3 ReDiverse Bring Back H3 Turbo Model like Full Steps! And I Create REA Video for ComfyUI!",
+   "url": "https://www.youtube.com/watch?v=oYRpAddkki8",
+   "youtube": "https://www.youtube.com/watch?v=oYRpAddkki8",
+   "guests": [],
+   "durationMin": 22,
+   "summary": "Benji explains the ReDiverse paper, which traces diversity collapse in few-step distilled video models to one block in the first denoising step and fixes it with a rank-32 LoRA applied on step one only. He tests the ReDiverse LoRAs for MiniMax H3 and Pika H3 Flex in a two-sampler split-sigmas ComfyUI workflow, and demos his new REA Video custom node that reverse engineers existing videos into shot-by-shot prompts.",
    "summarySource": "extraction",
    "partial": false
   }
