@@ -1,6 +1,6 @@
 ---
 title: "The Other Axis: Who Integrates the AI Stack, Two Years On"
-description: "My last post asked who will own the customer in agentic commerce. Ben Thompson's 2024 essay on AI integration and modularization asks the question one layer down: who owns the stack. Here is what it argued, how it has played out by late 2026, and how the two views fit together."
+description: "Ben Thompson's 2024 essay bet that AI models would become commodities and horizontal platforms would beat vertical integration. Two and a half years on, the framework holds but the answer has split in two: integration wins at the frontier, modularity a few months behind it."
 pubDate: 2026-12-04
 author: "Divya van Mahajan"
 categories: ["AI", "Enterprise Architecture"]
@@ -33,14 +33,26 @@ He then maps the AI players in mid-2024:
 
 His conclusion is a bet against integration: models will differ, but not enough to escape being commodities. The value will go to platforms "that treat models like processors", so horizontal reach beats vertical integration. "It is up to Google to prove me wrong."
 
-## How it has played out (late 2026)
+## Is it still right? (late 2026)
 
-Two and a half years on, the evidence points both ways. Here is what my podcast feeds have picked up:
+Two and a half years on, I checked the essay against what my podcast feeds have covered since autumn 2026, including Thompson's own recent writing. The figures below are as stated on the shows; I haven't verified them independently. The short version: **the framework holds, but the conclusion needs an update.** Christensen's rule still predicts well. Integration wins where things aren't yet good enough, and modularity wins once they are. In 2026, though, both are true at the same time, separated by a few months.
 
-- **Google has pressed the integration case.** On Latent Space (1 December 2026), DeepMind's head of post-training says that in the Gemini 4 era "we're training Frontier models, we're launching Frontier models". His colleague points to vertical integration with TPUs as a planning advantage, and about 100,000 Google engineers code in the company's own Antigravity tool.
-- **Amazon has moved up the stack.** In the AI Daily Brief episode [*Bezos Is Back With America's Best Open AI Model*](/podcasts/ai-daily-brief/2026/12/bezos-is-back-with-americas-best-open-ai-model/), Amazon releases Ergo, a 1.1-trillion-parameter open-weights model that runs on Bedrock or on your own hardware. Amazon's modular bet now includes making a top model of its own, which suggests that leaving the model layer entirely to others felt too risky.
-- **Microsoft completed the hedge.** By mid-2026 Nadella was describing Microsoft as a model-agnostic platform with more than 11,000 models, including its own MAI family ([AI Daily Brief, July 2026](/podcasts/ai-daily-brief/2026/07/6-questions-every-enterprise-has-to-answer-about-ai/)). On [The Pragmatic Engineer](/podcasts/pragmatic-engineer/2026/11/software-engineering-after-code-becomes-cheap-with-satya-nadella/) he gave the clearest version of Thompson's thesis: a firm should be able to swap any model and still improve on its own private evaluation. That is "models as processors", stated by the CEO.
-- **Meta took integration all the way to the user.** Muse is a model, an agent, apps and now a device, and Meta uses it as a shopping agent. That is where my platform post started.
+**Where he was right: below the frontier, models are commodities**
+- **Open models trail by months, not years.** Hugging Face puts the open-model frontier at roughly two to five months behind the best closed models (AI Daily Brief, 2 December). Misha Laskin says on No Priors that token share on routing gateways such as OpenRouter flipped from 70/30 closed/open to 70/30 open/closed in about six months. On No Priors, CrowdStrike CEO George Kurtz quotes a bank customer saying that open-weight models are "so good even if they're 3 months behind, it's plenty for what we need".
+- **"Models as processors" is now how platforms are built.** Satya Nadella told Stratechery that Microsoft's Copilot runs several models: its own MAI by default, plus GPT, Anthropic and open-weight models. Users can pick the model in Copilot Cowork. On [The Pragmatic Engineer](/podcasts/pragmatic-engineer/2026/11/software-engineering-after-code-becomes-cheap-with-satya-nadella/) Nadella went further. He warned that coupling the harness, memory and model locks you in to one provider, and said a firm should be able to swap any model and still improve on its own private evaluation. Uber, also on The Pragmatic Engineer, builds model- and harness-agnostic components for the same reason.
+- **Raw capability is a weaker moat.** Thompson himself wrote in September 2026 (*Frontier Overhangs*) that current models are good enough that the cutting edge is worth less, and that pure capability no longer gives a moat.
+- **The CUDA moat eroded, as he predicted.** Developers moved up the stack, and AI now writes GPU kernels. Thompson returned to this in November 2026 (*Obituaries*).
+
+**Where he was wrong or incomplete: integration kept paying at the top**
+- **Google proved him at least partly wrong,** which was his own test. The Gemini 4 generation put Google back at the frontier. A DeepMind guest on Latent Space says "we are vertically integrated, and that's a massive strength", because it lets Google plan ahead. OpenRouter data for one day in December showed Google models passing Anthropic in user spend for the first time this year (AI Daily Brief, 3 December).
+- **Hyperscaler chips turned out to matter.** In 2024 he doubted they would threaten Nvidia. By late 2026, Anthropic trains and serves on Amazon's Trainium and Google's TPUs, so, as Thompson put it in *Obituaries*, the leading model had no Nvidia dependency. Amazon's Ergo shows that Trainium can train a trillion-parameter model. One commentator on Moonshots read Ergo as Amazon commoditising its complement in order to sell Trainium.
+- **A new point of integration appeared: model plus harness.** The 2024 essay looks at chips, cloud, model and app. The breakout product since then, Claude Code, is a model trained alongside its own agent harness. Thompson has written that much of Opus 4.5's appeal came from the harness, and DeepMind now matches post-training to its production harness. The counter-trend is real too: Microsoft and others are separating harness from model, and one Latent Space guest expects harness scaffolding to shrink as models improve.
+- **Scarcity works against commoditisation.** In *AI on the Ballot* (November 2026), Thompson suggests AI may stay scarce for much longer than expected, because political permission to build data centres has become the constraint. Scarce compute favours whoever owns chips, power and capacity, and those are the integrated players.
+- **Labs may move up into outcomes.** Faced with commoditisation pressure, NLW suggests frontier labs may keep their best models in-house and sell results instead, such as drug discoveries (AI Daily Brief, 3 December). That is integration at the other end of the stack.
+
+**The updated picture**
+
+There are two tiers. **At the frontier, integration wins:** chips, model and harness are designed together, and the leaders (Google, Anthropic with its cloud partners, OpenAI) control more of the stack each year. **A few months behind the frontier, everything is modular,** and the value goes to platforms with horizontal reach, as Thompson predicted. The gap between the tiers is roughly three to six months, and the real strategic question is whether that gap is worth paying for.
 
 ## How the two views fit together
 
@@ -67,4 +79,7 @@ Thompson's framework also helps predict which way a layer will go. Where the pro
 - Latent Space, "How Gemini 4 Put Google DeepMind Back at the Frontier", 1 December 2026.
 - The AI Daily Brief, "[Bezos Is Back With America's Best Open AI Model](/podcasts/ai-daily-brief/2026/12/bezos-is-back-with-americas-best-open-ai-model/)", 2 December 2026.
 - The Pragmatic Engineer, "[Software engineering after code becomes cheap with Satya Nadella](/podcasts/pragmatic-engineer/2026/11/software-engineering-after-code-becomes-cheap-with-satya-nadella/)", November 2026.
+- Ben Thompson, *Frontier Overhangs* (21 September 2026), *AI on the Ballot* (4 November 2026) and *Obituaries* (16 November 2026), Stratechery.
+- No Priors, Misha Laskin on open models (9 October 2026), and George Kurtz of CrowdStrike (22 October 2026).
+- The AI Daily Brief, 2 and 3 December 2026 (Hugging Face on the open-model gap; OpenRouter spend data; labs selling outputs).
 - Part 1: "[Every Disintermediation Is a Reintermediation](/posts/2026/12/ai-shopping-agents-platform-plays/)".
