@@ -94,6 +94,12 @@ export const podcastShows = [
     homepage: 'https://stratechery.com/category/articles/',
     format: 'articles', // written essays: pages say "article"/"read", not "episode"/"listen"
   },
+  {
+    slug: 'benji-ai-playground',
+    name: "Benji's AI Playground (Innovate Futures)",
+    description: "Benji's hands-on YouTube tests and tutorials of AI video and image models (ComfyUI workflows, MiniMax, Wan, Hunyuan, Flux, Qwen Image), upscalers and local open models and agents; his Patreon Innovate Futures @ Benji posts the same videos. Summaries link to each video.",
+    homepage: 'https://www.youtube.com/@BenjisAIPlayground',
+  },
 ];
 
 export const podcastShowSlugs = podcastShows.map((s) => s.slug);
