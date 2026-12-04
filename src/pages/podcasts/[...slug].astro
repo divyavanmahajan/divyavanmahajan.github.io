@@ -31,7 +31,7 @@ const monthSummary = (await getCollection("podcast-periodic")).find(
             <span>›</span>
             <a href={`${base}podcasts/${show.slug}/`}>{show.name}</a>
             <span>›</span>
-            <span>Episode</span>
+            <span>{show.format === "articles" ? "Article" : "Episode"}</span>
         </nav>
 
         <header class="post-header">
@@ -61,7 +61,7 @@ const monthSummary = (await getCollection("podcast-periodic")).find(
                 </div>
             )}
             <div class="listen">
-                <a href={d.url} class="listen-btn" target="_blank" rel="noopener noreferrer">Listen to the episode →</a>
+                <a href={d.url} class="listen-btn" target="_blank" rel="noopener noreferrer">{show.format === "articles" ? "Read the original article →" : "Listen to the episode →"}</a>
                 {d.youtube && <a href={d.youtube} class="listen-btn secondary" target="_blank" rel="noopener noreferrer">Watch on YouTube →</a>}
             </div>
         </header>
@@ -71,7 +71,11 @@ const monthSummary = (await getCollection("podcast-periodic")).find(
         </div>
 
         <p class="disclaimer">
-            This is my summary of the episode, written from its transcript. Quotes are short excerpts; all rights remain with {show.name} and its guests. Listen to the <a href={d.url} target="_blank" rel="noopener noreferrer">full episode</a> for the complete conversation.
+            {show.format === "articles" ? (
+                <>This is my summary of the article, written from its full text. Quotes are short excerpts; all rights remain with {show.name} and its author. Read the <a href={d.url} target="_blank" rel="noopener noreferrer">original article</a> for the complete argument.</>
+            ) : (
+                <>This is my summary of the episode, written from its transcript. Quotes are short excerpts; all rights remain with {show.name} and its guests. Listen to the <a href={d.url} target="_blank" rel="noopener noreferrer">full episode</a> for the complete conversation.</>
+            )}
         </p>
 
         <footer class="post-footer">

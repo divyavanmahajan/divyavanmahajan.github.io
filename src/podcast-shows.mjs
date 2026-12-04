@@ -87,6 +87,13 @@ export const podcastShows = [
     description: "McKinsey & Company's flagship podcast: McKinsey partners, researchers and outside CEOs with hosts Lucia Rahilly and Roberta Fusaro on strategy, leadership, AI and technology, operations, the economy, geopolitics and the workplace.",
     homepage: 'https://www.mckinsey.com/featured-insights/mckinsey-podcast',
   },
+  {
+    slug: 'stratechery',
+    name: 'Stratechery (Articles)',
+    description: "Ben Thompson's free weekly Stratechery Articles: written essays (text, not a podcast) on tech strategy, Aggregation Theory, platforms, media, regulation and AI. Summaries link to each original article.",
+    homepage: 'https://stratechery.com/category/articles/',
+    format: 'articles', // written essays: pages say "article"/"read", not "episode"/"listen"
+  },
 ];
 
 export const podcastShowSlugs = podcastShows.map((s) => s.slug);

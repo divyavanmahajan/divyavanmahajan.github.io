@@ -32,7 +32,7 @@ const MONTHS_LONG = ["January", "February", "March", "April", "May", "June", "Ju
         <header class="podcast-header">
             <h1>{show.name}</h1>
             <p class="podcast-intro">
-                {show.description} Summaries written from the episode transcripts; follow the links to listen to the original.
+                {show.description} {show.format === "articles" ? "Summaries written from the full article text; follow the links to read the original." : "Summaries written from the episode transcripts; follow the links to listen to the original."}
                 &middot; <a href={show.homepage} target="_blank" rel="noopener noreferrer">Show website</a>
                 &middot; <a href={`${base}podcasts/${show.slug}/rss.xml`}>RSS</a>
             </p>
