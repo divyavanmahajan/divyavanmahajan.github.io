@@ -1,6 +1,6 @@
 {
   "period": "2026-01",
-  "episodeCount": 65,
+  "episodeCount": 68,
   "headline": "January belonged to Claude Code: after a holiday surge around Opus 4.5, hosts across shows asked whether code AGI is already functional AGI, and Claude Cowork carried the same agent into non-coding work. Underneath it ran a widening gap between the people and companies who reorganise around agents and everyone else, with jobs, capital and governance debates trying to catch up.",
   "themes": [
     {
@@ -61,7 +61,8 @@
         "aidb/2026-01-10-what-happens-when-ai-obl",
         "moonshots-diamandis/2026-01-13-tony-robbins",
         "mckinsey/2026-01-02-the-future-of-work-is-ag",
-        "mckinsey/2026-01-01-dont-get-stuck-in-a-rut-"
+        "mckinsey/2026-01-01-dont-get-stuck-in-a-rut-",
+        "stratechery/2026-01-05"
       ]
     },
     {
@@ -91,7 +92,8 @@
         "latent-space/2026-01-08",
         "aidb/2026-01-07",
         "moonshots-diamandis/2026-01-02-ai-investor-panel",
-        "moonshots-diamandis/2026-01-06-elon-musk-on-agi"
+        "moonshots-diamandis/2026-01-06-elon-musk-on-agi",
+        "stratechery/2026-01-26"
       ]
     },
     {

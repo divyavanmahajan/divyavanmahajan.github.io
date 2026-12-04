@@ -1,12 +1,12 @@
 {
  "date": "2026-11-04",
- "episodeCount": 2,
- "headline": "The US midterms set the agenda: NLW argues data centers became a campaign issue that AI companies lost, with every down-ballot data center proposal set to pass. Moonshots, recorded on election day, focused on Anthropic's filing showing Claude writes over 90% of the company's code and on $3 trillion of Big Tech infrastructure commitments.",
+ "episodeCount": 3,
+ "headline": "The US midterms set the agenda: NLW argues AI companies lost the data center campaign issue, and Ben Thompson calls political permission the final constraint on AI. Moonshots focused on Anthropic's filing showing Claude writes over 90% of the company's code and on $3 trillion of Big Tech infrastructure commitments.",
  "themes": [
   {
    "title": "Data centers on the ballot",
-   "body": "NLW reads the 2026 US midterm blue wave through data center politics. He cites NBC exit polls in which 56% of voters called data centers a crucial or major factor, notes that all 41 down-ballot data center proposals appeared set to pass, and highlights Texas candidate Gina Hinojosa's platform of a moratorium until regulations are written and an end to tax subsidies.",
-   "eps": ["aidb/2026-11-04"]
+   "body": "NLW cites NBC exit polls in which 56% of voters called data centers a crucial or major factor, and notes that all 41 down-ballot data center proposals appeared set to pass. On Stratechery, Ben Thompson argues the binding constraint on AI is now political permission to build data centers, and gives ten takes on what lasting limits would mean for neoclouds, hyperscalers, Nvidia and Apple.",
+   "eps": ["aidb/2026-11-04", "stratechery/2026-11-04"]
   },
   {
    "title": "Claude writes Anthropic's code",

@@ -4,7 +4,7 @@
  "end": "2026-02-28",
  "inProgress": false,
  "generated": "2026-12-04",
- "episodeCount": 67,
+ "episodeCount": 69,
  "counts": {
   "aidb": 25,
   "latent-space": 9,
@@ -14,6 +14,7 @@
   "pragmatic-engineer": 3,
   "mckinsey": 2,
   "practical-ai": 3,
+  "stratechery": 2,
   "dwarkesh": 2,
   "lex-fridman": 2
  },
@@ -64,7 +65,8 @@
     "aidb/2026-02-16-openclaw-goes-to-openai",
     "aidb/2026-02-01-openai-ipo-grok-spacex-merger-the-ai-ipo-race-heats-up",
     "no-priors/2026-02-26-how-capital-is-powering-the-ai-infrastructure-buildout-with-magnetar-c",
-    "moonshots-diamandis/2026-02-02-cathie-woods-2026-vision-7-gdp-growth-rising-ai-demand-us-vs-china-rob"
+    "moonshots-diamandis/2026-02-02-cathie-woods-2026-vision-7-gdp-growth-rising-ai-demand-us-vs-china-rob",
+    "stratechery/2026-02-03-microsoft-and-software-survival"
    ]
   },
   {
@@ -111,7 +113,8 @@
     "dwarkesh/2026-02-13-dario-amodei-we-are-near-the-end-of-the-exponential",
     "aidb/2026-02-26-the-openclaw-ification-of-ai",
     "aidb/2026-02-11-how-the-global-ai-race-has-shifted",
-    "moonshots-diamandis/2026-02-11-brett-adcock-humanoid-run-on-neural-net-autonomous-manufacturing-50t-m"
+    "moonshots-diamandis/2026-02-11-brett-adcock-humanoid-run-on-neural-net-autonomous-manufacturing-50t-m",
+    "stratechery/2026-02-17-thin-is-in"
    ]
   },
   {
@@ -177,7 +180,7 @@
   "Vendor access can change for political reasons, as the Anthropic-Pentagon dispute showed. Keep a multi-model strategy with tested fallbacks and contract terms that address usage restrictions and sudden policy shifts.",
   "Evidence on productivity is mixed: output and new capabilities rise, but work can intensify. Measure outcomes rather than time saved, and plan for the cognitive load and role changes that come with supervising agents."
  ],
- "themesEpisodeCount": 67,
+ "themesEpisodeCount": 69,
  "episodes": [
   {
    "key": "aidb/2026-02-28-are-40-staff-cuts-the-new-ai-normal",
@@ -628,6 +631,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Anthropic's escalating dispute with the Department of War, Alibaba's Qwen 3.5, Hollywood's backlash to ByteDance's Seedance 2.0, and Apple's March 4 event. The main segment examines Erik Brynjolfsson's argument that revised US labor data shows an AI productivity boom, plus skeptical responses and white-collar hiring weakness.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-02-17-thin-is-in",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-02-17",
+   "slug": "thin-is-in",
+   "title": "Thin Is In",
+   "url": "https://stratechery.com/2026/thin-is-in/",
+   "youtube": "https://www.youtube.com/watch?v=fWcN1aCUW_E",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson traces the history of thick versus thin clients and argues that AI, via chat and especially agents, has made the thin client paradigm dominant because computation happens in data centers. He argues the AI-driven memory shortage will make devices more expensive while also making them less important, and that local inference is unlikely to be competitive in the near term.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1164,6 +1182,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "A double-main episode. First, SpaceX's acquisition of xAI at a combined $1.25 trillion valuation and Musk's vision of orbital data centers, with skeptical and optimistic reactions. Second, OpenAI's Codex desktop app as a bet on an agent-orchestration interface and its gains against Claude Code.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-02-03-microsoft-and-software-survival",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-02-03",
+   "slug": "microsoft-and-software-survival",
+   "title": "Microsoft and Software Survival",
+   "url": "https://stratechery.com/2026/microsoft-and-software-survival/",
+   "youtube": "https://www.youtube.com/watch?v=iPN9Dz3XQxk",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson examines Microsoft's record $357 billion one-day stock loss after an Azure miss, revisiting his 2023 view that Microsoft was best placed for AI. He argues software companies benefit from AI-written code but face intensified competition over adjacencies, that Microsoft's identity-based Work IQ agent layer is threatened by shrinking seat counts, and that Microsoft rightly allocated scarce GPUs to its own products and R&D, which may boost the case for pure-play 'token foundries'.",
    "summarySource": "extraction",
    "partial": false
   },

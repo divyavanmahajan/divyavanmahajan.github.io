@@ -1,6 +1,6 @@
 {
   "period": "2026-04",
-  "episodeCount": 81,
+  "episodeCount": 83,
   "headline": "April was dominated by Anthropic's withheld Claude Mythos model and a dense release cycle of GPT-5.5, Opus 4.7, the new Codex and Claude Design. Underneath it, the shows converged on the harness around the model, and the usage-based pricing and compute limits that agentic workloads now force, as the real story.",
   "themes": [
     {
@@ -14,7 +14,8 @@
         "latent-space/2026-04-23",
         "aidb/2026-04-21",
         "aidb/2026-04-22",
-        "moonshots-diamandis/2026-04-11-spacex-goes-public"
+        "moonshots-diamandis/2026-04-11-spacex-goes-public",
+        "stratechery/2026-04-13"
       ]
     },
     {

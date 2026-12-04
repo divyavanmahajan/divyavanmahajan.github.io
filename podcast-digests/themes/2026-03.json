@@ -1,6 +1,6 @@
 {
   "period": "2026-03",
-  "episodeCount": 79,
+  "episodeCount": 82,
   "headline": "March was the month personal agents went mainstream: OpenClaw-style 'claws', Claude Cowork and cloud coding agents spread from hobbyists to every major lab and product. Underneath it, the hard questions moved to verification, governance, compute, open versus closed models and who bears the cost for jobs, as AI became a political issue.",
   "themes": [
     {
@@ -91,7 +91,8 @@
         "practical-ai/2026-03-09",
         "aidb/2026-03-26",
         "aidb/2026-03-28",
-        "moonshots-diamandis/2026-03-02-anthropic-vs-the-pentagon"
+        "moonshots-diamandis/2026-03-02-anthropic-vs-the-pentagon",
+        "stratechery/2026-03-02"
       ]
     },
     {
@@ -132,7 +133,8 @@
         "practical-ai/2026-03-25",
         "moonshots-diamandis/2026-03-05-financializing-super",
         "moonshots-diamandis/2026-03-21-nvidias-1-trillion",
-        "moonshots-diamandis/2026-03-24-eric-schmidt"
+        "moonshots-diamandis/2026-03-24-eric-schmidt",
+        "stratechery/2026-03-16"
       ]
     },
     {

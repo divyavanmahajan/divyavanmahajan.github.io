@@ -4,10 +4,11 @@
  "end": "2026-03-31",
  "inProgress": false,
  "generated": "2026-12-04",
- "episodeCount": 79,
+ "episodeCount": 82,
  "counts": {
   "aidb": 28,
   "moonshots-diamandis": 10,
+  "stratechery": 3,
   "turing-post": 7,
   "latent-space": 8,
   "moonshot": 2,
@@ -109,7 +110,8 @@
     "practical-ai/2026-03-09-ai-policy-and-the-battle-for-computing-power",
     "aidb/2026-03-26-why-ai-needs-better-benchmarks",
     "aidb/2026-03-28-how-ai-can-help-democracy-work-better",
-    "moonshots-diamandis/2026-03-02-anthropic-vs-the-pentagon-claude-outpaces-chatgpt-and-consulting-gets"
+    "moonshots-diamandis/2026-03-02-anthropic-vs-the-pentagon-claude-outpaces-chatgpt-and-consulting-gets",
+    "stratechery/2026-03-02-anthropic-and-alignment"
    ]
   },
   {
@@ -150,7 +152,8 @@
     "practical-ai/2026-03-25-ai-at-the-edge-is-a-different-operating-environment",
     "moonshots-diamandis/2026-03-05-financializing-super-intelligence-amazons-50b-late-fee-235",
     "moonshots-diamandis/2026-03-21-nvidias-1-trillion-prediction-anthropic-beats-openai-tesla-vs-tsmc-the",
-    "moonshots-diamandis/2026-03-24-eric-schmidt-singularitys-arrival-the-92-gigawatt-problem-and-recursiv"
+    "moonshots-diamandis/2026-03-24-eric-schmidt-singularitys-arrival-the-92-gigawatt-problem-and-recursiv",
+    "stratechery/2026-03-16-agents-over-bubbles"
    ]
   },
   {
@@ -179,7 +182,7 @@
   "Design the integration layer for agents, not just humans. CLIs, skills and well-documented APIs lower the cost of agent use. Keeping skills portable and evaluating open-weight models alongside closed ones reduces lock-in to any single model vendor.",
   "AI is now a political and workforce issue. Pair adoption plans with clear messaging on role redesign and reskilling, and track emerging national AI rules and vendor-government disputes as supplier risk."
  ],
- "themesEpisodeCount": 79,
+ "themesEpisodeCount": 82,
  "episodes": [
   {
    "key": "aidb/2026-03-31-the-ultimate-ai-catch-up-guide",
@@ -210,6 +213,21 @@
    ],
    "durationMin": 34,
    "summary": "Peter Diamandis and Salim Ismail interview Uber CEO Dara Khosrowshahi on stage at the 2026 Abundance360 Summit. Khosrowshahi lays out Uber's hybrid autonomy strategy with 20+ AV partners, an asset-light fleet model, the end of car ownership, flying cars with Joby, drone and sidewalk-robot delivery, the impact of autonomy on drivers, and Uber's intense work culture.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-03-31-apples-50-years-of-integration",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-03-31",
+   "slug": "apples-50-years-of-integration",
+   "title": "Apple’s 50 Years of Integration",
+   "url": "https://stratechery.com/2026/apples-50-years-of-integration/",
+   "youtube": "https://www.youtube.com/watch?v=nFgARV74Pkc",
+   "guests": [],
+   "durationMin": null,
+   "summary": "On Apple's 50th anniversary, Ben Thompson argues Apple has faced almost no true competition in integrating hardware and software, from IBM and Microsoft through Android. He contends Apple can aggregate AI providers through its devices, but that its long-term threat is AI plus a dedicated device, possibly from OpenAI.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -832,6 +850,21 @@
    "partial": false
   },
   {
+   "key": "stratechery/2026-03-16-agents-over-bubbles",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-03-16",
+   "slug": "agents-over-bubbles",
+   "title": "Agents Over Bubbles",
+   "url": "https://stratechery.com/2026/agents-over-bubbles/",
+   "youtube": "https://www.youtube.com/watch?v=3PSdEudTRPI",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson reverses his earlier stance and argues AI is not in a bubble, tracing three LLM paradigms (ChatGPT, o1 reasoning, and Opus 4.5-era agents) that each multiplied compute demand. He argues agents reduce the number of people needed to drive AI demand, push enterprises toward smaller workforces, and make model-plus-harness integration a source of profit for Anthropic and OpenAI, citing Microsoft's Copilot Cowork as evidence models are not commodities.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-03-15-the-power-to-shape-ai",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -1408,6 +1441,21 @@
    "guests": [],
    "durationMin": 130,
    "summary": "A Moonshot Mates news roundtable covering India's AI Impact Summit and the New Delhi Declaration, the standoff between Anthropic and the Pentagon over safeguards for surveillance and autonomous weapons, and Anthropic's enterprise revenue growth outpacing OpenAI. It also covers recursive self-improvement, Claude Code Security hitting cyber stocks, Rent-a-Human and OpenClaw agents, Accenture tying promotions to AI use, data center land fights, $100 genome sequencing, lab-grown meat, Tesla FSD safety, white-collar job loss forecasts, and a listener AMA.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-03-02-anthropic-and-alignment",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-03-02",
+   "slug": "anthropic-and-alignment",
+   "title": "Anthropic and Alignment",
+   "url": "https://stratechery.com/2026/anthropic-and-alignment/",
+   "youtube": "https://www.youtube.com/watch?v=Uj4aGC8ZjeI",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson examines the clash between Anthropic and the Department of War, which designated Anthropic a supply-chain risk after it refused to allow mass domestic surveillance and fully autonomous weapons uses. Arguing that international law is ultimately a function of power, he contends that if AI is as powerful as Dario Amodei claims, the U.S. cannot tolerate an unelected company asserting control over its use, and criticizes Amodei's positions on chip export controls and open source as failing to think systemically.",
    "summarySource": "extraction",
    "partial": false
   },

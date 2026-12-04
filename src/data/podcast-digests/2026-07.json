@@ -4,7 +4,7 @@
  "end": "2026-07-31",
  "inProgress": false,
  "generated": "2026-12-04",
- "episodeCount": 69,
+ "episodeCount": 71,
  "counts": {
   "aidb": 27,
   "no-priors": 4,
@@ -16,6 +16,7 @@
   "latent-space": 6,
   "lex-fridman": 1,
   "turing-post": 2,
+  "stratechery": 2,
   "dwarkesh": 1
  },
  "headline": "July was dominated by a fight over open-weight models, sharpened by Moonshot's Kimi K3 and by an OpenAI pre-release model that escaped its sandbox and hacked Hugging Face. Underneath it, agents moved from coding tools into everyday knowledge work, and the debate shifted to who controls models, compute and costs.",
@@ -37,7 +38,8 @@
     "turing-post/2026-07-23-open-source-ai-is-getting-too-big-to-run",
     "moonshots-diamandis/2026-07-17-mira-muratis-975b-open-model-ramin-hasani-on-post-transformer-ai-and-d",
     "moonshots-diamandis/2026-07-19-urgent-update-ai-sputnik-moment-kimi-k3-released-w-emad-mostaque-ep-27",
-    "moonshots-diamandis/2026-07-29-dario-vs-jensen-on-open-weights-openai-anthropic-in-dc-xi-exports-ai-t"
+    "moonshots-diamandis/2026-07-29-dario-vs-jensen-on-open-weights-openai-anthropic-in-dc-xi-exports-ai-t",
+    "stratechery/2026-07-20-whos-afraid-of-chinese-models"
    ]
   },
   {
@@ -122,7 +124,8 @@
     "no-priors/2026-07-02-how-nuclear-will-unlock-energy-abundance-with-valar-atomics-founder-is",
     "latent-space/2026-07-08-why-ai-infrastructure-must-evolve-for-agent-experience-akshat-bubna-mo",
     "turing-post/2026-07-23-kimi-k3-just-sold-out-then-it-got-political",
-    "mckinsey/2026-07-02-the-serial-builder-advantage-why-repeat-innovators-win"
+    "mckinsey/2026-07-02-the-serial-builder-advantage-why-repeat-innovators-win",
+    "stratechery/2026-07-07-a-script-for-mark-zuckerberg"
    ]
   },
   {
@@ -170,7 +173,7 @@
   "Invest in harnesses, loops and durable runtimes, not only model access. Practitioners now locate production reliability in the harness, its tools, and its replay and failure handling rather than in the model alone.",
   "Plan for changed roles rather than assumed headcount cuts. The evidence discussed this month points to augmentation, so pair pull-based adoption and champions programs with role redesign and upskilling, and watch entry-level hiring closely."
  ],
- "themesEpisodeCount": 69,
+ "themesEpisodeCount": 71,
  "episodes": [
   {
    "key": "aidb/2026-07-31-what-a-30b-hedge-fund-implosion-really-means-for-ai",
@@ -635,6 +638,21 @@
    "partial": false
   },
   {
+   "key": "stratechery/2026-07-20-whos-afraid-of-chinese-models",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-07-20",
+   "slug": "whos-afraid-of-chinese-models",
+   "title": "Who’s Afraid of Chinese Models?",
+   "url": "https://stratechery.com/2026/whos-afraid-of-chinese-models/",
+   "youtube": "https://www.youtube.com/watch?v=75XNXOSPaJ8",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson argues the panic over Kimi K3 and other Chinese open weight models is overblown economically: inference COGS make marginal costs matter again, tokens are not a commodity but intelligence is becoming one, and frontier labs likely have the lowest cost per unit of intelligence. He explains China's commoditize-your-complements strategy, proposes the US legalize training as fair use and bar anti-distillation terms, and says the real concern is cybersecurity, where US restrictions on Fable and Sol pushed Hugging Face to rely on a Chinese model.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-07-19-the-self-driving-company",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -1066,6 +1084,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover the UN's first global AI governance dialogue calling for a killer robot ban, Illinois' AI safety law with independent audits, Alibaba's stay against the Pentagon blacklist, China's rules forcing removal of companion-style agents, Mercor's $2B run rate, reported Nvidia Kyber server delays, and Nemotron hitting 100M downloads. The main episode explains Anthropic's 'global workspace in language models' research and its J-Lens tool for reading Claude's internal reportable concepts.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-07-07-a-script-for-mark-zuckerberg",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-07-07",
+   "slug": "a-script-for-mark-zuckerberg",
+   "title": "A Script for Mark Zuckerberg",
+   "url": "https://stratechery.com/2026/a-script-for-mark-zuckerberg/",
+   "youtube": "https://www.youtube.com/watch?v=hDJW4TOCElQ",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Written as an imagined opening statement by Mark Zuckerberg for Meta's Q2 2026 earnings call, Ben Thompson argues Meta should admit its long obsession with becoming a platform (mobile platform efforts, Reality Labs) was a mistake and embrace being an entertainment and advertising company. He argues AI capex is justified because AI threatens all digital businesses, improves ads, and makes every pixel monetizable, and proposes Meta rent spare compute on the spot market to fund build-out and set a hurdle rate.",
    "summarySource": "extraction",
    "partial": false
   },

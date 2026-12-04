@@ -4,7 +4,7 @@
  "end": "2026-01-31",
  "inProgress": false,
  "generated": "2026-12-04",
- "episodeCount": 65,
+ "episodeCount": 68,
  "counts": {
   "aidb": 26,
   "cognitive-revolution": 8,
@@ -16,6 +16,7 @@
   "moonshots-diamandis": 7,
   "practical-ai": 3,
   "turing-post": 1,
+  "stratechery": 3,
   "lex-fridman": 1,
   "moonshot": 1
  },
@@ -79,7 +80,8 @@
     "aidb/2026-01-10-what-happens-when-ai-obliterates-your-business-model",
     "moonshots-diamandis/2026-01-13-tony-robbins-on-overcoming-job-loss-purposelessness-the-coming-ai-disr",
     "mckinsey/2026-01-02-the-future-of-work-is-agentic",
-    "mckinsey/2026-01-01-dont-get-stuck-in-a-rut-update-how-you-operate"
+    "mckinsey/2026-01-01-dont-get-stuck-in-a-rut-update-how-you-operate",
+    "stratechery/2026-01-05-ai-and-the-human-condition"
    ]
   },
   {
@@ -109,7 +111,8 @@
     "latent-space/2026-01-08-artificial-analysis-independent-llm-evals-as-a-service-with-george-cam",
     "aidb/2026-01-07-ai-at-ces-is-not-just-cheesy-gadgets-anymore",
     "moonshots-diamandis/2026-01-02-ai-investor-panel-how-will-we-fund-the-global-ai-revolution-ep-219",
-    "moonshots-diamandis/2026-01-06-elon-musk-on-agi-timeline-us-vs-china-job-markets-clean-energy-humanoi"
+    "moonshots-diamandis/2026-01-06-elon-musk-on-agi-timeline-us-vs-china-job-markets-clean-energy-humanoi",
+    "stratechery/2026-01-26-tsmc-risk"
    ]
   },
   {
@@ -161,7 +164,7 @@
   "Independent evaluations and leaderboards can be gamed or misread. Build internal evals on your own tasks, track cost per outcome alongside capability, and expect total AI spend to grow even as the price per unit of intelligence falls.",
   "Workforce exposure is uneven. Pair agent rollouts with skills programs for directing agents and redesigning processes, and identify roles with high exposure and low adaptability early so transitions are planned rather than reactive."
  ],
- "themesEpisodeCount": 65,
+ "themesEpisodeCount": 68,
  "episodes": [
   {
    "key": "aidb/2026-01-31-100000-ai-agents-joined-their-own-social-network-today-its-called-moltbook",
@@ -400,6 +403,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW explains the trending agentic coding concepts of early 2026: Cursor's multi-agent browser experiment, the Ralph Wiggum loop, Clawdbot running on Mac minis as a personal agent, and GUIs like Conductor, all centered on extending agent autonomy. Headlines recap Davos, including tech's 'jobs, jobs, jobs' message, IMF warnings on labor, and OpenAI's enterprise push.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-01-26-tsmc-risk",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-01-26",
+   "slug": "tsmc-risk",
+   "title": "TSMC Risk",
+   "url": "https://stratechery.com/2026/tsmc-risk/",
+   "youtube": "https://www.youtube.com/watch?v=h2PlwEaKUuY",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson argues that beyond the geopolitical risk of Taiwan, TSMC's conservative capital expenditure has acted as a brake on the AI buildout, offloading risk onto hyperscalers who are already forgoing revenue because demand exceeds chip supply. He contends only real foundry competition from Samsung or Intel will push TSMC to invest more, and that customers should fund that competition.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -837,6 +855,21 @@
    "partial": false
   },
   {
+   "key": "stratechery/2026-01-12-apple-you-still-dont-understand-the-vision-pro",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-01-12",
+   "slug": "apple-you-still-dont-understand-the-vision-pro",
+   "title": "Apple: You (Still) Don’t Understand the Vision Pro",
+   "url": "https://stratechery.com/2026/apple-you-still-dont-understand-the-vision-pro/",
+   "youtube": "https://www.youtube.com/watch?v=wkotUj76_9E",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Written as an open letter to Apple, Ben Thompson argues that Apple's immersive Vision Pro content, including a live Bucks-Lakers NBA broadcast, wrongly applies TV production techniques like frequent camera cuts, studio shows and announcers. He contends the device's unique value is presence, so Apple should place single fixed immersive cameras at venues everywhere with no production.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-01-11-does-work-still-matter-in-the-age-of-ai",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -1072,6 +1105,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover new AI note-taking wearables at CES, an AI pancreatic cancer screening pilot in China, the Grok undressing scandal drawing government condemnation, and Yann LeCun's criticism of Meta's AI strategy and his new startup. The main episode explains context graphs, building from Jamin Ball's systems-of-record essay and Foundation Capital's argument that agents need captured decision traces.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-01-05-ai-and-the-human-condition",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-01-05",
+   "slug": "ai-and-the-human-condition",
+   "title": "AI and the Human Condition",
+   "url": "https://stratechery.com/2026/ai-and-the-human-condition/",
+   "youtube": "https://www.youtube.com/watch?v=L8SNClk3xHc",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson responds to Dwarkesh Patel and Philip Trammell's 'Capital in the 22nd Century', which warns that AI substituting for labor will concentrate all wealth in capital owners. Thompson is skeptical, arguing that abundance would benefit everyone, that history shows new jobs emerge, and that humans will keep valuing human-made content, art and relationships, creating an economy for labor precisely because it is human. He notes that human happiness is relative, a negative trait that must be weighed alongside the positive human desire for other humans.",
    "summarySource": "extraction",
    "partial": false
   },

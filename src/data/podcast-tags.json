@@ -10312,6 +10312,241 @@
   "agents",
   "enterprise-adoption"
  ],
+ "stratechery/2025-01-13-ais-uneven-arrival": [
+  "agents",
+  "openai"
+ ],
+ "stratechery/2025-01-27-deepseek-faq": [
+  "open-weight-models",
+  "training-and-rl",
+  "infrastructure-and-chips",
+  "deepseek",
+  "nvidia",
+  "openai"
+ ],
+ "stratechery/2025-02-10-deep-research-and-knowledge-value": [
+  "generative-media",
+  "jobs-and-work",
+  "openai"
+ ],
+ "stratechery/2025-02-25-ai-promise-and-chip-precariousness": [
+  "infrastructure-and-chips",
+  "open-weight-models",
+  "us-china",
+  "openai",
+  "deepseek",
+  "nvidia"
+ ],
+ "stratechery/2025-03-10-apple-ais-platform-pivot-potential": [
+  "open-weight-models",
+  "apple"
+ ],
+ "stratechery/2025-03-24-youtube-tv-wiz-and-why-monopolies-buy-innovation": [
+  "google"
+ ],
+ "stratechery/2025-04-09-american-disruption": [
+  "policy-and-regulation",
+  "infrastructure-and-chips"
+ ],
+ "stratechery/2025-04-22-apple-and-the-ghosts-of-companies-past": [
+  "infrastructure-and-chips",
+  "apple",
+  "microsoft"
+ ],
+ "stratechery/2025-05-05-platform-power-is-underrated": [
+  "apple"
+ ],
+ "stratechery/2025-05-20-the-agentic-web-and-original-sin": [
+  "context-engineering",
+  "agents",
+  "economics-and-crypto",
+  "google",
+  "microsoft"
+ ],
+ "stratechery/2025-06-10-apple-retreats": [
+  "consumer-ai",
+  "apple"
+ ],
+ "stratechery/2025-06-23-checking-in-on-ai-and-the-big-five": [
+  "ai-coding",
+  "ai-safety",
+  "amazon",
+  "google",
+  "meta"
+ ],
+ "stratechery/2025-07-08-tech-philosophy-and-ai-opportunity": [
+  "agents",
+  "talent-war",
+  "ai-coding",
+  "anthropic",
+  "meta",
+  "microsoft"
+ ],
+ "stratechery/2025-07-21-content-and-community": [],
+ "stratechery/2025-08-06-paradigm-shifts-and-the-winners-curse": [
+  "agents",
+  "amazon",
+  "apple",
+  "google"
+ ],
+ "stratechery/2025-08-14-facebook-is-dead-long-live-meta": [
+  "ai-safety",
+  "meta"
+ ],
+ "stratechery/2025-08-26-u-s-intel": [
+  "infrastructure-and-chips",
+  "policy-and-regulation",
+  "history-and-geopolitics"
+ ],
+ "stratechery/2025-09-10-iphones-17-and-the-sugar-water-trap": [
+  "apple",
+  "google"
+ ],
+ "stratechery/2025-09-23-the-youtube-tip-of-the-google-spear": [
+  "generative-media",
+  "ai-economics",
+  "google"
+ ],
+ "stratechery/2025-10-06-sora-ai-bicycles-and-meta-disruption": [
+  "generative-media",
+  "openai",
+  "meta"
+ ],
+ "stratechery/2025-10-07-openais-windows-play": [
+  "infrastructure-and-chips",
+  "consumer-ai",
+  "openai",
+  "nvidia"
+ ],
+ "stratechery/2025-10-22-resiliency-and-scale": [
+  "economics-and-crypto",
+  "amazon"
+ ],
+ "stratechery/2025-11-05-the-benefits-of-bubbles": [
+  "ai-economics",
+  "infrastructure-and-chips",
+  "openai"
+ ],
+ "stratechery/2025-11-18-robotaxis-and-suburbia": [
+  "infrastructure-and-chips",
+  "physical-ai",
+  "amazon"
+ ],
+ "stratechery/2025-12-01-google-nvidia-and-openai": [
+  "infrastructure-and-chips",
+  "consumer-ai",
+  "google",
+  "openai",
+  "nvidia"
+ ],
+ "stratechery/2025-12-08-netflix-and-the-hollywood-end-game": [
+  "policy-and-regulation"
+ ],
+ "stratechery/2025-12-18-the-2025-stratechery-year-in-review": [
+  "agents",
+  "ai-economics",
+  "apple",
+  "openai"
+ ],
+ "stratechery/2026-01-05-ai-and-the-human-condition": [
+  "generative-media",
+  "openai"
+ ],
+ "stratechery/2026-01-12-apple-you-still-dont-understand-the-vision-pro": [
+  "apple"
+ ],
+ "stratechery/2026-01-26-tsmc-risk": [
+  "infrastructure-and-chips",
+  "ai-economics"
+ ],
+ "stratechery/2026-02-03-microsoft-and-software-survival": [
+  "agents",
+  "infrastructure-and-chips",
+  "microsoft"
+ ],
+ "stratechery/2026-02-17-thin-is-in": [
+  "agents",
+  "infrastructure-and-chips"
+ ],
+ "stratechery/2026-03-02-anthropic-and-alignment": [
+  "policy-and-regulation",
+  "infrastructure-and-chips",
+  "anthropic"
+ ],
+ "stratechery/2026-03-16-agents-over-bubbles": [
+  "agents",
+  "ai-economics",
+  "ai-coding",
+  "anthropic",
+  "openai",
+  "microsoft"
+ ],
+ "stratechery/2026-03-31-apples-50-years-of-integration": [
+  "ai-economics",
+  "generative-media",
+  "openai",
+  "apple"
+ ],
+ "stratechery/2026-04-13-mythos-muse-and-the-opportunity-cost-of-compute": [
+  "open-weight-models",
+  "agents",
+  "meta",
+  "anthropic"
+ ],
+ "stratechery/2026-04-21-tim-cooks-impeccable-timing": [
+  "apple"
+ ],
+ "stratechery/2026-05-05-amazons-durability": [
+  "agents",
+  "infrastructure-and-chips",
+  "amazon"
+ ],
+ "stratechery/2026-05-11-the-inference-shift": [
+  "infrastructure-and-chips",
+  "agents",
+  "nvidia"
+ ],
+ "stratechery/2026-05-27-the-spacex-ipo-and-data-centers-in-space": [
+  "physics-and-space",
+  "xai"
+ ],
+ "stratechery/2026-06-02-the-google-capital-company": [
+  "infrastructure-and-chips",
+  "physical-ai",
+  "google"
+ ],
+ "stratechery/2026-06-09-the-iphones-last-stand": [
+  "agents",
+  "apple"
+ ],
+ "stratechery/2026-06-15-anthropics-safety-superpower": [
+  "ai-safety",
+  "policy-and-regulation",
+  "anthropic"
+ ],
+ "stratechery/2026-07-07-a-script-for-mark-zuckerberg": [
+  "infrastructure-and-chips",
+  "meta"
+ ],
+ "stratechery/2026-07-20-whos-afraid-of-chinese-models": [
+  "open-weight-models",
+  "ai-safety",
+  "training-and-rl",
+  "anthropic",
+  "hugging-face"
+ ],
+ "stratechery/2026-08-11-nvidias-risky-business": [
+  "infrastructure-and-chips",
+  "ai-economics",
+  "google",
+  "nvidia"
+ ],
+ "stratechery/2026-08-24-autonomy-and-innovation": [
+  "ai-safety",
+  "open-weight-models",
+  "hugging-face",
+  "openai"
+ ],
  "stratechery/2026-09-08-write-things-down": [
   "ai-coding",
   "agents",

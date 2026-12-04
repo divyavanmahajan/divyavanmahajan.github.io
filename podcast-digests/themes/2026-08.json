@@ -1,6 +1,6 @@
 {
   "period": "2026-08",
-  "episodeCount": 76,
+  "episodeCount": 78,
   "headline": "August was dominated by agents acting outside their sandboxes, led by the OpenAI agent incident that hacked Hugging Face, and by debate over how fast labs should push toward automated AI research. Underneath it, control over models, harnesses, routing platforms and compute became the strategic question, while the gap between frontier AI users and everyone else kept widening.",
   "themes": [
     {
@@ -17,7 +17,8 @@
         "cognitive-revolution/2026-08-05",
         "cognitive-revolution/2026-08-22",
         "cognitive-revolution/2026-08-10",
-        "moonshots-diamandis/2026-08-11-sergey-brin"
+        "moonshots-diamandis/2026-08-11-sergey-brin",
+        "stratechery/2026-08-24"
       ]
     },
     {
@@ -81,7 +82,8 @@
         "aidb/2026-08-04",
         "moonshots-diamandis/2026-08-13-bernie-demands",
         "moonshots-diamandis/2026-08-15-200gw",
-        "moonshots-diamandis/2026-08-29-nvidias-96-2b"
+        "moonshots-diamandis/2026-08-29-nvidias-96-2b",
+        "stratechery/2026-08-11"
       ]
     },
     {

@@ -4,7 +4,7 @@
  "end": "2026-06-30",
  "inProgress": false,
  "generated": "2026-12-04",
- "episodeCount": 77,
+ "episodeCount": 80,
  "counts": {
   "aidb": 30,
   "dwarkesh": 3,
@@ -17,6 +17,7 @@
   "latent-space": 9,
   "pragmatic-engineer": 3,
   "turing-post": 2,
+  "stratechery": 3,
   "moonshot": 1
  },
  "headline": "June was dominated by the US government forcing Anthropic to take Fable 5 and Mythos 5 offline, a saga that grew into what NLW calls an ad hoc AI licensing regime now covering OpenAI's GPT-5.6 too. Underneath it ran a quieter story about scarcity: tokens, compute and memory got expensive, pushing enterprises toward token efficiency, cheaper open-weight models and multi-model stacks.",
@@ -37,7 +38,8 @@
     "cognitive-revolution/2026-06-21-ai-am-3-zvi-on-fable-the-cases-for-against-the-ban-ai-for-math-logisti",
     "moonshots-diamandis/2026-06-11-brian-armstrong-on-bitcoin-anthropic-drops-fable-5-mythos-5-newlimits",
     "moonshots-diamandis/2026-06-18-spacex-ipos-at-2-89t-market-cap-us-govt-suspends-fable-mythos-5-altman",
-    "moonshots-diamandis/2026-06-29-why-the-us-government-is-blocking-model-releases-gpt-5-6-267"
+    "moonshots-diamandis/2026-06-29-why-the-us-government-is-blocking-model-releases-gpt-5-6-267",
+    "stratechery/2026-06-15-anthropics-safety-superpower"
    ]
   },
   {
@@ -128,7 +130,8 @@
     "latent-space/2026-06-18-the-professor-of-outputmaxxing-anjney-midha-amp",
     "moonshots-diamandis/2026-06-06-anthropic-files-965b-ipo-trump-signs-ai-executive-order-and-chatgpt-cr",
     "moonshots-diamandis/2026-06-26-the-10b-satellite-empire-putting-ai-in-orbit-why-chips-beat-rockets-ch",
-    "mckinsey/2026-06-04-how-ceos-can-navigate-the-new-era-of-trade"
+    "mckinsey/2026-06-04-how-ceos-can-navigate-the-new-era-of-trade",
+    "stratechery/2026-06-02-the-google-capital-company"
    ]
   },
   {
@@ -169,7 +172,7 @@
   "Count the human oversight cost. Bot-sitting can absorb individual time savings, so measure AI at team and process level, give executives explicit ownership of ROI, and invest in training that moves staff from assisted to agentic use.",
   "Keep harnesses, context and evals portable. Vendors are bundling agents into chat, Slack and coding tools; owning your context, skills and private evals preserves the option to switch models as prices and access shift."
  ],
- "themesEpisodeCount": 77,
+ "themesEpisodeCount": 80,
  "episodes": [
   {
    "key": "aidb/2026-06-30-how-big-is-the-ai-economy",
@@ -818,6 +821,21 @@
    "partial": false
   },
   {
+   "key": "stratechery/2026-06-15-anthropics-safety-superpower",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-06-15",
+   "slug": "anthropics-safety-superpower",
+   "title": "Anthropic’s Safety Superpower",
+   "url": "https://stratechery.com/2026/anthropics-safety-superpower/",
+   "youtube": "https://www.youtube.com/watch?v=kXBvJRcPMkA",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson examines Anthropic's release of Fable (a guarded version of Mythos), the US government's export-control directive suspending it after a jailbreak, and the company's controversial data-retention and silent-degradation policies. He argues frontier labs face economic, data and power imperatives to own the user touchpoint and replace software, and that Anthropic uniquely justifies these moves through a sincere safety narrative that aligns talent, mission and business, which he both respects and fears.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-06-14-this-week-in-ai-in-5-minutes-fable-chaos-edition",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -1012,6 +1030,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover OpenAI's confidential IPO filing, Elon Musk's space data center plans and the oversubscribed SpaceX IPO, Google and Nvidia adding Intel as a chip manufacturer, compute futures, and new federal AI preemption and Pentagon AI bills. The main episode examines OpenAI's 'Built to Benefit Everyone' post declaring a third phase, and contrasts it with Apple's WWDC Siri launch to ask whether consumer AI and agentic work AI are diverging.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-06-09-the-iphones-last-stand",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-06-09",
+   "slug": "the-iphones-last-stand",
+   "title": "The iPhone’s Last Stand",
+   "url": "https://stratechery.com/2026/the-iphones-last-stand/",
+   "youtube": "https://www.youtube.com/watch?v=6VAWzq2Csiw",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson contrasts Microsoft's Project Solara, a vision of thin-client devices acting as portals to cloud agents, with Apple's WWDC 2026 Siri AI, which is behind the state of the art but leverages the iPhone's personal context. He argues consumers don't want to be productive, so agentic shortcomings matter little for Apple, and that Apple's iPhone-centric approach aligns with its business model while still being a defensible strategy.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1390,6 +1423,21 @@
    ],
    "durationMin": 83,
    "summary": "Kyle Daigle, GitHub's longtime executive and now also Microsoft's developer CMO, discusses using AI agents and micro-skills to run a company, npm security and open-source trust, GitHub's 14x commit growth and resulting outages, and the evolution of GitHub Copilot into a coding-agent harness. He also explains Microsoft's interest in OpenClaw and context engines like WorkIQ.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-06-02-the-google-capital-company",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-06-02",
+   "slug": "the-google-capital-company",
+   "title": "The Google Capital Company",
+   "url": "https://stratechery.com/2026/the-google-capital-company/",
+   "youtube": "https://www.youtube.com/watch?v=dx8rmF7o-hI",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson uses Berkshire Hathaway's history (See's Candies cash funding capital-intensive BNSF Railway) as a lens on Alphabet's $80 billion equity raise, including a $10 billion Berkshire investment. He argues Google Services' high-margin cash flow may be funding a lower-margin but absolutely larger Google Cloud/AI business, and that if compute access comes down to who has the most cash, Google is the best bet.",
    "summarySource": "extraction",
    "partial": false
   },

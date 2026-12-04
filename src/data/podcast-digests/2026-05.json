@@ -4,7 +4,7 @@
  "end": "2026-05-31",
  "inProgress": false,
  "generated": "2026-12-04",
- "episodeCount": 78,
+ "episodeCount": 81,
  "counts": {
   "aidb": 27,
   "cognitive-revolution": 8,
@@ -17,6 +17,7 @@
   "practical-ai": 4,
   "moonshot": 3,
   "pragmatic-engineer": 3,
+  "stratechery": 3,
   "dwarkesh": 3,
   "epoch-ai": 1
  },
@@ -37,7 +38,10 @@
     "latent-space/2026-05-20-railway-the-agent-native-cloud-jake-cooper",
     "moonshots-diamandis/2026-05-04-google-invests-40b-into-anthropic-gpt-5-5-drops-and-google-cloud-domin",
     "moonshots-diamandis/2026-05-16-anthropic-partners-with-spacex-ai-leopolds-5-5b-bet-and-the-singularit",
-    "moonshots-diamandis/2026-05-23-spacex-75b-historic-ipo-gpt-5-5-outperforms-polymarket-and-ai-solves-8"
+    "moonshots-diamandis/2026-05-23-spacex-75b-historic-ipo-gpt-5-5-outperforms-polymarket-and-ai-solves-8",
+    "stratechery/2026-05-27-the-spacex-ipo-and-data-centers-in-space",
+    "stratechery/2026-05-11-the-inference-shift",
+    "stratechery/2026-05-05-amazons-durability"
    ]
   },
   {
@@ -175,7 +179,7 @@
   "Shift from individual experimentation to team-level deployment. Background agents and long-running goals change how work is scoped, so define which tasks suit goals, who reviews agent output and how to manage the larger backlog agents expose.",
   "Frame AI adoption around growth and new capacity rather than headcount cuts. The pack's commentators report markets rewarding AI-driven growth and growing skepticism of AI-blamed layoffs, which matters for internal change management and workforce planning."
  ],
- "themesEpisodeCount": 78,
+ "themesEpisodeCount": 81,
  "episodes": [
   {
    "key": "aidb/2026-05-31-how-to-use-goal-to-do-more-with-ai",
@@ -437,6 +441,21 @@
    ],
    "durationMin": 80,
    "summary": "Dax Raad, co-founder of the open source coding agent OpenCode, covers its growth to nearly 8 million monthly active users, how Anthropic blocking Claude subscriptions in OpenCode turned into an OpenAI partnership, and the business behind it (Zen inference and an enterprise control plane). He also explains why AI coding tools have not made his team faster, the memo he sent about shipping too many features and hacks, inference margins and GPU scarcity, and his skepticism about AI predictions.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-05-27-the-spacex-ipo-and-data-centers-in-space",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-05-27",
+   "slug": "the-spacex-ipo-and-data-centers-in-space",
+   "title": "The SpaceX IPO and Data Centers in Space",
+   "url": "https://stratechery.com/2026/the-spacex-ipo-and-data-centers-in-space/",
+   "youtube": "https://www.youtube.com/watch?v=raC2pK85tv0",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson calls SpaceX's IPO, seeking a $2 trillion valuation on $18.67 billion of revenue, absurd on current numbers but argues Musk's track record and the plausibility of data centers in space, built as rack-sized satellites for agentic inference amid terrestrial zoning constraints, make the dream possible. He still thinks the IPO is nuts but is glad it exists as a return to IPOs funding the building of a business.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1058,6 +1077,21 @@
    "partial": false
   },
   {
+   "key": "stratechery/2026-05-11-the-inference-shift",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-05-11",
+   "slug": "the-inference-shift",
+   "title": "The Inference Shift",
+   "url": "https://stratechery.com/2026/the-inference-shift/",
+   "youtube": "https://www.youtube.com/watch?v=xyLr6XcktTo",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Prompted by Cerebras' IPO, Ben Thompson explains why GPUs (especially Nvidia's) dominate training and inference, and how Cerebras' wafer-scale chip suits fast 'answer inference'. He argues that 'agentic inference', done without humans in the loop, will be the largest market and will favor memory capacity over speed, unbundling the GPU and weakening Nvidia's latency-based advantage, with implications for China and data centers in space.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-05-10-the-new-jobs-ai-will-create",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -1320,6 +1354,21 @@
    ],
    "durationMin": 92,
    "summary": "In an AI for Science episode on the Latent Space network, hosted by Brandon and RJ Haneke, physicist Alex Lupsasca (Vanderbilt, OpenAI) explains how GPT models helped show single-minus gluon and graviton tree amplitudes are nonzero and found a simple general formula. He discusses his path from AI skeptic to OpenAI, how AI changes research and training of students, AI slop in science, and verification as the next bottleneck.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-05-05-amazons-durability",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-05-05",
+   "slug": "amazons-durability",
+   "title": "Amazon’s Durability",
+   "url": "https://stratechery.com/2026/amazons-durability/",
+   "youtube": "https://www.youtube.com/watch?v=KSJA5JFb25w",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson argues that Amazon's launch of Amazon Supply Chain Services fulfils his 2016 'Amazon Tax' prediction that Amazon builds primitives for itself and then sells them to others. He contends that AWS's custom silicon and networking choices, once seen as a liability for AI training, now position it well for inference and agentic workloads, and that Amazon's physical-world, long-term investments (including the Leo satellite service) make it durable in the AI era.",
    "summarySource": "extraction",
    "partial": false
   },

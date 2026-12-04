@@ -2,19 +2,21 @@
  "date": "2026-11-04",
  "month": "2026-11",
  "weekday": "Wednesday",
- "generated": "2026-11-28",
- "episodeCount": 2,
+ "generated": "2026-12-04",
+ "episodeCount": 3,
  "counts": {
   "aidb": 1,
-  "moonshots-diamandis": 1
+  "moonshots-diamandis": 1,
+  "stratechery": 1
  },
- "headline": "The US midterms set the agenda: NLW argues data centers became a campaign issue that AI companies lost, with every down-ballot data center proposal set to pass. Moonshots, recorded on election day, focused on Anthropic's filing showing Claude writes over 90% of the company's code and on $3 trillion of Big Tech infrastructure commitments.",
+ "headline": "The US midterms set the agenda: NLW argues AI companies lost the data center campaign issue, and Ben Thompson calls political permission the final constraint on AI. Moonshots focused on Anthropic's filing showing Claude writes over 90% of the company's code and on $3 trillion of Big Tech infrastructure commitments.",
  "themes": [
   {
    "title": "Data centers on the ballot",
-   "body": "NLW reads the 2026 US midterm blue wave through data center politics. He cites NBC exit polls in which 56% of voters called data centers a crucial or major factor, notes that all 41 down-ballot data center proposals appeared set to pass, and highlights Texas candidate Gina Hinojosa's platform of a moratorium until regulations are written and an end to tax subsidies.",
+   "body": "NLW cites NBC exit polls in which 56% of voters called data centers a crucial or major factor, and notes that all 41 down-ballot data center proposals appeared set to pass. On Stratechery, Ben Thompson argues the binding constraint on AI is now political permission to build data centers, and gives ten takes on what lasting limits would mean for neoclouds, hyperscalers, Nvidia and Apple.",
    "eps": [
-    "aidb/2026-11-04-how-the-midterm-results-change-ai"
+    "aidb/2026-11-04-how-the-midterm-results-change-ai",
+    "stratechery/2026-11-04-ai-on-the-ballot"
    ]
   },
   {
@@ -40,7 +42,7 @@
   }
  ],
  "whyItMatters": "Local opposition to data centers and tight compute supply can constrain capacity plans, while AI-written code at the scale Anthropic reports signals how quickly software delivery practices and controls may need to change.",
- "themesEpisodeCount": 2,
+ "themesEpisodeCount": 3,
  "episodes": [
   {
    "key": "aidb/2026-11-04-how-the-midterm-results-change-ai",
@@ -69,6 +71,21 @@
    "guests": [],
    "durationMin": 115,
    "summary": "Recorded on US midterm election day, Peter Diamandis and the Moonshot Mates discuss AI-assisted voting, Apple's first earnings under John Ternus and memory pricing, and $3 trillion of Big Tech AI infrastructure commitments amid tightening credit and hedging. They cover the SemiAnalysis GDPX and OpenAI LifeVal benchmarks, Anthropic's S-1 showing Claude writing over 90% of its code, MIT CSAIL research on models editing other models' weights, a hack of European supermarket freezers, a month-long positron trap, NASA's Artemis plans, and an AMA on longevity, purpose and robots.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-11-04-ai-on-the-ballot",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-11-04",
+   "slug": "ai-on-the-ballot",
+   "title": "AI on the Ballot",
+   "url": "https://stratechery.com/2026/ai-on-the-ballot/",
+   "youtube": "https://www.youtube.com/watch?v=F4vInlTqRdo",
+   "guests": [],
+   "durationMin": null,
+   "summary": "After the 2026 midterms, in which Democrats won both chambers and anti-data-center candidates and ballot measures won widely, Ben Thompson argues that the binding constraint on AI has become political permission to build data centers. He gives ten takes on what lasting limits on building would mean for the AI trade, neoclouds, hyperscalers, Nvidia, China, space data centers, frontier labs, Apple, startups and users.",
    "summarySource": "extraction",
    "partial": false
   }

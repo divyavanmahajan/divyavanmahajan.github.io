@@ -1,6 +1,6 @@
 {
   "period": "2026-02",
-  "episodeCount": 67,
+  "episodeCount": 69,
   "headline": "February was the month coding agents went from demo to default: Claude Opus 4.6 and GPT-5.3 Codex launched almost simultaneously, OpenClaw popularized personal agent teams, and software stocks sold off on the prospect. Underneath it ran a fight over who controls frontier AI, from the Anthropic-Pentagon standoff to the capital, chips and power needed to keep scaling.",
   "themes": [
     {
@@ -48,7 +48,8 @@
         "aidb/2026-02-16-openclaw-goes-to-openai",
         "aidb/2026-02-01",
         "no-priors/2026-02-26",
-        "moonshots-diamandis/2026-02-02-cathie-woods-2026-vision"
+        "moonshots-diamandis/2026-02-02-cathie-woods-2026-vision",
+        "stratechery/2026-02-03"
       ]
     },
     {
@@ -95,7 +96,8 @@
         "dwarkesh/2026-02-13",
         "aidb/2026-02-26",
         "aidb/2026-02-11",
-        "moonshots-diamandis/2026-02-11-brett-adcock"
+        "moonshots-diamandis/2026-02-11-brett-adcock",
+        "stratechery/2026-02-17"
       ]
     },
     {

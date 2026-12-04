@@ -1,6 +1,6 @@
 {
   "period": "2026-05",
-  "episodeCount": 78,
+  "episodeCount": 81,
   "headline": "May was dominated by compute scarcity: Anthropic ended subsidised third-party harness usage, signed for xAI's Colossus 1 through SpaceX and posted its first profitable quarter, while inference providers described a severe GPU crunch. Underneath it, agents moved into the background and into the enterprise, which made agent security, harness design and human oversight the practical questions of the month.",
   "themes": [
     {
@@ -18,7 +18,10 @@
         "latent-space/2026-05-20",
         "moonshots-diamandis/2026-05-04-google-invests-40b",
         "moonshots-diamandis/2026-05-16-anthropic-partners-with-spacex",
-        "moonshots-diamandis/2026-05-23-spacex-75b"
+        "moonshots-diamandis/2026-05-23-spacex-75b",
+        "stratechery/2026-05-27",
+        "stratechery/2026-05-11",
+        "stratechery/2026-05-05"
       ]
     },
     {

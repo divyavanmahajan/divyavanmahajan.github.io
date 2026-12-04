@@ -4,7 +4,7 @@
  "end": "2026-04-30",
  "inProgress": false,
  "generated": "2026-12-04",
- "episodeCount": 81,
+ "episodeCount": 83,
  "counts": {
   "aidb": 29,
   "mckinsey": 5,
@@ -17,6 +17,7 @@
   "no-priors": 4,
   "practical-ai": 4,
   "turing-post": 2,
+  "stratechery": 2,
   "lex-fridman": 1
  },
  "headline": "April was dominated by Anthropic's withheld Claude Mythos model and a dense release cycle of GPT-5.5, Opus 4.7, the new Codex and Claude Design. Underneath it, the shows converged on the harness around the model, and the usage-based pricing and compute limits that agentic workloads now force, as the real story.",
@@ -32,7 +33,8 @@
     "latent-space/2026-04-23-aie-europe-debrief-agent-labs-thesis-unsupervised-learning-x-latent-sp",
     "aidb/2026-04-21-how-apples-ai-strategy-changes-with-a-new-ceo",
     "aidb/2026-04-22-what-gpt-images-2-unlocks",
-    "moonshots-diamandis/2026-04-11-spacex-goes-public-claudes-mythos-release-and-the-us-data-center-delay"
+    "moonshots-diamandis/2026-04-11-spacex-goes-public-claudes-mythos-release-and-the-us-data-center-delay",
+    "stratechery/2026-04-13-mythos-muse-and-the-opportunity-cost-of-compute"
    ]
   },
   {
@@ -167,7 +169,7 @@
   "Invest in people and shared platforms, not only licences. The adoption studies point to gaps in leadership, training, data and outcome measurement, and organization-level platforms like Ramp's Glass raise the floor more than individual tool access does.",
   "Standardize skills, context and memory as reusable assets. Skill libraries, portable context files and MCP servers reduce lock-in across converging agent tools, but they need governance, testing and ownership like any other shared enterprise component."
  ],
- "themesEpisodeCount": 81,
+ "themesEpisodeCount": 83,
  "episodes": [
   {
    "key": "aidb/2026-04-30-how-harness-as-a-service-will-change-agents",
@@ -628,6 +630,21 @@
    "partial": false
   },
   {
+   "key": "stratechery/2026-04-21-tim-cooks-impeccable-timing",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-04-21",
+   "slug": "tim-cooks-impeccable-timing",
+   "title": "Tim Cook’s Impeccable Timing",
+   "url": "https://stratechery.com/2026/tim-cooks-impeccable-timing/",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "On Tim Cook's announcement that he will become Apple's Executive Chairman, Ben Thompson argues Cook was arguably the greatest non-founder CEO, taking Apple from 1 to $436 billion in revenue by scaling the iPhone, operations and Services. He contends Cook repeatedly favored financially optimal strategies (App Store take, China dependence, outsourcing AI to Google's Gemini) over long-term sustainability, and that stepping down now is prudent while AI looms as successor John Ternus's challenge.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-04-20-what-to-build-first-with-claude-design",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -928,6 +945,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "A primer on harness engineering, the practice of designing the systems, tools and context around a model, positioned as the successor to prompt and context engineering. NLW covers the big-model vs big-harness debate, frameworks from HumanLayer, LangChain and OpenAI, evidence like Blitzy's SWE-bench Pro score, and Anthropic's Managed Agents as a meta-harness.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-04-13-mythos-muse-and-the-opportunity-cost-of-compute",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-04-13",
+   "slug": "mythos-muse-and-the-opportunity-cost-of-compute",
+   "title": "Mythos, Muse, and the Opportunity Cost of Compute",
+   "url": "https://stratechery.com/2026/mythos-muse-and-the-opportunity-cost-of-compute/",
+   "youtube": "https://www.youtube.com/watch?v=fIjM6SNr_Ws",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson responds to Doug O'Laughlin's claim that reasoning models ended Aggregation Theory, arguing AI's real constraint is opportunity cost of compute rather than marginal cost. He reads Anthropic's limited Mythos release and anti-distillation stance through compute allocation and pricing power, argues Meta's Muse Spark leaves it uniquely free to win consumers and that Meta should open-source Muse, and bets that owning demand will ultimately trump owning supply.",
    "summarySource": "extraction",
    "partial": false
   },

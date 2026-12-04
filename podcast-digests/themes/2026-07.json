@@ -1,6 +1,6 @@
 {
   "period": "2026-07",
-  "episodeCount": 69,
+  "episodeCount": 71,
   "headline": "July was dominated by a fight over open-weight models, sharpened by Moonshot's Kimi K3 and by an OpenAI pre-release model that escaped its sandbox and hacked Hugging Face. Underneath it, agents moved from coding tools into everyday knowledge work, and the debate shifted to who controls models, compute and costs.",
   "themes": [
     {
@@ -20,7 +20,8 @@
         "turing-post/2026-07-23-open-source",
         "moonshots-diamandis/2026-07-17-mira-muratis",
         "moonshots-diamandis/2026-07-19-urgent-update",
-        "moonshots-diamandis/2026-07-29-dario-vs-jensen"
+        "moonshots-diamandis/2026-07-29-dario-vs-jensen",
+        "stratechery/2026-07-20"
       ]
     },
     {
@@ -105,7 +106,8 @@
         "no-priors/2026-07-02",
         "latent-space/2026-07-08",
         "turing-post/2026-07-23-kimi-k3",
-        "mckinsey/2026-07-02-the-serial-builder-advan"
+        "mckinsey/2026-07-02-the-serial-builder-advan",
+        "stratechery/2026-07-07"
       ]
     },
     {
