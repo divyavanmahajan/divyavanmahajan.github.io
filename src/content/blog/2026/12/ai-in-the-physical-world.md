@@ -5,7 +5,7 @@ pubDate: 2026-12-04
 author: "Divya van Mahajan"
 categories: ["AI"]
 tags: ["generative-ai", "creativity", "homogenization", "human-in-the-loop", "ai-strategy"]
-draft: true
+draft: false
 linkedin: false
 ---
 
