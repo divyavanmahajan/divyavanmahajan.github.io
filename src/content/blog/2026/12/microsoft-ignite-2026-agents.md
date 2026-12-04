@@ -6,7 +6,7 @@ author: "Divya van Mahajan"
 categories: ["AI", "Enterprise Architecture"]
 tags: ["microsoft", "ai-agents", "agent-governance", "enterprise-context", "ai-strategy"]
 series: "platform_plays-004"
-draft: true
+draft: false
 linkedin: false
 ---
 
