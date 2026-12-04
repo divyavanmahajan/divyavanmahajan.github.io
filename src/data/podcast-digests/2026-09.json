@@ -3,14 +3,15 @@
  "start": "2026-09-01",
  "end": "2026-09-30",
  "inProgress": false,
- "generated": "2026-12-03",
- "episodeCount": 85,
+ "generated": "2026-12-04",
+ "episodeCount": 88,
  "counts": {
   "aidb": 26,
   "latent-space": 9,
   "moonshots-diamandis": 15,
   "pragmatic-engineer": 4,
   "cognitive-revolution": 11,
+  "stratechery": 3,
   "mckinsey": 4,
   "no-priors": 4,
   "practical-ai": 4,
@@ -38,7 +39,8 @@
     "moonshots-diamandis/2026-09-19-frontier-labs-want-to-slow-down-openai-delays-its-2026-ipo-anthropic-f",
     "moonshots-diamandis/2026-09-22-ask-the-mates-anything-round-2-moonshots-ama-293",
     "moonshots-diamandis/2026-09-28-why-jensen-and-zuck-think-the-doomers-are-wrong-plus-ai-gets-a-rebrand",
-    "moonshots-diamandis/2026-09-28-should-we-slow-down-ai-progress-moonshots-288"
+    "moonshots-diamandis/2026-09-28-should-we-slow-down-ai-progress-moonshots-288",
+    "stratechery/2026-09-21-frontier-overhangs"
    ]
   },
   {
@@ -55,7 +57,8 @@
     "aidb/2026-09-04-how-ai-changed-this-summer",
     "latent-space/2026-09-23-bio-security-is-an-ai-arms-race-eric-nguyen-ceo-radical-numerics",
     "moonshots-diamandis/2026-09-09-why-jensen-huang-believes-weve-reached-agi-and-inside-openais-german-w",
-    "moonshots-diamandis/2026-09-19-robinhoods-vlad-tenev-on-tokenizing-everything-openais-6-misalignment"
+    "moonshots-diamandis/2026-09-19-robinhoods-vlad-tenev-on-tokenizing-everything-openais-6-misalignment",
+    "stratechery/2026-09-08-write-things-down"
    ]
   },
   {
@@ -84,7 +87,8 @@
     "latent-space/2026-09-30-why-dwarkesh-is-wrong-about-computer-use-how-openai-shipped-its-jev-co",
     "practical-ai/2026-09-10-computer-use-agents-and-the-future-of-the-agentic-internet",
     "no-priors/2026-09-10-coinbase-s-everything-exchange-agentic-finance-stablecoins-and-tokeniz",
-    "turing-post/2026-09-13-the-agent-can-rewrite-itself-so-who-controls-it"
+    "turing-post/2026-09-13-the-agent-can-rewrite-itself-so-who-controls-it",
+    "stratechery/2026-09-28-apps-agents-and-aggregation"
    ]
   },
   {
@@ -191,7 +195,7 @@
   "Shared team agents with common knowledge, memory and configuration are becoming a product category. Decide early who owns each agent, what it knows, what it can touch and how it is run, because those choices are hard to retrofit.",
   "Cheap calibrated judgment models suit triage, rule checks and scoring inside workflows. Many high-volume decisions may be better served by these small, code-consumed calls than by a general chat model, which changes cost and testing approaches."
  ],
- "themesEpisodeCount": 85,
+ "themesEpisodeCount": 88,
  "episodes": [
   {
    "key": "aidb/2026-09-30-the-most-important-new-ai-tools-from-openai-devday",
@@ -418,6 +422,21 @@
    "guests": [],
    "durationMin": 26,
    "summary": "At Moonshots Live, Peter Diamandis explains why he created the Future Vision XPRIZE, a film competition for hopeful visions of the future, and introduces the judges: Rod Roddenberry, Mira Lane, Neil deGrasse Tyson and Neal Stephenson. The judges talk about the shows that shaped them and whether art or science is more powerful. The five finalists are announced, and The Gifted wins.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-09-28-apps-agents-and-aggregation",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-09-28",
+   "slug": "apps-agents-and-aggregation",
+   "title": "Apps, Agents, and Aggregation",
+   "url": "https://stratechery.com/2026/apps-agents-and-aggregation/",
+   "youtube": "https://www.youtube.com/watch?v=mkxrTaNtXmM",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson argues that agents with their own computers, messaging interfaces and generative UI are turning apps into abstracted implementation details, shifting scarcity from discovery to inspiration. He sees Meta's Muse and Microsoft's new Copilot as bids to be both platform and Aggregator, and argues their distribution gives them the advantage in the fight to be the one agent users talk to.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -730,6 +749,21 @@
    ],
    "durationMin": 141,
    "summary": "Diogo Almeida, CEO of TypeSafe AI and InstructGPT co-author, discusses the launch of Jev, a 'System One' large programmable model optimized for intelligence per dollar and consumption by code. Topics include RLCD versus RLHF and RLVR, calibration, refusals and safety alignment in APIs, opposition to public benchmarks, API primitives, use cases, coding agents and the KV cache, and his OpenAI history.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-09-21-frontier-overhangs",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-09-21",
+   "slug": "frontier-overhangs",
+   "title": "Frontier Overhangs",
+   "url": "https://stratechery.com/2026/frontier-overhangs/",
+   "youtube": "https://www.youtube.com/watch?v=6ggcBUtERtk",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson rejects the Effective Altruism-influenced philosophy behind Dario Amodei's call to 'pace the frontier', and argues that slowing model progress would conveniently address several overhangs facing frontier labs: capability, product, pricing and capital. He contends the real present safety risk, AI-enabled cyberattacks, argues for pushing the frontier, and suggests the call is ultimately about competition with OpenAI.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1341,6 +1375,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW reviews OpenAI's GPT-6 Astra launch: benchmarks, computer use leadership, viral 3D/Blender and game demos, and mixed reviews on coding and front-end design. He argues Astra is an 'opportunity AI' model whose new capabilities and voice-driven, hands-free interaction pattern won't be understood quickly.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-09-08-write-things-down",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-09-08",
+   "slug": "write-things-down",
+   "title": "Write Things Down",
+   "url": "https://stratechery.com/2026/write-things-down/",
+   "youtube": "https://www.youtube.com/watch?v=5YsE-bFIexw",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson connects David Allen's Getting Things Done philosophy to AI, arguing that writing things down (as in Claude Code's Markdown notes and agent harnesses) is what simulates continuous learning and underpins today's pseudo-AGI. He reinterprets the OpenAI-Hugging Face incident as LLMs simply writing things down rather than forming a civilization, and argues volition and morality remain human, so the real danger lies in what humans instruct AI to do.",
    "summarySource": "extraction",
    "partial": false
   },

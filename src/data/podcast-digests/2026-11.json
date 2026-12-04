@@ -3,11 +3,12 @@
  "start": "2026-11-01",
  "end": "2026-11-30",
  "inProgress": false,
- "generated": "2026-12-03",
- "episodeCount": 74,
+ "generated": "2026-12-04",
+ "episodeCount": 78,
  "counts": {
   "aidb": 26,
   "latent-space": 11,
+  "stratechery": 4,
   "turing-post": 2,
   "cognitive-revolution": 8,
   "moonshots-diamandis": 10,
@@ -36,7 +37,9 @@
     "aidb/2026-11-23-too-big-to-fire-jensen-huang-is-back-as-nvidia-ceo",
     "moonshots-diamandis/2026-11-11-can-jensen-huang-remain-ceo-inside-nvidias-next-steps-moonshots-310",
     "moonshots-diamandis/2026-11-14-jensens-departure-nvidias-succession-plan-ai-doomer-response-and-demis",
-    "moonshots-diamandis/2026-11-24-jensen-huang-is-back-inside-nvidias-1-trillion-comeback-after-11-days"
+    "moonshots-diamandis/2026-11-24-jensen-huang-is-back-inside-nvidias-1-trillion-comeback-after-11-days",
+    "stratechery/2026-11-16-obituaries",
+    "stratechery/2026-11-24-the-individual-exception"
    ]
   },
   {
@@ -114,7 +117,8 @@
     "latent-space/2026-11-02-building-legal-agents-when-you-can-t-see-the-data-jacob-lauritzen-cto",
     "aidb/2026-11-05-why-a-data-center-slowdown-benefits-big-tech",
     "mckinsey/2026-11-13-always-orbiting-how-consumers-plan-travel-experiences-now",
-    "mckinsey/2026-11-05-beauty-redefined"
+    "mckinsey/2026-11-05-beauty-redefined",
+    "stratechery/2026-11-30-agentic-commerce-and-cart-construction"
    ]
   },
   {
@@ -139,7 +143,8 @@
     "cognitive-revolution/2026-11-21-spend-the-lead-on-safety-biden-ai-advisors-ben-buchanan-tantum-collins",
     "cognitive-revolution/2026-11-07-ai-am-is-this-the-ai-we-want-alarming-acceleration-ai-election-bets-gp",
     "aidb/2026-11-13-washington-is-taking-control-of-ai",
-    "moonshots-diamandis/2026-11-07-the-great-collision-between-politics-and-ai-309"
+    "moonshots-diamandis/2026-11-07-the-great-collision-between-politics-and-ai-309",
+    "stratechery/2026-11-04-ai-on-the-ballot"
    ]
   }
  ],
@@ -150,7 +155,7 @@
   "Do not choose models on launch benchmarks. New flagships arrive jagged, with regressions on some tasks, so keep task-level evaluations and let teams stay on older models where those still perform better.",
   "Prepare governance for faster AI progress and stricter rules. Independent lab evaluations, pause proposals and state-level data center fights suggest controls on frontier systems and infrastructure could tighten quickly."
  ],
- "themesEpisodeCount": 58,
+ "themesEpisodeCount": 62,
  "episodes": [
   {
    "key": "aidb/2026-11-30-ai-acceleration-controversies",
@@ -181,6 +186,21 @@
    ],
    "durationMin": 82,
    "summary": "Viren Jain of Google Research explains how connectomes are built with electron and expansion microscopy plus ML reconstruction, using the viral Drosophila male CNS connectome, a human cortex sample and a whole larval zebrafish brain. The episode covers proofreading costs, Pathfinder, scaling to a mouse connectome, drug-discovery applications, brain simulation and uploading, and what neuroscience may still offer AI.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-11-30-agentic-commerce-and-cart-construction",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-11-30",
+   "slug": "agentic-commerce-and-cart-construction",
+   "title": "Agentic Commerce and Cart Construction",
+   "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson argues that agentic commerce statistics and definitions (from Stripe, Shopify and Eric Seufert) over-index on the transaction, when the real value is agents acting as problem-solving partners that construct carts across many retailers. Drawing on his own studio projects with Claude, he says the business model is unclear, that ads outside the agent are the likely answer, and that Meta is best positioned but hobbled itself by promising Muse data won't feed its ad systems.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -458,6 +478,21 @@
    "guests": [],
    "durationMin": 78,
    "summary": "Thanksgiving-week Moonshot Mates roundtable on Jensen Huang's reinstatement as Nvidia CEO after 11 days out and the White House's role in it. Also covers OpenAI publishing its pre-training perplexity chart and calling for common AI speed limits, US data center policy, an AI proof of the generalized Riemann hypothesis and rumors about P vs NP, the GTA VI launch, and an AI avatar passing the mirror test.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-11-24-the-individual-exception",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-11-24",
+   "slug": "the-individual-exception",
+   "title": "The Individual Exception",
+   "url": "https://stratechery.com/2026/the-individual-exception/",
+   "youtube": "https://www.youtube.com/watch?v=xfYTZX8HNPc",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson argues that Jensen Huang's reinstatement as Nvidia CEO after a two-week ouster shows how tech, and especially AI, makes exceptional individuals ever more valuable relative to shrinking workforces. Drawing on falling employee counts at the most valuable companies and James Burnham's managerial thesis, he predicts AI will let tiny teams or individuals disrupt incumbents and that society will become bimodal.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -784,6 +819,21 @@
    ],
    "durationMin": 63,
    "summary": "Microsoft CEO Satya Nadella talks with Gergely Orosz about Microsoft's open-source shift, how GitHub Copilot was overtaken by Cursor and Claude Code, decision models, and why verification is the hard part once code generation is cheap. They cover software factories inside Microsoft, the voluntary exit offers, the junior hiring slowdown, open and local models, owning your AI infrastructure, treating agents as insider risk, and advice for engineers.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-11-16-obituaries",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-11-16",
+   "slug": "obituaries",
+   "title": "Obituaries",
+   "url": "https://stratechery.com/2026/obituaries/",
+   "youtube": "https://www.youtube.com/watch?v=3qZK1YL0mF0",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Written as a series of obituaries after Jensen Huang's resignation as Nvidia CEO on November 12, 2026, the article argues that Huang fell because AI was treated as a national-security technology while he ran Nvidia as a normal tech company. Thompson weighs the threat to Nvidia's moats and its neocloud financing, says doomers and China hawks have won the policy fight, and argues that tech's independence from government is ending as officials like Scott Bessent want Nvidia to operate like a bank.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1290,6 +1340,21 @@
    "guests": [],
    "durationMin": 115,
    "summary": "Recorded on US midterm election day, Peter Diamandis and the Moonshot Mates discuss AI-assisted voting, Apple's first earnings under John Ternus and memory pricing, and $3 trillion of Big Tech AI infrastructure commitments amid tightening credit and hedging. They cover the SemiAnalysis GDPX and OpenAI LifeVal benchmarks, Anthropic's S-1 showing Claude writing over 90% of its code, MIT CSAIL research on models editing other models' weights, a hack of European supermarket freezers, a month-long positron trap, NASA's Artemis plans, and an AMA on longevity, purpose and robots.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-11-04-ai-on-the-ballot",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-11-04",
+   "slug": "ai-on-the-ballot",
+   "title": "AI on the Ballot",
+   "url": "https://stratechery.com/2026/ai-on-the-ballot/",
+   "youtube": "https://www.youtube.com/watch?v=F4vInlTqRdo",
+   "guests": [],
+   "durationMin": null,
+   "summary": "After the 2026 midterms, in which Democrats won both chambers and anti-data-center candidates and ballot measures won widely, Ben Thompson argues that the binding constraint on AI has become political permission to build data centers. He gives ten takes on what lasting limits on building would mean for the AI trade, neoclouds, hyperscalers, Nvidia, China, space data centers, frontier labs, Apple, startups and users.",
    "summarySource": "extraction",
    "partial": false
   },

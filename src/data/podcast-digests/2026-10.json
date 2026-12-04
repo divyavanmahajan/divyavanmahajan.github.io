@@ -3,8 +3,8 @@
  "start": "2026-10-01",
  "end": "2026-10-31",
  "inProgress": false,
- "generated": "2026-12-03",
- "episodeCount": 87,
+ "generated": "2026-12-04",
+ "episodeCount": 91,
  "counts": {
   "cognitive-revolution": 11,
   "latent-space": 12,
@@ -16,6 +16,7 @@
   "practical-ai": 5,
   "pragmatic-engineer": 4,
   "lex-fridman": 1,
+  "stratechery": 4,
   "turing-post": 5
  },
  "headline": "October was dominated by Anthropic's IPO filing and the money questions around it, from a 400-page S-1 to neocloud distress and GPU credit. Underneath, AI agents moved onto both sides of the ledger: finding vulnerabilities, producing mathematical results and running whole companies.",
@@ -50,7 +51,9 @@
     "cognitive-revolution/2026-10-24-ai-am-highlights-clean-neurons-black-october-the-gpu-credit-crunch-and",
     "cognitive-revolution/2026-10-31-ai-am-carbon-in-the-arena-mistral-s-le-chonk-the-agent-run-economy-fer",
     "aidb/2026-10-19-the-ai-wealth-problem",
-    "mckinsey/2026-10-08-the-playbook-for-seeing-around-geopolitical-corners"
+    "mckinsey/2026-10-08-the-playbook-for-seeing-around-geopolitical-corners",
+    "stratechery/2026-10-05-apple-and-a-hackers-future",
+    "stratechery/2026-10-26-the-end-of-the-internet"
    ]
   },
   {
@@ -142,7 +145,8 @@
     "no-priors/2026-10-15-the-changing-physics-of-cybersecurity-and-drug-development-with-openai",
     "cognitive-revolution/2026-10-17-ai-am-where-s-the-steering-wheel-my-agent-set-the-password-hidden-vale",
     "cognitive-revolution/2026-10-14-governing-ai-agents-alan-chan-of-govai-on-monitoring-agent-ids-rogue-a",
-    "mckinsey/2026-10-22-what-trends-are-influencing-the-food-and-beverage-industry"
+    "mckinsey/2026-10-22-what-trends-are-influencing-the-food-and-beverage-industry",
+    "stratechery/2026-10-19-do-you-trust-apple"
    ]
   },
   {
@@ -182,7 +186,7 @@
   "Agent-run workflows in these accounts succeed when determinism surrounds them: agent registries and identities, approvals, audit trails, verifiers and evals built from staff feedback. Build these controls into the platform before scaling agent autonomy across teams.",
   "Watch the financial health of AI vendors. Neocloud distress, compute debt and IPO scrutiny of the labs mean contracts, data portability and exit plans deserve the same attention as model capability."
  ],
- "themesEpisodeCount": 87,
+ "themesEpisodeCount": 91,
  "episodes": [
   {
    "key": "cognitive-revolution/2026-10-31-ai-am-carbon-in-the-arena-mistral-s-le-chonk-the-agent-run-economy-fer",
@@ -486,6 +490,21 @@
    "partial": false
   },
   {
+   "key": "stratechery/2026-10-26-the-end-of-the-internet",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-10-26",
+   "slug": "the-end-of-the-internet",
+   "title": "The End of the Internet",
+   "url": "https://stratechery.com/2026/the-end-of-the-internet/",
+   "youtube": "https://www.youtube.com/watch?v=a08XGPld8XM",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson argues that the open Internet, where anyone could run a server or publish, is ending as AI-driven hacking and AI's consumption of content turn the public web into a battle zone or wasteland. He traces how blogging and social media survived by going smaller (subscriptions, group chats) and argues software will follow, with AI enabling apps built for individuals and small trusted groups. Drawing on Venkatesh Rao and de Tocqueville, he is optimistic that smallness at scale creates infinite local markets.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-10-25-how-im-actually-using-ai-right-now-including-claude-duet",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -754,6 +773,21 @@
    "partial": false
   },
   {
+   "key": "stratechery/2026-10-21-presented-by-stripe",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-10-21",
+   "slug": "presented-by-stripe",
+   "title": "Presented by Stripe",
+   "url": "https://stratechery.com/2026/presented-by-stripe/",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson announces that Stratechery is, from October 2026, presented by Stripe as an exclusive sponsor, completing the subscriptions-plus-advertising Unified Content Business Model he has long advocated. He discloses his longstanding informal conflicts with Stripe, updates his ethics policy, details where ads will run and promises total editorial independence. He says the revenue will fund new products, starting with Sharp Tech becoming an in-person video podcast.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-10-20-why-ai-companies-are-betting-personality-beats-intelligence",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -814,6 +848,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "The episode examines Anthropic's new Public Benefit Fund committing roughly 20% of its shares to public good, the debate it sparked about AI wealth, philanthropy, private UBI and democracy, and Anthropic's circulating federal AI safety bill. Headlines cover the OpenCode agentic-swarm breach, AI bubble fears and neocloud pain, Microsoft cancelling an Nscale UK data center, and NYC's comptroller urging Anthropic to pause its IPO.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-10-19-do-you-trust-apple",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-10-19",
+   "slug": "do-you-trust-apple",
+   "title": "Do You Trust Apple?",
+   "url": "https://stratechery.com/2026/do-you-trust-apple/",
+   "youtube": "https://www.youtube.com/watch?v=MTOiXBgHNgE",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson reviews Apple's HomeView smarthome display and Apple Home Collection accessories, arguing the products are compelling because they lean on Apple's trust dividend in integration and privacy, echoing the 1999 AirPort launch. He weighs this against Apple's trust deficit (abandoning AirPort, services monetization) and, above all, the risk of committing to a lagging Siri AI, framing HomeView as emblematic of shortcomings in Tim Cook's tenure.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1419,6 +1468,21 @@
    ],
    "durationMin": 40,
    "summary": "Recorded live at Moonshots Live 2026, the Moonshot Mates interview Astro Teller, Captain of Moonshots at X, Alphabet's moonshot factory. Teller explains X's definition of a moonshot, its kill-early culture and roughly 2% graduation rate, the origins of Google Brain, falling costs of moonshots, and problems X keeps returning to such as clean water, energy shifting and education.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-10-05-apple-and-a-hackers-future",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-10-05",
+   "slug": "apple-and-a-hackers-future",
+   "title": "Apple and a Hacker’s Future",
+   "url": "https://stratechery.com/2026/apple-and-a-hackers-future/",
+   "youtube": "https://www.youtube.com/watch?v=_8O_R_GPSnQ",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson recounts how his agent-only Mac Mini was hacked via a macOS screen-sharing vulnerability and how Claude detected the intrusion, then argues macOS's TCC permission system and Apple's mislabeled security updates are hostile to headless agent use. He says he is unenthused by Apple's coming smarthome product, sees Apple's app-centric paradigm as a handicap against agents and Meta's open Muse Gadgets, and for the first time envisions not buying Apple by default because AI agents make everyone a hacker.",
    "summarySource": "extraction",
    "partial": false
   },

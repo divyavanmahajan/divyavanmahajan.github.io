@@ -3,7 +3,7 @@
  "start": "2026-01-01",
  "end": "2026-01-31",
  "inProgress": false,
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "episodeCount": 65,
  "counts": {
   "aidb": 26,
@@ -1144,9 +1144,13 @@
    "date": "2026-01-02",
    "slug": "the-future-of-work-is-agentic",
    "title": "The future of work is agentic",
-   "url": "https://omny.fm/shows/the-mckinsey-podcast/the-future-of-work-is-agentic",
+   "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-future-of-work-is-agentic",
    "youtube": "https://www.youtube.com/watch?v=w4ux9lmFHls",
-   "guests": [],
+   "guests": [
+    "Jorge Amar",
+    "Bryan Hancock",
+    "Brooke Weddle"
+   ],
    "durationMin": 35,
    "summary": "Rebroadcast from McKinsey Talks Talent in which senior partner Jorge Amar discusses AI agents with Brooke Weddle, Bryan Hancock and Lucia Rahilly. Topics include what distinguishes agentic from generative AI, use cases in customer service and HR, how agents are built and tuned, HR's role in change management, adoption barriers, risks, timelines and the skills needed in an agentic workforce.",
    "summarySource": "extraction",

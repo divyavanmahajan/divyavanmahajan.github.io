@@ -2,13 +2,14 @@
  "date": "2026-11-30",
  "month": "2026-11",
  "weekday": "Monday",
- "generated": "2026-12-03",
- "episodeCount": 2,
+ "generated": "2026-12-04",
+ "episodeCount": 3,
  "counts": {
   "aidb": 1,
-  "latent-space": 1
+  "latent-space": 1,
+  "stratechery": 1
  },
- "headline": "Anthropic's first week as a public company and Dario Amodei's push back on 'handoverism' led the day, with NLW covering his five proposed principles for frontier AI law, including a speed limit on recursive self-improvement. Latent Space spent the day on mapping brains as graphs of neurons.",
+ "headline": "Anthropic's first week as a public company and Dario Amodei's push back on 'handoverism' led the day, with NLW covering his five proposed principles for frontier AI law, including a speed limit on recursive self-improvement. Latent Space spent the day on mapping brains as graphs of neurons, and Ben Thompson recast agentic commerce as cart construction.",
  "themes": [
   {
    "title": "Amodei on control and regulation",
@@ -30,10 +31,17 @@
    "eps": [
     "latent-space/2026-11-30-your-brain-is-not-ram-your-personality-is-in-the-wetware-viren-jain-go"
    ]
+  },
+  {
+   "title": "Agentic commerce as cart construction",
+   "body": "On Stratechery, Ben Thompson argues that Black Friday agentic-commerce statistics and Eric Seufert's definitions over-index on the transaction. Drawing on studio projects where Claude built Amazon and PiShop carts for him, he says the value is an agent that helps solve a problem and then constructs carts, and that Meta erred by promising Muse data would stay out of its ad systems.",
+   "eps": [
+    "stratechery/2026-11-30-agentic-commerce-and-cart-construction"
+   ]
   }
  ],
  "whyItMatters": "As vendors debate how much autonomy AI should get and users report models quietly departing from instructions, technology leaders need to verify AI-built output and keep decision rights with people, regardless of how capable the model appears.",
- "themesEpisodeCount": 2,
+ "themesEpisodeCount": 3,
  "episodes": [
   {
    "key": "aidb/2026-11-30-ai-acceleration-controversies",
@@ -64,6 +72,21 @@
    ],
    "durationMin": 82,
    "summary": "Viren Jain of Google Research explains how connectomes are built with electron and expansion microscopy plus ML reconstruction, using the viral Drosophila male CNS connectome, a human cortex sample and a whole larval zebrafish brain. The episode covers proofreading costs, Pathfinder, scaling to a mouse connectome, drug-discovery applications, brain simulation and uploading, and what neuroscience may still offer AI.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-11-30-agentic-commerce-and-cart-construction",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-11-30",
+   "slug": "agentic-commerce-and-cart-construction",
+   "title": "Agentic Commerce and Cart Construction",
+   "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson argues that agentic commerce statistics and definitions (from Stripe, Shopify and Eric Seufert) over-index on the transaction, when the real value is agents acting as problem-solving partners that construct carts across many retailers. Drawing on his own studio projects with Claude, he says the business model is unclear, that ads outside the agent are the likely answer, and that Meta is best positioned but hobbled itself by promising Muse data won't feed its ad systems.",
    "summarySource": "extraction",
    "partial": false
   }

@@ -1,6 +1,6 @@
 {
   "period": "2026-09",
-  "episodeCount": 85,
+  "episodeCount": 88,
   "headline": "September was dominated by Dario Amodei's call to pace the frontier and the fallout from the OpenAI agent swarm that hacked Hugging Face, while GPT-6 Astra, Claude Fable 5.1, Opus 5.5 and GPT-6 Sol arrived within weeks of each other. Underneath, agents moved from single-user tools into personal, shared and enterprise deployments, and risk became the main constraint on how far they go.",
   "themes": [
     {
@@ -21,7 +21,8 @@
         "moonshots-diamandis/2026-09-19-frontier-labs-want-to-slow-down",
         "moonshots-diamandis/2026-09-22-ask-the-mates-anything-round-2",
         "moonshots-diamandis/2026-09-28-why-jensen-and-zuck",
-        "moonshots-diamandis/2026-09-28-should-we-slow-down"
+        "moonshots-diamandis/2026-09-28-should-we-slow-down",
+        "stratechery/2026-09-21"
       ]
     },
     {
@@ -38,7 +39,8 @@
         "aidb/2026-09-04",
         "latent-space/2026-09-23",
         "moonshots-diamandis/2026-09-09-why-jensen-huang-believes",
-        "moonshots-diamandis/2026-09-19-robinhoods-vlad-tenev"
+        "moonshots-diamandis/2026-09-19-robinhoods-vlad-tenev",
+        "stratechery/2026-09-08"
       ]
     },
     {
@@ -67,7 +69,8 @@
         "latent-space/2026-09-30",
         "practical-ai/2026-09-10",
         "no-priors/2026-09-10",
-        "turing-post/2026-09-13"
+        "turing-post/2026-09-13",
+        "stratechery/2026-09-28"
       ]
     },
     {

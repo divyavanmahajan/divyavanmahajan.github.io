@@ -1,6 +1,6 @@
 {
   "period": "2026-11",
-  "episodeCount": 58,
+  "episodeCount": 62,
   "headline": "November was dominated by Jensen Huang's ouster from Nvidia over an alleged Chinese spy affair and by Anthropic's record IPO, which pulled chip export controls and AI valuations into Washington politics. Underneath, enterprise AI spend and coding-agent use kept climbing while warnings about recursive self-improvement grew louder.",
   "themes": [
     {
@@ -19,7 +19,9 @@
         "aidb/2026-11-23",
         "moonshots-diamandis/2026-11-11-can-jensen-huang-remain-ceo",
         "moonshots-diamandis/2026-11-14-jensens-departure",
-        "moonshots-diamandis/2026-11-24-jensen-huang-is-back"
+        "moonshots-diamandis/2026-11-24-jensen-huang-is-back",
+        "stratechery/2026-11-16",
+        "stratechery/2026-11-24"
       ]
     },
     {
@@ -97,7 +99,8 @@
         "latent-space/2026-11-02",
         "aidb/2026-11-05",
         "mckinsey/2026-11-13-always-orbiting-how-cons",
-        "mckinsey/2026-11-05-beauty-redefined"
+        "mckinsey/2026-11-05-beauty-redefined",
+        "stratechery/2026-11-30"
       ]
     },
     {
@@ -122,7 +125,8 @@
         "cognitive-revolution/2026-11-21",
         "cognitive-revolution/2026-11-07",
         "aidb/2026-11-13",
-        "moonshots-diamandis/2026-11-07-the-great-collision"
+        "moonshots-diamandis/2026-11-07-the-great-collision",
+        "stratechery/2026-11-04"
       ]
     }
   ],

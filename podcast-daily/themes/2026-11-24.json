@@ -1,12 +1,12 @@
 {
  "date": "2026-11-24",
- "episodeCount": 2,
- "headline": "Both shows dug into the aftermath of Jensen Huang's return to Nvidia and Trump's role in it, while a claimed Claude-assisted proof of the Riemann hypothesis and OpenAI's call for shared AI speed limits drew attention.",
+ "episodeCount": 3,
+ "headline": "Three sources dug into the aftermath of Jensen Huang's return to Nvidia and Trump's role in it, while a claimed Claude-assisted proof of the Riemann hypothesis and OpenAI's call for shared AI speed limits drew attention.",
  "themes": [
   {
    "title": "Aftermath of Huang's reinstatement",
-   "body": "NLW reports Nvidia closed Monday up 31.5 percent, still 30 percent below its October high, and that Trump told CNBC he convinced the board to return Huang and gave it enough assurance on prosecution. Huang is set to testify before the Senate Banking Committee. On Moonshots, the hosts cite a $1.09 trillion jump in value, and Dave Blundin calls Nvidia the bank funding startups and neoclouds.",
-   "eps": ["aidb/2026-11-24", "moonshots-diamandis/2026-11-24"]
+   "body": "NLW reports Nvidia closed Monday up 31.5 percent and that Trump told CNBC he convinced the board to return Huang. On Moonshots, Dave Blundin calls Nvidia the bank funding startups and neoclouds. On Stratechery, Ben Thompson reads the episode as proof that AI makes exceptional individuals more valuable as top companies' headcounts shrink, citing Nvidia's 42,000 employees.",
+   "eps": ["aidb/2026-11-24", "moonshots-diamandis/2026-11-24", "stratechery/2026-11-24"]
   },
   {
    "title": "AI proofs in mathematics",

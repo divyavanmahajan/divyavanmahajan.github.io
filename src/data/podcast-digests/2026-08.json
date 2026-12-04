@@ -3,7 +3,7 @@
  "start": "2026-08-01",
  "end": "2026-08-31",
  "inProgress": false,
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "episodeCount": 76,
  "counts": {
   "aidb": 26,
@@ -348,9 +348,12 @@
    "date": "2026-08-27",
    "slug": "consumers-dont-trust-ai-advice-they-turn-to-it-anyway",
    "title": "Consumers don’t trust AI advice. They turn to it anyway.",
-   "url": "https://omny.fm/shows/the-mckinsey-podcast/how-ai-and-new-consumer-habits-are-rewriting-the-path-to-purchase",
+   "url": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/consumers-dont-trust-ai-advice-they-turn-to-it-anyway",
    "youtube": "https://www.youtube.com/watch?v=jAdAm-bglHY",
-   "guests": [],
+   "guests": [
+    "Danielle Bozarth",
+    "Clarisse Magnin"
+   ],
    "durationMin": 21,
    "summary": "Adapted from a McKinsey Live webinar, Lucia Rahilly talks with McKinsey senior partners Danielle Bozarth and Clarisse Magnin about McKinsey's state-of-the-consumer research. They cover four trends: an AI- and social-driven path to purchase with low consumer trust, the health and wellness revolution, the experience economy, and the resourceful consumer, plus what brands should do, including generative engine optimization.",
    "summarySource": "extraction",
@@ -878,9 +881,11 @@
    "date": "2026-08-13",
    "slug": "how-premium-leisure-travel-is-rewriting-airline-economics",
    "title": "How premium leisure travel is rewriting airline economics",
-   "url": "https://omny.fm/shows/the-mckinsey-podcast/how-premium-leisure-travel-is-rewriting-airline-economics",
+   "url": "https://www.mckinsey.com/industries/travel/our-insights/how-premium-leisure-travel-is-rewriting-airline-economics",
    "youtube": "https://www.youtube.com/watch?v=ST1hgmJGJwo",
-   "guests": [],
+   "guests": [
+    "Steve Saxon"
+   ],
    "durationMin": 24,
    "summary": "Lucia Rahilly talks with McKinsey partner Steve Saxon about airline economics: thin margins, why the industry still does not earn its cost of capital, and seasonality. The core topic is the rise of premium leisure travelers in premium cabins and how that changes product innovation, cabin design, pricing, revenue management and distribution, including the role of LLMs in booking. A short closing clip has Eric Kutcher's packing tip.",
    "summarySource": "extraction",
@@ -1184,7 +1189,7 @@
    "date": "2026-08-06",
    "slug": "are-you-settling-for-a-b-life",
    "title": "Are you settling for a “B+\\\" life?",
-   "url": "https://omny.fm/shows/the-mckinsey-podcast/are-you-settling-for-a-b-life",
+   "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/are-you-settling-for-a-b-plus-life",
    "youtube": "https://www.youtube.com/watch?v=6u9GXRhNrgE",
    "guests": [],
    "durationMin": 24,

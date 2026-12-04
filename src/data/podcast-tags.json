@@ -10311,5 +10311,61 @@
  "mckinsey/2026-12-03-ai-is-changing-the-way-consumers-shop-are-cmos-ready": [
   "agents",
   "enterprise-adoption"
+ ],
+ "stratechery/2026-09-08-write-things-down": [
+  "ai-coding",
+  "agents",
+  "anthropic",
+  "openai",
+  "hugging-face"
+ ],
+ "stratechery/2026-09-21-frontier-overhangs": [
+  "ai-safety",
+  "policy-and-regulation",
+  "society-and-culture",
+  "anthropic"
+ ],
+ "stratechery/2026-09-28-apps-agents-and-aggregation": [
+  "agents",
+  "consumer-ai",
+  "meta",
+  "microsoft"
+ ],
+ "stratechery/2026-10-05-apple-and-a-hackers-future": [
+  "ai-coding",
+  "agents",
+  "anthropic",
+  "apple"
+ ],
+ "stratechery/2026-10-19-do-you-trust-apple": [
+  "agents",
+  "apple"
+ ],
+ "stratechery/2026-10-21-presented-by-stripe": [],
+ "stratechery/2026-10-26-the-end-of-the-internet": [
+  "ai-safety",
+  "society-and-culture",
+  "google"
+ ],
+ "stratechery/2026-11-04-ai-on-the-ballot": [
+  "infrastructure-and-chips",
+  "nvidia"
+ ],
+ "stratechery/2026-11-16-obituaries": [
+  "infrastructure-and-chips",
+  "policy-and-regulation",
+  "us-china",
+  "nvidia"
+ ],
+ "stratechery/2026-11-24-the-individual-exception": [
+  "infrastructure-and-chips",
+  "agents",
+  "nvidia"
+ ],
+ "stratechery/2026-11-30-agentic-commerce-and-cart-construction": [
+  "consumer-ai",
+  "agents",
+  "meta",
+  "anthropic"
  ]
 }

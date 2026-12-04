@@ -3,7 +3,7 @@
  "start": "2026-07-01",
  "end": "2026-07-31",
  "inProgress": false,
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "episodeCount": 69,
  "counts": {
   "aidb": 27,
@@ -496,9 +496,14 @@
    "date": "2026-07-23",
    "slug": "the-human-advantage-in-an-ai-economy",
    "title": "The human advantage in an AI economy",
-   "url": "https://omny.fm/shows/the-mckinsey-podcast/the-human-advantage-in-an-ai-economy",
+   "url": "https://www.mckinsey.com/mhi/our-insights/the-human-advantage-in-an-ai-economy",
    "youtube": "https://www.youtube.com/watch?v=IGAFict9CS4",
-   "guests": [],
+   "guests": [
+    "Erica Coe",
+    "Kana Enomoto",
+    "Jacqueline Brassey",
+    "Shubham Singhal"
+   ],
    "durationMin": 22,
    "summary": "McKinsey Health Institute's Jacqueline Brassey and McKinsey partners Erica Coe and Kana Enomoto discuss brain capital (brain health plus brain skills) as a competitive advantage in the AI era, a five-lever framework built with the World Economic Forum, and principles for brain-positive AI transformation. In a second segment, MGI leader Shubham Singhal answers audience questions on geopolitics, trade geometry and supply chain decisions.",
    "summarySource": "extraction",

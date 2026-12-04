@@ -1,12 +1,12 @@
 {
  "date": "2026-11-16",
- "episodeCount": 5,
- "headline": "Anthropic's coming IPO, with bankers reportedly aiming for a $1.5 trillion valuation, led NLW's questions for the week alongside Nvidia, Jensen Huang and chip export controls. Paul Christiano warned on Dwarkesh that superintelligence could be a year away, and Satya Nadella argued that verification is now the hard part of software.",
+ "episodeCount": 6,
+ "headline": "Anthropic's coming IPO, with bankers reportedly aiming for a $1.5 trillion valuation, led NLW's questions for the week alongside Nvidia, Jensen Huang and chip export controls, and Ben Thompson wrote obituaries for Huang's Nvidia. Paul Christiano warned on Dwarkesh that superintelligence could be a year away, and Satya Nadella argued that verification is now the hard part of software.",
  "themes": [
   {
-   "title": "Anthropic heads to its IPO",
-   "body": "NLW says Anthropic's valuation target was $1.25 to $1.4 trillion, with bankers reportedly planning to raise it to $1.5 trillion, and a targeted raise of $57-64 billion plus $26 billion in private placement. He notes over $900 billion in compute commitments over the next decade. On Dwarkesh, Patel says Anthropic's Q3 revenue grew about $5.4 billion, less than its $6.9 billion Q2 growth.",
-   "eps": ["aidb/2026-11-16", "dwarkesh/2026-11-16"]
+   "title": "Anthropic's IPO and Huang's exit",
+   "body": "NLW says bankers reportedly plan to lift Anthropic's valuation target to $1.5 trillion, and Dwarkesh Patel notes its Q3 revenue grew about $5.4 billion, less than in Q2. On Stratechery, Ben Thompson argues Jensen Huang fell because AI came to be treated as a national-security technology while he ran Nvidia as a normal tech company.",
+   "eps": ["aidb/2026-11-16", "dwarkesh/2026-11-16", "stratechery/2026-11-16"]
   },
   {
    "title": "Christiano on AI takeover risk",

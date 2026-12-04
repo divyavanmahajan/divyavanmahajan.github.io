@@ -2584,7 +2584,18 @@
   "mckinsey/2026-10-29-the-algorithm-isnt-the-advantage-the-team-is": "extraction",
   "mckinsey/2026-11-05-beauty-redefined": "extraction",
   "mckinsey/2026-11-13-always-orbiting-how-consumers-plan-travel-experiences-now": "extraction",
-  "mckinsey/2026-12-03-ai-is-changing-the-way-consumers-shop-are-cmos-ready": "extraction"
+  "mckinsey/2026-12-03-ai-is-changing-the-way-consumers-shop-are-cmos-ready": "extraction",
+  "stratechery/2026-09-08-write-things-down": "extraction",
+  "stratechery/2026-09-21-frontier-overhangs": "extraction",
+  "stratechery/2026-09-28-apps-agents-and-aggregation": "extraction",
+  "stratechery/2026-10-05-apple-and-a-hackers-future": "extraction",
+  "stratechery/2026-10-19-do-you-trust-apple": "extraction",
+  "stratechery/2026-10-21-presented-by-stripe": "extraction",
+  "stratechery/2026-10-26-the-end-of-the-internet": "extraction",
+  "stratechery/2026-11-04-ai-on-the-ballot": "extraction",
+  "stratechery/2026-11-16-obituaries": "extraction",
+  "stratechery/2026-11-24-the-individual-exception": "extraction",
+  "stratechery/2026-11-30-agentic-commerce-and-cart-construction": "extraction"
  },
  "topics": {
   "machine-learning": {
@@ -3073,6 +3084,29 @@
      }
     ]
    },
+   "stratechery": {
+    "extractionEpisodes": 3,
+    "related": [
+     {
+      "name": "US-China relations",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 3
+     },
+     {
+      "name": "2026 US midterm elections",
+      "kind": "event",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "AI as normal technology",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
    "ai-daily-brief": {
     "extractionEpisodes": 77,
     "related": [
@@ -3325,6 +3359,29 @@
       "kind": "organization",
       "central": 1,
       "mentions": 3
+     }
+    ]
+   },
+   "stratechery": {
+    "extractionEpisodes": 2,
+    "related": [
+     {
+      "name": "AI safety",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 2
+     },
+     {
+      "name": "AI as normal technology",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Capital overhang",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
      }
     ]
    },
@@ -3955,6 +4012,29 @@
      }
     ]
    },
+   "stratechery": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "AI security",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "End of the open Internet",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Personal software",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
    "ai-daily-brief": {
     "extractionEpisodes": 42,
     "related": [
@@ -4250,6 +4330,29 @@
      },
      {
       "name": "AI for social good",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
+   "stratechery": {
+    "extractionEpisodes": 2,
+    "related": [
+     {
+      "name": "Capital overhang",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Effective Altruism",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "End of the open Internet",
       "kind": "concept",
       "central": 1,
       "mentions": 1
@@ -6227,6 +6330,29 @@
      }
     ]
    },
+   "stratechery": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "AI agents",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "AI anthropomorphism",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "AI harness",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
    "ai-daily-brief": {
     "extractionEpisodes": 126,
     "related": [
@@ -6433,6 +6559,29 @@
       "kind": "company",
       "central": 6,
       "mentions": 13
+     }
+    ]
+   },
+   "stratechery": {
+    "extractionEpisodes": 3,
+    "related": [
+     {
+      "name": "US-China relations",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 3
+     },
+     {
+      "name": "2026 US midterm elections",
+      "kind": "event",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "AI as normal technology",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
      }
     ]
    },
@@ -7573,6 +7722,29 @@
      }
     ]
    },
+   "stratechery": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "Aggregation Theory",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "AI agents",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Generative UI",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
    "ai-daily-brief": {
     "extractionEpisodes": 15,
     "related": [
@@ -7782,6 +7954,29 @@
      }
     ]
    },
+   "stratechery": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "AI as normal technology",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "CUDA",
+      "kind": "product",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Scott Bessent",
+      "kind": "person",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
    "ai-daily-brief": {
     "extractionEpisodes": 31,
     "related": [
@@ -7962,6 +8157,29 @@
      },
      {
       "name": "AI containment escapes",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
+   "stratechery": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "AI agents",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "AI anthropomorphism",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "AI harness",
       "kind": "concept",
       "central": 1,
       "mentions": 1
@@ -8827,6 +9045,29 @@
      }
     ]
    },
+   "stratechery": {
+    "extractionEpisodes": 2,
+    "related": [
+     {
+      "name": "AI agents",
+      "kind": "concept",
+      "central": 2,
+      "mentions": 2
+     },
+     {
+      "name": "AI anthropomorphism",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "AI harness",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
    "ai-daily-brief": {
     "extractionEpisodes": 186,
     "related": [
@@ -9315,6 +9556,29 @@
       "mentions": 3
      }
     ]
+   },
+   "stratechery": {
+    "extractionEpisodes": 2,
+    "related": [
+     {
+      "name": "AI safety",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "AI security",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Capital overhang",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
    }
   },
   "consumer-ai": {
@@ -9545,6 +9809,29 @@
       "kind": "concept",
       "central": 2,
       "mentions": 5
+     }
+    ]
+   },
+   "stratechery": {
+    "extractionEpisodes": 2,
+    "related": [
+     {
+      "name": "AI agents",
+      "kind": "concept",
+      "central": 2,
+      "mentions": 2
+     },
+     {
+      "name": "Advertising business model",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Aggregation Theory",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
      }
     ]
    },
@@ -9849,6 +10136,29 @@
      }
     ]
    },
+   "stratechery": {
+    "extractionEpisodes": 6,
+    "related": [
+     {
+      "name": "Siri",
+      "kind": "product",
+      "central": 1,
+      "mentions": 2
+     },
+     {
+      "name": "Smart home",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 2
+     },
+     {
+      "name": "Advertising business model",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
    "ai-daily-brief": {
     "extractionEpisodes": 133,
     "related": [
@@ -10078,6 +10388,29 @@
       "kind": "person",
       "central": 2,
       "mentions": 2
+     }
+    ]
+   },
+   "stratechery": {
+    "extractionEpisodes": 2,
+    "related": [
+     {
+      "name": "AI agents",
+      "kind": "concept",
+      "central": 2,
+      "mentions": 2
+     },
+     {
+      "name": "Advertising business model",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Agentic commerce",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
      }
     ]
    },
@@ -10963,6 +11296,29 @@
      }
     ]
    },
+   "stratechery": {
+    "extractionEpisodes": 4,
+    "related": [
+     {
+      "name": "AI agents",
+      "kind": "concept",
+      "central": 3,
+      "mentions": 3
+     },
+     {
+      "name": "Meta",
+      "kind": "company",
+      "central": 1,
+      "mentions": 3
+     },
+     {
+      "name": "Muse",
+      "kind": "product",
+      "central": 1,
+      "mentions": 3
+     }
+    ]
+   },
    "ai-daily-brief": {
     "extractionEpisodes": 152,
     "related": [
@@ -11660,6 +12016,29 @@
       "kind": "concept",
       "central": 1,
       "mentions": 1
+     }
+    ]
+   },
+   "stratechery": {
+    "extractionEpisodes": 2,
+    "related": [
+     {
+      "name": "AI agents",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 2
+     },
+     {
+      "name": "Siri",
+      "kind": "product",
+      "central": 1,
+      "mentions": 2
+     },
+     {
+      "name": "Smart home",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 2
      }
     ]
    },

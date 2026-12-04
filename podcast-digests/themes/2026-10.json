@@ -1,6 +1,6 @@
 {
   "period": "2026-10",
-  "episodeCount": 87,
+  "episodeCount": 91,
   "headline": "October was dominated by Anthropic's IPO filing and the money questions around it, from a 400-page S-1 to neocloud distress and GPU credit. Underneath, AI agents moved onto both sides of the ledger: finding vulnerabilities, producing mathematical results and running whole companies.",
   "themes": [
     {
@@ -33,7 +33,9 @@
         "cognitive-revolution/2026-10-24",
         "cognitive-revolution/2026-10-31",
         "aidb/2026-10-19",
-        "mckinsey/2026-10-08-the-playbook-for-seeing-"
+        "mckinsey/2026-10-08-the-playbook-for-seeing-",
+        "stratechery/2026-10-05",
+        "stratechery/2026-10-26"
       ]
     },
     {
@@ -125,7 +127,8 @@
         "no-priors/2026-10-15",
         "cognitive-revolution/2026-10-17",
         "cognitive-revolution/2026-10-14",
-        "mckinsey/2026-10-22-what-trends-are-influenc"
+        "mckinsey/2026-10-22-what-trends-are-influenc",
+        "stratechery/2026-10-19"
       ]
     },
     {

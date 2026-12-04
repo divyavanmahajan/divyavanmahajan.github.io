@@ -28,7 +28,11 @@ season 1 and most Deep Dives) and The McKinsey Podcast (`mckinsey`, McKinsey & C
 partners, researchers and outside CEOs with cohosts Lucia Rahilly and Roberta Fusaro on strategy,
 leadership, AI, operations, the economy and the workplace; ~280 episodes from 2015-11, added 2026-12-03,
 transcripts = the mckinsey.com episode-page transcript, or McKinsey's YouTube captions when the site text
-is condensed); their
+is condensed) and Stratechery (`stratechery`, labelled "Stratechery (Articles)": Ben Thompson's free weekly
+Articles on tech strategy, Aggregation Theory, platforms, media, regulation and AI; ~615 written essays from
+2013 (plus 3 Tumblr reposts from 2009-2010), added 2026-12-04; these are TEXT articles, not a podcast: the
+full article text is the "transcript", from the public WordPress Articles category and the free article
+pages; the paywalled Updates, Interviews and Sharp Tech/Dithering/Sharp China podcasts are out of scope); their
 transcripts live in the blog wiki repo (`~/projects/wiki/blog/<show>/episodes/YYYY/MM/`).
 This section publishes short per-episode summaries of those shows with the same
 shape as AIDB (listing by year/month, one page per episode, RSS, topics,
@@ -307,3 +311,10 @@ npm run build
   equity; Women in the workplace, Broken rung, Employee burnout, Mental health at work, DEI) are mapped
   to economics-and-crypto / society-and-culture in `src/data/podcast-taxonomy.json`; about 118 of 265
   episodes still have no topic tag (no new topics were created).
+- Stratechery (`stratechery`, "Stratechery (Articles)") is a written newsletter, not a podcast: each free
+  weekly Article is an "episode" (host Ben Thompson, no guests) and the `## Transcript` section is the
+  full article text (block quotes as `> `, images as `[image: alt]`, italics dropped). The registry entry
+  carries `format: 'articles'`, which switches the show page and summary pages to article wording
+  ("Read the original article", "Article" breadcrumb, article disclaimer). Summaries say "Thompson
+  argues" and quote only his own words, never the `> ` block quotes (those are executives, reports or
+  his older articles). Written per stage (newest first) with the per-show `episode-queue.py`.
