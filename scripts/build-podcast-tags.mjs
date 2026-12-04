@@ -57,13 +57,14 @@ for (const show of podcastShows) {
     const key = `${show.slug}/${ep.basename}`;
     const ex = readExtraction(show.slug, ep.basename);
     let t;
+    const exclude = new Set((taxonomy.episode_exclude || {})[key] || []);
     if (ex) {
-      t = tagsFromExtraction(ex.items, parseSummary(ep.file));
+      t = tagsFromExtraction(ex.items, parseSummary(ep.file)).filter((x) => !exclude.has(x));
       tagSource[key] = 'extraction';
       st.extraction++;
       for (const tag of t) addTagged(tag, show.slug, ex.items);
     } else {
-      t = tagsFromSummary(parseSummary(ep.file));
+      t = tagsFromSummary(parseSummary(ep.file)).filter((x) => !exclude.has(x));
       tagSource[key] = 'summary';
       st.summary++;
     }

@@ -99,6 +99,7 @@ export const podcastShows = [
     name: "Benji's AI Playground (Innovate Futures)",
     description: "Benji's hands-on YouTube tests and tutorials of AI video and image models (ComfyUI workflows, MiniMax, Wan, Hunyuan, Flux, Qwen Image), upscalers and local open models and agents; his Patreon Innovate Futures @ Benji posts the same videos. Summaries link to each video.",
     homepage: 'https://www.youtube.com/@BenjisAIPlayground',
+    format: 'video', // YouTube videos: pages say "video"/"watch", not "episode"/"listen"
   },
 ];
 

@@ -1124,5 +1124,14 @@
     "ai-daily-brief-podcast"
   ],
   "max_topics": 3,
-  "max_companies": 3
+  "max_companies": 3,
+  "episode_exclude": {
+    "_doc": "Per-episode tag removals for false positives from name mapping: {\"<show>/<basename>\": [tags]}. Applied after mapping in build-podcast-tags.mjs.",
+    "practical-ai/2024-05-08-autonomous-fighter-jets": [
+      "generative-media"
+    ],
+    "moonshots-diamandis/2026-02-19-ben-horowitz-xai-executive-exodus-apples-ai-crisis-the-pace-of-ai-232": [
+      "generative-media"
+    ]
+  }
 }

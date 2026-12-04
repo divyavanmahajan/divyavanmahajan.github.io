@@ -11972,7 +11972,7 @@
   },
   "generative-media": {
    "practical-ai": {
-    "extractionEpisodes": 10,
+    "extractionEpisodes": 9,
     "related": [
      {
       "name": "Video generation",
@@ -12133,14 +12133,8 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 5,
+    "extractionEpisodes": 4,
     "related": [
-     {
-      "name": "AI and jobs",
-      "kind": "concept",
-      "central": 1,
-      "mentions": 2
-     },
      {
       "name": "Data centers and power",
       "kind": "concept",
@@ -12152,6 +12146,12 @@
       "kind": "concept",
       "central": 1,
       "mentions": 2
+     },
+     {
+      "name": "1X Technologies",
+      "kind": "company",
+      "central": 1,
+      "mentions": 1
      }
     ]
    },
