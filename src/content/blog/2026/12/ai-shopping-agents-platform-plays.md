@@ -5,7 +5,7 @@ pubDate: 2026-12-04
 author: "Divya van Mahajan"
 categories: ["AI", "Enterprise Architecture"]
 tags: ["agentic-commerce", "platform-strategy", "ai-agents", "aggregation-theory", "ai-strategy"]
-draft: true
+draft: false
 linkedin: false
 ---
 
