@@ -318,3 +318,11 @@ npm run build
   ("Read the original article", "Article" breadcrumb, article disclaimer). Summaries say "Thompson
   argues" and quote only his own words, never the `> ` block quotes (those are executives, reports or
   his older articles). Written per stage (newest first) with the per-show `episode-queue.py`.
+  All 615 Articles (2009-12..2026-11) have summaries. Most older articles are about media, social
+  networks, streaming and business models rather than AI, so these extraction names were mapped to the
+  secondary topics (2026-12-04): economics-and-crypto = Advertising/Subscription business model, Bundling
+  and unbundling, Business models, Zero marginal costs, Network effects, Pay-TV bundle, Freemium,
+  Conservation of Attractive Profits, Aggregation Theory, Aggregators, Disruption theory;
+  society-and-culture = Media disruption, Streaming wars, Attention economy, Cord-cutting, Creator
+  economy, Tech regulation, Antitrust, Net neutrality. Untagged Stratechery articles fell from 167 to 27;
+  primary (AI) tags of every show unchanged; 14 other-show episodes gained a secondary tag.
