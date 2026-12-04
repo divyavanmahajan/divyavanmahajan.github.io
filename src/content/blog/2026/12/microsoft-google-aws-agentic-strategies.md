@@ -6,7 +6,7 @@ author: "Divya van Mahajan"
 categories: ["AI", "Enterprise Architecture"]
 tags: ["platform-strategy", "ai-agents", "microsoft", "google", "aws", "aggregation-theory", "ai-strategy"]
 series: "platform_plays-005"
-draft: true
+draft: false
 linkedin: false
 ---
 
