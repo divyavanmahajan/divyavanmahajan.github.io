@@ -1550,6 +1550,10 @@
   "jobs-and-work",
   "ai-safety"
  ],
+ "practical-ai/2026-12-03-ai-street-cred-in-4-bits-or-less-how-to-talk-quantization-at-a-holiday": [
+  "ai-coding",
+  "infrastructure-and-chips"
+ ],
  "latent-space/2023-02-23-chatgpt-gpt4-hype-and-building-llm-native-products-with-logan-kilpatri": [
   "consumer-ai",
   "context-engineering",
@@ -2636,6 +2640,11 @@
  "latent-space/2026-11-27-inside-the-ai-training-data-market-gabe-greenberg-g2i": [
   "training-and-rl",
   "agents"
+ ],
+ "latent-space/2026-12-04-deep-dive-on-grok-bot-1-0-lauren-tan-matt-palmer-spacexsi": [
+  "agents",
+  "ai-coding",
+  "context-engineering"
  ],
  "cognitive-revolution/2023-02-03-the-pixel-revolution-with-playground-ai-s-suhail-doshi": [
   "consumer-ai",
@@ -4385,6 +4394,13 @@
   "ai-coding",
   "ai-safety",
   "models-and-benchmarks"
+ ],
+ "cognitive-revolution/2026-12-03-we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the": [
+  "ai-safety",
+  "open-weight-models",
+  "us-china",
+  "anthropic",
+  "openai"
  ],
  "dwarkesh/2020-07-10-tyler-cowen-the-great-reset": [
   "economics-and-crypto"
@@ -7434,6 +7450,10 @@
   "ai-coding",
   "openai"
  ],
+ "no-priors/2026-12-03-why-agi-misses-the-real-manufacturing-problem-with-lumaril-founders-be": [
+  "training-and-rl",
+  "ai-coding"
+ ],
  "turing-post/2025-04-28-when-will-we-speak-without-language-barrier-a-conversation-with-mati-s": [
   "generative-media"
  ],
@@ -10287,5 +10307,9 @@
  ],
  "mckinsey/2026-11-13-always-orbiting-how-consumers-plan-travel-experiences-now": [
   "agents"
+ ],
+ "mckinsey/2026-12-03-ai-is-changing-the-way-consumers-shop-are-cmos-ready": [
+  "agents",
+  "enterprise-adoption"
  ]
 }

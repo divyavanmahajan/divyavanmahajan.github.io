@@ -385,6 +385,7 @@
   "practical-ai/2026-11-13-implementing-federated-learning-to-enhance-agentic-ai": "extraction",
   "practical-ai/2026-11-19-building-human-centered-ai": "extraction",
   "practical-ai/2026-11-26-humans-in-a-post-human-world": "extraction",
+  "practical-ai/2026-12-03-ai-street-cred-in-4-bits-or-less-how-to-talk-quantization-at-a-holiday": "extraction",
   "latent-space/2023-02-23-chatgpt-gpt4-hype-and-building-llm-native-products-with-logan-kilpatri": "extraction",
   "latent-space/2023-03-02-97-cheaper-faster-better-correct-ai-with-varun-mohan-of-codeium": "extraction",
   "latent-space/2023-03-10-from-astrophysics-to-ai-building-the-future-ai-data-stack-with-sarah-n": "extraction",
@@ -629,6 +630,7 @@
   "latent-space/2026-11-25-the-revolution-vs-the-renaissance-thariq-shihipar-openai": "extraction",
   "latent-space/2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai": "extraction",
   "latent-space/2026-11-27-inside-the-ai-training-data-market-gabe-greenberg-g2i": "extraction",
+  "latent-space/2026-12-04-deep-dive-on-grok-bot-1-0-lauren-tan-matt-palmer-spacexsi": "extraction",
   "cognitive-revolution/2023-02-03-the-pixel-revolution-with-playground-ai-s-suhail-doshi": "extraction",
   "cognitive-revolution/2023-02-10-the-upside-and-downside-case-for-ai-with-nathan-labenz-and-erik-torenb": "extraction",
   "cognitive-revolution/2023-02-17-creating-compassionate-ai-with-replika-s-eugenia-kuyda": "extraction",
@@ -1022,6 +1024,7 @@
   "cognitive-revolution/2026-11-21-spend-the-lead-on-safety-biden-ai-advisors-ben-buchanan-tantum-collins": "extraction",
   "cognitive-revolution/2026-11-26-ai-am-number-must-go-up-christiano-s-warning-jensen-s-return-givedirec": "extraction",
   "cognitive-revolution/2026-11-28-1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-eve": "extraction",
+  "cognitive-revolution/2026-12-03-we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the": "extraction",
   "dwarkesh/2020-07-10-tyler-cowen-the-great-reset": "extraction",
   "dwarkesh/2022-01-31-david-deutsch-ai-america-fun-bayes": "extraction",
   "dwarkesh/2022-07-05-sam-bankman-fried-crypto-altruism-and-leadership": "extraction",
@@ -1809,6 +1812,7 @@
   "no-priors/2026-11-05-tokenization-agentic-trading-harmonic-robinhood-s-mission-to-expand-ow": "extraction",
   "no-priors/2026-11-12-powering-ai-driven-drug-discovery-with-president-of-isomorphic-labs-ma": "extraction",
   "no-priors/2026-11-19-superintelligence-needs-the-physical-world-with-ceo-and-co-founder-of": "extraction",
+  "no-priors/2026-12-03-why-agi-misses-the-real-manufacturing-problem-with-lumaril-founders-be": "extraction",
   "turing-post/2025-04-28-when-will-we-speak-without-language-barrier-a-conversation-with-mati-s": "summary",
   "turing-post/2025-04-30-when-will-we-solve-ai-hallucinations-a-conversation-with-sharon-zhou-c": "summary",
   "turing-post/2025-05-02-when-will-we-stop-coding-a-conversation-with-amjad-masad-ceo-and-co-fo": "summary",
@@ -2579,7 +2583,8 @@
   "mckinsey/2026-10-22-what-trends-are-influencing-the-food-and-beverage-industry": "extraction",
   "mckinsey/2026-10-29-the-algorithm-isnt-the-advantage-the-team-is": "extraction",
   "mckinsey/2026-11-05-beauty-redefined": "extraction",
-  "mckinsey/2026-11-13-always-orbiting-how-consumers-plan-travel-experiences-now": "extraction"
+  "mckinsey/2026-11-13-always-orbiting-how-consumers-plan-travel-experiences-now": "extraction",
+  "mckinsey/2026-12-03-ai-is-changing-the-way-consumers-shop-are-cmos-ready": "extraction"
  },
  "topics": {
   "machine-learning": {
@@ -2793,7 +2798,7 @@
   },
   "infrastructure-and-chips": {
    "practical-ai": {
-    "extractionEpisodes": 51,
+    "extractionEpisodes": 52,
     "related": [
      {
       "name": "Edge AI",
@@ -2802,13 +2807,13 @@
       "mentions": 10
      },
      {
-      "name": "Model deployment",
+      "name": "Retrieval-augmented generation",
       "kind": "concept",
       "central": 2,
-      "mentions": 4
+      "mentions": 5
      },
      {
-      "name": "Open-weight models",
+      "name": "Model deployment",
       "kind": "concept",
       "central": 2,
       "mentions": 4
@@ -3324,7 +3329,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 69,
+    "extractionEpisodes": 70,
     "related": [
      {
       "name": "Data centers and power",
@@ -4022,7 +4027,7 @@
     ]
    },
    "cognitive-revolution": {
-    "extractionEpisodes": 153,
+    "extractionEpisodes": 154,
     "related": [
      {
       "name": "GPT-4",
@@ -4039,8 +4044,8 @@
      {
       "name": "Zvi Mowshowitz",
       "kind": "person",
-      "central": 10,
-      "mentions": 12
+      "central": 11,
+      "mentions": 13
      }
     ]
    },
@@ -4252,7 +4257,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 45,
+    "extractionEpisodes": 46,
     "related": [
      {
       "name": "OpenClaw",
@@ -4716,7 +4721,7 @@
     ]
    },
    "mckinsey": {
-    "extractionEpisodes": 22,
+    "extractionEpisodes": 23,
     "related": [
      {
       "name": "Agentic AI",
@@ -5853,7 +5858,7 @@
     ]
    },
    "no-priors": {
-    "extractionEpisodes": 10,
+    "extractionEpisodes": 11,
     "related": [
      {
       "name": "AI agents",
@@ -6039,19 +6044,19 @@
     ]
    },
    "cognitive-revolution": {
-    "extractionEpisodes": 67,
+    "extractionEpisodes": 68,
     "related": [
+     {
+      "name": "Zvi Mowshowitz",
+      "kind": "person",
+      "central": 12,
+      "mentions": 12
+     },
      {
       "name": "GPT-4",
       "kind": "model",
       "central": 11,
       "mentions": 20
-     },
-     {
-      "name": "Zvi Mowshowitz",
-      "kind": "person",
-      "central": 11,
-      "mentions": 11
      },
      {
       "name": "AI safety",
@@ -6223,13 +6228,13 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 125,
+    "extractionEpisodes": 126,
     "related": [
      {
       "name": "Anthropic",
       "kind": "company",
-      "central": 20,
-      "mentions": 55
+      "central": 21,
+      "mentions": 56
      },
      {
       "name": "AI bubble",
@@ -6804,25 +6809,25 @@
     ]
    },
    "cognitive-revolution": {
-    "extractionEpisodes": 41,
+    "extractionEpisodes": 42,
     "related": [
      {
       "name": "Chip export controls",
       "kind": "concept",
       "central": 5,
-      "mentions": 8
-     },
-     {
-      "name": "US-China AI competition",
-      "kind": "concept",
-      "central": 3,
-      "mentions": 7
+      "mentions": 9
      },
      {
       "name": "US–China AI competition",
       "kind": "concept",
-      "central": 3,
-      "mentions": 6
+      "central": 4,
+      "mentions": 7
+     },
+     {
+      "name": "Zvi Mowshowitz",
+      "kind": "person",
+      "central": 4,
+      "mentions": 4
      }
     ]
    },
@@ -7640,7 +7645,7 @@
     ]
    },
    "cognitive-revolution": {
-    "extractionEpisodes": 36,
+    "extractionEpisodes": 37,
     "related": [
      {
       "name": "US-China AI competition",
@@ -7649,16 +7654,16 @@
       "mentions": 6
      },
      {
+      "name": "Zvi Mowshowitz",
+      "kind": "person",
+      "central": 4,
+      "mentions": 5
+     },
+     {
       "name": "AI regulation",
       "kind": "concept",
       "central": 3,
-      "mentions": 10
-     },
-     {
-      "name": "AGI timelines",
-      "kind": "concept",
-      "central": 3,
-      "mentions": 9
+      "mentions": 11
      }
     ]
    },
@@ -8570,7 +8575,7 @@
   },
   "ai-coding": {
    "practical-ai": {
-    "extractionEpisodes": 30,
+    "extractionEpisodes": 31,
     "related": [
      {
       "name": "AI and jobs",
@@ -8593,7 +8598,7 @@
     ]
    },
    "latent-space": {
-    "extractionEpisodes": 75,
+    "extractionEpisodes": 76,
     "related": [
      {
       "name": "Model evaluation",
@@ -8604,8 +8609,8 @@
      {
       "name": "AI agents",
       "kind": "concept",
-      "central": 6,
-      "mentions": 12
+      "central": 7,
+      "mentions": 13
      },
      {
       "name": "Retrieval-augmented generation",
@@ -8685,7 +8690,7 @@
     ]
    },
    "no-priors": {
-    "extractionEpisodes": 20,
+    "extractionEpisodes": 21,
     "related": [
      {
       "name": "AI agents",
@@ -8694,16 +8699,16 @@
       "mentions": 6
      },
      {
+      "name": "Reinforcement learning",
+      "kind": "concept",
+      "central": 3,
+      "mentions": 3
+     },
+     {
       "name": "AI and jobs",
       "kind": "concept",
       "central": 2,
       "mentions": 4
-     },
-     {
-      "name": "Recursive self-improvement",
-      "kind": "concept",
-      "central": 2,
-      "mentions": 3
      }
     ]
    },
@@ -8988,13 +8993,13 @@
     ]
    },
    "latent-space": {
-    "extractionEpisodes": 28,
+    "extractionEpisodes": 29,
     "related": [
      {
       "name": "AI agents",
       "kind": "concept",
-      "central": 4,
-      "mentions": 7
+      "central": 5,
+      "mentions": 8
      },
      {
       "name": "Agentic coding",
@@ -9592,7 +9597,7 @@
     ]
    },
    "latent-space": {
-    "extractionEpisodes": 67,
+    "extractionEpisodes": 68,
     "related": [
      {
       "name": "Retrieval-augmented generation",
@@ -9822,7 +9827,7 @@
     ]
    },
    "mckinsey": {
-    "extractionEpisodes": 11,
+    "extractionEpisodes": 12,
     "related": [
      {
       "name": "Agentic AI",
@@ -9831,16 +9836,16 @@
       "mentions": 3
      },
      {
+      "name": "Consumer behavior",
+      "kind": "concept",
+      "central": 2,
+      "mentions": 3
+     },
+     {
       "name": "Travel industry",
       "kind": "concept",
       "central": 2,
       "mentions": 2
-     },
-     {
-      "name": "Data centers and power",
-      "kind": "concept",
-      "central": 1,
-      "mentions": 3
      }
     ]
    },
@@ -10775,25 +10780,25 @@
     ]
    },
    "cognitive-revolution": {
-    "extractionEpisodes": 56,
+    "extractionEpisodes": 57,
     "related": [
      {
       "name": "Zvi Mowshowitz",
       "kind": "person",
-      "central": 8,
-      "mentions": 9
+      "central": 9,
+      "mentions": 10
      },
      {
       "name": "Recursive self-improvement",
       "kind": "concept",
       "central": 7,
-      "mentions": 17
+      "mentions": 18
      },
      {
-      "name": "AI consciousness",
+      "name": "US–China AI competition",
       "kind": "concept",
       "central": 7,
-      "mentions": 11
+      "mentions": 15
      }
     ]
    },
@@ -10959,13 +10964,13 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 151,
+    "extractionEpisodes": 152,
     "related": [
      {
       "name": "OpenAI",
       "kind": "company",
-      "central": 21,
-      "mentions": 73
+      "central": 22,
+      "mentions": 74
      },
      {
       "name": "AI and jobs",
