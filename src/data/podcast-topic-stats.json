@@ -3200,6 +3200,153 @@
   "stratechery/2026-11-16-obituaries": "extraction",
   "stratechery/2026-11-24-the-individual-exception": "extraction",
   "stratechery/2026-11-30-agentic-commerce-and-cart-construction": "extraction",
+  "benji-ai-playground/2025-01-07-hunyuan-video-lora-in-comfyui-generate-ai-video-with-specific-characte": "extraction",
+  "benji-ai-playground/2025-01-08-huggingface-smolagents-open-source-ai-agent-framework-full-setup-tutor": "extraction",
+  "benji-ai-playground/2025-01-10-hunyuan-video-gguf-in-comfyui-low-vram-optimization-for-ai-video-gener": "extraction",
+  "benji-ai-playground/2025-01-13-hunyuan-video-video-to-video-in-comfyui-with-flow-edit-and-native-node": "extraction",
+  "benji-ai-playground/2025-01-16-nvidia-cosmos-in-comfyui-ai-diffusion-model-for-video-generation-setup": "extraction",
+  "benji-ai-playground/2025-01-22-kokoro-tts-in-comfyui-a-lightweight-text-to-speech-ai-model-running-lo": "extraction",
+  "benji-ai-playground/2025-01-24-comfyui-pulid-flux-ll-new-better-ai-image-character-face-bye-to-reacto": "extraction",
+  "benji-ai-playground/2025-01-29-deepseek-ai-janus-multi-model-ai-with-vision-and-image-generation": "extraction",
+  "benji-ai-playground/2025-01-30-comfyui-janus-pro-integrate-with-ai-image-and-video-workflow-tutorial": "extraction",
+  "benji-ai-playground/2025-02-04-hunyuan-video-in-comfyui-with-multilora-for-txt2vid-and-v2v": "extraction",
+  "benji-ai-playground/2025-02-07-lumina-image-2-0-in-comfyui-native-small-size-with-big-power-image-dif": "extraction",
+  "benji-ai-playground/2025-02-11-zonos-0-1-text-to-speech-released-in-hugging-face-installation-tutoria": "extraction",
+  "benji-ai-playground/2025-02-12-comfyui-with-ben2-background-removal-not-only-image-but-good-with-vide": "extraction",
+  "benji-ai-playground/2025-02-13-sonic-in-comfyui-a-truly-awesome-portrait-animation-ai-talking-avatar": "extraction",
+  "benji-ai-playground/2025-02-18-hunyuan-video-reward-base-lora-model-video-quality-enhancement-using-l": "extraction",
+  "benji-ai-playground/2025-02-19-skyreels-v1-image2video-released-with-comfyui-how-to-animate-image-usi": "extraction",
+  "benji-ai-playground/2025-02-24-comfyui-img2vid-skyreels-v1-gowiththeflow-lora-and-flux-ace-plus-ai-vi": "extraction",
+  "benji-ai-playground/2025-02-26-wan2-1-with-comfyui-text2video-and-image2video-locally-new-groundbreak": "extraction",
+  "benji-ai-playground/2025-02-27-wan-2-1-in-comfyui-native-integration-for-stunning-video-generation": "extraction",
+  "benji-ai-playground/2025-03-05-ai-video-extend-without-looping-riflexrope-with-hunyuan-video-and-wan": "extraction",
+  "benji-ai-playground/2025-03-05-hunyuan-video-img2vid-model-updates-from-tencent-preview-with-some-mor": "extraction",
+  "benji-ai-playground/2025-03-07-hunyuan-video-img2vid-in-comfyui-support-in-day-1-native-node-tutorial": "extraction",
+  "benji-ai-playground/2025-03-10-comfyui-wan-2-1-video2video-restyle-with-image-reference-is-this-somet": "extraction",
+  "benji-ai-playground/2025-03-12-matanyone-in-comfyui-requires-1-alpha-mask-for-entire-video-matting": "extraction",
+  "benji-ai-playground/2025-03-17-wan-2-1-in-comfyui-create-character-lora-dataset-using-ai-video": "extraction",
+  "benji-ai-playground/2025-03-19-ltx-video-0-9-5-in-comfyui-keyframes-conditioning-run-in-consumer-pc": "extraction",
+  "benji-ai-playground/2025-03-20-comfyui-wan-2-1-skip-layer-guidance-fix-bad-ai-video-morphing-broken-p": "extraction",
+  "benji-ai-playground/2025-03-23-comfyui-wan-2-1-depth-control-lora-create-ai-influencer-videos-at-a-ne": "extraction",
+  "benji-ai-playground/2025-03-25-comfyui-hunyuan-3d-2-0-multi-view-1-image-create-3d-mesh-object-no-pro": "extraction",
+  "benji-ai-playground/2025-03-28-comfyui-with-wan-2-1-fun-control-video2video-with-controlnet-finally-f": "extraction",
+  "benji-ai-playground/2025-03-31-comfyui-with-spark-tts-and-voice-clone-an-efficient-llm-based-text-to": "extraction",
+  "benji-ai-playground/2025-04-02-new-ai-video-accvideo-8-5x-faster-than-hunyuan-video-how-it-run-in-com": "extraction",
+  "benji-ai-playground/2025-04-03-comfyui-wan-2-1-fun-inp-creating-stunning-ai-animations-with-start-end": "extraction",
+  "benji-ai-playground/2025-04-04-vace-wan-2-1-reference2video-control-video-in-comfyui-say-bye-to-chara": "extraction",
+  "benji-ai-playground/2025-04-07-wan-2-1-vace-video-inpaint-editing-restyle-anything-in-a-video-by-refe": "extraction",
+  "benji-ai-playground/2025-04-11-wan-2-1-vace-controlnet-video2video-and-what-is-the-difference-with-wa": "extraction",
+  "benji-ai-playground/2025-04-14-recammaster-wan-2-1-in-comfyui-re-capture-video-with-novel-camera-traj": "extraction",
+  "benji-ai-playground/2025-04-16-bytedance-uno-in-comfyui-the-in-context-image-generation-better-than-a": "extraction",
+  "benji-ai-playground/2025-04-17-kling-2-0-launched-big-improvement-for-img2vid-new-video-editing-featu": "extraction",
+  "benji-ai-playground/2025-04-19-framepack-run-in-gradio-comfyui-generate-long-length-image2video-ai-vi": "extraction",
+  "benji-ai-playground/2025-05-03-audiox-ai-this-ai-model-generate-anything-to-audio-locally-and-free": "extraction",
+  "benji-ai-playground/2025-05-03-the-breakthrough-life-no-limitation-as-limitation-alibaba-wan-creator": "extraction",
+  "benji-ai-playground/2025-05-05-wan-2-1-fun-control-camera-create-multi-camera-motion-with-low-vram": "extraction",
+  "benji-ai-playground/2025-05-06-framepack-f1-in-comfyui-and-webui-locally-update-model-for-longer-bett": "extraction",
+  "benji-ai-playground/2025-05-08-framepack-with-lipsync-create-ai-talking-avatar-lets-push-the-limits-f": "extraction",
+  "benji-ai-playground/2025-05-10-ltx-video-13b-in-comfyui-still-the-most-fastest-ai-video-generation-mo": "extraction",
+  "benji-ai-playground/2025-05-12-ace-step-ai-music-model-running-locally-and-comfyui-tutorial-guide": "extraction",
+  "benji-ai-playground/2025-05-13-comfyui-hunyuan-custom-subject-video-customization-ai-model-reference": "extraction",
+  "benji-ai-playground/2025-05-16-wan-2-1-fine-tune-models-going-wild-causvid-t2v-and-moviigen1-1": "extraction",
+  "benji-ai-playground/2025-05-19-wan-2-1-vace-14b-released-better-and-higher-quality-of-ai-video-editin": "extraction",
+  "benji-ai-playground/2025-05-21-comfyui-native-using-wan-2-1-vace-gguf-for-less-memory-processing": "extraction",
+  "benji-ai-playground/2025-05-23-float-in-comfyui-with-wan-vace-audio-driven-talking-portrait": "extraction",
+  "benji-ai-playground/2025-05-27-n8n-with-comfyui-ai-video-automation-local-setup-walkthrough": "extraction",
+  "benji-ai-playground/2025-05-29-comfyui-with-new-phantom-14b-another-level-of-reference2video-ai-model": "extraction",
+  "benji-ai-playground/2025-06-01-chatterbox-tts-with-comfyui-locally-you-need-this-for-your-ai-video": "extraction",
+  "benji-ai-playground/2025-06-02-flux-kontext-from-black-forest-labs-nailed-it-with-new-ai-image-editin": "extraction",
+  "benji-ai-playground/2025-06-03-comfyui-wan-2-1-with-any-trajectory-instruction-motion-control-for-ai": "extraction",
+  "benji-ai-playground/2025-06-05-comfyui-wan-2-1-vace-multi-conditions-better-controlnet-and-masking-v2": "extraction",
+  "benji-ai-playground/2025-06-10-comfyui-native-wan-2-1-vace-advanced-ai-video-editing": "extraction",
+  "benji-ai-playground/2025-06-11-wan-2-1-fusionx-fine-tune-model-in-comfyui-they-called-it-the-master-m": "extraction",
+  "benji-ai-playground/2025-06-14-wan-2-1-vace-start-end-frame-one-of-the-most-flexible-frame-interpolat": "extraction",
+  "benji-ai-playground/2025-06-16-hunyuan-video-avatar-local-installation-tutorial-easy-setup": "extraction",
+  "benji-ai-playground/2025-06-17-comfyui-new-caching-for-fast-video-generation-really-worth-to-try": "extraction",
+  "benji-ai-playground/2025-06-19-magref-video-in-comfyui-wan-2-1-based-model-with-a-new-level-for-refer": "extraction",
+  "benji-ai-playground/2025-06-21-wan-2-1-minimax-remover-and-nag-for-video-object-removal-handy-vfx-ai": "extraction",
+  "benji-ai-playground/2025-06-23-multitalk-comfyui-wan-2-1-a-new-high-level-ai-talking-avatar": "extraction",
+  "benji-ai-playground/2025-06-25-how-to-install-flash-attention-on-windows": "extraction",
+  "benji-ai-playground/2025-07-04-comfyui-wan-2-1-vace-video2video-with-long-video-length-generation-tut": "extraction",
+  "benji-ai-playground/2025-07-08-ai-video-generation-upgrade-in-comfyui-unlimited-length-workflow-using": "extraction",
+  "benji-ai-playground/2025-07-10-uni3c-create-dynamic-camera-control-in-ai-video-why-dont-they-told-you": "extraction",
+  "benji-ai-playground/2025-07-14-multitalk-lipsync-in-comfyui-new-update-support-multi-characters-speak": "extraction",
+  "benji-ai-playground/2025-07-16-flux-kontext-anisora-2-0-ai-video-create-the-anime-series-you-dreamed": "extraction",
+  "benji-ai-playground/2025-07-17-long-video-length-editing-no-problem-comfyui-wan-vace-inpaint-outpaint": "extraction",
+  "benji-ai-playground/2025-07-21-flux-kontext-with-wan-vace-create-dynamic-camera-motion": "extraction",
+  "benji-ai-playground/2025-07-23-ltx-video-0-9-8-new-release-the-fastest-long-length-video-generation-a": "extraction",
+  "benji-ai-playground/2025-07-24-this-free-ai-model-beats-paid-tools-hidream-e-1-1-released": "extraction",
+  "benji-ai-playground/2025-07-28-wan-video-with-echoshot-in-comfyui-create-multiple-shots-of-your-actor": "extraction",
+  "benji-ai-playground/2025-07-29-wan-2-2-ai-video-model-tutorial-guide-to-get-started-in-comfyui-it-rel": "extraction",
+  "benji-ai-playground/2025-07-31-wan-2-2-ai-video-speed-up-with-14b-video-generation-and-5b-upscaling": "extraction",
+  "benji-ai-playground/2025-08-01-flux1-krea-dev-this-ai-model-killed-the-plastic-skin-problem-overnight": "extraction",
+  "benji-ai-playground/2025-08-04-wan-2-2-first-last-frame-to-video-tko-the-older-wan-and-other-local-ai": "extraction",
+  "benji-ai-playground/2025-08-06-qwen-image-released-and-support-in-comfyui-the-tutorial-to-get-this-ru": "extraction",
+  "benji-ai-playground/2025-08-08-wan-2-2-img2vid-testing-can-wan-2-2-run-long-length-video-yet": "extraction",
+  "benji-ai-playground/2025-08-11-wan-2-2-lightning-lora-image2video-and-text2video-generation-fast-with": "extraction",
+  "benji-ai-playground/2025-08-13-wan-2-2-fun-control-vs-wan-2-1-vace-any-good-for-making-video": "extraction",
+  "benji-ai-playground/2025-08-15-wan2-2-fun-inpaint-native-support-in-comfyui-first-last-frame-2-video": "extraction",
+  "benji-ai-playground/2025-08-17-fantasy-portrait-in-wan-ai-video-no-more-stone-faced-avatars": "extraction",
+  "benji-ai-playground/2025-08-19-qwen-image-edit-ai-image-tutorial-guide-really-better-then-flux-kontex": "extraction",
+  "benji-ai-playground/2025-08-20-iclone-8-with-comfyui-create-video2video-ai-animation-like-a-pro-for-3": "extraction",
+  "benji-ai-playground/2025-08-22-infinitetalk-in-comfyui-tutorial-the-next-level-of-ai-talking-avatar": "extraction",
+  "benji-ai-playground/2025-08-25-infinitetalk-video2video-comfyui-this-ai-can-make-anyone-talk-and-sing": "extraction",
+  "benji-ai-playground/2025-08-27-qwen-image-controlnet-diffsynth-and-instantx-controlnet-integration-in": "extraction",
+  "benji-ai-playground/2025-08-28-wan-2-2-sound-to-video-released-tutorial-guide-to-make-your-ai-charact": "extraction",
+  "benji-ai-playground/2025-09-01-qwen-image-edit-virtual-try-on-new-experimental-lora-model-full-setup": "extraction",
+  "benji-ai-playground/2025-09-03-wan-2-2-img2vid-long-video-gen-using-looping-no-more-choppy-long-lengt": "extraction",
+  "benji-ai-playground/2025-09-05-wan-2-2-pusa-v1-0-multi-features-in-one-lora-fine-tune-model": "extraction",
+  "benji-ai-playground/2025-09-08-bytedance-uso-image-model-this-new-ai-can-copy-any-art-style-with-just": "extraction",
+  "benji-ai-playground/2025-09-10-wan-2-2-reward-loras-mps-hps-v2-1-nobodys-talking-about-this-ai-video": "extraction",
+  "benji-ai-playground/2025-09-12-minicpm-v-4-5-vision-lm-ran-gpt-4o-level-vision-ai-locally-or-handheld": "extraction",
+  "benji-ai-playground/2025-09-14-wan2-2-vace-fun-released-tutorial-guide-update-to-your-vace-workflows": "extraction",
+  "benji-ai-playground/2025-09-16-humo-bytedances-new-reference2video-with-audio-lipsync-keep-or-toss": "extraction",
+  "benji-ai-playground/2025-09-19-wan-2-2-animate-a-groundbreaking-model-vace-fun-long-length-workflow": "extraction",
+  "benji-ai-playground/2025-09-21-wan-2-2-animate-in-comfyui-using-wanvideowrapper-tutorial-and-usage-ex": "extraction",
+  "benji-ai-playground/2025-09-23-flux-hunyuan-srpo-stop-using-flux-alone-srpo-makes-it-10x-better-tutor": "extraction",
+  "benji-ai-playground/2025-09-24-wan-2-2-animate-support-in-comfyui-native-tiktok-dance-videos-go-to-ne": "extraction",
+  "benji-ai-playground/2025-09-26-qwen-image-edit-2509-new-update-with-more-practical-ways-to-use-it": "extraction",
+  "benji-ai-playground/2025-09-30-wan-2-2-and-qwen-image-models-pipeline-alibaba-ai-ecosystem-for-conten": "extraction",
+  "benji-ai-playground/2025-10-02-wan-2-2-new-lightning-and-fine-tune-models-it-fixed-all-the-old-proble": "extraction",
+  "benji-ai-playground/2025-10-05-wan-2-2-animate-v2-update-and-video-detail-enhancer-this-trick-fixes-b": "extraction",
+  "benji-ai-playground/2025-10-08-ovi-ai-video-create-talking-character-video-like-veo-3-in-comfyui-loca": "extraction",
+  "benji-ai-playground/2025-10-09-wan-lynx-ai-video-model-in-comfyui-with-vace-this-ai-creates-high-fide": "extraction",
+  "benji-ai-playground/2025-10-13-wan-vace-with-lynx-and-infinite-talk-create-the-most-realistic-talking": "extraction",
+  "benji-ai-playground/2025-10-15-qwen-image-edit-wan-2-2-create-coherent-ai-video-scenes-with-this": "extraction",
+  "benji-ai-playground/2025-10-17-sec-4b-new-way-for-video-mask-editing-sam2-is-obsolete": "extraction",
+  "benji-ai-playground/2025-10-20-flashvsr-upres-with-1-step-explore-this-ai-video-enhancer-with-other-m": "extraction",
+  "benji-ai-playground/2025-10-21-comfyui-qwen-3-vl-create-powerful-prompts-for-image-and-video-generati": "extraction",
+  "benji-ai-playground/2025-10-23-wan-video-ditto-in-comfyui-transform-any-video-with-just-a-text-prompt": "extraction",
+  "benji-ai-playground/2025-10-26-mocha-new-fine-tuned-video-model-easier-than-wan-2-2-animate-and-it-wo": "extraction",
+  "benji-ai-playground/2025-10-28-holocine-wan-2-2-in-comfyui-creating-coherent-multi-shots-of-ai-video": "extraction",
+  "benji-ai-playground/2025-10-30-comfyui-dype-for-flux-image-generation-4k-image-without-upscaler-need": "extraction",
+  "benji-ai-playground/2025-11-02-stable-video-infinity-for-wan-2-1-comfyui-a-new-lora-built-for-long-le": "extraction",
+  "benji-ai-playground/2025-11-04-nvidia-chronoedit-14b-new-ai-image-edit-model-is-broken-heres-why": "extraction",
+  "benji-ai-playground/2025-11-06-run-lemon-ai-locally-open-source-general-ai-agent-like-manus-genspark": "extraction",
+  "benji-ai-playground/2025-11-09-qwen-image-edit-generates-consistent-multi-angles-and-realistic-lighti": "extraction",
+  "benji-ai-playground/2025-11-11-bytedance-sa2va-segmentation-qwen3vl-beats-segment-anythingheres-how": "extraction",
+  "benji-ai-playground/2025-11-13-unilumos-in-comfyui-new-relighting-ai-that-makes-your-character-blend": "extraction",
+  "benji-ai-playground/2025-11-15-wan-2-2-painteri2v-image2video-enhance-motion-with-this-change-everyth": "extraction",
+  "benji-ai-playground/2025-11-17-step-audio-editx-this-open-source-ai-voice-sounds-too-human": "extraction",
+  "benji-ai-playground/2025-11-19-wan-2-2-image2video-time-to-move-full-control-over-ai-video-motion-in": "extraction",
+  "benji-ai-playground/2025-11-22-hanyuan-video-1-5-in-comfyui-day-one-you-have-1080p-locally": "extraction",
+  "benji-ai-playground/2025-11-25-wan-2-2-first-frame-to-customize-video-content-with-1-lora-model-its-d": "extraction",
+  "benji-ai-playground/2025-11-26-flux-2-is-here-and-it-runs-natively-in-comfyui-walkthrough-how-to-run": "extraction",
+  "benji-ai-playground/2025-11-27-z-image-turbo-released-fast-distilled-image-model-slap-on-the-face-nex": "extraction",
+  "benji-ai-playground/2025-12-01-meta-ai-sam3-the-breakthrough-tool-for-perfect-image-video-masks": "extraction",
+  "benji-ai-playground/2025-12-02-ovis-image-7b-a-new-typography-image-ai-model-that-finally-gets-fonts": "extraction",
+  "benji-ai-playground/2025-12-04-steadydancer-wan-ai-video-create-ai-dancer-without-subscription": "extraction",
+  "benji-ai-playground/2025-12-06-z-image-turbo-controlnet-union-depth-anything-v3-this-combo-changes-ev": "extraction",
+  "benji-ai-playground/2025-12-09-wan-2-2-svi-2-0-massive-upgrade-for-long-ai-videos-image2video-no-more": "extraction",
+  "benji-ai-playground/2025-12-11-vision-bridge-transformer-a-new-cool-ai-model-for-video-stylization-an": "extraction",
+  "benji-ai-playground/2025-12-13-wan-video-one-to-all-animation-1-minute-ai-videos-from-1-image-with-no": "extraction",
+  "benji-ai-playground/2025-12-16-scail-just-changed-ai-video-animation-3d-pose-control-works": "extraction",
+  "benji-ai-playground/2025-12-19-z-image-turbo-controlnet-inpaint-in-comfyui-just-leveled-up-ai-image-g": "extraction",
+  "benji-ai-playground/2025-12-20-qwen-image-layered-just-dropped-in-comfyui-will-this-ai-tko-photoshops": "extraction",
+  "benji-ai-playground/2025-12-23-longcat-avatar-in-comfyui-you-might-never-pay-for-ai-avatars-again": "extraction",
+  "benji-ai-playground/2025-12-26-qwen-image-edit-25111-is-here-unbelievable-context-consistency-all-run": "extraction",
+  "benji-ai-playground/2025-12-28-microsoft-trellis-2-4b-3d-model-nailed-it-turn-any-photo-into-3d-in-se": "extraction",
+  "benji-ai-playground/2025-12-30-wan2-2-svi-v2-0-pro-update-long-length-video-no-more-ping-pong-artifac": "extraction",
   "benji-ai-playground/2026-01-01-qwen-image-2512-just-dropped3-huge-upgrades-you-need-to-see": "extraction",
   "benji-ai-playground/2026-01-03-hunyuan-motion-1-0-this-free-and-open-source-ai-creates-3d-animation-i": "extraction",
   "benji-ai-playground/2026-01-06-qwen-image-edit-2511-pose-transfer-and-anime-stylize-loras-made-it-eas": "extraction",
@@ -3546,6 +3693,29 @@
       "mentions": 2
      }
     ]
+   },
+   "benji-ai-playground": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "CUDA version compatibility",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Flash Attention",
+      "kind": "product",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "ComfyUI",
+      "kind": "product",
+      "central": 0,
+      "mentions": 1
+     }
+    ]
    }
   },
   "infrastructure-and-chips": {
@@ -3849,8 +4019,14 @@
     ]
    },
    "benji-ai-playground": {
-    "extractionEpisodes": 6,
+    "extractionEpisodes": 9,
     "related": [
+     {
+      "name": "ComfyUI",
+      "kind": "product",
+      "central": 2,
+      "mentions": 8
+     },
      {
       "name": "MiniMax H3",
       "kind": "model",
@@ -3862,12 +4038,6 @@
       "kind": "concept",
       "central": 2,
       "mentions": 4
-     },
-     {
-      "name": "ComfyUI",
-      "kind": "product",
-      "central": 1,
-      "mentions": 5
      }
     ]
    },
@@ -4591,8 +4761,14 @@
     ]
    },
    "benji-ai-playground": {
-    "extractionEpisodes": 1,
+    "extractionEpisodes": 6,
     "related": [
+     {
+      "name": "Janus Pro",
+      "kind": "model",
+      "central": 2,
+      "mentions": 2
+     },
      {
       "name": "ComfyUI-H3-FaceRefine",
       "kind": "product",
@@ -4600,14 +4776,8 @@
       "mentions": 1
      },
      {
-      "name": "Face refinement",
-      "kind": "concept",
-      "central": 1,
-      "mentions": 1
-     },
-     {
-      "name": "MiniMax H3",
-      "kind": "model",
+      "name": "ComfyUI-Janus-Pro",
+      "kind": "product",
       "central": 1,
       "mentions": 1
      }
@@ -5189,6 +5359,29 @@
       "kind": "concept",
       "central": 1,
       "mentions": 3
+     }
+    ]
+   },
+   "benji-ai-playground": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "Image refinement",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "SRPO",
+      "kind": "model",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "ComfyUI-GGUF",
+      "kind": "product",
+      "central": 0,
+      "mentions": 1
      }
     ]
    },
@@ -6259,24 +6452,24 @@
     ]
    },
    "benji-ai-playground": {
-    "extractionEpisodes": 9,
+    "extractionEpisodes": 12,
     "related": [
+     {
+      "name": "Wan 2.2",
+      "kind": "model",
+      "central": 3,
+      "mentions": 4
+     },
+     {
+      "name": "ComfyUI",
+      "kind": "product",
+      "central": 2,
+      "mentions": 8
+     },
      {
       "name": "Agentic coding",
       "kind": "concept",
       "central": 2,
-      "mentions": 2
-     },
-     {
-      "name": "Inference speed",
-      "kind": "concept",
-      "central": 1,
-      "mentions": 2
-     },
-     {
-      "name": "Inkling 2 Mini",
-      "kind": "model",
-      "central": 1,
       "mentions": 2
      }
     ]
@@ -7024,8 +7217,14 @@
     ]
    },
    "benji-ai-playground": {
-    "extractionEpisodes": 2,
+    "extractionEpisodes": 9,
     "related": [
+     {
+      "name": "Wan 2.2",
+      "kind": "model",
+      "central": 2,
+      "mentions": 3
+     },
      {
       "name": "MiniMax H3",
       "kind": "model",
@@ -7033,16 +7232,10 @@
       "mentions": 2
      },
      {
-      "name": "FastVideo",
-      "kind": "organization",
-      "central": 1,
-      "mentions": 1
-     },
-     {
-      "name": "FastVideo H3",
-      "kind": "model",
-      "central": 1,
-      "mentions": 1
+      "name": "Video upscaling",
+      "kind": "concept",
+      "central": 2,
+      "mentions": 2
      }
     ]
    },
@@ -7880,6 +8073,29 @@
      }
     ]
    },
+   "benji-ai-playground": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "AI talking avatar",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "ComfyUI Sonic",
+      "kind": "product",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Sonic",
+      "kind": "model",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
    "ai-daily-brief": {
     "extractionEpisodes": 65,
     "related": [
@@ -8136,10 +8352,16 @@
     ]
    },
    "benji-ai-playground": {
-    "extractionEpisodes": 25,
+    "extractionEpisodes": 57,
     "related": [
      {
       "name": "Image editing",
+      "kind": "concept",
+      "central": 7,
+      "mentions": 13
+     },
+     {
+      "name": "Image generation",
       "kind": "concept",
       "central": 5,
       "mentions": 8
@@ -8149,12 +8371,6 @@
       "kind": "model",
       "central": 5,
       "mentions": 6
-     },
-     {
-      "name": "AI music generation",
-      "kind": "concept",
-      "central": 3,
-      "mentions": 3
      }
     ]
    },
@@ -8299,24 +8515,24 @@
     ]
    },
    "benji-ai-playground": {
-    "extractionEpisodes": 8,
+    "extractionEpisodes": 15,
     "related": [
+     {
+      "name": "Lip sync",
+      "kind": "concept",
+      "central": 3,
+      "mentions": 8
+     },
+     {
+      "name": "Chatterbox",
+      "kind": "model",
+      "central": 2,
+      "mentions": 3
+     },
      {
       "name": "Qwen3-TTS",
       "kind": "model",
       "central": 2,
-      "mentions": 2
-     },
-     {
-      "name": "Image-to-video",
-      "kind": "concept",
-      "central": 1,
-      "mentions": 2
-     },
-     {
-      "name": "LTX 2.3",
-      "kind": "model",
-      "central": 1,
       "mentions": 2
      }
     ]
@@ -9060,6 +9276,29 @@
       "kind": "company",
       "central": 1,
       "mentions": 2
+     }
+    ]
+   },
+   "benji-ai-playground": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "Janus Pro",
+      "kind": "model",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Multimodal AI",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Vision language models",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
      }
     ]
    },
@@ -10224,19 +10463,19 @@
     ]
    },
    "benji-ai-playground": {
-    "extractionEpisodes": 4,
+    "extractionEpisodes": 5,
     "related": [
      {
       "name": "AI agents",
       "kind": "concept",
-      "central": 2,
-      "mentions": 2
+      "central": 3,
+      "mentions": 3
      },
      {
       "name": "Local AI",
       "kind": "concept",
       "central": 1,
-      "mentions": 3
+      "mentions": 4
      },
      {
       "name": "Benchmarks",
@@ -10573,25 +10812,25 @@
     ]
    },
    "benji-ai-playground": {
-    "extractionEpisodes": 2,
+    "extractionEpisodes": 6,
     "related": [
+     {
+      "name": "AI agents",
+      "kind": "concept",
+      "central": 2,
+      "mentions": 2
+     },
      {
       "name": "ComfyUI",
       "kind": "product",
       "central": 1,
-      "mentions": 2
+      "mentions": 5
      },
      {
-      "name": "AI agents",
+      "name": "Image generation",
       "kind": "concept",
       "central": 1,
-      "mentions": 1
-     },
-     {
-      "name": "ComfyUI MCP Server",
-      "kind": "product",
-      "central": 1,
-      "mentions": 1
+      "mentions": 2
      }
     ]
    },
@@ -11430,7 +11669,7 @@
     ]
    },
    "benji-ai-playground": {
-    "extractionEpisodes": 20,
+    "extractionEpisodes": 24,
     "related": [
      {
       "name": "MiniMax H3",
@@ -11441,8 +11680,8 @@
      {
       "name": "ComfyUI",
       "kind": "product",
-      "central": 4,
-      "mentions": 12
+      "central": 5,
+      "mentions": 14
      },
      {
       "name": "Reference-to-video",
@@ -11940,25 +12179,25 @@
     ]
    },
    "benji-ai-playground": {
-    "extractionEpisodes": 108,
+    "extractionEpisodes": 248,
     "related": [
+     {
+      "name": "Lip sync",
+      "kind": "concept",
+      "central": 15,
+      "mentions": 29
+     },
+     {
+      "name": "Wan 2.1 VACE",
+      "kind": "model",
+      "central": 15,
+      "mentions": 24
+     },
      {
       "name": "LTX 2.3",
       "kind": "model",
       "central": 14,
       "mentions": 23
-     },
-     {
-      "name": "AI agents",
-      "kind": "concept",
-      "central": 7,
-      "mentions": 18
-     },
-     {
-      "name": "LTX-2",
-      "kind": "model",
-      "central": 7,
-      "mentions": 9
      }
     ]
    },
@@ -12423,6 +12662,29 @@
       "kind": "concept",
       "central": 2,
       "mentions": 2
+     }
+    ]
+   },
+   "benji-ai-playground": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "Janus Pro",
+      "kind": "model",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Multimodal AI",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Vision language models",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
      }
     ]
    },
