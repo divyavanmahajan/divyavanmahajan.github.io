@@ -1,23 +1,33 @@
 {
  "date": "2026-12-04",
- "episodeCount": 2,
- "headline": "Latent Space marked the Grok Bot 1.0 launch with Lauren Tan and Matt Palmer of SpaceXSI, formerly Cursor, who described bots that work as multiplayer, proactive teammates.",
+ "episodeCount": 6,
+ "headline": "The AI Daily Brief read the NSA's push to move to post-quantum cryptography as a call to arms rather than a catastrophe, while Latent Space looked at how agents reach organisations, through Grok Bot teammates and Anthropic's services venture Ode.",
  "themes": [
   {
-   "title": "Bots as teammates",
-   "body": "Lauren Tan and Matt Palmer tell swyx and Alessio that Grok Bot 1.0 bundles multiplayer teammates, proactive teammates, more computer use and more connections. The intro says it reached 800,000 paid weekly users in October. Palmer describes three adoption levels: connect data and ask questions, hire a bot for your work, then run teams of bots.",
-   "eps": ["latent-space/2026-12-04"]
+   "title": "NSA post-quantum warning",
+   "body": "NLW reports that on December 2 the NSA told organizations to move to post-quantum cryptography as soon as possible, citing disclosures from several AI labs, though two sources cited by the FT say RSA 2048 was not compromised. He calls it a call to arms rather than an emergency, says newer models require fundamental changes to how systems are secured, and points to crypto companies' responses as templates.",
+   "eps": ["aidb/2026-12-04"]
   },
   {
-   "title": "Multiplayer is hard for models",
-   "body": "Tan argues multiplayer is the next step for assistants, placing them in Slack or Teams, but says models do not understand identity or social cues well, which trips them up there. She connects her bots to everything from calendar to bank account and runs 10 or 15 that talk to each other. swyx calls the team an agent lab on top of a model lab.",
-   "eps": ["latent-space/2026-12-04"]
+   "title": "Agents as teammates and services",
+   "body": "On Latent Space, Lauren Tan and Matt Palmer describe Grok Bot 1.0 as multiplayer, proactive teammates, with Palmer's three adoption levels ending in teams of bots; Tan warns models handle identity and social cues poorly. In a second episode, Ode's Eddie Siegel and Hugh Wimberly explain the Anthropic joint venture, backed by Blackstone and Hellman & Friedman, betting on a trillion-dollar AI services business.",
+   "eps": ["latent-space/2026-12-04-deep-dive-on-grok-bot-1-", "latent-space/2026-12-04-inside-ode-with-anthropi"]
   },
   {
-   "title": "Qwen4 35B A3B tested locally",
-   "body": "Benji reviews Qwen's self-reported benchmarks for Qwen4 35B A3B, the first open-weight Qwen4 model. Nine of the 12 tests are agent, software or professional work, with the biggest gains over Qwen3.8 27B on Terminal Bench and Deep SWE. Run locally on a DGX Spark, it one-shot a WebGL landing page in 25 minutes; he calls it fit for daily and agentic tasks but not top-tier.",
-   "eps": ["benji-ai-playground/2026-12-04"]
+   "title": "Benchmarks under scrutiny",
+   "body": "Artificial Analysis cofounders tell Latent Space that Intelligence Index V5 is about sixty percent private test sets, adds science as a 25% category, and responds to labs overfitting public sets, mostly through RL tasks that mimic the tests. Benji, by contrast, works from Qwen's self-reported chart for Qwen4 35B A3B, where nine of 12 tests are agent or professional work, then checks it with a local one-shot coding run.",
+   "eps": ["latent-space/2026-12-04-inside-artificial-analys", "benji-ai-playground/2026-12-04"]
+  },
+  {
+   "title": "Nvidia smuggling hearing",
+   "body": "The AI Daily Brief reviews Jensen Huang's Senate hearing, where he acknowledged for the first time that Nvidia chips were smuggled to China and said end users several layers down the supply chain are nearly impossible to know. NLW says the hearing mainly showed Nvidia's compliance practices fell short, and calls much of the reaction outrage theater.",
+   "eps": ["aidb/2026-12-04"]
+  },
+  {
+   "title": "Deciding with hidden information",
+   "body": "In a solo Turing Post episode, Ksenia Se explains Ataraxos, an AI that beat a four-time Stratego world champion in a game with roughly 10^535 possible sequences of play. It learns through dynamically damped self-play and a belief network that samples possible boards to test moves. Se suggests the same principle could help people test their intuitions against several plausible situations.",
+   "eps": ["turing-post/2026-12-04"]
   }
  ],
- "whyItMatters": "As agents move into shared team channels, identity, permissions and social context become design problems, so architects should plan how bots are connected to company data and how they behave among many users."
+ "whyItMatters": "Security teams face a post-quantum migration on a shorter clock, and as agents join shared channels and services firms, leaders need evaluation and access controls that do not rest on vendors' self-reported benchmarks."
 }
