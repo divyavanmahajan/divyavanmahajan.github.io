@@ -9,6 +9,7 @@ pubDate: 2026-11-08T00:00:00.000Z
 type: episode
 tags:
   - ai-coding
+  - generative-media
   - anthropic
 url: 'https://www.patreon.com/posts/174735522'
 draft: false

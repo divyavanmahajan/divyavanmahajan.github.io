@@ -8,8 +8,8 @@ description: >-
 pubDate: 2025-05-22T00:00:00.000Z
 type: episode
 tags:
+  - generative-media
   - ai-coding
-  - consumer-ai
   - google
 url: 'https://www.patreon.com/posts/129572687'
 draft: false

@@ -10,6 +10,7 @@ type: episode
 tags:
   - context-engineering
   - ai-coding
+  - generative-media
 url: 'https://www.patreon.com/posts/140863670'
 draft: false
 ---

@@ -180,8 +180,8 @@
   "microsoft"
  ],
  "2025-05-22-the-push-to-productize-ai": [
+  "generative-media",
   "ai-coding",
-  "consumer-ai",
   "google"
  ],
  "2025-05-23-opena-iphone-legendary-designer-joins-openai": [
@@ -740,7 +740,8 @@
  ],
  "2025-10-09-sora-2-prompting-guide": [
   "context-engineering",
-  "ai-coding"
+  "ai-coding",
+  "generative-media"
  ],
  "2025-10-10-why-the-future-of-ai-has-a-body": [
   "physical-ai",
@@ -2425,6 +2426,7 @@
  ],
  "2026-11-08-agentic-video-is-real-and-heres-what-you-should-try": [
   "ai-coding",
+  "generative-media",
   "anthropic"
  ],
  "2026-11-09-nvidia-ceo-admits-affair-with-suspected-chinese-spy": [
@@ -2557,5 +2559,11 @@
   "ai-safety",
   "anthropic",
   "openai"
+ ],
+ "2026-12-04-what-the-nsas-warning-about-ai-and-encryption-actually-means": [
+  "us-china",
+  "ai-coding",
+  "infrastructure-and-chips",
+  "nvidia"
  ]
 }
