@@ -6,7 +6,7 @@ author: "Divya van Mahajan"
 categories: ["AI", "Enterprise Architecture"]
 tags: ["ai-agents", "copilots", "platform-strategy", "ai-strategy"]
 series: "platform_plays-008"
-draft: true
+draft: false
 linkedin: false
 ---
 
