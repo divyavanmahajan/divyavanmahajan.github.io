@@ -631,6 +631,8 @@
   "latent-space/2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai": "extraction",
   "latent-space/2026-11-27-inside-the-ai-training-data-market-gabe-greenberg-g2i": "extraction",
   "latent-space/2026-12-04-deep-dive-on-grok-bot-1-0-lauren-tan-matt-palmer-spacexsi": "extraction",
+  "latent-space/2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt": "extraction",
+  "latent-space/2026-12-04-inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wim": "extraction",
   "cognitive-revolution/2023-02-03-the-pixel-revolution-with-playground-ai-s-suhail-doshi": "extraction",
   "cognitive-revolution/2023-02-10-the-upside-and-downside-case-for-ai-with-nathan-labenz-and-erik-torenb": "extraction",
   "cognitive-revolution/2023-02-17-creating-compassionate-ai-with-replika-s-eugenia-kuyda": "extraction",
@@ -1873,6 +1875,7 @@
   "turing-post/2026-10-09-peter-norvig-disagrees-with-yann-lecun-here-s-why": "extraction",
   "turing-post/2026-11-19-simon-willison-on-ai-coding-agents-and-weird-software": "extraction",
   "turing-post/2026-11-29-what-does-ai-abundance-actually-mean-google-deepmind-s-alex-imas-on-jo": "extraction",
+  "turing-post/2026-12-04-how-do-we-decide-without-all-the-facts-lessons-from-ataraxos": "extraction",
   "epoch-ai/2025-01-16-ai-in-2030-scaling-bottlenecks-and-explosive-growth": "extraction",
   "epoch-ai/2025-03-28-is-it-3-years-or-3-decades-away-disagreements-on-agi-timelines": "extraction",
   "epoch-ai/2025-09-05-forecasting-ai-progress-until-2040": "extraction",
@@ -4042,7 +4045,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 77,
+    "extractionEpisodes": 78,
     "related": [
      {
       "name": "AI bubble",
@@ -4051,16 +4054,16 @@
       "mentions": 24
      },
      {
+      "name": "Chip export controls",
+      "kind": "concept",
+      "central": 8,
+      "mentions": 20
+     },
+     {
       "name": "US–China AI competition",
       "kind": "concept",
       "central": 8,
       "mentions": 18
-     },
-     {
-      "name": "Chip export controls",
-      "kind": "concept",
-      "central": 7,
-      "mentions": 19
      }
     ]
    }
@@ -5712,7 +5715,7 @@
     ]
    },
    "latent-space": {
-    "extractionEpisodes": 15,
+    "extractionEpisodes": 16,
     "related": [
      {
       "name": "Deedy Das",
@@ -6245,7 +6248,7 @@
     ]
    },
    "latent-space": {
-    "extractionEpisodes": 83,
+    "extractionEpisodes": 84,
     "related": [
      {
       "name": "AI agents",
@@ -7750,25 +7753,25 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 23,
+    "extractionEpisodes": 24,
     "related": [
      {
       "name": "Chip export controls",
       "kind": "concept",
-      "central": 8,
-      "mentions": 12
+      "central": 9,
+      "mentions": 13
      },
      {
       "name": "Anthropic",
       "kind": "company",
       "central": 5,
-      "mentions": 11
+      "mentions": 12
      },
      {
       "name": "OpenAI",
       "kind": "company",
       "central": 4,
-      "mentions": 12
+      "mentions": 13
      }
     ]
    }
@@ -9303,19 +9306,19 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 31,
+    "extractionEpisodes": 32,
     "related": [
      {
       "name": "Donald Trump",
       "kind": "person",
       "central": 3,
-      "mentions": 7
+      "mentions": 8
      },
      {
       "name": "Open-weight models",
       "kind": "concept",
       "central": 3,
-      "mentions": 6
+      "mentions": 7
      },
      {
       "name": "Data centers and power",
@@ -10210,7 +10213,7 @@
     ]
    },
    "latent-space": {
-    "extractionEpisodes": 75,
+    "extractionEpisodes": 76,
     "related": [
      {
       "name": "Model evaluation",
@@ -10222,7 +10225,7 @@
       "name": "AI agents",
       "kind": "concept",
       "central": 7,
-      "mentions": 13
+      "mentions": 14
      },
      {
       "name": "Retrieval-augmented generation",
@@ -10486,7 +10489,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 186,
+    "extractionEpisodes": 187,
     "related": [
      {
       "name": "AI agents",
@@ -11345,7 +11348,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 42,
+    "extractionEpisodes": 41,
     "related": [
      {
       "name": "Personal AI agents",
@@ -11393,7 +11396,7 @@
     ]
    },
    "latent-space": {
-    "extractionEpisodes": 68,
+    "extractionEpisodes": 69,
     "related": [
      {
       "name": "Retrieval-augmented generation",
@@ -12202,7 +12205,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 40,
+    "extractionEpisodes": 43,
     "related": [
      {
       "name": "Open-weight models",
@@ -12214,7 +12217,7 @@
       "name": "Agentic coding",
       "kind": "concept",
       "central": 2,
-      "mentions": 5
+      "mentions": 8
      },
      {
       "name": "AGI",
@@ -12737,7 +12740,7 @@
     ]
    },
    "latent-space": {
-    "extractionEpisodes": 24,
+    "extractionEpisodes": 26,
     "related": [
      {
       "name": "Model evaluation",

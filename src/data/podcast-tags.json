@@ -2649,6 +2649,16 @@
   "ai-coding",
   "context-engineering"
  ],
+ "latent-space/2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt": [
+  "models-and-benchmarks",
+  "agents",
+  "anthropic"
+ ],
+ "latent-space/2026-12-04-inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wim": [
+  "ai-coding",
+  "enterprise-adoption",
+  "anthropic"
+ ],
  "cognitive-revolution/2023-02-03-the-pixel-revolution-with-playground-ai-s-suhail-doshi": [
   "consumer-ai",
   "open-weight-models",
@@ -7730,6 +7740,7 @@
   "economics-and-crypto",
   "google"
  ],
+ "turing-post/2026-12-04-how-do-we-decide-without-all-the-facts-lessons-from-ataraxos": [],
  "epoch-ai/2025-01-16-ai-in-2030-scaling-bottlenecks-and-explosive-growth": [
   "infrastructure-and-chips",
   "models-and-benchmarks",
