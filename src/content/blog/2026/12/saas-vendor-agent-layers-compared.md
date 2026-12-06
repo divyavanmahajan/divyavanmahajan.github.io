@@ -6,7 +6,7 @@ author: "Divya van Mahajan"
 categories: ["AI", "Enterprise Architecture"]
 tags: ["ai-agents", "agent-platforms", "platform-strategy", "agent-governance", "enterprise-context"]
 series: "platform_plays-009"
-draft: true
+draft: false
 linkedin: false
 ---
 
