@@ -3,7 +3,7 @@ title: "DiskANN: Vector Search That Lives on SSD and Stays Fresh"
 description: "What Microsoft's DiskANN is, why an SSD-resident graph index changes the cost of vector search, how it handles updates and filters, why my own setup doesn't need it yet, and why it matters for enterprise context layers."
 pubDate: 2026-12-06
 tags: ["diskann", "vector-search", "pgvector", "postgres", "gbrain", "enterprise-context"]
-draft: true
+draft: false
 ---
 
 Today I learned that the hard part of vector search at scale is not finding neighbours fast. It is **keeping the index cheap and current while documents change and users can only see some of them.** [DiskANN](https://github.com/microsoft/DiskANN), from Microsoft Research, was built for exactly that. It now sits under Cosmos DB, Azure Postgres, SQL Server and Bing's Web IQ.

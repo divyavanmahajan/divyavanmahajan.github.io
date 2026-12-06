@@ -5,7 +5,7 @@ pubDate: 2026-12-06
 author: "Divya van Mahajan"
 categories: ["AI", "Architecture"]
 tags: ["webmcp", "mcp", "ai-agents", "browser", "astro", "pagefind"]
-draft: true
+draft: false
 linkedin: false
 ---
 
