@@ -1,0 +1,27 @@
+# Divya van Mahajan
+
+> Personal blog of Divya van Mahajan: long-form posts and short TILs on AI, agents, enterprise architecture, modernization and tools, plus summaries of AI podcast episodes (The AI Daily Brief, Latent Space, Practical AI and others), with daily pages and monthly digests. Static site; all content is public HTML.
+
+Pages that open in a browser with WebMCP enabled also register read-only tools (search_site, get_current_article, get_page_content, list_posts, list_tags, list_podcast_topics, open_page).
+
+## Start here
+
+- [Agent index (JSON)](https://divyavanmahajan.github.io/agent/index.json): every post and TIL with title, URL, date, description, tags and series; tag counts; podcast shows and the topic/company vocabulary
+- [Search](https://divyavanmahajan.github.io/search/): full-text search with filters, e.g. `/search/?q=harness&topic=agents&sort=date` (parameters: q, topic, company, tag, show, section, year, sort)
+- [About](https://divyavanmahajan.github.io/about/)
+
+## Sections
+
+- [Blog posts](https://divyavanmahajan.github.io/): posts at /posts/YYYY/MM/slug/, tags at /tags/, categories at /categories/, series at /series/
+- [TIL](https://divyavanmahajan.github.io/til/): short learnings at /til/YYYY/MM/slug/
+- [Podcasts](https://divyavanmahajan.github.io/podcasts/): episode summaries at /podcasts/show/YYYY/MM/slug/
+- [Podcasts by topic](https://divyavanmahajan.github.io/podcasts/topics/)
+- [Daily podcast pages](https://divyavanmahajan.github.io/podcasts/daily/)
+- [The AI Daily Brief summaries](https://divyavanmahajan.github.io/podcasts/ai-daily-brief/)
+
+## Feeds
+
+- [TIL RSS](https://divyavanmahajan.github.io/til/rss.xml)
+- [All podcast summaries RSS](https://divyavanmahajan.github.io/podcasts/rss.xml)
+- [Daily podcast pages RSS](https://divyavanmahajan.github.io/podcasts/daily/rss.xml)
+- Per show: https://divyavanmahajan.github.io/podcasts/{show}/rss.xml (show slugs are in the agent index)

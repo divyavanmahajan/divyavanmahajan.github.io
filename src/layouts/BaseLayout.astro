@@ -1,6 +1,7 @@
 ---
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import AgentTools from "../components/AgentTools.astro";
 import Sidebar from "../components/Sidebar.astro";
 import "../styles/global.css";
 
@@ -52,6 +53,7 @@ const {
 		/>
 		<meta name="generator" content={Astro.generator} />
 		<title>{title}</title>
+		<AgentTools />
 		<script is:inline>
 			(function () {
 				const preference = localStorage.getItem("til-font-preference");

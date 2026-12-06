@@ -1,0 +1,237 @@
+---
+// WebMCP tools for browser agents (https://webmachinelearning.github.io/webmcp/).
+// Progressive enhancement: does nothing unless the browser exposes
+// document.modelContext (Chrome/Edge behind a flag or origin trial).
+// All tools are read-only and run in the tab: Pagefind for search,
+// /agent/index.json (src/pages/agent/index.json.ts) for lists, same-origin
+// fetch for page text. Keep this small: the API is still changing.
+//
+// Optional: to reach MCP clients outside the browser, the MCP-B polyfill
+// (@mcp-b/global) could be loaded here when document.modelContext is missing.
+// It is deliberately NOT loaded: no third-party script by default.
+//
+// Bundled by Astro (one cached module for every page, not inlined per page).
+---
+<script>
+(() => {
+  const base = import.meta.env.BASE_URL;
+  try {
+    if (!("modelContext" in document) || !document.modelContext) return;
+    const mc = (document as any).modelContext;
+    const CHUNK = 1500;
+    const ro = { readOnlyHint: true };
+    const roUntrusted = { readOnlyHint: true, untrustedContentHint: true };
+
+    let pf, idx;
+    const pagefind = async () => (pf ??= await import(/* @vite-ignore */ base + "pagefind/pagefind.js"));
+    const index = async (signal) => (idx ??= await fetch(base + "agent/index.json", { signal }).then((r) => {
+      if (!r.ok) throw new Error("index " + r.status);
+      return r.json();
+    }));
+    const plain = (html) => new DOMParser().parseFromString(String(html ?? ""), "text/html").body.textContent.trim();
+    const arr = (v) => (v == null || v === "" ? [] : Array.isArray(v) ? v.map(String) : [String(v)]);
+    const int = (v, d, lo, hi) => { const n = Math.floor(Number(v)); return Number.isFinite(n) ? Math.min(hi, Math.max(lo, n)) : d; };
+    const strList = (d) => ({ type: "array", items: { type: "string" }, description: d });
+
+    // Only paths on this site. Returns a URL or null.
+    const sameOrigin = (p) => {
+      if (typeof p !== "string" || !p.trim()) return null;
+      try {
+        const u = new URL(p.trim(), location.origin);
+        return u.origin === location.origin && /^https?:$/.test(u.protocol) ? u : null;
+      } catch { return null; }
+    };
+
+    // Title, date, tags and plain text of a page's article (the Pagefind body).
+    const BLOCK = "p,h1,h2,h3,h4,h5,h6,li,pre,blockquote,tr,dt,dd,div,section,header,footer,figcaption,table,br";
+    function extract(doc, url, offset) {
+      const art = doc.querySelector("[data-pagefind-body]") || doc.querySelector("main article, main");
+      if (!art) return { url, error: "This page has no article content." };
+      const meta = (k) => art.querySelector(`meta[data-pagefind-meta="${k}[content]"]`)?.getAttribute("content") || undefined;
+      const title = meta("title") || art.querySelector("h1")?.textContent.trim() || doc.title;
+      const date = (meta("date") || art.querySelector("time[datetime]")?.getAttribute("datetime") || "").slice(0, 10) || undefined;
+      const tags = [...new Set([...art.querySelectorAll(".post-tags a, .til-tags a, .tags a")]
+        .map((a) => a.textContent.trim().replace(/^#/, "")).filter(Boolean))];
+      const body = (art.querySelector(".post-content") || art).cloneNode(true);
+      body.querySelectorAll("script,style,meta,noscript,svg,[data-pagefind-ignore]").forEach((n) => n.remove());
+      body.querySelectorAll(BLOCK).forEach((n) => n.append(doc.createTextNode("\n")));
+      const text = body.textContent.replace(/[ \t\u00a0]+/g, " ").replace(/ *\n[\n ]*/g, "\n").trim();
+      const start = int(offset, 0, 0, text.length);
+      const next = start + CHUNK < text.length ? start + CHUNK : null;
+      return {
+        title, url, date, section: meta("section"), show: meta("show"), tags,
+        offset: start, totalLength: text.length, nextOffset: next,
+        text: text.slice(start, start + CHUNK),
+      };
+    }
+
+    const tools = [
+      {
+        name: "search_site",
+        title: "Search this site",
+        description: "Full-text search of this blog's posts, TILs and AI podcast summaries (Pagefind). Optional filters: topic/company (slugs from list_podcast_topics, all must match), tag (all), show, section (e.g. 'Blog posts', 'TIL', 'Podcast summaries'), year (any). Returns title, URL, date, section, show and excerpt.",
+        inputSchema: {
+          type: "object",
+          properties: {
+            q: { type: "string", description: "Search words. May be empty if a filter is given." },
+            topic: strList("Topic slugs, e.g. 'agents'; all must match"),
+            company: strList("Company slugs, e.g. 'anthropic'; all must match"),
+            tag: strList("Blog/TIL tags; all must match"),
+            show: strList("Podcast show names, e.g. 'Latent Space'; any"),
+            section: strList("Sections, e.g. 'Blog posts', 'TIL', 'Podcast summaries'; any"),
+            year: strList("Years, e.g. '2026'; any"),
+            sort: { type: "string", enum: ["relevance", "date"], description: "Default relevance (date when q is empty)" },
+            limit: { type: "integer", minimum: 1, maximum: 10, description: "Default 5" },
+          },
+        },
+        annotations: roUntrusted,
+        async execute(a = {}) {
+          const f = {};
+          for (const [k, g, m] of [["topic", "Topic", "all"], ["company", "Company", "all"], ["tag", "Tag", "all"],
+                                   ["show", "Show", "any"], ["section", "Section", "any"], ["year", "Year", "any"]]) {
+            const v = arr(a[k]);
+            if (v.length) f[g] = { [m]: v };
+          }
+          const q = typeof a.q === "string" && a.q.trim() ? a.q.trim() : null;
+          if (!q && !Object.keys(f).length) return { error: "Give a query (q) or at least one filter." };
+          let api;
+          try { api = await pagefind(); } catch { return { error: "Search index not available on this build." }; }
+          const opts = { filters: f };
+          if (a.sort === "date" || !q) opts.sort = { date: "desc" };
+          const res = await api.search(q, opts);
+          if (!res) return { total: 0, results: [] };
+          const top = await Promise.all(res.results.slice(0, int(a.limit, 5, 1, 10)).map((r) => r.data()));
+          return {
+            total: res.results.length,
+            results: top.map((d) => ({
+              title: d.meta?.title, url: d.url, date: d.meta?.date, section: d.meta?.section,
+              show: d.meta?.show, excerpt: plain(d.excerpt),
+            })),
+          };
+        },
+      },
+      {
+        name: "get_current_article",
+        title: "Read the open page",
+        description: "Title, date, tags and text of the article open in this tab, in chunks of up to 1,500 characters. Pass nextOffset as offset to read on.",
+        inputSchema: { type: "object", properties: { offset: { type: "integer", minimum: 0, description: "Character offset, default 0" } } },
+        annotations: roUntrusted,
+        async execute(a = {}) {
+          return extract(document, location.pathname, a.offset);
+        },
+      },
+      {
+        name: "get_page_content",
+        title: "Read a page on this site",
+        description: "Title, date, tags and text of any page on this site (path such as '/posts/2026/12/<slug>/'), in chunks of up to 1,500 characters. Same-origin paths only.",
+        inputSchema: {
+          type: "object",
+          properties: {
+            path: { type: "string", description: "Path on this site, e.g. '/til/2026/12/pagefind-search-astro/'" },
+            offset: { type: "integer", minimum: 0, description: "Character offset, default 0" },
+          },
+          required: ["path"],
+        },
+        annotations: roUntrusted,
+        async execute(a = {}, opts) {
+          const u = sameOrigin(a.path);
+          if (!u) return { error: "Only paths on this site are allowed." };
+          const r = await fetch(u.pathname + u.search, { signal: opts?.signal, credentials: "same-origin" });
+          if (!r.ok) return { url: u.pathname, error: `HTTP ${r.status}` };
+          if (!/html/.test(r.headers.get("content-type") || "")) return { url: u.pathname, error: "Not an HTML page." };
+          const doc = new DOMParser().parseFromString(await r.text(), "text/html");
+          return extract(doc, new URL(r.url).pathname, a.offset);
+        },
+      },
+      {
+        name: "list_posts",
+        title: "List posts and TILs",
+        description: "Blog posts and TILs, newest first, with date, description, tags and series. Optional filters: kind, tag, year, series, q (words in title/description).",
+        inputSchema: {
+          type: "object",
+          properties: {
+            kind: { type: "string", enum: ["post", "til", "all"], description: "Default all" },
+            tag: { type: "string" },
+            year: { type: "string", description: "e.g. '2026'" },
+            series: { type: "string", description: "Series name, e.g. 'ai_agents'" },
+            q: { type: "string" },
+            limit: { type: "integer", minimum: 1, maximum: 50, description: "Default 10" },
+            offset: { type: "integer", minimum: 0 },
+          },
+        },
+        annotations: ro,
+        async execute(a = {}, opts) {
+          const { items } = await index(opts?.signal);
+          const tag = a.tag?.toLowerCase(), q = a.q?.toLowerCase();
+          const hit = items.filter((it) =>
+            (!a.kind || a.kind === "all" || it.kind === a.kind) &&
+            (!tag || it.tags.some((t) => t.toLowerCase() === tag)) &&
+            (!a.year || it.date.startsWith(String(a.year))) &&
+            (!a.series || (it.series || "").startsWith(a.series)) &&
+            (!q || (it.title + " " + it.description).toLowerCase().includes(q)));
+          const off = int(a.offset, 0, 0, hit.length), lim = int(a.limit, 10, 1, 50);
+          return { total: hit.length, offset: off, items: hit.slice(off, off + lim) };
+        },
+      },
+      {
+        name: "list_tags",
+        title: "List tags",
+        description: "Blog and TIL tags with counts and tag-page URLs, most used first.",
+        inputSchema: {
+          type: "object",
+          properties: {
+            kind: { type: "string", enum: ["post", "til", "all"], description: "Default all" },
+            limit: { type: "integer", minimum: 1, maximum: 500, description: "Default 50" },
+          },
+        },
+        annotations: ro,
+        async execute(a = {}, opts) {
+          const { tags } = await index(opts?.signal);
+          const hit = tags.filter((t) => !a.kind || a.kind === "all" || (a.kind === "post" ? t.posts : t.tils));
+          return { total: hit.length, tags: hit.slice(0, int(a.limit, 50, 1, 500)) };
+        },
+      },
+      {
+        name: "list_podcast_topics",
+        title: "List podcast shows and topics",
+        description: "Podcast shows summarised on this site and the shared topic and company vocabulary (slugs usable as search_site topic/company filters), with episode counts.",
+        inputSchema: {
+          type: "object",
+          properties: {
+            kind: { type: "string", enum: ["shows", "topics", "companies", "all"], description: "Default all" },
+            limit: { type: "integer", minimum: 1, maximum: 200, description: "Per list, default 50" },
+          },
+        },
+        annotations: ro,
+        async execute(a = {}, opts) {
+          const { podcasts } = await index(opts?.signal);
+          const lim = int(a.limit, 50, 1, 200), out = {};
+          for (const k of ["shows", "topics", "companies"])
+            if (!a.kind || a.kind === "all" || a.kind === k) out[k] = podcasts[k].slice(0, lim);
+          return out;
+        },
+      },
+      {
+        name: "open_page",
+        title: "Open a page on this site",
+        description: "Navigate this tab to a page on this site (same-origin path only). The tools of the current page go away after navigation.",
+        inputSchema: { type: "object", properties: { path: { type: "string", description: "e.g. '/search/?q=harness'" } }, required: ["path"] },
+        annotations: ro,
+        async execute(a = {}) {
+          const u = sameOrigin(a.path);
+          if (!u) return { ok: false, error: "Only paths on this site are allowed." };
+          const dest = u.pathname + u.search + u.hash;
+          setTimeout(() => location.assign(dest), 50);
+          return { ok: true, navigatingTo: dest };
+        },
+      },
+    ];
+
+    const done = Promise.allSettled(tools.map((t) =>
+      Promise.resolve().then(() => mc.registerTool(t)).catch((e) => console.warn("WebMCP:", t.name, e))));
+    try { mc.waitForToolsUntil?.(done); } catch { /* older builds */ }
+  } catch (e) {
+    console.warn("WebMCP tools not registered:", e);
+  }
+})();
+</script>

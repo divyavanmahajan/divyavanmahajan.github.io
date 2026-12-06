@@ -3,6 +3,7 @@
 // Keeps the site header and footer; the page content brings its own styling.
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import AgentTools from "../components/AgentTools.astro";
 import "../styles/global.css";
 
 interface Props { title: string; description?: string; }
@@ -26,6 +27,7 @@ const { title, description = "Monthly cross-show podcast digest" } = Astro.props
 		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 		<meta name="generator" content={Astro.generator} />
 		<title>{title}</title>
+		<AgentTools />
 	</head>
 	<body>
 		<Header />
