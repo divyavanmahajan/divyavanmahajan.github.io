@@ -633,6 +633,7 @@
   "latent-space/2026-12-04-deep-dive-on-grok-bot-1-0-lauren-tan-matt-palmer-spacexsi": "extraction",
   "latent-space/2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt": "extraction",
   "latent-space/2026-12-04-inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wim": "extraction",
+  "latent-space/2026-12-06-top-100-papers-of-2026-neurips-2026-preview-with-alphaxiv": "extraction",
   "cognitive-revolution/2023-02-03-the-pixel-revolution-with-playground-ai-s-suhail-doshi": "extraction",
   "cognitive-revolution/2023-02-10-the-upside-and-downside-case-for-ai-with-nathan-labenz-and-erik-torenb": "extraction",
   "cognitive-revolution/2023-02-17-creating-compassionate-ai-with-replika-s-eugenia-kuyda": "extraction",
@@ -1876,6 +1877,7 @@
   "turing-post/2026-11-19-simon-willison-on-ai-coding-agents-and-weird-software": "extraction",
   "turing-post/2026-11-29-what-does-ai-abundance-actually-mean-google-deepmind-s-alex-imas-on-jo": "extraction",
   "turing-post/2026-12-04-how-do-we-decide-without-all-the-facts-lessons-from-ataraxos": "extraction",
+  "turing-post/2026-12-05-liquid-ai-vs-jev-when-decision-models-can-see-and-hear": "extraction",
   "epoch-ai/2025-01-16-ai-in-2030-scaling-bottlenecks-and-explosive-growth": "extraction",
   "epoch-ai/2025-03-28-is-it-3-years-or-3-decades-away-disagreements-on-agi-timelines": "extraction",
   "epoch-ai/2025-09-05-forecasting-ai-progress-until-2040": "extraction",
@@ -2322,6 +2324,7 @@
   "moonshots-diamandis/2026-11-26-thanksgiving-special-the-moments-that-almost-ended-us-and-why-were-gra": "extraction",
   "moonshots-diamandis/2026-11-28-can-the-glp-1-market-outpace-the-ai-market-inside-the-coming-longevity": "extraction",
   "moonshots-diamandis/2026-12-02-can-ai-hack-everything-inside-cybersecuritys-covid-moment-ep-318": "extraction",
+  "moonshots-diamandis/2026-12-05-ai-vs-encryption-are-we-entering-the-post-encryption-era-w-dave-friedb": "extraction",
   "mckinsey/2015-12-15-going-from-fragile-to-agile": "extraction",
   "mckinsey/2016-01-12-how-companies-become-digital-leaders": "extraction",
   "mckinsey/2016-01-26-a-hands-on-approach-to-youth-unemployment": "extraction",
@@ -3861,16 +3864,16 @@
     ]
    },
    "turing-post": {
-    "extractionEpisodes": 8,
+    "extractionEpisodes": 9,
     "related": [
      {
-      "name": "Autonomous driving",
+      "name": "Physical AI",
       "kind": "concept",
-      "central": 2,
-      "mentions": 2
+      "central": 3,
+      "mentions": 3
      },
      {
-      "name": "Physical AI",
+      "name": "Autonomous driving",
       "kind": "concept",
       "central": 2,
       "mentions": 2
@@ -4254,13 +4257,13 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 37,
+    "extractionEpisodes": 38,
     "related": [
      {
       "name": "Bitcoin",
       "kind": "concept",
-      "central": 8,
-      "mentions": 10
+      "central": 9,
+      "mentions": 11
      },
      {
       "name": "AI and jobs",
@@ -4272,7 +4275,7 @@
       "name": "Emad Mostaque",
       "kind": "person",
       "central": 5,
-      "mentions": 8
+      "mentions": 9
      }
     ]
    },
@@ -5297,7 +5300,7 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 83,
+    "extractionEpisodes": 84,
     "related": [
      {
       "name": "AI and jobs",
@@ -5309,13 +5312,13 @@
       "name": "Emad Mostaque",
       "kind": "person",
       "central": 10,
-      "mentions": 20
+      "mentions": 21
      },
      {
       "name": "Bitcoin",
       "kind": "product",
-      "central": 7,
-      "mentions": 11
+      "central": 8,
+      "mentions": 12
      }
     ]
    },
@@ -5621,13 +5624,13 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 32,
+    "extractionEpisodes": 33,
     "related": [
      {
       "name": "Tesla",
       "kind": "company",
       "central": 4,
-      "mentions": 9
+      "mentions": 10
      },
      {
       "name": "Cathie Wood",
@@ -6781,8 +6784,14 @@
     ]
    },
    "turing-post": {
-    "extractionEpisodes": 6,
+    "extractionEpisodes": 7,
     "related": [
+     {
+      "name": "Jev",
+      "kind": "model",
+      "central": 2,
+      "mentions": 2
+     },
      {
       "name": "Yann LeCun",
       "kind": "person",
@@ -6791,12 +6800,6 @@
      },
      {
       "name": "AI in education",
-      "kind": "concept",
-      "central": 1,
-      "mentions": 1
-     },
-     {
-      "name": "AI memory",
       "kind": "concept",
       "central": 1,
       "mentions": 1
@@ -7475,13 +7478,13 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 70,
+    "extractionEpisodes": 71,
     "related": [
      {
       "name": "Anthropic",
       "kind": "company",
-      "central": 21,
-      "mentions": 40
+      "central": 22,
+      "mentions": 41
      },
      {
       "name": "AI and jobs",
@@ -7707,25 +7710,25 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 20,
+    "extractionEpisodes": 21,
     "related": [
      {
       "name": "Anthropic",
       "kind": "company",
+      "central": 8,
+      "mentions": 12
+     },
+     {
+      "name": "OpenAI",
+      "kind": "company",
       "central": 7,
-      "mentions": 11
+      "mentions": 14
      },
      {
       "name": "AI and jobs",
       "kind": "concept",
       "central": 7,
       "mentions": 9
-     },
-     {
-      "name": "OpenAI",
-      "kind": "company",
-      "central": 6,
-      "mentions": 13
      }
     ]
    },
@@ -10050,7 +10053,7 @@
     ]
    },
    "latent-space": {
-    "extractionEpisodes": 4,
+    "extractionEpisodes": 5,
     "related": [
      {
       "name": "Activation steering",
@@ -10065,8 +10068,8 @@
       "mentions": 1
      },
      {
-      "name": "Anthology Fund",
-      "kind": "organization",
+      "name": "alphaXiv",
+      "kind": "company",
       "central": 1,
       "mentions": 1
      }
@@ -11396,7 +11399,7 @@
     ]
    },
    "latent-space": {
-    "extractionEpisodes": 69,
+    "extractionEpisodes": 70,
     "related": [
      {
       "name": "Retrieval-augmented generation",
@@ -12924,13 +12927,13 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 55,
+    "extractionEpisodes": 56,
     "related": [
      {
       "name": "OpenAI",
       "kind": "company",
-      "central": 19,
-      "mentions": 42
+      "central": 20,
+      "mentions": 43
      },
      {
       "name": "SpaceX",

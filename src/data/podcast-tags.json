@@ -2659,6 +2659,10 @@
   "enterprise-adoption",
   "anthropic"
  ],
+ "latent-space/2026-12-06-top-100-papers-of-2026-neurips-2026-preview-with-alphaxiv": [
+  "interpretability",
+  "agents"
+ ],
  "cognitive-revolution/2023-02-03-the-pixel-revolution-with-playground-ai-s-suhail-doshi": [
   "consumer-ai",
   "open-weight-models",
@@ -7741,6 +7745,10 @@
   "google"
  ],
  "turing-post/2026-12-04-how-do-we-decide-without-all-the-facts-lessons-from-ataraxos": [],
+ "turing-post/2026-12-05-liquid-ai-vs-jev-when-decision-models-can-see-and-hear": [
+  "physical-ai",
+  "infrastructure-and-chips"
+ ],
  "epoch-ai/2025-01-16-ai-in-2030-scaling-bottlenecks-and-explosive-growth": [
   "infrastructure-and-chips",
   "models-and-benchmarks",
@@ -9722,6 +9730,14 @@
   "ai-for-science",
   "anthropic",
   "xai"
+ ],
+ "moonshots-diamandis/2026-12-05-ai-vs-encryption-are-we-entering-the-post-encryption-era-w-dave-friedb": [
+  "policy-and-regulation",
+  "ai-safety",
+  "economics-and-crypto",
+  "anthropic",
+  "nvidia",
+  "openai"
  ],
  "mckinsey/2015-12-15-going-from-fragile-to-agile": [],
  "mckinsey/2016-01-12-how-companies-become-digital-leaders": [],
