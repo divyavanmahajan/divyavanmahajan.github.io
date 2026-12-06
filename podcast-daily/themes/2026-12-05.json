@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-05",
+ "episodeCount": 2,
+ "headline": "Moonshots with Peter Diamandis asked whether AI is pushing cryptography into a post-encryption era after the NSA's post-quantum warning, while Turing Post looked at Liquid AI's open-weight decision models that can see and hear.",
+ "themes": [
+  {
+   "title": "AI and the end of encryption",
+   "body": "On Moonshots, Peter Diamandis reports the NSA told National Security Systems to accelerate the move to post-quantum cryptography, citing discoveries disclosed by American AI companies, and says Anthropic published four papers on new attack vectors. David Friedberg relays an unconfirmed claim that OpenAI disclosed a proof that P equals BQP and says a post-encryption society may be underway.",
+   "eps": ["moonshots-diamandis/2026-12-05"]
+  },
+  {
+   "title": "Multimodal open decision models",
+   "body": "In a solo Turing Post episode, Ksenia Se examines Liquid AI's Open d1, two open-weight decision models that accept images, with the smallest, d1-omni-600M, experimentally taking audio. She contrasts them with Jev's text-only interface, says OpenAI and Amazon are entering the field, and argues on-device models cut network waits and keep camera and microphone data local.",
+   "eps": ["turing-post/2026-12-05"]
+  },
+  {
+   "title": "Political pressure on AI",
+   "body": "The Moonshot Mates also cover Jensen Huang's 11 hours of closed House interviews plus a Senate Banking hearing, which Alexander Wissner-Gross says made him the punching bag for fears about superintelligence. Diamandis says Bernie Sanders called AI a national emergency and wants to ban superintelligence, a move polls reportedly show 68% of voters support.",
+   "eps": ["moonshots-diamandis/2026-12-05"]
+  }
+ ],
+ "whyItMatters": "Security leaders have one more signal to plan a post-quantum migration, and small open-weight decision models that run on devices give architects a cheaper, more private option for structured judgments at the edge."
+}

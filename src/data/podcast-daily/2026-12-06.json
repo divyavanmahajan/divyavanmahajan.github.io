@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-06",
+ "month": "2026-12",
+ "weekday": "Sunday",
+ "generated": "2026-12-06",
+ "episodeCount": 1,
+ "counts": {
+  "latent-space": 1
+ },
+ "headline": "Latent Space previewed NeurIPS 2026 with the alphaXiv team's list of the top 100 AI papers of the year, led by Recursive Language Models and their influence on agent harness design.",
+ "themes": [
+  {
+   "title": "Papers that shaped harnesses",
+   "body": "alphaXiv co-founder Daniel tells swyx and Vibhu the Recursive Language Models paper was by far the most influential for harness design this year and shows a way to scale test-time compute; Prime Intellect's Prime Agent was described as heavily influenced by it. Rehan picks fine-tuning with sampling, and Lino picks LeJEPA for its derivation.",
+   "eps": [
+    "latent-space/2026-12-06-top-100-papers-of-2026-neurips-2026-preview-with-alphaxiv"
+   ]
+  },
+  {
+   "title": "Filtering a paper deluge",
+   "body": "swyx says papers are up 16.7x over ten years, and the alphaXiv team cites about forty thousand arXiv papers in October alone. They built the list from readership on their platform, filtered with input from respected researchers. Lino adds that running auto research on JPEG XL gave five to ten percent encoding speedups he is submitting upstream.",
+   "eps": [
+    "latent-space/2026-12-06-top-100-papers-of-2026-neurips-2026-preview-with-alphaxiv"
+   ]
+  }
+ ],
+ "whyItMatters": "With research output this large, teams that track agent design need curated sources, and harness ideas such as recursive language models are moving from papers into products quickly.",
+ "themesEpisodeCount": 1,
+ "episodes": [
+  {
+   "key": "latent-space/2026-12-06-top-100-papers-of-2026-neurips-2026-preview-with-alphaxiv",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-12-06",
+   "slug": "top-100-papers-of-2026-neurips-2026-preview-with-alphaxiv",
+   "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+   "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv",
+   "youtube": null,
+   "guests": [],
+   "durationMin": 90,
+   "summary": "The alphaXiv team (Rehan, Lino, Daniel) joins swyx and Vibhu to walk category by category through alphaXiv's top 100 AI papers of 2026 ahead of NeurIPS in Sydney. Topics include Recursive Language Models, self-distillation and continual learning, inference and AI-written kernels, loop transformers and DeepSeek architectures, interpretability, diffusion/flow models, and robotics world action models. They close with alphaXiv's Open Research harness and auto research.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

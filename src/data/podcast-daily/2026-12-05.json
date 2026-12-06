@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-05",
+ "month": "2026-12",
+ "weekday": "Saturday",
+ "generated": "2026-12-06",
+ "episodeCount": 2,
+ "counts": {
+  "moonshots-diamandis": 1,
+  "turing-post": 1
+ },
+ "headline": "Moonshots with Peter Diamandis asked whether AI is pushing cryptography into a post-encryption era after the NSA's post-quantum warning, while Turing Post looked at Liquid AI's open-weight decision models that can see and hear.",
+ "themes": [
+  {
+   "title": "AI and the end of encryption",
+   "body": "On Moonshots, Peter Diamandis reports the NSA told National Security Systems to accelerate the move to post-quantum cryptography, citing discoveries disclosed by American AI companies, and says Anthropic published four papers on new attack vectors. David Friedberg relays an unconfirmed claim that OpenAI disclosed a proof that P equals BQP and says a post-encryption society may be underway.",
+   "eps": [
+    "moonshots-diamandis/2026-12-05-ai-vs-encryption-are-we-entering-the-post-encryption-era-w-dave-friedb"
+   ]
+  },
+  {
+   "title": "Multimodal open decision models",
+   "body": "In a solo Turing Post episode, Ksenia Se examines Liquid AI's Open d1, two open-weight decision models that accept images, with the smallest, d1-omni-600M, experimentally taking audio. She contrasts them with Jev's text-only interface, says OpenAI and Amazon are entering the field, and argues on-device models cut network waits and keep camera and microphone data local.",
+   "eps": [
+    "turing-post/2026-12-05-liquid-ai-vs-jev-when-decision-models-can-see-and-hear"
+   ]
+  },
+  {
+   "title": "Political pressure on AI",
+   "body": "The Moonshot Mates also cover Jensen Huang's 11 hours of closed House interviews plus a Senate Banking hearing, which Alexander Wissner-Gross says made him the punching bag for fears about superintelligence. Diamandis says Bernie Sanders called AI a national emergency and wants to ban superintelligence, a move polls reportedly show 68% of voters support.",
+   "eps": [
+    "moonshots-diamandis/2026-12-05-ai-vs-encryption-are-we-entering-the-post-encryption-era-w-dave-friedb"
+   ]
+  }
+ ],
+ "whyItMatters": "Security leaders have one more signal to plan a post-quantum migration, and small open-weight decision models that run on devices give architects a cheaper, more private option for structured judgments at the edge.",
+ "themesEpisodeCount": 2,
+ "episodes": [
+  {
+   "key": "moonshots-diamandis/2026-12-05-ai-vs-encryption-are-we-entering-the-post-encryption-era-w-dave-friedb",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-12-05",
+   "slug": "ai-vs-encryption-are-we-entering-the-post-encryption-era-w-dave-friedb",
+   "title": "AI vs. Encryption: Are We Entering the Post-Encryption Era? w/ Dave Friedberg | EP #319",
+   "url": "https://www.youtube.com/watch?v=dI43PgZ-e2g",
+   "youtube": "https://www.youtube.com/watch?v=dI43PgZ-e2g",
+   "guests": [
+    "Emad Mostaque",
+    "David Friedberg",
+    "Dave Friedberg"
+   ],
+   "durationMin": 133,
+   "summary": "The Moonshot Mates, Emad Mostaque and David Friedberg discuss NSA and AI-lab warnings that AI threatens current cryptography, rumors of a P=BQP proof, and a possible post-encryption era. They also cover Jensen Huang's congressional hearings, Bernie Sanders' push to ban superintelligence, Bitcoin's fall to about $50K, Warren Buffett's death, Amazon's open-weight model and New Glenn order, OpenAI's new deals, and floating data centers.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "turing-post/2026-12-05-liquid-ai-vs-jev-when-decision-models-can-see-and-hear",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-12-05",
+   "slug": "liquid-ai-vs-jev-when-decision-models-can-see-and-hear",
+   "title": "Liquid AI vs Jev: When Decision Models Can See and Hear",
+   "url": "https://www.turingpost.com/podcast/s/turing_post/liquid_ai_vs_jev_when_decision_models_can_see_and_hear",
+   "youtube": "https://www.youtube.com/watch?v=EjX3OQQNPoo",
+   "guests": [],
+   "durationMin": 13,
+   "summary": "In a solo Attention Span episode, Ksenia Se examines Liquid AI's open-weight Open d1 decision models, which add vision and audio to the decision-model idea popularized by Jev. She covers Liquid's roots in liquid neural networks, hardware-aware architecture, Jetson latency results, and uses in robotics, assistive devices and autonomous labs.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}
