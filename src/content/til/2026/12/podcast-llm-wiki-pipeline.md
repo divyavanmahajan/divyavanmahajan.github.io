@@ -3,7 +3,7 @@ title: "From Podcast Audio to an LLM Wiki, a Searchable Brain and Blog Summaries
 description: "How about 4,000 podcast episodes from 15 shows become full transcripts, a Karpathy-style LLM wiki of entities and concepts, a hybrid-search knowledge base (gbrain), and short verified summaries on this blog, mostly run by AI agents on a daily schedule."
 pubDate: 2026-12-06
 tags: ["llm-wiki", "gbrain", "podcasts", "ai-agents", "knowledge-management", "astro"]
-draft: true
+draft: false
 ---
 
 Today I learned that a reliable pipeline from podcasts to knowledge rests on one rule: **every layer is built from the full transcript, and every quote is checked against it by code.** The steps are below.

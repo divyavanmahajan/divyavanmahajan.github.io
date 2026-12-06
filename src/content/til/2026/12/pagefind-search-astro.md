@@ -3,7 +3,7 @@ title: "Adding Static Full-Text Search to an Astro Blog with Pagefind"
 description: "How I replaced a title-only search box with Pagefind: a post-build index of about 4,900 pages, tag filters, browsing by tag alone, and shareable search URLs. All on GitHub Pages, with no server."
 pubDate: 2026-12-06
 tags: ["astro", "pagefind", "search", "static-sites", "javascript"]
-draft: true
+draft: false
 ---
 
 Today I learned how to add proper search to a static Astro site with [Pagefind](https://pagefind.app/), without running a server or paying for a search service.
