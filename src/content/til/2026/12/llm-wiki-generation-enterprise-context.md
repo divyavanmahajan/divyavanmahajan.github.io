@@ -3,7 +3,7 @@ title: "What the Research Says About LLM-Built Wikis, and What It Means for Ente
 description: "Karpathy's LLM wiki, STORM, GraphRAG, RAPTOR, HippoRAG and the 2026 work on agent memory, read side by side: what makes an LLM-maintained knowledge base reliable, how it fails, how to test it, and what that means for companies building context from documents, meetings and tickets."
 pubDate: 2026-12-06
 tags: ["llm-wiki", "knowledge-management", "enterprise-context", "rag", "context-engineering", "ai-agents"]
-draft: true
+draft: false
 ---
 
 Today I learned that the research on LLM-built wikis agrees on one thing: **the wiki is only as good as its link back to the sources.** Synthesis is cheap. Keeping it grounded, deduplicated and current is the hard part.

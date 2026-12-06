@@ -3,7 +3,7 @@ title: "CocoIndex: Incremental Pipelines That Notice When Your Prompt Changes"
 description: "What CocoIndex is, how its memoization tracks both data and code, where it would and would not help my podcast-to-wiki pipeline, and why fresh, incremental context matters for enterprise context layers too."
 pubDate: 2026-12-06
 tags: ["cocoindex", "incremental-processing", "llm-wiki", "gbrain", "enterprise-context", "knowledge-management"]
-draft: true
+draft: false
 ---
 
 Today I learned how [CocoIndex](https://github.com/cocoindex-io/cocoindex) decides what to re-run: **it caches each step's result keyed on the step's input _and_ on the step's own code.** So when you change a prompt or a chunking rule, it re-runs only the steps that depend on that change, and nothing else.

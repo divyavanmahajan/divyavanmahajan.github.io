@@ -3,7 +3,7 @@ title: "How gbrain Works, and What It Shows About Enterprise Context Layers"
 description: "gbrain, Garry Tan's open-source agent brain, keeps knowledge as Markdown in Git and builds a Postgres index on top for hybrid search, a typed graph and MCP access. How it works, how I use it, and how its design compares with the commercial enterprise context layers."
 pubDate: 2026-12-06
 tags: ["gbrain", "enterprise-context", "context-engineering", "ai-agents", "knowledge-management", "mcp"]
-draft: true
+draft: false
 ---
 
 Today I learned that the most useful idea in [gbrain](https://github.com/garrytan/gbrain) is not the search. It is the rule that **the Markdown in Git is the record, and the database is an index you can throw away and rebuild.** The big vendors' enterprise context layers are still working out where that line should sit.

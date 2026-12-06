@@ -5,7 +5,7 @@ pubDate: 2026-12-06
 author: "Divya van Mahajan"
 categories: ["AI", "Enterprise Architecture"]
 tags: ["grounding", "retrieval", "rag", "enterprise-context", "ai-agents", "microsoft", "context-engineering"]
-draft: true
+draft: false
 linkedin: false
 ---
 
