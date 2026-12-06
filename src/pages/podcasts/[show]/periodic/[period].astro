@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../../../../layouts/BaseLayout.astro";
 import { getCollection } from "astro:content";
+import SearchMeta from "../../../../components/SearchMeta.astro";
 import { getPodcastShow } from "../../../../podcast-shows.mjs";
 
 // One monthly (YYYY-MM) or yearly (YYYY) summary of a show.
@@ -32,8 +33,9 @@ const basisText = {
 ---
 
 <BaseLayout title={d.title} description={d.description} withSidebar={false}>
-    <article class="periodic-post">
-        <nav class="breadcrumb">
+    <article class="periodic-post" data-pagefind-body>
+        <SearchMeta title={d.title} section="Periodic summaries" show={show.name} date={`${d.period.length === 7 ? d.period + "-01" : d.period + "-01-01"}`} />
+        <nav class="breadcrumb" data-pagefind-ignore>
             <a href={`${base}podcasts/`}>Podcasts</a> <span>›</span>
             <a href={`${base}podcasts/${show.slug}/`}>{show.name}</a> <span>›</span>
             <a href={`${base}podcasts/${show.slug}/periodic/`}>Monthly &amp; yearly</a>
@@ -44,11 +46,11 @@ const basisText = {
             <p class="meta">{label(d.period)} &middot; {d.episodeCount} episodes</p>
         </header>
         <div class="post-content"><Content /></div>
-        <p class="disclaimer">
+        <p class="disclaimer" data-pagefind-ignore>
             Written from {basisText}. Quotes are short excerpts verified against the transcripts; all rights remain with {show.name} and its guests.
             {d.inProgress && " The period is not over yet; this summary will be regenerated."}
         </p>
-        <footer class="post-footer">
+        <footer class="post-footer" data-pagefind-ignore>
             {prev ? <a href={`${base}podcasts/${show.slug}/periodic/${prev.data.period}/`}>← {label(prev.data.period)}</a> : <span></span>}
             <a href={`${base}podcasts/${show.slug}/periodic/`}>All summaries</a>
             {next ? <a href={`${base}podcasts/${show.slug}/periodic/${next.data.period}/`}>{label(next.data.period)} →</a> : <span></span>}

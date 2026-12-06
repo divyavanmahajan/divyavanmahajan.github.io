@@ -1,6 +1,8 @@
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { getCollection } from "astro:content";
+import SearchMeta from "../../../components/SearchMeta.astro";
+import { splitControlled } from "../../../search-topics.mjs";
 
 export async function getStaticPaths() {
     const entries = await getCollection("ainews");
@@ -14,6 +16,7 @@ const { entry } = Astro.props;
 const { Content } = await entry.render();
 
 const isSynthesis = entry.data.type === "synthesis";
+const sc = splitControlled(entry.data.tags || []);
 const isAnnualSynthesis = entry.data.type === "annual-synthesis";
 const isEpisode = entry.data.type === "episode";
 ---
@@ -23,8 +26,9 @@ const isEpisode = entry.data.type === "episode";
     description={entry.data.description}
     withSidebar={false}
 >
-    <article class="ainews-post">
-        <nav class="breadcrumb">
+    <article class="ainews-post" data-pagefind-body>
+        <SearchMeta title={entry.data.title} section={entry.data.type === "episode" ? "Podcast summaries" : "Periodic summaries"} show="The AI Daily Brief" date={entry.data.pubDate} topics={sc.topics} companies={sc.companies} />
+        <nav class="breadcrumb" data-pagefind-ignore>
             <a href={`${import.meta.env.BASE_URL}podcasts/`}>Podcasts</a>
             <span class="breadcrumb-sep">›</span>
             <a href={`${import.meta.env.BASE_URL}podcasts/ai-daily-brief/`}>The AI Daily Brief</a>
@@ -86,7 +90,7 @@ const isEpisode = entry.data.type === "episode";
             <Content />
         </div>
 
-        <footer class="ainews-footer">
+        <footer class="ainews-footer" data-pagefind-ignore>
             <a href={`${import.meta.env.BASE_URL}podcasts/ai-daily-brief/`}>← Back to The AI Daily Brief</a>
         </footer>
     </article>

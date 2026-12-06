@@ -1,0 +1,27 @@
+---
+// Invisible Pagefind filters/metadata for one page. Place INSIDE the
+// data-pagefind-body element. See src/search-topics.mjs and /search/.
+interface Props {
+    section: string;              // "Blog posts", "TIL", "Podcast summaries", ...
+    show?: string;                // show name
+    date?: Date | string;         // publication date
+    topics?: string[];
+    companies?: string[];
+    tags?: string[];              // unmapped free-form blog/TIL tags
+    title?: string;               // override the result title (default: first h1)
+}
+const { section, show, date, topics = [], companies = [], tags = [], title } = Astro.props;
+const iso = date ? (typeof date === "string" ? date : date.toISOString()).slice(0, 10) : undefined;
+const uniq = (a: string[]) => [...new Set(a.filter(Boolean))];
+---
+<meta data-pagefind-filter="Section[content]" content={section} />
+{show && <meta data-pagefind-filter="Show[content]" content={show} />}
+{iso && <meta data-pagefind-filter="Year[content]" content={iso.slice(0, 4)} />}
+{iso && <meta data-pagefind-meta="date[content]" content={iso} />}
+{iso && <meta data-pagefind-sort="date[content]" content={iso} />}
+<meta data-pagefind-meta="section[content]" content={section} />
+{show && <meta data-pagefind-meta="show[content]" content={show} />}
+{title && <meta data-pagefind-meta="title[content]" content={title} />}
+{uniq(topics).map((t) => <meta data-pagefind-filter="Topic[content]" content={t} />)}
+{uniq(companies).map((c) => <meta data-pagefind-filter="Company[content]" content={c} />)}
+{uniq(tags).map((t) => <meta data-pagefind-filter="Tag[content]" content={t} />)}

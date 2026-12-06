@@ -3,6 +3,8 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import { getCollection } from "astro:content";
 import { getPodcastShow } from "../../podcast-shows.mjs";
 import { podcastTopics, podcastTagSource } from "../../podcast-topics.mjs";
+import SearchMeta from "../../components/SearchMeta.astro";
+import { splitControlled } from "../../search-topics.mjs";
 
 export async function getStaticPaths() {
     const entries = (await getCollection("podcasts")).filter((e) => !e.data.draft);
@@ -18,6 +20,7 @@ const d = entry.data;
 // cross-show topic pages; the free-form `tags` stay secondary.
 const topics = podcastTopics(entry);
 const tagSource = podcastTagSource(entry);
+const sc = splitControlled(topics);
 const month = d.pubDate.toISOString().slice(0, 7);
 const monthSummary = (await getCollection("podcast-periodic")).find(
     (e) => !e.data.draft && e.data.show === d.show && e.data.type === "monthly" && e.data.period === month,
@@ -25,8 +28,9 @@ const monthSummary = (await getCollection("podcast-periodic")).find(
 ---
 
 <BaseLayout title={`${d.title} (${show.name})`} description={d.description} withSidebar={false}>
-    <article class="podcast-post">
-        <nav class="breadcrumb">
+    <article class="podcast-post" data-pagefind-body>
+        <SearchMeta title={d.title} section="Podcast summaries" show={show.name} date={d.pubDate} topics={sc.topics} companies={sc.companies} />
+        <nav class="breadcrumb" data-pagefind-ignore>
             <a href={`${base}podcasts/`}>Podcasts</a>
             <span>›</span>
             <a href={`${base}podcasts/${show.slug}/`}>{show.name}</a>
@@ -60,7 +64,7 @@ const monthSummary = (await getCollection("podcast-periodic")).find(
                     {d.tags.map((tag) => <a class="tag-free" href={`${base}podcasts/tags/${tag}/`}>#{tag}</a>)}
                 </div>
             )}
-            <div class="listen">
+            <div class="listen" data-pagefind-ignore>
                 <a href={d.url} class="listen-btn" target="_blank" rel="noopener noreferrer">{show.format === "articles" ? "Read the original article →" : show.format === "video" ? "Watch the video →" : "Listen to the episode →"}</a>
                 {d.youtube && <a href={d.youtube} class="listen-btn secondary" target="_blank" rel="noopener noreferrer">Watch on YouTube →</a>}
             </div>
@@ -70,7 +74,7 @@ const monthSummary = (await getCollection("podcast-periodic")).find(
             <Content />
         </div>
 
-        <p class="disclaimer">
+        <p class="disclaimer" data-pagefind-ignore>
             {show.format === "articles" ? (
                 <>This is my summary of the article, written from its full text. Quotes are short excerpts; all rights remain with {show.name} and its author. Read the <a href={d.url} target="_blank" rel="noopener noreferrer">original article</a> for the complete argument.</>
             ) : show.format === "video" ? (
@@ -80,7 +84,7 @@ const monthSummary = (await getCollection("podcast-periodic")).find(
             )}
         </p>
 
-        <footer class="post-footer">
+        <footer class="post-footer" data-pagefind-ignore>
             <a href={`${base}podcasts/${show.slug}/`}>← All {show.name} summaries</a>
             {monthSummary && <a class="month-link" href={`${base}podcasts/${show.slug}/periodic/${month}/`}>{monthSummary.data.title} →</a>}
         </footer>

@@ -2,6 +2,9 @@
 // Daily cross-show podcast summary, IBM Carbon style (same look as the monthly digest).
 // Data: src/data/podcast-daily/ (scripts/podcast-daily.mjs). Only days with themes are built.
 import WideLayout from "../../../layouts/WideLayout.astro";
+import SearchMeta from "../../../components/SearchMeta.astro";
+import podcastTags from "../../../data/podcast-tags.json";
+import { splitControlled } from "../../../search-topics.mjs";
 import { getDailies, dayLabel, dayShort, type Daily } from "../../../lib/podcast-daily";
 import { getDigests, internalLinks, internalHref, monthLabel, SHOW_ORDER, SHOW_SHORT } from "../../../lib/podcast-digests";
 
@@ -15,6 +18,7 @@ export async function getStaticPaths() {
 
 const { d, newer, older } = Astro.props as { d: Daily; newer: string | null; older: string | null };
 const base = import.meta.env.BASE_URL;
+const sc = splitControlled([...new Set(d.episodes.flatMap((e) => (podcastTags as Record<string, string[]>)[e.key] ?? []))]);
 const links = await internalLinks();
 const rank = (s: string) => { const i = SHOW_ORDER.indexOf(s); return i < 0 ? 99 : i; };
 const episodes = [...d.episodes].sort((a, b) => rank(a.show) - rank(b.show) || a.key.localeCompare(b.key));
@@ -28,8 +32,9 @@ const notesCount = d.episodes.filter((e) => e.summarySource === "show-notes").le
 ---
 
 <WideLayout title={`Podcast daily: ${dayLabel(d.date, { month: "long", day: "numeric", year: "numeric" })}`} description={d.headline ?? `What the AI podcasts covered on ${label}`}>
-<div class="ibm">
-    <header class="masthead">
+<div class="ibm" data-pagefind-body>
+    <SearchMeta title={`Podcast daily, ${dayLabel(d.date, { month: "long", day: "numeric", year: "numeric" })}${d.headline ? ": " + d.headline : ""}`} section="Daily" date={d.date} topics={sc.topics} companies={sc.companies} />
+    <header class="masthead" data-pagefind-ignore>
         <a class="brand" href={`${base}podcasts/daily/`}>Podcast Daily <span>· {dayShort(d.date)}, {d.date.slice(0, 4)}</span></a>
         <nav>
             <a href="#themes">Themes</a>
@@ -40,19 +45,19 @@ const notesCount = d.episodes.filter((e) => e.summarySource === "show-notes").le
     </header>
 
     <div class="wrap hero">
-        <div class="crumbs mono">
+        <div class="crumbs mono" data-pagefind-ignore>
             <a href={`${base}podcasts/`}>Podcasts</a> / <a href={`${base}podcasts/daily/`}>Daily</a> / {d.date}
         </div>
         <div class="eyebrow mono">{d.weekday} · {d.episodeCount} episode{d.episodeCount === 1 ? "" : "s"} · {shows.length} show{shows.length === 1 ? "" : "s"}</div>
         <h1>The AI podcasts on {label}</h1>
         {d.headline && <p class="lede">{d.headline}</p>}
-        <div class="stats">
+        <div class="stats" data-pagefind-ignore>
             <div class="stat total"><div class="n">{d.episodeCount}</div><div class="l">episodes</div></div>
             {shows.map((s) => (
                 <a class="stat" href={`#show-${s}`}><div class="n">{d.counts[s]}</div><div class="l">{episodes.find((e) => e.show === s)?.showName ?? s}</div></a>
             ))}
         </div>
-        <div class="pager">
+        <div class="pager" data-pagefind-ignore>
             {older ? <a href={`${base}podcasts/daily/${older}/`}>← {dayLabel(older, { weekday: "short", month: "short", day: "numeric" })}</a> : <span></span>}
             <a href={`${base}podcasts/daily/`}>All days</a>
             {newer ? <a href={`${base}podcasts/daily/${newer}/`}>{dayLabel(newer, { weekday: "short", month: "short", day: "numeric" })} →</a> : <span></span>}
@@ -69,7 +74,7 @@ const notesCount = d.episodes.filter((e) => e.summarySource === "show-notes").le
                         <div class="num mono">THEME {String(i + 1).padStart(2, "0")}</div>
                         <h3>{t.title}</h3>
                         <p>{t.body}</p>
-                        <div class="chips">
+                        <div class="chips" data-pagefind-ignore>
                             {t.eps.map((k) => byKey.get(k)).filter(Boolean).map((e) => (
                                 <a class="tag" href={`#${eid(e!.key)}`} title={e!.title}>{short(e!.show)}</a>
                             ))}
@@ -106,7 +111,7 @@ const notesCount = d.episodes.filter((e) => e.summarySource === "show-notes").le
                                 {[e.guests.length ? `Guests: ${e.guests.join(", ")}` : "", e.durationMin ? `${e.durationMin} min` : ""].filter(Boolean).join(" · ")}
                             </div>
                             <p>{e.summary ?? "No summary yet."}{e.summarySource === "show-notes" && <span class="src"> (from the show notes)</span>}</p>
-                            <div class="links">
+                            <div class="links" data-pagefind-ignore>
                                 {e.url && <a href={e.url} target="_blank" rel="noopener">Episode</a>}
                                 {own && <a href={`${base}${own}`}>Summary</a>}
                                 {e.youtube && <a href={e.youtube} target="_blank" rel="noopener">YouTube</a>}
@@ -118,7 +123,7 @@ const notesCount = d.episodes.filter((e) => e.summarySource === "show-notes").le
         </div>
     </section>
 
-    <footer class="wrap foot">
+    <footer class="wrap foot" data-pagefind-ignore>
         Generated {d.generated} from the episode summaries
         {notesCount > 0 && <> ({notesCount} episode{notesCount === 1 ? "" : "s"} summarised from the publisher's show notes)</>}.
         {digest && <> The whole month: <a href={`${base}podcasts/digest/${d.month}/`}>{monthLabel(d.month)} digest</a>.</>}

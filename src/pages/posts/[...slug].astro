@@ -3,6 +3,8 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import TableOfContents from '../../components/TableOfContents.astro';
 import SeriesNav from '../../components/SeriesNav.astro';
+import SearchMeta from '../../components/SearchMeta.astro';
+import { searchFiltersForTags } from '../../search-topics.mjs';
 
 export async function getStaticPaths() {
 	const posts = await getCollection('blog');
@@ -14,13 +16,15 @@ export async function getStaticPaths() {
 
 const post = Astro.props;
 const { Content, headings } = await post.render();
+const sf = searchFiltersForTags([...(post.data.tags || []), ...(post.data.categories || [])]);
 ---
 
 <BaseLayout title={post.data.title} description={post.data.description}>
-	<article class="post-single">
+	<article class="post-single" data-pagefind-body>
+        <SearchMeta title={post.data.title} section="Blog posts" date={post.data.pubDate} topics={sf.topics} companies={sf.companies} tags={[...sf.tags, ...(post.data.series ? [`series: ${post.data.series.replace(/-\d+$/, "")}`] : [])]} />
         <header class="post-header">
             <h1 class="post-title">{post.data.title}</h1>
-            <div class="post-meta">
+            <div class="post-meta" data-pagefind-ignore>
                 <time datetime={post.data.pubDate.toISOString()}>
                     {post.data.pubDate.toLocaleDateString('en-us', {
                         year: 'numeric',
@@ -39,15 +43,17 @@ const { Content, headings } = await post.render();
             </div>
         )}
 
+<div data-pagefind-ignore>
         <SeriesNav currentSeries={post.data.series} currentSlug={post.slug} />
 
         <TableOfContents headings={headings} />
+</div>
 
-        <div class="post-content">
+        <div class="post-content" data-pagefind-weight="2">
             <Content />
         </div>
 
-        <footer class="post-footer">
+        <footer class="post-footer" data-pagefind-ignore>
             <SeriesNav currentSeries={post.data.series} currentSlug={post.slug} />
 
             <div class="post-tags">

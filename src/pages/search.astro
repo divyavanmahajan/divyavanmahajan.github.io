@@ -1,0 +1,184 @@
+---
+// Full-text search over posts, TILs and podcast pages, using the static Pagefind
+// index built after `astro build` (see astro.config.mjs). No server involved; the
+// index does not exist in `astro dev` (use `astro build && astro preview`).
+//
+// URL parameters (shareable): ?q=words &topic=agents &company=openai &show=Lex%20Fridman
+//   &section=Blog%20posts &year=2026 &tag=... &sort=date
+// Several values in Topic/Company/Tag = page must have ALL of them;
+// several values in Section/Show/Year = ANY of them.
+import BaseLayout from "../layouts/BaseLayout.astro";
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout title="Search" description="Search all blog posts, TILs and podcast summaries" withSidebar={false}>
+    <section class="search-page">
+        <h1>Search</h1>
+        <p class="intro">
+            Blog posts, TILs and about 4,900 podcast summaries, daily pages and digests. Type words, tick filters,
+            or both. Ticking a topic with no words lists everything tagged with it.
+        </p>
+        <form id="sform" role="search" onsubmit="return false">
+            <input id="q" type="search" placeholder="Search posts and podcast summaries…" autocomplete="off" />
+            <select id="sort" aria-label="Order">
+                <option value="">Best match</option>
+                <option value="date">Newest first</option>
+            </select>
+        </form>
+        <div class="layout">
+            <aside id="filters" aria-label="Filters"><p class="muted">Loading filters…</p></aside>
+            <div>
+                <div id="status" class="muted" aria-live="polite"></div>
+                <div id="chips"></div>
+                <ol id="results"></ol>
+                <button id="more" hidden>Show more results</button>
+            </div>
+        </div>
+        <noscript>Search needs JavaScript.</noscript>
+    </section>
+
+    <script is:inline define:vars={{ base }}>
+    (async () => {
+        const GROUPS = [
+            ["topic", "Topic", "all"], ["company", "Company", "all"], ["section", "Section", "any"],
+            ["show", "Show", "any"], ["year", "Year", "any"], ["tag", "Tag", "all"],
+        ];
+        const OPEN = new Set(["Topic", "Section"]);
+        const PAGE = 15;
+        const $ = (id) => document.getElementById(id);
+        const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+        const params = new URLSearchParams(location.search);
+        const state = { q: params.get("q") || "", sort: params.get("sort") === "date" ? "date" : "", sel: {} };
+        for (const [k, name] of GROUPS) state.sel[name] = new Set(params.getAll(k));
+        $("q").value = state.q; $("sort").value = state.sort;
+
+        let pf;
+        try { pf = await import(base + "pagefind/pagefind.js"); }
+        catch { $("filters").innerHTML = ""; $("status").textContent = "The search index is only available on the built site (not in astro dev)."; return; }
+        await pf.options({ excerptLength: 26 });
+        const all = await pf.filters();   // group -> value -> page count
+
+        let current = [], shown = 0, seq = 0;
+
+        function filterObj() {
+            const f = {};
+            for (const [, name, mode] of GROUPS) if (state.sel[name].size) f[name] = { [mode]: [...state.sel[name]] };
+            return f;
+        }
+        function syncUrl() {
+            const p = new URLSearchParams();
+            if (state.q) p.set("q", state.q);
+            for (const [k, name] of GROUPS) for (const v of state.sel[name]) p.append(k, v);
+            if (state.sort) p.set("sort", state.sort);
+            const s = p.toString();
+            history.replaceState(null, "", location.pathname + (s ? "?" + s : ""));
+        }
+        function renderFilters(counts) {
+            $("filters").innerHTML = GROUPS.map(([, name]) => {
+                const values = Object.keys(all[name] || {});
+                if (!values.length) return "";
+                const c = counts?.[name] || all[name];
+                const sorted = values.sort((a, b) =>
+                    name === "Year" ? b.localeCompare(a)
+                    : (state.sel[name].has(b) - state.sel[name].has(a)) || (c[b] ?? 0) - (c[a] ?? 0) || a.localeCompare(b));
+                const n = state.sel[name].size;
+                const items = sorted.map((v) => {
+                    const k = c[v] ?? 0, on = state.sel[name].has(v);
+                    return (k || on) ? `<li><label><input type="checkbox" data-g="${esc(name)}" value="${esc(v)}" ${on ? "checked" : ""}> ${esc(v)} <span class="n">${k}</span></label></li>` : "";
+                }).join("");
+                return `<details ${OPEN.has(name) || n ? "open" : ""}><summary>${name}${n ? ` <b>(${n})</b>` : ""}</summary><ul>${items || '<li class="muted">none</li>'}</ul></details>`;
+            }).join("");
+        }
+        function renderChips() {
+            const chips = [];
+            for (const [, name] of GROUPS) for (const v of state.sel[name])
+                chips.push(`<button class="chip" data-g="${esc(name)}" data-v="${esc(v)}" title="Remove">${esc(name)}: ${esc(v)} ×</button>`);
+            $("chips").innerHTML = chips.length ? chips.join("") + ` <button class="chip clear" id="clearall">Clear all</button>` : "";
+        }
+        async function showMore() {
+            const my = seq;
+            const batch = await Promise.all(current.slice(shown, shown + PAGE).map((r) => r.data()));
+            if (my !== seq) return;
+            $("results").insertAdjacentHTML("beforeend", batch.map((d) => {
+                const meta = [d.meta.section, d.meta.show, d.meta.date].filter(Boolean).join(" · ");
+                const subs = state.q ? (d.sub_results || []).filter((s) => s.title && s.title !== d.meta.title && s.url !== d.url).slice(0, 3) : [];
+                return `<li><a class="t" href="${d.url}">${esc(d.meta.title || d.url)}</a><div class="m">${esc(meta)}</div>
+                    <p class="x">${d.excerpt}</p>${subs.length ? `<ul class="subs">${subs.map((s) => `<li><a href="${s.url}">${esc(s.title)}</a> <span>${s.excerpt}</span></li>`).join("")}</ul>` : ""}</li>`;
+            }).join(""));
+            shown += batch.length;
+            $("more").hidden = shown >= current.length;
+        }
+        async function run() {
+            const my = ++seq;
+            syncUrl(); renderChips();
+            const f = filterObj(), hasF = Object.keys(f).length;
+            if (!state.q && !hasF) {
+                current = []; $("results").innerHTML = ""; $("more").hidden = true;
+                $("status").textContent = "Type to search, or tick a filter to browse.";
+                renderFilters(null); return;
+            }
+            const opts = { filters: f };
+            if (state.sort === "date" || !state.q) opts.sort = { date: "desc" };
+            const res = await pf.search(state.q || null, opts);
+            if (my !== seq || !res) return;
+            current = res.results; shown = 0; $("results").innerHTML = "";
+            $("status").textContent = `${current.length.toLocaleString()} result${current.length === 1 ? "" : "s"}` +
+                (state.q ? ` for “${state.q}”` : "") + (!state.q || state.sort ? ", newest first" : "");
+            renderFilters(res.filters);
+            await showMore();
+        }
+
+        let t;
+        $("q").addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => { state.q = $("q").value.trim(); run(); }, 250); });
+        $("sort").addEventListener("change", () => { state.sort = $("sort").value; run(); });
+        $("filters").addEventListener("change", (e) => {
+            const b = e.target; if (!b.dataset.g) return;
+            b.checked ? state.sel[b.dataset.g].add(b.value) : state.sel[b.dataset.g].delete(b.value);
+            run();
+        });
+        $("chips").addEventListener("click", (e) => {
+            const b = e.target.closest("button"); if (!b) return;
+            if (b.id === "clearall") for (const s of Object.values(state.sel)) s.clear();
+            else state.sel[b.dataset.g].delete(b.dataset.v);
+            run();
+        });
+        $("more").addEventListener("click", showMore);
+        run();
+    })();
+    </script>
+</BaseLayout>
+
+<style is:global>
+    .search-page h1 { margin-bottom: 0.4rem; }
+    .search-page .intro, .search-page .muted { color: var(--color-text-light); }
+    .search-page .intro { margin-bottom: 1rem; }
+    #sform { display: flex; gap: 0.5rem; margin-bottom: 1.25rem; }
+    #q { flex: 1; padding: 0.7rem 0.8rem; font: inherit; font-size: 1.05rem; border: 1px solid var(--color-border); border-radius: 4px; }
+    #q:focus { outline: none; border-color: var(--color-primary); }
+    #sort { padding: 0 0.5rem; font: inherit; border: 1px solid var(--color-border); border-radius: 4px; background: #fff; }
+    .search-page .layout { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 1.75rem; align-items: start; }
+    #filters details { border-bottom: 1px solid var(--color-border); padding: 0.5rem 0; }
+    #filters summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; }
+    #filters ul { list-style: none; margin: 0.4rem 0 0; padding: 0; max-height: 260px; overflow-y: auto; }
+    #filters li { font-size: 0.82rem; margin: 0.15rem 0; }
+    #filters label { display: flex; gap: 0.35rem; align-items: baseline; cursor: pointer; }
+    #filters .n { margin-left: auto; color: var(--color-text-light); font-size: 0.75rem; padding-right: 0.25rem; }
+    #status { font-size: 0.9rem; margin-bottom: 0.5rem; }
+    #chips { margin-bottom: 0.75rem; display: flex; flex-wrap: wrap; gap: 0.35rem; }
+    #chips .chip { border: 1px solid var(--color-primary); color: var(--color-primary); background: #fff; border-radius: 999px; padding: 0.15rem 0.6rem; font-size: 0.78rem; cursor: pointer; }
+    #chips .chip.clear { border-color: var(--color-border); color: var(--color-text-light); }
+    #results { list-style: none; padding: 0; margin: 0; }
+    #results > li { padding: 0.9rem 0; border-bottom: 1px solid var(--color-border); }
+    #results .t { font-weight: 600; font-size: 1.05rem; color: var(--color-primary); text-decoration: none; }
+    #results .t:hover { text-decoration: underline; }
+    #results .m { font-size: 0.75rem; color: var(--color-text-light); margin: 0.15rem 0 0.3rem; }
+    #results .x { margin: 0; font-size: 0.9rem; line-height: 1.5; }
+    #results .subs { margin: 0.4rem 0 0 1rem; padding: 0; font-size: 0.82rem; }
+    #results .subs span { color: var(--color-text-light); }
+    #results mark { background: #fff3a8; color: inherit; }
+    #more { margin: 1rem 0; padding: 0.5rem 1rem; border: 1px solid var(--color-border); background: #fff; border-radius: 4px; cursor: pointer; }
+    @media (max-width: 760px) {
+        .search-page .layout { grid-template-columns: 1fr; }
+        #filters { order: 2; }
+    }
+</style>

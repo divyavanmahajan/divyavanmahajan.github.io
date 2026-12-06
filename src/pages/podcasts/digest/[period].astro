@@ -2,6 +2,9 @@
 // Monthly cross-show podcast digest, IBM Carbon style. Data: src/data/podcast-digests/
 // (scripts/podcast-digest.mjs). Only months with themes are built.
 import WideLayout from "../../../layouts/WideLayout.astro";
+import SearchMeta from "../../../components/SearchMeta.astro";
+import podcastTags from "../../../data/podcast-tags.json";
+import { splitControlled } from "../../../search-topics.mjs";
 import { getDigests, internalLinks, internalHref, monthLabel, SHOW_ORDER, SHOW_SHORT, type Digest } from "../../../lib/podcast-digests";
 import { getDailies } from "../../../lib/podcast-daily";
 
@@ -15,6 +18,7 @@ export async function getStaticPaths() {
 
 const { d, newer, older } = Astro.props as { d: Digest; newer: string | null; older: string | null };
 const base = import.meta.env.BASE_URL;
+const sc = splitControlled([...new Set(d.episodes.flatMap((e) => (podcastTags as Record<string, string[]>)[e.key] ?? []))]);
 const links = await internalLinks();
 const byKey = new Map(d.episodes.map((e) => [e.key, e]));
 const shows = [...SHOW_ORDER.filter((s) => d.counts[s]), ...Object.keys(d.counts).filter((s) => !SHOW_ORDER.includes(s)).sort()];
@@ -30,8 +34,9 @@ const dailies = getDailies().filter((x) => x.month === d.period).reverse();
 ---
 
 <WideLayout title={`Podcast digest: ${label}`} description={d.headline ?? `What the AI podcasts covered in ${label}`}>
-<div class="ibm">
-    <header class="masthead">
+<div class="ibm" data-pagefind-body>
+    <SearchMeta title={`Podcast digest, ${label}${d.headline ? ": " + d.headline : ""}`} section="Monthly digests" date={`${d.period}-01`} topics={sc.topics} companies={sc.companies} />
+    <header class="masthead" data-pagefind-ignore>
         <a class="brand" href={`${base}podcasts/digest/`}>Podcast Digest <span>· {label}</span></a>
         <nav>
             <a href="#themes">Themes</a>
@@ -42,7 +47,7 @@ const dailies = getDailies().filter((x) => x.month === d.period).reverse();
     </header>
 
     <div class="wrap hero">
-        <div class="crumbs mono">
+        <div class="crumbs mono" data-pagefind-ignore>
             <a href={`${base}podcasts/`}>Podcasts</a> / <a href={`${base}podcasts/digest/`}>Digest</a> / {d.period}
         </div>
         <div class="eyebrow mono">
@@ -51,13 +56,13 @@ const dailies = getDailies().filter((x) => x.month === d.period).reverse();
         </div>
         <h1>What the AI podcasts said in {label}</h1>
         {d.headline && <p class="lede">{d.headline}</p>}
-        <div class="stats">
+        <div class="stats" data-pagefind-ignore>
             <div class="stat total"><div class="n">{d.episodeCount}</div><div class="l">episodes</div></div>
             {shows.map((s) => (
                 <a class="stat" href={`#show-${s}`}><div class="n">{d.counts[s]}</div><div class="l">{showName(s)}</div></a>
             ))}
         </div>
-        <div class="pager">
+        <div class="pager" data-pagefind-ignore>
             {older ? <a href={`${base}podcasts/digest/${older}/`}>← {monthLabel(older)}</a> : <span></span>}
             {newer ? <a href={`${base}podcasts/digest/${newer}/`}>{monthLabel(newer)} →</a> : <span></span>}
         </div>
@@ -73,7 +78,7 @@ const dailies = getDailies().filter((x) => x.month === d.period).reverse();
                         <div class="num mono">THEME {String(i + 1).padStart(2, "0")}</div>
                         <h3>{t.title}</h3>
                         <p>{t.body}</p>
-                        <div class="chips">
+                        <div class="chips" data-pagefind-ignore>
                             {t.eps.map((k) => byKey.get(k)).filter(Boolean).sort((a, b) => a!.date.localeCompare(b!.date)).map((e) => (
                                 <a class="tag" href={`#${eid(e!.key)}`} title={e!.title}>{short(e!.show)} · {nice(e!.date)}</a>
                             ))}
@@ -88,7 +93,7 @@ const dailies = getDailies().filter((x) => x.month === d.period).reverse();
         <div class="wrap">
             <h2>All episodes</h2>
             <p class="sub">Newest first, grouped by show. Titles link to the original episode; "Summary" links to the longer summary on this site.</p>
-            <div class="filter" role="tablist">
+            <div class="filter" role="tablist" data-pagefind-ignore>
                 <button class="on" data-f="all">All shows</button>
                 {shows.map((s) => <button data-f={`show-${s}`}>{short(s)}</button>)}
             </div>
@@ -109,7 +114,7 @@ const dailies = getDailies().filter((x) => x.month === d.period).reverse();
                                             {[e.guests.length ? `Guests: ${e.guests.join(", ")}` : "", e.durationMin ? `${e.durationMin} min` : ""].filter(Boolean).join(" · ")}
                                         </div>
                                         <p>{e.summary ?? "No summary yet."}{e.summarySource === "show-notes" && <span class="src"> (from the show notes)</span>}</p>
-                                        <div class="links">
+                                        <div class="links" data-pagefind-ignore>
                                             {e.url && <a href={e.url} target="_blank" rel="noopener">Episode</a>}
                                             {own && <a href={`${base}${own}`}>Summary</a>}
                                             {e.youtube && <a href={e.youtube} target="_blank" rel="noopener">YouTube</a>}
@@ -151,7 +156,7 @@ const dailies = getDailies().filter((x) => x.month === d.period).reverse();
         </section>
     )}
 
-    <footer class="wrap foot">
+    <footer class="wrap foot" data-pagefind-ignore>
         Generated {d.generated} from episode summaries of {shows.length} shows
         {notesCount > 0 && <> ({notesCount} episode{notesCount === 1 ? "" : "s"} summarised from the publisher's show notes)</>}.
         Latent Space transcripts have no speaker labels, so attributions there are softer.

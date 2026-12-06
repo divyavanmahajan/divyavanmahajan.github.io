@@ -14,5 +14,8 @@
     "astro": "^5.16.11",
     "gray-matter": "^4.0.3",
     "marked": "^17.0.1"
+  },
+  "devDependencies": {
+    "pagefind": "^1.6.0"
   }
 }

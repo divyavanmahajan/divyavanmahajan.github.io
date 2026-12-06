@@ -17,6 +17,8 @@ const displayDate = til.data.updatedDate || til.data.pubDate;
 const dateLabel = til.data.updatedDate ? "Updated" : "Published";
 
 import FontToggle from "../../components/FontToggle.astro";
+import SearchMeta from "../../components/SearchMeta.astro";
+import { searchFiltersForTags } from "../../search-topics.mjs";
 ---
 
 <BaseLayout
@@ -24,9 +26,10 @@ import FontToggle from "../../components/FontToggle.astro";
     description={til.data.description}
     withSidebar={false}
 >
-    <article class="til-post">
+    <article class="til-post" data-pagefind-body>
+        <SearchMeta title={til.data.title} section="TIL" date={til.data.pubDate} topics={searchFiltersForTags(til.data.tags).topics} companies={searchFiltersForTags(til.data.tags).companies} tags={searchFiltersForTags(til.data.tags).tags} />
         <header class="til-post-header">
-            <div class="header-controls">
+            <div class="header-controls" data-pagefind-ignore>
                 <FontToggle />
             </div>
             <div class="header-top">
@@ -61,7 +64,7 @@ import FontToggle from "../../components/FontToggle.astro";
             <Content />
         </div>
 
-        <footer class="til-footer">
+        <footer class="til-footer" data-pagefind-ignore>
             <a href={import.meta.env.BASE_URL + "til/"}>← Back to TIL</a>
         </footer>
     </article>

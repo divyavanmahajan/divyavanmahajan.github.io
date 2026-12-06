@@ -29,6 +29,7 @@ const fmt = (d: Date) => d.toLocaleDateString("en-us", { year: "numeric", month:
             <a href={`${base}podcasts/topics/`}>Topics</a>
         </nav>
         <h1>#{tag} <span class="count">{tagKind(tag)} &middot; {episodes.length} episodes in {shows.length} {shows.length === 1 ? "show" : "shows"}</span></h1>
+        <p class="search-in"><a href={`${import.meta.env.BASE_URL}search/?${tagKind(tag) === "company" ? "company" : "topic"}=${encodeURIComponent(tag)}`}>Search within this {tagKind(tag) === "company" ? "company" : "topic"}, including blog posts →</a></p>
 
         <section class="across">
             <h2>Across shows</h2>
