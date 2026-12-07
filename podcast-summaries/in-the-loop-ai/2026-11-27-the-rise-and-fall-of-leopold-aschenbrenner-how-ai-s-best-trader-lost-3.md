@@ -32,3 +32,10 @@ In this solo episode, Ejaaz Ahamadeen traces how Leopold Aschenbrenner turned hi
 > "Now, the craziest part about all of this, the most painful part, is that Leopold was actually right." — Ejaaz Ahamadeen
 
 > "It's like a big bet that you have to make early on when everyone disagrees with you, but you need to manage your risk well." — Ejaaz Ahamadeen
+
+## Further reading
+
+Reviews of Leopold Aschenbrenner's essay series *Situational Awareness* (June 2024):
+
+- [A Response to "Situational Awareness"](https://secondthoughts.ai/p/a-response-to-situational-awareness), Steve Newman, Second Thoughts, 6 June 2024: a critique of the essay's timelines and assumptions.
+- [Re-reading Situational Awareness in 2026](https://www.alex.social/re-reading-situational-awareness-in-2026), Alex Navasardyan, 20 June 2026: what the essay got right and wrong two years on.

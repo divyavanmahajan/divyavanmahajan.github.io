@@ -42,3 +42,10 @@ Leopold Aschenbrenner, formerly on OpenAI's superalignment team, argues that str
 > "Unlike most things that have recently come out of Silicon Valley, AI is an industrial process." — Leopold Aschenbrenner
 
 > "The compute stuff is sexy, but people underrate the secrets." — Leopold Aschenbrenner
+
+## Further reading
+
+Reviews of Leopold Aschenbrenner's essay series *Situational Awareness* (June 2024):
+
+- [A Response to "Situational Awareness"](https://secondthoughts.ai/p/a-response-to-situational-awareness), Steve Newman, Second Thoughts, 6 June 2024: a critique of the essay's timelines and assumptions.
+- [Re-reading Situational Awareness in 2026](https://www.alex.social/re-reading-situational-awareness-in-2026), Alex Navasardyan, 20 June 2026: what the essay got right and wrong two years on.

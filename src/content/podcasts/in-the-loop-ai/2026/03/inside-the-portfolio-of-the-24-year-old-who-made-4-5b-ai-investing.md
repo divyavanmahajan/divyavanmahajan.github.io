@@ -40,3 +40,10 @@ Josh Kale and Ejaaz Ahamadeen go through the new 13F filings of Leopold Aschenbr
 > "It's kind of like if you take over a bar that already has a liquor license rather than applying for a liquor license and waiting many years to get it." — Ejaaz Ahamadeen
 
 > "the fund is kind of a single thesis bet where if ai infrastructure and spending plateaus at all or the macro environment turns every position in this portfolio correlates to the downside" — Josh Kale
+
+## Further reading
+
+Reviews of Leopold Aschenbrenner's essay series *Situational Awareness* (June 2024):
+
+- [A Response to "Situational Awareness"](https://secondthoughts.ai/p/a-response-to-situational-awareness), Steve Newman, Second Thoughts, 6 June 2024: a critique of the essay's timelines and assumptions.
+- [Re-reading Situational Awareness in 2026](https://www.alex.social/re-reading-situational-awareness-in-2026), Alex Navasardyan, 20 June 2026: what the essay got right and wrong two years on.

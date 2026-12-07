@@ -40,3 +40,10 @@ Josh Kale and Ejaaz Ahamadeen go through the latest quarterly 13F filings from m
 > "He just did it all wrong because he was using improper position sizing and most importantly, leverage." — Josh Kale
 
 > "Google is the only company on earth that owns the entire stack for AI." — Ejaaz Ahamadeen
+
+## Further reading
+
+Reviews of Leopold Aschenbrenner's essay series *Situational Awareness* (June 2024):
+
+- [A Response to "Situational Awareness"](https://secondthoughts.ai/p/a-response-to-situational-awareness), Steve Newman, Second Thoughts, 6 June 2024: a critique of the essay's timelines and assumptions.
+- [Re-reading Situational Awareness in 2026](https://www.alex.social/re-reading-situational-awareness-in-2026), Alex Navasardyan, 20 June 2026: what the essay got right and wrong two years on.

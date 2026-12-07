@@ -40,3 +40,10 @@ Josh Kale and Ejaaz Ahamadeen discuss Leopold Aschenbrenner's Situational Awaren
 > "He's kind of like an AGI timeline guy who asked like, okay, well, if my view is right, where are the forced winners and the forced losers?" — Josh Kale
 
 > "And if that's off by a couple years, by a decade, you very quickly go from genius to cautionary tale." — Josh Kale
+
+## Further reading
+
+Reviews of Leopold Aschenbrenner's essay series *Situational Awareness* (June 2024):
+
+- [A Response to "Situational Awareness"](https://secondthoughts.ai/p/a-response-to-situational-awareness), Steve Newman, Second Thoughts, 6 June 2024: a critique of the essay's timelines and assumptions.
+- [Re-reading Situational Awareness in 2026](https://www.alex.social/re-reading-situational-awareness-in-2026), Alex Navasardyan, 20 June 2026: what the essay got right and wrong two years on.

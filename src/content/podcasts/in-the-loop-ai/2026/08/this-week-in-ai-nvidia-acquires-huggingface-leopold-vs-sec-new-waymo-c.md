@@ -40,3 +40,10 @@ Josh Kale and Ejaaz Ahamadeen argue that Nvidia is expanding beyond chips into o
 > "NVIDIA's quarterly revenue now exceeds the annual revenue of roughly 480 of the S&P 500." — Josh Kale
 
 > "Jensen cares deeply about open source because he believes in a world where it's not just going to be Claude or GPT running the world." — Ejaaz Ahamadeen
+
+## Further reading
+
+Reviews of Leopold Aschenbrenner's essay series *Situational Awareness* (June 2024):
+
+- [A Response to "Situational Awareness"](https://secondthoughts.ai/p/a-response-to-situational-awareness), Steve Newman, Second Thoughts, 6 June 2024: a critique of the essay's timelines and assumptions.
+- [Re-reading Situational Awareness in 2026](https://www.alex.social/re-reading-situational-awareness-in-2026), Alex Navasardyan, 20 June 2026: what the essay got right and wrong two years on.

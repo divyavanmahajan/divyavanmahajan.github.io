@@ -32,3 +32,10 @@ Ejaaz Ahamadeen and Josh Kale review a week in which AI optimism and AI anxiety 
 > "it's actually a very low hit rate that these AI labs actually get anything out of the door." — Ejaaz Ahamadeen
 
 > "there is this contradiction happening in the world where people who are AGI-pilled cannot simultaneously be open source maximalists." — Josh Kale
+
+## Further reading
+
+Reviews of Leopold Aschenbrenner's essay series *Situational Awareness* (June 2024):
+
+- [A Response to "Situational Awareness"](https://secondthoughts.ai/p/a-response-to-situational-awareness), Steve Newman, Second Thoughts, 6 June 2024: a critique of the essay's timelines and assumptions.
+- [Re-reading Situational Awareness in 2026](https://www.alex.social/re-reading-situational-awareness-in-2026), Alex Navasardyan, 20 June 2026: what the essay got right and wrong two years on.

@@ -41,3 +41,10 @@ Josh Kale and Ejaaz Ahamadeen argue that memory has become the scarcest input in
 > "AI is basically a black hole for memory in general, more so than any other consumer or enterprise tech wave that we've seen before." — Ejaaz Ahamadeen
 
 > "So every wafer that becomes AI memory is a wafer that never becomes laptop or phone memory." — Josh Kale
+
+## Further reading
+
+Reviews of Leopold Aschenbrenner's essay series *Situational Awareness* (June 2024):
+
+- [A Response to "Situational Awareness"](https://secondthoughts.ai/p/a-response-to-situational-awareness), Steve Newman, Second Thoughts, 6 June 2024: a critique of the essay's timelines and assumptions.
+- [Re-reading Situational Awareness in 2026](https://www.alex.social/re-reading-situational-awareness-in-2026), Alex Navasardyan, 20 June 2026: what the essay got right and wrong two years on.

@@ -33,3 +33,10 @@ Josh Kale and Ejaaz Ahamadeen walk through investor Gavin Baker's 13F holdings a
 > "And so his simple argument is it's not a bubble if you can't oversupply the entire market." — Ejaaz Ahamadeen
 
 > "We have Leopold now that we've covered, whose success is measured in quarters. We have Gavin, whose success is measured in decades." — Josh Kale
+
+## Further reading
+
+Reviews of Leopold Aschenbrenner's essay series *Situational Awareness* (June 2024):
+
+- [A Response to "Situational Awareness"](https://secondthoughts.ai/p/a-response-to-situational-awareness), Steve Newman, Second Thoughts, 6 June 2024: a critique of the essay's timelines and assumptions.
+- [Re-reading Situational Awareness in 2026](https://www.alex.social/re-reading-situational-awareness-in-2026), Alex Navasardyan, 20 June 2026: what the essay got right and wrong two years on.

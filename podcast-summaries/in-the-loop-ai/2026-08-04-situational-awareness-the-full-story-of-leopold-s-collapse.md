@@ -32,3 +32,10 @@ Josh Kale and Ejaaz Ahamadeen trace how Leopold Aschenbrenner's Situational Awar
 > "even if you're right if you're right in the wrong way it's just as equal to being wrong" — Josh Kale
 
 > "The lesson here is stay away from leverage, guys. Or if you're going to use leverage, certainly don't do 4X on a $45 billion book." — Ejaaz Ahamadeen
+
+## Further reading
+
+Reviews of Leopold Aschenbrenner's essay series *Situational Awareness* (June 2024):
+
+- [A Response to "Situational Awareness"](https://secondthoughts.ai/p/a-response-to-situational-awareness), Steve Newman, Second Thoughts, 6 June 2024: a critique of the essay's timelines and assumptions.
+- [Re-reading Situational Awareness in 2026](https://www.alex.social/re-reading-situational-awareness-in-2026), Alex Navasardyan, 20 June 2026: what the essay got right and wrong two years on.

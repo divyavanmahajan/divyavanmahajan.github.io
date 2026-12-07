@@ -42,3 +42,10 @@ Josh Kale and Ejaaz Ahamadeen treat Claude Opus 4.7 as a useful incremental rele
 > "There's a reason why the x86 still exists. There's a reason why ARM is so sticky. These ecosystems are hard to replace." — Jensen Huang (clip)
 
 > "There's a famous saying that goes, you may not know you're in a bubble, but there will be signs. This might be a pretty strong sign." — Ejaaz Ahamadeen
+
+## Further reading
+
+Reviews of Leopold Aschenbrenner's essay series *Situational Awareness* (June 2024):
+
+- [A Response to "Situational Awareness"](https://secondthoughts.ai/p/a-response-to-situational-awareness), Steve Newman, Second Thoughts, 6 June 2024: a critique of the essay's timelines and assumptions.
+- [Re-reading Situational Awareness in 2026](https://www.alex.social/re-reading-situational-awareness-in-2026), Alex Navasardyan, 20 June 2026: what the essay got right and wrong two years on.

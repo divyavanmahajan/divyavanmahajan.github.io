@@ -32,3 +32,10 @@ Josh Kale and Ejaaz Ahamadeen review season 1.5 of Alpha Arena, where AI models 
 > "it's entertainment with real money that happens to produce some legitimate insights about AI behavior" — Josh Kale
 
 > "I'm not convinced to give AI models money to trade, but I'm convinced to use AI models to help me trade." — Ejaaz Ahamadeen
+
+## Further reading
+
+Reviews of Leopold Aschenbrenner's essay series *Situational Awareness* (June 2024):
+
+- [A Response to "Situational Awareness"](https://secondthoughts.ai/p/a-response-to-situational-awareness), Steve Newman, Second Thoughts, 6 June 2024: a critique of the essay's timelines and assumptions.
+- [Re-reading Situational Awareness in 2026](https://www.alex.social/re-reading-situational-awareness-in-2026), Alex Navasardyan, 20 June 2026: what the essay got right and wrong two years on.

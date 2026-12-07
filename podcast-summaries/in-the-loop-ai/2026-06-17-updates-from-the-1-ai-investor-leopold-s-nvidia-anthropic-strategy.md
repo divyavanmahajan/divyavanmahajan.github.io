@@ -32,3 +32,10 @@ Ejaaz and Josh argue that Leopold Aschenbrenner's roughly $9 billion in puts on 
 > "What I do think is the picks and shovel AI trade is extremely overcrowded." — Ejaaz Ahamadeen
 
 > "a company doesn't really hand 80 billion dollars back to shareholders and raise their dividend 25x in the same month that it borrows out of need" — Josh Kale
+
+## Further reading
+
+Reviews of Leopold Aschenbrenner's essay series *Situational Awareness* (June 2024):
+
+- [A Response to "Situational Awareness"](https://secondthoughts.ai/p/a-response-to-situational-awareness), Steve Newman, Second Thoughts, 6 June 2024: a critique of the essay's timelines and assumptions.
+- [Re-reading Situational Awareness in 2026](https://www.alex.social/re-reading-situational-awareness-in-2026), Alex Navasardyan, 20 June 2026: what the essay got right and wrong two years on.
