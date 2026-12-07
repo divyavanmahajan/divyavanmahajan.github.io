@@ -686,7 +686,6 @@
   "software-engineering"
  ],
  "practical-ai/2022-05-03-learning-the-language-of-life": [
-  "ai-for-science",
   "science"
  ],
  "practical-ai/2022-05-17-active-learning-endangered-languages": [
@@ -3700,15 +3699,21 @@
   "physical-ai",
   "training-and-rl"
  ],
- "cognitive-revolution/2025-05-19-the-raise-act-minimum-standards-for-frontier-ai-development-with-ny-as": [],
+ "cognitive-revolution/2025-05-19-the-raise-act-minimum-standards-for-frontier-ai-development-with-ny-as": [
+  "open-weight-models",
+  "ai-safety"
+ ],
  "cognitive-revolution/2025-05-22-the-perfect-substrate-for-agi-with-replit-ceo-amjad-masad": [
   "ai-coding",
-  "anthropic"
+  "agents",
+  "ai-safety"
  ],
  "cognitive-revolution/2025-05-29-mechanistic-interpretability-philosophy-practice-progress-with-goodfir": [
-  "interpretability"
+  "interpretability",
+  "ai-for-science"
  ],
  "cognitive-revolution/2025-06-07-don-t-make-mirror-life-synthetic-biologist-kate-adamala-on-risks-respo": [
+  "ai-safety",
   "science"
  ],
  "cognitive-revolution/2025-06-10-a16z-on-protecting-little-tech-the-techno-optimist-ai-policy-agenda-wi": [
@@ -4045,9 +4050,7 @@
   "agents",
   "jobs-and-work"
  ],
- "cognitive-revolution/2026-03-11-bioinfohazards-jassi-pannu-on-controlling-dangerous-data-from-which-ai": [
-  "ai-safety"
- ],
+ "cognitive-revolution/2026-03-11-bioinfohazards-jassi-pannu-on-controlling-dangerous-data-from-which-ai": [],
  "cognitive-revolution/2026-03-16-ai-scouting-report-the-good-bad-weird-the-law-ai-certificate-program-b": [
   "ai-safety",
   "models-and-benchmarks",
@@ -4376,7 +4379,8 @@
   "jobs-and-work"
  ],
  "cognitive-revolution/2026-11-05-kyc-becomes-kya-sentinel-bio-s-joshua-monrad-on-dna-screening-uplift-s": [
-  "ai-for-science"
+  "ai-safety",
+  "policy-and-regulation"
  ],
  "cognitive-revolution/2026-11-07-ai-am-is-this-the-ai-we-want-alarming-acceleration-ai-election-bets-gp": [
   "ai-safety",
@@ -4710,9 +4714,11 @@
  "dwarkesh/2025-08-07-artificial-meat-is-harder-than-artificial-intelligence-lewis-bollard": [],
  "dwarkesh/2025-08-15-china-is-killing-the-us-on-energy-does-that-mean-they-ll-win-agi-casey": [
   "infrastructure-and-chips",
-  "us-china"
+  "us-china",
+  "xai"
  ],
  "dwarkesh/2025-08-21-evolution-designed-us-to-die-fast-we-can-change-that-jacob-kimmel": [
+  "ai-for-science",
   "science",
   "economics-and-crypto"
  ],
@@ -6811,7 +6817,6 @@
   "openai"
  ],
  "no-priors/2023-08-24-ai-powered-biological-software-with-jakob-uszkoreit-ceo-of-inceptive": [
-  "ai-for-science",
   "science",
   "machine-learning"
  ],
@@ -7381,6 +7386,7 @@
  ],
  "no-priors/2026-06-10-biohub-the-future-of-biology-is-open-source-with-co-founders-mark-zuck": [
   "ai-for-science",
+  "interpretability",
   "science",
   "meta"
  ],
@@ -7483,43 +7489,63 @@
   "ai-coding"
  ],
  "turing-post/2025-04-28-when-will-we-speak-without-language-barrier-a-conversation-with-mati-s": [
-  "generative-media"
+  "generative-media",
+  "open-weight-models"
  ],
  "turing-post/2025-04-30-when-will-we-solve-ai-hallucinations-a-conversation-with-sharon-zhou-c": [
-  "enterprise-adoption"
+  "agents",
+  "jobs-and-work"
  ],
  "turing-post/2025-05-02-when-will-we-stop-coding-a-conversation-with-amjad-masad-ceo-and-co-fo": [
-  "ai-coding"
- ],
- "turing-post/2025-05-19-when-will-we-give-ai-true-memory-a-conversation-with-edo-liberty-ceo-a": [
-  "consumer-ai",
-  "openai"
- ],
- "turing-post/2025-05-30-when-will-we-train-once-and-learn-forever-insights-from-dev-rishi-ceo": [
-  "training-and-rl",
+  "ai-coding",
+  "agents",
   "enterprise-adoption"
  ],
+ "turing-post/2025-05-19-when-will-we-give-ai-true-memory-a-conversation-with-edo-liberty-ceo-a": [
+  "context-engineering",
+  "agents",
+  "mlops-and-data"
+ ],
+ "turing-post/2025-05-30-when-will-we-train-once-and-learn-forever-insights-from-dev-rishi-ceo": [
+  "open-weight-models",
+  "ai-economics"
+ ],
  "turing-post/2025-06-19-why-ai-still-needs-us-a-conversation-with-olga-megorskaya-ceo-of-tolok": [
+  "agents",
   "models-and-benchmarks"
  ],
  "turing-post/2025-06-29-when-will-we-fully-trust-ai-to-lead-a-conversation-with-eric-boyd-cvp": [
+  "agents",
+  "ai-coding",
   "microsoft"
  ],
- "turing-post/2025-08-23-ai-changed-the-web-here-s-how-to-build-for-it-a-conversation-with-lind": [],
- "turing-post/2025-08-23-beyond-the-hype-what-silicon-valley-gets-wrong-about-rag-amr-awadallah": [],
- "turing-post/2025-08-23-how-to-make-ai-actually-do-things-alex-hancock-block-goose-mcp-steerin": [
+ "turing-post/2025-08-23-ai-changed-the-web-here-s-how-to-build-for-it-a-conversation-with-lind": [
+  "consumer-ai",
   "context-engineering"
  ],
+ "turing-post/2025-08-23-beyond-the-hype-what-silicon-valley-gets-wrong-about-rag-amr-awadallah": [
+  "ai-safety",
+  "consumer-ai",
+  "openai"
+ ],
+ "turing-post/2025-08-23-how-to-make-ai-actually-do-things-alex-hancock-block-goose-mcp-steerin": [
+  "context-engineering",
+  "agents"
+ ],
  "turing-post/2025-08-23-when-will-inference-feel-like-electricity-lin-qiao-co-founder-ceo-of-f": [
-  "infrastructure-and-chips",
+  "open-weight-models",
+  "agents",
   "meta"
  ],
  "turing-post/2025-09-06-what-is-the-future-of-coding-warp-s-vision": [
   "ai-coding",
-  "agents"
+  "ai-safety",
+  "software-engineering"
  ],
  "turing-post/2025-09-25-what-really-blocks-ai-progress-ulrik-hansen-from-encord-thinks-it-s": [
-  "physical-ai"
+  "physical-ai",
+  "consumer-ai",
+  "mlops-and-data"
  ],
  "turing-post/2025-12-04-can-we-control-ai-that-controls-itself-anneka-gupta-from-rubrik-on": [
   "ai-safety",
@@ -13688,5 +13714,281 @@
   "models-and-benchmarks",
   "agents",
   "ai-coding"
+ ],
+ "in-the-loop-ai/2026-09-02-the-chatgpt-breakout-was-way-worse-than-we-thought": [
+  "ai-safety",
+  "open-weight-models",
+  "hugging-face",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-09-04-this-week-in-ai-gpt-astra-openai-vs-cursor-the-truth-about-data-center": [
+  "ai-coding",
+  "ai-safety",
+  "generative-media",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-09-09-openai-s-gpt-6-astra-part-ii-is-this-thing-agi": [
+  "agents",
+  "models-and-benchmarks",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-09-11-this-week-in-ai-viral-doomer-tweet-apple-s-new-releases-ai-is-solving": [
+  "ai-safety",
+  "ai-for-science",
+  "openai",
+  "anthropic",
+  "apple"
+ ],
+ "in-the-loop-ai/2026-10-07-huge-update-what-s-happening-with-our-show-what-s-next": [
+  "agents",
+  "ai-economics",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-10-08-meta-muse-grok-bot-openai-dots-which-ai-agent-should-you-use": [
+  "agents",
+  "ai-coding",
+  "meta",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-10-09-inside-google-s-ai-slump-can-gemini-4-argon-fix-it": [
+  "ai-coding",
+  "talent-war",
+  "ai-safety",
+  "google"
+ ],
+ "in-the-loop-ai/2026-10-12-openai-s-unreleased-model-solved-math-is-biology-next": [
+  "ai-for-science",
+  "jobs-and-work",
+  "science",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-10-13-we-re-losing-control-of-ai-anthropic-bans-cruelty-openai-fires-safety": [
+  "ai-safety",
+  "ai-consciousness",
+  "models-and-benchmarks",
+  "anthropic",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-10-14-i-used-to-hate-meta-muse-wonder-changed-my-mind": [
+  "agents",
+  "consumer-ai",
+  "meta"
+ ],
+ "in-the-loop-ai/2026-10-16-chatgpt-just-caught-a-spy-stealing-from-openai": [
+  "ai-safety",
+  "consumer-ai",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-10-19-tesla-s-flying-roadster-is-really-about-spacex": [
+  "ai-safety",
+  "ai-coding",
+  "xai",
+  "anthropic",
+  "meta"
+ ],
+ "in-the-loop-ai/2026-10-20-why-anthropic-is-giving-away-20-of-its-equity-and-why-everyone-s-mad": [
+  "jobs-and-work",
+  "ai-coding",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-10-21-coreweave-s-crash-looks-like-2008-here-s-why-it-isn-t": [
+  "infrastructure-and-chips",
+  "ai-economics",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2026-10-22-ai-just-saved-spacex-record-14-6b-quarter-first-profit-and-a-tesla-mer": [
+  "infrastructure-and-chips",
+  "ai-economics",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-10-23-black-october-ai-agents-in-our-bank-accounts-and-the-php-hack": [
+  "ai-safety",
+  "open-weight-models",
+  "agents",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-10-26-claude-duet-is-here-anthropic-s-24-7-ai-agent-48-hour-test": [
+  "ai-economics",
+  "agents",
+  "infrastructure-and-chips",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-10-27-anthropic-s-ipo-is-not-what-it-looks-like-inside-the-s-1-and-the-80-bi": [
+  "ai-economics",
+  "infrastructure-and-chips",
+  "anthropic",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-10-28-three-billionaires-just-called-the-ai-top-elon-ken-griffin-chamath-and": [
+  "infrastructure-and-chips",
+  "ai-economics",
+  "xai",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-10-29-anthropic-got-hacked-again-how-ex-doge-researchers-got-into-its-slack": [
+  "ai-safety",
+  "policy-and-regulation",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-10-30-google-has-the-1-ai-model-but-the-stock-just-fell-12": [
+  "ai-economics",
+  "ai-safety",
+  "google",
+  "microsoft"
+ ],
+ "in-the-loop-ai/2026-11-02-is-ai-the-dot-com-bubble-again-1-trillion-gone-record-earnings-bull-vs": [
+  "ai-economics",
+  "infrastructure-and-chips",
+  "amazon",
+  "anthropic",
+  "google"
+ ],
+ "in-the-loop-ai/2026-11-03-anthropic-s-q3-the-profit-disappeared-the-895-billion-compute-bill-and": [
+  "ai-economics",
+  "infrastructure-and-chips",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-11-04-why-elon-is-rationing-grok-bot-anthropic-s-compute-and-the-60b-cursor": [
+  "ai-economics",
+  "agents",
+  "ai-coding",
+  "anthropic",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-11-05-america-voted-against-data-centers-what-the-midterms-mean-for-ai-and-w": [
+  "infrastructure-and-chips",
+  "ai-economics"
+ ],
+ "in-the-loop-ai/2026-11-06-ai-stocks-just-lost-2-trillion-here-s-why-the-market-is-wrong": [
+  "infrastructure-and-chips",
+  "ai-economics",
+  "nvidia",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-11-09-openai-needs-a-miracle-gpt-6-2-astra-and-a-1-25-trillion-bet": [
+  "consumer-ai",
+  "ai-economics",
+  "ai-coding",
+  "openai",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-11-10-did-jensen-huang-know-nvidia-s-ceo-and-an-alleged-chinese-spy": [
+  "us-china",
+  "infrastructure-and-chips",
+  "open-weight-models",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2026-11-11-anthropic-is-hiding-its-best-ai-fable-5-2-and-the-ipo": [
+  "ai-economics",
+  "ai-safety",
+  "anthropic",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-11-12-nvidia-prepares-to-oust-jensen-huang-what-a-second-affair-means-for-th": [
+  "infrastructure-and-chips",
+  "ai-economics",
+  "us-china",
+  "nvidia",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-11-13-ai-2027-was-too-late-the-forecasters-now-expect-a-superhuman-ai-resear": [
+  "jobs-and-work",
+  "models-and-benchmarks",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-11-16-nobody-can-replace-jensen-huang-what-nvidia-s-exit-means-for-ai-your-4": [
+  "us-china",
+  "infrastructure-and-chips",
+  "open-weight-models",
+  "nvidia",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-11-17-spacex-caught-starship-mid-air-why-the-first-ship-catch-matters-for-ai": [
+  "infrastructure-and-chips",
+  "ai-economics",
+  "physics-and-space",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-11-17-was-ai-behind-the-critical-infrastructure-outages": [
+  "open-weight-models",
+  "ai-safety",
+  "us-china",
+  "deepseek"
+ ],
+ "in-the-loop-ai/2026-11-19-everything-you-need-to-know-about-the-anthropic-ipo-83-a-share-a-1-5-t": [
+  "infrastructure-and-chips",
+  "ai-safety",
+  "ai-coding",
+  "anthropic",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2026-11-20-openai-tried-to-ruin-anthropic-s-ipo-and-google-took-its-spot-gpt-6-2": [
+  "infrastructure-and-chips",
+  "ai-safety",
+  "open-weight-models",
+  "anthropic",
+  "google",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2026-11-23-what-the-biggest-investors-in-ai-are-doing-right-now-gavin-baker-druck": [
+  "infrastructure-and-chips",
+  "ai-economics",
+  "us-china",
+  "nvidia",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-11-24-jensen-huang-is-back-how-one-ceo-added-3-trillion-to-the-market-and-wh": [
+  "infrastructure-and-chips",
+  "open-weight-models",
+  "us-china",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2026-11-25-ai-just-solved-something-no-human-can-understand-claude-the-riemann-hy": [
+  "ai-coding",
+  "ai-for-science",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-11-26-5-things-to-be-thankful-for-in-ai-jensen-s-return-open-source-google-s": [
+  "infrastructure-and-chips",
+  "open-weight-models",
+  "ai-safety",
+  "nvidia",
+  "anthropic",
+  "google"
+ ],
+ "in-the-loop-ai/2026-11-27-the-rise-and-fall-of-leopold-aschenbrenner-how-ai-s-best-trader-lost-3": [
+  "infrastructure-and-chips",
+  "ai-economics",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2026-11-30-elon-musk-s-biggest-bet-why-spacex-and-tesla-together-are-the-most-com": [
+  "infrastructure-and-chips",
+  "ai-coding",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-12-01-ai-found-a-crack-in-quantum-proof-encryption-what-the-anthropic-rumor": [
+  "ai-safety",
+  "models-and-benchmarks",
+  "physics-and-space",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-12-02-i-was-wrong-about-google-how-gemini-neon-tpus-and-sergey-brin-put-goog": [
+  "ai-safety",
+  "infrastructure-and-chips",
+  "google",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-12-03-why-jeff-bezos-gave-his-ai-away-for-free-amazon-s-ergo-nvidia-s-nemotr": [
+  "infrastructure-and-chips",
+  "open-weight-models",
+  "amazon",
+  "anthropic",
+  "google"
+ ],
+ "in-the-loop-ai/2026-12-04-8-rival-tech-giants-just-issued-the-same-warning-post-quantum-encrypti": [
+  "ai-safety",
+  "infrastructure-and-chips",
+  "policy-and-regulation",
+  "anthropic"
  ]
 }
