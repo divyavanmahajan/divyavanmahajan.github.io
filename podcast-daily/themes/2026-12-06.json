@@ -1,18 +1,28 @@
 {
  "date": "2026-12-06",
- "episodeCount": 1,
- "headline": "Latent Space previewed NeurIPS 2026 with the alphaXiv team's list of the top 100 AI papers of the year, led by Recursive Language Models and their influence on agent harness design.",
+ "episodeCount": 4,
+ "headline": "Sunday's shows looked at where model research and model products are heading: Latent Space previewed NeurIPS 2026 with alphaXiv's top 100 papers, Turing Post reviewed three new JEPA world-model papers, and TypeSafe AI's Diogo Almeida made the case for non-text 'System 1' models.",
  "themes": [
   {
-   "title": "Papers that shaped harnesses",
-   "body": "alphaXiv co-founder Daniel tells swyx and Vibhu the Recursive Language Models paper was by far the most influential for harness design this year and shows a way to scale test-time compute; Prime Intellect's Prime Agent was described as heavily influenced by it. Rehan picks fine-tuning with sampling, and Lino picks LeJEPA for its derivation.",
+   "title": "Research picks before NeurIPS",
+   "body": "The alphaXiv team tells Latent Space its top 100 list started from platform readership and was filtered with researchers. Daniel argues the Recursive Language Models paper changed how people think about agent harnesses and shows a way to scale test-time compute. Rehan picks fine-tuning with sampling and Lino picks LeJEPA; Rehan says self-distillation was hyped as a silver bullet for continual learning.",
    "eps": ["latent-space/2026-12-06"]
   },
   {
-   "title": "Filtering a paper deluge",
-   "body": "swyx says papers are up 16.7x over ten years, and the alphaXiv team cites about forty thousand arXiv papers in October alone. They built the list from readership on their platform, filtered with input from respected researchers. Lino adds that running auto research on JPEG XL gave five to ten percent encoding speedups he is submitting upstream.",
-   "eps": ["latent-space/2026-12-06"]
+   "title": "JEPA world models grow up",
+   "body": "Ksenia Se reviews three JEPA papers. H-JEPA stacks planning levels and, on a visual ant maze, raised success from about 18% to 73% with less planning compute. DeepJEPA spends extra prediction passes around object contact, and RoboJEPA, trained on 12 robot embodiments with predictors up to 8 billion parameters, shows imagination error falling predictably with compute. LeJEPA also appears among alphaXiv's favourites.",
+   "eps": ["turing-post/2026-12-06", "latent-space/2026-12-06"]
+  },
+  {
+   "title": "Models whose consumer is code",
+   "body": "In a Latent Space crosspost on The Cognitive Revolution, TypeSafe AI CEO Diogo Almeida describes Jev as a System 1 model that returns typed, calibrated decisions for programs rather than text. He says it is optimized for intelligence per dollar, passed a trillion tokens a day, and is trained with RLCD for reliability. He argues AI should behave like infrastructure, not an assistant persona.",
+   "eps": ["cognitive-revolution/2026-12-06"]
+  },
+  {
+   "title": "Practical habits for AI users",
+   "body": "In a weekend episode NLW gives 15 suggestions: retry use cases that used to fail, act as director and editor of AI work, move work into Claude Code or Codex, adopt Claude's monothread projects, and ask models to audit the context they hold about you. He says Gemini 4 Neon is taking budget share on OpenRouter and that Claude's Duet drafts many of his emails.",
+   "eps": ["aidb/2026-12-06"]
   }
  ],
- "whyItMatters": "With research output this large, teams that track agent design need curated sources, and harness ideas such as recursive language models are moving from papers into products quickly."
+ "whyItMatters": "Agent harness design, cheap decision models and world models for robots are all moving from research into products, so architects should plan for a mixed model stack and revisit use cases that failed with earlier models."
 }
