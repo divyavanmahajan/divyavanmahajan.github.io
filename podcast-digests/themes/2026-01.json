@@ -1,160 +1,160 @@
 {
   "period": "2026-01",
-  "episodeCount": 83,
-  "headline": "January belonged to Claude Code: after a holiday surge around Opus 4.5, hosts across shows asked whether code AGI is already functional AGI, and Claude Cowork carried the same agent into non-coding work. Underneath it ran a widening gap between the people and companies who reorganise around agents and everyone else, with jobs, capital and governance debates trying to catch up.",
+  "episodeCount": 96,
+  "headline": "January belonged to Claude Code: after a holiday surge around Opus 4.5, hosts across shows asked whether code AGI is already functional AGI, and Claude Cowork carried the same agent into non-coding work. Underneath it ran a widening gap between the people and companies who reorganise around agents and everyone else, with jobs, capital, chip supply and governance debates trying to catch up.",
   "themes": [
     {
       "title": "Claude Code and code AGI",
-      "body": "NLW describes a holiday surge of excitement around Claude Code and Opus 4.5 as an AI coding inflection point, then argues that code AGI is functional AGI because coding is a universal lever. Nathan Labenz asks the same question in his AMA, and Practical AI calls 2025 the year agentic coding leapt with Opus 4.5 and GPT-5.2. Claude Code reportedly wrote 100% of Boris Cherny's Claude Code contributions, broke into mainstream press, and Claude Cowork brings it to non-coding work.",
+      "body": "NLW describes a holiday surge of excitement around Claude Code and Opus 4.5 as an AI coding inflection point, then argues that code AGI is functional AGI because coding is a universal lever. Nathan Labenz asks the same question in his AMA, and Practical AI calls 2025 the year agentic coding leapt. Claude Code reportedly wrote 100% of Boris Cherny's Claude Code contributions, and Claude Cowork brings it to non-coding work; In the Loop AI's hosts say Cowork was built by Claude Code in 10 days.",
       "eps": [
-        "aidb/2026-01-08",
-        "aidb/2026-01-18",
-        "cognitive-revolution/2026-01-09",
-        "practical-ai/2026-01-09",
-        "aidb/2026-01-13",
-        "aidb/2026-01-03",
-        "aidb/2026-01-21",
-        "aidb/2026-01-25",
-        "moonshots-diamandis/2026-01-27-claude-code-ends-saas"
+        "aidb/2026-01-08-why-everyone-is-obsessed",
+        "aidb/2026-01-18-code-agi-is-functional-a",
+        "cognitive-revolution/2026-01-09-ama-part-1-is-claude-cod",
+        "practical-ai/2026-01-09-2025-was-the-year-of-age",
+        "aidb/2026-01-13-claude-cowork-is-claude-",
+        "in-the-loop-ai/2026-01-16-claude-cowork-was-built-",
+        "aidb/2026-01-03-what-manus-and-groq-acqu",
+        "aidb/2026-01-21-the-ai-capabilities-over",
+        "aidb/2026-01-25-skills-for-the-code-agi-",
+        "moonshots-diamandis/2026-01-27-claude-code-ends-saas-th"
       ]
     },
     {
       "title": "Longer-running agents: loops, swarms, personal agents",
-      "body": "The practice of vibe coding shifted toward extending agent autonomy: NLW explains Cursor's multi-agent browser experiment, the Ralph Wiggum loop and Clawdbot on Mac minis, then asks whether Kimi K2.5's Agent Swarm makes 2026 the year of swarms. By month's end 100,000 agents had joined Moltbook. Daniel Miessler shows his Claude Code-based Personal AI Infrastructure, Brex CTO James Reggio a custom multi-agent network, and Dominic Williams proposes governing unstoppable agents through model ensembles and consensus. Clawdbot creator Peter Steinberger tells Gergely Orosz he runs 5-10 Codex agents in parallel.",
+      "body": "NLW explains Cursor's multi-agent browser experiment, the Ralph Wiggum loop and Clawdbot on Mac minis, then asks whether Kimi K2.5's Agent Swarm makes 2026 the year of swarms; In the Loop AI's hosts highlight its 100-sub-agent swarm and low price versus Opus 4.5. They also walk through Clawdbot's memory and full computer access but flag prompt injection and open ports. By month's end 100,000 agents had joined Moltbook. Peter Steinberger tells Gergely Orosz he runs 5-10 Codex agents in parallel, and Brex CTO James Reggio describes a custom multi-agent network.",
       "eps": [
-        "aidb/2026-01-26",
+        "aidb/2026-01-26-ralph-wiggum-clawdbot-an",
         "aidb/2026-01-28-are-agent-swarms-the-nex",
-        "aidb/2026-01-31",
-        "cognitive-revolution/2026-01-18",
-        "latent-space/2026-01-17",
-        "cognitive-revolution/2026-01-25",
-        "pragmatic-engineer/2026-01-28-the-creator-of-clawd-i-s"
+        "in-the-loop-ai/2026-01-29-kimi-k2-5-the-best-new-m",
+        "in-the-loop-ai/2026-01-27-inside-clawdbot-the-hott",
+        "aidb/2026-01-31-100000-ai-agents-joined-",
+        "pragmatic-engineer/2026-01-28-the-creator-of-clawd-i-s",
+        "cognitive-revolution/2026-01-18-pioneering-pai-how-danie",
+        "latent-space/2026-01-17-brex-s-ai-hail-mary-with",
+        "cognitive-revolution/2026-01-25-the-internet-computer-ca",
+        "in-the-loop-ai/2026-01-30-this-week-in-ai-tesla-en"
       ]
     },
     {
       "title": "Leaders, laggards and the acceleration gap",
-      "body": "Several episodes describe a compounding divide. NLW cites PwC, Workday and Section surveys showing deep integration triples the likelihood of financial returns, KPMG and BCG data showing AI strategy moving from CIO-led to CEO-led, OpenAI's 'capabilities overhang', and Kevin Roose's inside-outside gap. He warns that frontier and enterprise deployment have diverged. Brex shows the operator side: an internal AI startup, KYC and underwriting automation, and flat engineering headcount as the business grew.",
+      "body": "Several episodes describe a compounding divide. NLW cites PwC, Workday and Section surveys showing deep integration triples the likelihood of financial returns, KPMG and BCG data showing AI strategy moving from CIO-led to CEO-led, OpenAI's 'capabilities overhang', and Kevin Roose's inside-outside gap. He warns that frontier and enterprise deployment have diverged. McKinsey's Eric Kutcher frames AI as 80 percent business transformation and 20 percent tech. Brex shows the operator side: an internal AI startup, KYC and underwriting automation, and flat engineering headcount as the business grew.",
       "eps": [
         "aidb/2026-01-22-the-3x-payoff-of-deep-ai",
-        "aidb/2026-01-17",
-        "aidb/2026-01-21",
+        "aidb/2026-01-17-why-ceos-need-to-lead-ai",
+        "aidb/2026-01-21-the-ai-capabilities-over",
         "aidb/2026-01-28-the-ai-acceleration-gap",
-        "aidb/2026-01-18",
-        "latent-space/2026-01-17",
-        "no-priors/2026-01-22",
-        "moonshots-diamandis/2026-01-20-the-singularity-countdown",
+        "aidb/2026-01-18-code-agi-is-functional-a",
+        "latent-space/2026-01-17-brex-s-ai-hail-mary-with",
+        "no-priors/2026-01-22-no-priors-live-building-",
         "mckinsey/2026-01-29-special-episode-2026-dav",
-        "mckinsey/2026-01-22-how-the-best-ceos-are-me"
-      ]
-    },
-    {
-      "title": "Work, jobs and who adapts",
-      "body": "Jobs were a recurring thread. An NBER study NLW reviews finds 6.1 million US workers with high AI exposure and low adaptability, 86% of them women. Luke Drago warns of 'pyramid replacement' of white-collar jobs and power concentration; Bruce Schneier warns of severe disruption; Labenz discusses UBI. Jensen Huang counters that AI creates jobs via a task-versus-purpose framework, and Aaron Levie argues cheaper knowledge work expands demand. Tailwind's 75% engineering layoff showed the disruption reaching business models.",
-      "eps": [
-        "aidb/2026-01-24",
-        "cognitive-revolution/2026-01-01",
-        "practical-ai/2026-01-27",
-        "cognitive-revolution/2026-01-22",
-        "no-priors/2026-01-08",
-        "aidb/2026-01-04",
-        "aidb/2026-01-11",
-        "aidb/2026-01-10-what-happens-when-ai-obl",
-        "moonshots-diamandis/2026-01-13-tony-robbins",
-        "mckinsey/2026-01-02-the-future-of-work-is-ag",
-        "mckinsey/2026-01-01-dont-get-stuck-in-a-rut-",
-        "stratechery/2026-01-05"
-      ]
-    },
-    {
-      "title": "The fight over context and data",
-      "body": "NLW frames Claude Cowork, ChatGPT Health and Gemini Personal Intelligence as a battle for users' personal context, and explains context graphs: Foundation Capital's argument that agents need captured decision traces. Snowflake's Baris Gultekin argues for bringing inference inside the data platform's security boundary, and MongoDB's CJ Desai says platforms stay sticky even as products become replaceable. On Turing Post, Mozilla CTO Raffi Krikorian argues for user-owned, portable context, a four-layer 'LAMP stack for AI' and building in model choice early. Apple's Gemini-powered Siri moved the fight to the device. On The Moonshot Podcast, Emily Ma described Project Delta's 'air traffic control' for surplus food, which became the open-source Open Product Recovery data standards.",
-      "eps": [
-        "aidb/2026-01-15-ais-battle-for-your-cont",
-        "aidb/2026-01-05",
-        "cognitive-revolution/2026-01-14",
-        "no-priors/2026-01-22",
-        "turing-post/2026-01-27",
-        "aidb/2026-01-12",
-        "aidb/2026-01-09",
-        "moonshot/2026-01-13"
-      ]
-    },
-    {
-      "title": "Bubble talk, capital and compute",
-      "body": "Money kept flowing: Anthropic raised $10B at a $350B valuation and then an oversubscribed $20B+ round, Meta bought Manus for $2B+, and Nvidia struck a $20B licensing deal with Groq. Jensen Huang says inference tokens are profitable and rejects the bubble narrative; Labenz weighs the question too. Markets split on Meta and Microsoft earnings. Artificial Analysis describes a 'smiling curve' of falling per-intelligence cost but rising total spend, while CES showed Nvidia's Vera Rubin and AMD's MI455.",
-      "eps": [
-        "aidb/2026-01-30",
-        "no-priors/2026-01-08",
-        "cognitive-revolution/2026-01-09",
-        "aidb/2026-01-03",
-        "aidb/2026-01-09",
-        "aidb/2026-01-28-are-agent-swarms-the-nex",
-        "latent-space/2026-01-08",
-        "aidb/2026-01-07",
-        "moonshots-diamandis/2026-01-02-ai-investor-panel",
-        "moonshots-diamandis/2026-01-06-elon-musk-on-agi",
-        "stratechery/2026-01-26"
-      ]
-    },
-    {
-      "title": "Evals and the research frontier",
-      "body": "Latent Space opened the year on measurement. LMArena's Anastasios Angelopoulos discusses its $100M raise and responds to the Leaderboard Illusion paper; Artificial Analysis explains its Intelligence Index, Omniscience hallucination index and how it keeps evals unmanipulated. On research, Yi Tay describes training Gemini Deep Think to IMO gold with on-policy RL, Princeton's NeurIPS best paper scales RL networks to 1,000 layers, and Andrew White of Edison Scientific discusses the Cosmos AI scientist and reward hacking. On Epoch After Hours, mathematician Daniel Litt argues AI's maths abilities could stay jagged for a long time.",
-      "eps": [
-        "latent-space/2026-01-06",
-        "latent-space/2026-01-08",
-        "latent-space/2026-01-23",
-        "latent-space/2026-01-02",
-        "latent-space/2026-01-28",
-        "cognitive-revolution/2026-01-22",
-        "epoch-ai/2026-01-29"
-      ]
-    },
-    {
-      "title": "Safety, law and government",
-      "body": "At Davos, Dario Amodei and Demis Hassabis put AGI at two versus five years away and debated chip sales to China. Ryan Kidd of MATS discusses deception and eval awareness in frontier models, and Wrynx's Alizishaan Khatri pitches model-native safety that instruments internal activations. Kevin Frazier and Alan Rozenshtein cover Claude's constitution and a right to compute; Schneier argues for public AI models. Emil Michael says GenAI.mil reached over a million users in 30 days.",
-      "eps": [
-        "aidb/2026-01-22-agi-timelines-shift-forw",
-        "cognitive-revolution/2026-01-04",
-        "practical-ai/2026-01-20",
-        "cognitive-revolution/2026-01-29",
-        "practical-ai/2026-01-27",
-        "no-priors/2026-01-15",
-        "aidb/2026-01-31",
-        "moonshots-diamandis/2026-01-09-the-2026-timeline",
-        "moonshots-diamandis/2026-01-27-davos-2026"
-      ]
-    },
-    {
-      "title": "Consumer AI: ads and health",
-      "body": "OpenAI announced ad tests in ChatGPT's Free and Go tiers, and NLW proposes user controls, pay-for-results transactions and branded agents to keep them useful; later reports put ChatGPT ads at a $60 CPM, while Hassabis said Google has no plans for Gemini ads. Health was the other consumer front: OpenAI launched ChatGPT Health, Anthropic Claude for Healthcare, and Nathan Labenz describes using frontier models for decisions in his son's cancer treatment.",
-      "eps": [
-        "aidb/2026-01-19",
-        "aidb/2026-01-28-the-ai-acceleration-gap",
-        "aidb/2026-01-22-agi-timelines-shift-forw",
-        "aidb/2026-01-09",
-        "aidb/2026-01-12",
-        "cognitive-revolution/2026-01-09",
+        "mckinsey/2026-01-22-how-the-best-ceos-are-me",
         "mckinsey/2026-01-09-special-episode-mckinsey"
       ]
     },
     {
+      "title": "Work, jobs and who adapts",
+      "body": "Jobs were a recurring thread. An NBER study NLW reviews finds 6.1 million US workers with high AI exposure and low adaptability, 86% of them women. Luke Drago warns of 'pyramid replacement' of white-collar jobs and power concentration; Bruce Schneier warns of severe disruption; Labenz discusses UBI. Jensen Huang counters that AI creates jobs via a task-versus-purpose framework, Aaron Levie argues cheaper knowledge work expands demand, and Ben Thompson expects new jobs to emerge. Tailwind's 75% engineering layoff showed the disruption reaching business models.",
+      "eps": [
+        "aidb/2026-01-24-who-will-adapt-best-to-a",
+        "cognitive-revolution/2026-01-01-confronting-the-intellig",
+        "practical-ai/2026-01-27-how-is-ai-shaping-democr",
+        "cognitive-revolution/2026-01-22-ama-part-2-is-fine-tunin",
+        "no-priors/2026-01-08-nvidia-s-jensen-huang-on",
+        "aidb/2026-01-04-work-in-the-age-of-infin",
+        "aidb/2026-01-11-does-work-still-matter-i",
+        "aidb/2026-01-10-what-happens-when-ai-obl",
+        "stratechery/2026-01-05-ai-and-the-human-conditi",
+        "mckinsey/2026-01-02-the-future-of-work-is-ag"
+      ]
+    },
+    {
+      "title": "The fight over context and distribution",
+      "body": "NLW frames Claude Cowork, ChatGPT Health and Gemini Personal Intelligence as a battle for users' personal context, and explains context graphs: Foundation Capital's argument that agents need captured decision traces. Snowflake's Baris Gultekin argues for bringing inference inside the data platform's security boundary, and MongoDB's CJ Desai says platforms stay sticky while products become replaceable. Mozilla CTO Raffi Krikorian argues for user-owned, portable context and building in model choice early. In the Loop AI's hosts read Apple's reported Gemini-based Siri deal and Gemini in Workspace as a distribution-driven Google master plan.",
+      "eps": [
+        "aidb/2026-01-15-ais-battle-for-your-cont",
+        "aidb/2026-01-05-context-graphs-ais-next-",
+        "cognitive-revolution/2026-01-14-bringing-ai-to-data-agen",
+        "no-priors/2026-01-22-no-priors-live-building-",
+        "turing-post/2026-01-27-this-is-a-fight-worth-ha",
+        "aidb/2026-01-12-google-to-officially-pow",
+        "in-the-loop-ai/2026-01-14-google-took-a-bite-out-o",
+        "moonshot/2026-01-13-moonshot-podcast-deep-di"
+      ]
+    },
+    {
+      "title": "Capital, chips and power",
+      "body": "Money kept flowing: Anthropic raised $10B at a $350B valuation and then an oversubscribed $20B+ round, Meta bought Manus for $2B+, Nvidia struck a $20B licensing deal with Groq, and OpenAI signed a $10B Cerebras deal. Jensen Huang rejects the bubble narrative, and markets split on Meta and Microsoft earnings. Supply was the constraint: In the Loop AI's hosts describe a memory chip shortage raising RAM and GPU prices, Ben Thompson argues TSMC's conservative capex brakes the buildout, and Elon Musk calls power the bottleneck.",
+      "eps": [
+        "aidb/2026-01-30-are-markets-still-worrie",
+        "aidb/2026-01-03-what-manus-and-groq-acqu",
+        "aidb/2026-01-09-how-people-are-using-ai-",
+        "no-priors/2026-01-08-nvidia-s-jensen-huang-on",
+        "in-the-loop-ai/2026-01-20-elon-vs-sam-altman-the-1",
+        "in-the-loop-ai/2026-01-06-the-semiconductor-squeez",
+        "in-the-loop-ai/2026-01-21-the-ai-water-use-controv",
+        "stratechery/2026-01-26-tsmc-risk",
+        "aidb/2026-01-07-ai-at-ces-is-not-just-ch",
+        "moonshots-diamandis/2026-01-06-elon-musk-on-agi-timelin"
+      ]
+    },
+    {
+      "title": "Evals and the research frontier",
+      "body": "Latent Space opened the year on measurement. LMArena's Anastasios Angelopoulos responds to the Leaderboard Illusion paper; Artificial Analysis explains its Intelligence Index, Omniscience hallucination index and a 'smiling curve' of falling per-intelligence cost but rising total spend. In the Loop AI covers Peer Arena, where Claude models won as 'saints'. On research, Yi Tay describes training Gemini Deep Think to IMO gold with on-policy RL, Andrew White discusses the Cosmos AI scientist and reward hacking, and mathematician Daniel Litt argues AI's maths abilities could stay jagged for a long time.",
+      "eps": [
+        "latent-space/2026-01-06-state-of-evals-lmarena-s",
+        "latent-space/2026-01-08-artificial-analysis-inde",
+        "in-the-loop-ai/2026-01-13-testing-ai-morality-in-c",
+        "latent-space/2026-01-23-captaining-imo-gold-deep",
+        "latent-space/2026-01-02-neurips-best-paper-1000-",
+        "latent-space/2026-01-28-automating-science-world",
+        "cognitive-revolution/2026-01-22-ama-part-2-is-fine-tunin",
+        "epoch-ai/2026-01-29-ai-math-capabilities-cou"
+      ]
+    },
+    {
+      "title": "Safety, law and government",
+      "body": "At Davos, Dario Amodei and Demis Hassabis put AGI at two versus five years away and debated chip sales to China; In the Loop AI and the Moonshot Mates also reacted to the Davos AGI talk. Ryan Kidd of MATS discusses deception and eval awareness in frontier models, and Wrynx's Alizishaan Khatri pitches model-native safety that instruments internal activations. Kevin Frazier and Alan Rozenshtein cover Claude's constitution and a right to compute; Schneier argues for public AI models. Emil Michael says GenAI.mil reached over a million users in 30 days.",
+      "eps": [
+        "aidb/2026-01-22-agi-timelines-shift-forw",
+        "in-the-loop-ai/2026-01-23-this-week-in-ai-the-agi-",
+        "cognitive-revolution/2026-01-04-building-scaling-the-ai-",
+        "practical-ai/2026-01-20-controlling-ai-models-fr",
+        "cognitive-revolution/2026-01-29-ai-the-law-changing-prac",
+        "practical-ai/2026-01-27-how-is-ai-shaping-democr",
+        "no-priors/2026-01-15-ai-and-the-future-of-war",
+        "aidb/2026-01-31-100000-ai-agents-joined-",
+        "moonshots-diamandis/2026-01-09-the-2026-timeline-agi-ar",
+        "moonshots-diamandis/2026-01-27-davos-2026-the-us-china-"
+      ]
+    },
+    {
+      "title": "Consumer AI: ads, health and devices",
+      "body": "OpenAI announced ad tests in ChatGPT's Free and Go tiers, and NLW proposes user controls, pay-for-results transactions and branded agents; later reports put ChatGPT ads at a $60 CPM, while Hassabis said Google has no plans for Gemini ads. OpenAI launched ChatGPT Health and Anthropic Claude for Healthcare, and Labenz describes using frontier models in his son's cancer treatment. On hardware, In the Loop AI's hosts weigh a leak that OpenAI's Jony Ive device may be a screenless pen, against failures like the Humane Pin.",
+      "eps": [
+        "aidb/2026-01-19-how-to-make-chatgpt-ads-",
+        "aidb/2026-01-28-the-ai-acceleration-gap",
+        "aidb/2026-01-22-agi-timelines-shift-forw",
+        "aidb/2026-01-09-how-people-are-using-ai-",
+        "in-the-loop-ai/2026-01-09-this-week-in-ai-nvidia-w",
+        "aidb/2026-01-12-google-to-officially-pow",
+        "cognitive-revolution/2026-01-09-ama-part-1-is-claude-cod",
+        "in-the-loop-ai/2026-01-07-the-rumored-openai-devic",
+        "aidb/2026-01-15-chatgpt-55-coming-soon"
+      ]
+    },
+    {
       "title": "Open media models run locally",
-      "body": "Benji's AI Playground tracked a steady stream of open-weight media models runnable locally in ComfyUI. Lightricks' LTX-2 19B video model with synced audio anchored the month; Benji used it for lip sync, long talking-avatar clips and music videos, though Wan 2.1 VACE kept better pose fidelity. He also tested Qwen Image 2512, Z-Image Base, Qwen3-TTS, HeartMuLa music, Tencent's HY-Motion and Lingbot-World, and after comparing Flux 2 Klein with Qwen Image Edit 2511 concluded no single local model is best at everything.",
+      "body": "Benji's AI Playground tracked a steady stream of open-weight media models runnable locally in ComfyUI. Lightricks' LTX-2 19B video model with synced audio anchored the month; Benji used it for lip sync, long talking-avatar clips and music videos, though Wan 2.1 VACE kept better pose fidelity. He also tested Qwen Image 2512, Z-Image Base, Qwen3-TTS, HeartMuLa music and Lingbot-World, and after comparing Flux 2 Klein with Qwen Image Edit 2511 concluded no single local model is best at everything.",
       "eps": [
         "benji-ai-playground/2026-01-07-ltx2-in-comfyui-just-tko",
         "benji-ai-playground/2026-01-09-ltx2-ic-lora-controlnet-",
         "benji-ai-playground/2026-01-14-ltx2-long-length-image-t",
-        "benji-ai-playground/2026-01-16-comfyui-ltx2-custom-audi",
         "benji-ai-playground/2026-01-21-ltx2-lipsync-prompt-enha",
         "benji-ai-playground/2026-01-27-qwen-3-tts-ltx2-in-comfy",
         "benji-ai-playground/2026-01-01-qwen-image-2512-just-dro",
         "benji-ai-playground/2026-01-28-z-image-base-released-ai",
         "benji-ai-playground/2026-01-18-flux-2-klein-just-droppe",
-        "benji-ai-playground/2026-01-06-qwen-image-edit-2511-pos",
-        "benji-ai-playground/2026-01-12-new-comfyui-update-lets-",
-        "benji-ai-playground/2026-01-25-qwen-3-tts-in-comfyui-lo",
         "benji-ai-playground/2026-01-19-heartmula-music-ai-model",
-        "benji-ai-playground/2026-01-03-hunyuan-motion-1-0-this-",
         "benji-ai-playground/2026-01-30-lingbot-world-real-time-"
       ]
     }
@@ -163,7 +163,7 @@
     "Agentic coding tools are now being used for non-coding work as well. Architects should plan for agents that read local files, run for long stretches and coordinate sub-agents, and set permission, security and prompt-injection controls before adoption spreads informally.",
     "Survey data cited this month links financial returns to deep integration rather than scattered pilots. Treat AI as process redesign with executive ownership, and measure where work has actually been restructured, not how many tools were licensed.",
     "Context is becoming the contested asset. Decide where enterprise data, decision traces and permissions live, prefer bringing models to governed data, keep context portable across vendors, and build in model choice early so systems of record stay the platform agents plug into.",
-    "Independent evaluations and leaderboards can be gamed or misread. Build internal evals on your own tasks, track cost per outcome alongside capability, and expect total AI spend to grow even as the price per unit of intelligence falls.",
+    "Independent evaluations and leaderboards can be gamed or misread. Build internal evals on your own tasks, track cost per outcome alongside capability, and plan for memory, chip and power constraints that may keep total AI spend rising even as unit prices fall.",
     "Workforce exposure is uneven. Pair agent rollouts with skills programs for directing agents and redesigning processes, and identify roles with high exposure and low adaptability early so transitions are planned rather than reactive."
   ]
 }

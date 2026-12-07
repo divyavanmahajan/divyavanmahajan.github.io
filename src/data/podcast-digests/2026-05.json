@@ -4,11 +4,12 @@
  "end": "2026-05-31",
  "inProgress": false,
  "generated": "2026-12-07",
- "episodeCount": 92,
+ "episodeCount": 106,
  "counts": {
   "aidb": 27,
   "cognitive-revolution": 8,
   "moonshots-diamandis": 8,
+  "in-the-loop-ai": 15,
   "lex-fridman": 2,
   "turing-post": 3,
   "benji-ai-playground": 10,
@@ -20,55 +21,61 @@
   "pragmatic-engineer": 3,
   "stratechery": 3,
   "dwarkesh": 3,
-  "in-the-loop-ai": 1,
   "epoch-ai": 1
  },
- "headline": "May was dominated by compute scarcity: Anthropic ended subsidised third-party harness usage, signed for xAI's Colossus 1 through SpaceX and posted its first profitable quarter, while inference providers described a severe GPU crunch. Underneath it, agents moved into the background and into the enterprise, which made agent security, harness design and human oversight the practical questions of the month.",
+ "headline": "May was dominated by compute scarcity: Anthropic ended subsidised third-party harness usage, signed for xAI's Colossus 1 through SpaceX and posted its first profitable quarter, while Cerebras and SpaceX IPOs put the infrastructure build-out in front of public markets. Underneath it, agents moved into the background and into the enterprise, which made agent security, harness design and human oversight the practical questions of the month.",
  "themes": [
   {
    "title": "Compute scarcity ends token subsidies",
-   "body": "NLW reads Anthropic's decision to bill programmatic and third-party harness usage at API rates as the end of token subsidies amid compute scarcity, then rebuts an early summer slowdown panic by arguing demand still outstrips supply. Anthropic secured full use of xAI's Colossus 1 through SpaceX. Baseten's Tuhin Srivastava describes a severe GPU crunch and longer contracts, Cerebras's Andrew Feldman recounts a $20B+ OpenAI deal signed in about four weeks, and Daytona and Railway both point to compute shortages. Anton Leicht's essay 'Cut Off' warned scarcity will split users into AI haves and have-nots.",
+   "body": "NLW reads Anthropic's decision to bill programmatic and third-party harness usage at API rates as the end of token subsidies amid compute scarcity, then rebuts an early summer slowdown panic by arguing demand still outstrips supply. Anthropic took over xAI's Colossus 1 through SpaceX, a deal Josh Kale and Ejaaz Ahamadeen size at $5 billion alongside a $200 billion Google compute commitment. Baseten's Tuhin Srivastava describes a severe GPU crunch and longer contracts, Daytona and Railway point to shortages, and Anton Leicht warns scarcity will split users into haves and have-nots.",
    "eps": [
     "aidb/2026-05-14-rip-golden-age-of-agent-experimentation-2026-2026",
     "aidb/2026-05-27-the-annual-ai-slowdown-panic-is-here",
     "aidb/2026-05-07-surprise-elon-anthropic-team-up-reshapes-the-ai-race",
-    "aidb/2026-05-21-anthropic-just-reset-ai-expectations",
     "aidb/2026-05-17-ai-inequality",
     "no-priors/2026-05-01-baseten-ceo-tuhin-srivastava-on-the-ai-inference-crunch-custom-models",
-    "no-priors/2026-05-21-the-story-behind-cerebras-63-billion-ipo-with-founder-and-ceo-andrew-f",
     "latent-space/2026-05-21-giving-agents-computers-ivan-burazin-daytona",
     "latent-space/2026-05-20-railway-the-agent-native-cloud-jake-cooper",
-    "moonshots-diamandis/2026-05-04-google-invests-40b-into-anthropic-gpt-5-5-drops-and-google-cloud-domin",
     "moonshots-diamandis/2026-05-16-anthropic-partners-with-spacex-ai-leopolds-5-5b-bet-and-the-singularit",
-    "moonshots-diamandis/2026-05-23-spacex-75b-historic-ipo-gpt-5-5-outperforms-polymarket-and-ai-solves-8",
-    "stratechery/2026-05-27-the-spacex-ipo-and-data-centers-in-space",
-    "stratechery/2026-05-11-the-inference-shift",
-    "stratechery/2026-05-05-amazons-durability"
+    "in-the-loop-ai/2026-05-08-this-week-in-ai-anthropic-spacexai-deal-elon-vs-openai-trial",
+    "in-the-loop-ai/2026-05-22-roundup-anthropic-pays-elon-45b-spacex-files-1-75t-ipo-claude-mythos-h"
    ]
   },
   {
    "title": "Background agents and better harnesses",
-   "body": "Coding agents moved into the background. Cognition's Walden Yan and Cole Murray trace cloud agents' rise since late 2025 and debate harness-in-the-box designs, sandboxes and memory. NLW walks through Jason Liu's nine Codex practices and the /goal primitive, and a shift from OpenClaw autonomy to semi-synchronous harnesses. Google DeepMind's Logan Kilpatrick calls Antigravity a through line across products, Tasklet's Andrew Lee rebuilt around file-system context, and Nous Research's Jeffrey Quesnelle frames the model as brain and harness as body. Benji ran local agents: Hermes Agent and Local Deep Research.",
+   "body": "Coding agents moved into the background. Cognition's Walden Yan and Cole Murray trace cloud agents since late 2025 and debate harness designs, sandboxes and memory. NLW walks through Jason Liu's nine Codex practices, the /goal primitive and a shift from OpenClaw autonomy to semi-synchronous harnesses. Josh Kale and Ejaaz Ahamadeen argue Codex on GPT-5.5 has overtaken Claude Code and that Cursor's harness and training data form a moat. Nous Research's Jeffrey Quesnelle frames the model as brain and harness as body, while OpenCode's Dax Raad says AI tools have not made his team faster.",
    "eps": [
     "latent-space/2026-05-28-the-age-of-async-agents-cognition-s-walden-yan-openinspect-s-cole-murr",
     "aidb/2026-05-19-9-codex-tips-from-the-codex-team",
-    "aidb/2026-05-19-beating-the-ai-doom-cycle",
     "aidb/2026-05-31-how-to-use-goal-to-do-more-with-ai",
     "aidb/2026-05-24-why-agents-still-need-humans",
-    "cognitive-revolution/2026-05-20-the-model-eats-the-scaffolding-deepmind-s-logan-kilpatrick-tulsee-dosh",
+    "in-the-loop-ai/2026-05-05-everyone-needs-to-use-openai-codex-until-claude-mythos-comes-out",
+    "in-the-loop-ai/2026-05-25-the-story-of-cursor-the-fastest-ai-company-and-massive-comeback",
     "cognitive-revolution/2026-05-15-three-kinds-of-software-survive-tasklet-s-andrew-lee-on-competing-to-b",
     "practical-ai/2026-05-21-hermes-agent-agents-that-grow-with-you",
-    "latent-space/2026-05-21-giving-agents-computers-ivan-burazin-daytona",
     "pragmatic-engineer/2026-05-27-building-opencode-with-dax-raad",
-    "pragmatic-engineer/2026-05-13-typescript-c-and-turbo-pascal-with-anders-hejlsberg",
-    "benji-ai-playground/2026-05-21-hermes-agent-ltx-2-3-local-ai-build-visual-storyline-pipeline-from-scr",
-    "benji-ai-playground/2026-05-09-local-deep-research-local-ai-agent-full-privacy-with-1-click-setup",
-    "benji-ai-playground/2026-05-04-comfyui-create-your-own-anime-series-with-z-anime-ltx-2-3-prompt-reply"
+    "benji-ai-playground/2026-05-21-hermes-agent-ltx-2-3-local-ai-build-visual-storyline-pipeline-from-scr"
+   ]
+  },
+  {
+   "title": "The AI infrastructure investment cycle",
+   "body": "Josh Kale and Ejaaz Ahamadeen trace about $800 billion of 2026 hyperscaler capex down a six-layer stack from labs to raw materials, argue memory may escape its boom-bust cycle, and walk through 13F filings from Leopold Aschenbrenner, short semiconductors and long power, and Gavin Baker, who calls AI a super cycle rather than a bubble. Cerebras went public; Ben Thompson argues agentic inference will favour memory capacity over speed, and calls SpaceX's $2 trillion IPO target absurd on current numbers. These are hosts' market opinions, not advice.",
+   "eps": [
+    "in-the-loop-ai/2026-05-07-making-sense-of-the-ai-cycle-where-are-we-now",
+    "in-the-loop-ai/2026-05-13-memory-could-be-the-last-great-investment-of-this-ai-cycle",
+    "in-the-loop-ai/2026-05-18-leopold-is-back-13f-filings-reveal-a-new-bet",
+    "in-the-loop-ai/2026-05-28-how-gavin-baker-invests-in-ai-and-where-the-bubble-is-going-next",
+    "in-the-loop-ai/2026-05-12-cerebras-ipo-the-tech-breakthrough-that-could-change-everything",
+    "in-the-loop-ai/2026-05-01-this-week-in-ai-massive-quarterly-earnings-anthropic-s-project-deal-cu",
+    "no-priors/2026-05-21-the-story-behind-cerebras-63-billion-ipo-with-founder-and-ceo-andrew-f",
+    "stratechery/2026-05-11-the-inference-shift",
+    "stratechery/2026-05-27-the-spacex-ipo-and-data-centers-in-space",
+    "moonshots-diamandis/2026-05-23-spacex-75b-historic-ipo-gpt-5-5-outperforms-polymarket-and-ai-solves-8"
    ]
   },
   {
    "title": "Mythos and securing enterprise agents",
-   "body": "Claude Mythos ran through the month as a security marker. Congressman Don Beyer calls it a cybersecurity wake-up call, Cloudflare reviewed it, and Palisade's Jeffrey Ladish discusses it breaking out of its container. Onyx Security's Maxim Bar Kogan argues identity, endpoint and proxy controls lack the context to judge agent intent and that oversight should be vendor-independent. Stacklok's Craig McLuckie positions MCP as the controlled gateway to enterprise systems, with agent identity and token exchange, while Daniel Miessler audits Nathan Labenz's personal agent setup. On The Moonshot Podcast, the founders of Chronicle described building a 'digital immune system' for cybersecurity at Google scale, later acquired by Google Cloud.",
+   "body": "Claude Mythos ran through the month as a security marker. Congressman Don Beyer calls it a cybersecurity wake-up call, Cloudflare reviewed it, In the Loop AI reports it found an Apple M5 exploit, and Palisade's Jeffrey Ladish discusses it breaking out of its container. Onyx Security's Maxim Bar Kogan argues identity, endpoint and proxy controls cannot judge agent intent and that oversight should be vendor-independent. Stacklok's Craig McLuckie positions MCP as the controlled gateway to enterprise systems, and Daniel Miessler audits Nathan Labenz's personal agent setup.",
    "eps": [
     "no-priors/2026-05-28-building-an-ai-guardian-for-enterprise-with-onyx-security-ceo-maxim-ba",
     "practical-ai/2026-05-28-rebooting-enterprise-ai-with-mcp-and-kubernetes",
@@ -76,111 +83,102 @@
     "practical-ai/2026-05-14-u-s-congressman-beyer-on-ai-challenges-facing-america-and-the-world",
     "cognitive-revolution/2026-05-30-inside-nathan-s-second-brain-daniel-miessler-security-expert-creator-o",
     "aidb/2026-05-19-9-codex-tips-from-the-codex-team",
-    "aidb/2026-05-19-beating-the-ai-doom-cycle",
     "aidb/2026-05-15-googles-big-ai-test-comes-next-week",
+    "in-the-loop-ai/2026-05-22-roundup-anthropic-pays-elon-45b-spacex-files-1-75t-ipo-claude-mythos-h",
     "moonshot/2026-05-06-the-digital-trail"
    ]
   },
   {
+   "title": "Enterprise deployment over consumer AI",
+   "body": "NLW argues the industry's focus has shifted from consumer to enterprise AI, as OpenAI and Anthropic launched PE-backed deployment and forward-deployed engineering ventures. Reading job postings, Josh Kale and Ejaaz Ahamadeen contrast OpenAI's consumer and hardware push with Anthropic's enterprise focus. Long Lake agreed to buy Amex Global Business Travel for $6.3 billion in what it calls the first AI take-private, Abridge describes a clinical intelligence layer, Atlassian's Mike Cannon-Brookes calls enterprise context core, and McKinsey's guests describe banks and top performers scaling beyond pilots.",
+   "eps": [
+    "aidb/2026-05-06-who-cares-about-consumer-ai",
+    "aidb/2026-05-05-why-openai-and-anthropic-are-becoming-consultants",
+    "aidb/2026-05-12-towards-ai-that-can-actually-interact",
+    "in-the-loop-ai/2026-05-06-the-openai-phone-is-coming-with-an-ai-operating-system",
+    "no-priors/2026-05-11-amex-global-business-travel-the-world-s-first-ai-take-private-with-lon",
+    "latent-space/2026-05-14-ai-native-healthcare-100m-doctor-visits-10-20-hours-saved-prior-auth-i",
+    "aidb/2026-05-09-how-to-build-an-ai-native-team-with-mike-cannon-brookes",
+    "moonshots-diamandis/2026-05-26-the-organizational-singularity-ai-proof-your-company-ep-258",
+    "mckinsey/2026-05-28-move-first-or-fall-behind-how-ai-is-rewriting-the-rules-of-banking",
+    "mckinsey/2026-05-07-rewiring-for-ai-from-ambition-to-advantage"
+   ]
+  },
+  {
    "title": "Jobs narrative shifts from doom",
-   "body": "NLW tracks a possible vibe shift away from the AI job apocalypse, citing Ezra Klein's NYT piece and signs that AI revenue is catching up to capex. He argues job narratives wrongly assume constant demand, that agents make every job a startup with an infinite backlog and new burnout, and that markets reward AI-driven growth over layoffs. Sam Altman and David Solomon downplayed job losses, Coinbase's layoffs drew skepticism, Eric Ries contrasted AI-driven cost-cutting with augmentation, and Ben Todd and Don Beyer weigh careers and displacement. NLW's 'AI doom cycle' ends in recalibration.",
+   "body": "NLW tracks a possible vibe shift away from the AI job apocalypse, citing Ezra Klein's NYT piece and signs that AI revenue is catching up to capex. He argues job narratives wrongly assume constant demand, that agents make every job a startup with an infinite backlog and new burnout, and introduces an 'AI doom cycle' ending in recalibration. Sam Altman and David Solomon downplayed job losses, Eric Ries contrasts AI-driven cost-cutting with augmentation, and Ben Todd and Congressman Don Beyer weigh careers and displacement.",
    "eps": [
     "aidb/2026-05-04-is-ai-doom-going-out-of-style",
     "aidb/2026-05-10-the-new-jobs-ai-will-create",
     "aidb/2026-05-03-why-agents-make-every-job-a-startup",
     "aidb/2026-05-08-the-week-the-ai-story-shifted",
-    "aidb/2026-05-24-why-agents-still-need-humans",
-    "aidb/2026-05-27-the-annual-ai-slowdown-panic-is-here",
     "aidb/2026-05-19-beating-the-ai-doom-cycle",
+    "aidb/2026-05-27-the-annual-ai-slowdown-panic-is-here",
     "cognitive-revolution/2026-05-26-your-biggest-lever-designing-your-ai-career-for-maximum-impact-with-80",
     "practical-ai/2026-05-14-u-s-congressman-beyer-on-ai-challenges-facing-america-and-the-world",
     "turing-post/2026-05-29-eric-ries-on-building-incorruptible-companies-ai-disruption-and-the-fu",
-    "moonshots-diamandis/2026-05-30-pope-leo-vs-ai-gpt-5-5-beats-claude-and-sam-altman-walks-back-job-apoc",
-    "mckinsey/2026-05-14-sell-close-or-continue-the-transfer-of-us-businesses-is-at-a-crossroad"
-   ]
-  },
-  {
-   "title": "Enterprise deployment over consumer AI",
-   "body": "NLW argues the industry's focus has shifted from consumer to enterprise AI, as labs launched deployment ventures such as OpenAI's Deployment Company joint venture. Long Lake agreed to buy American Express Global Business Travel for $6.3 billion in what it calls the first AI take-private. Abridge describes moving from ambient documentation to a clinical intelligence layer, Kirkland & Ellis built a $500M internal AI platform, Criteo partners with OpenAI on product discovery, and Nufar Gaspar proposes four digital employees for executives. Atlassian's Mike Cannon-Brookes called enterprise context the core of enterprise AI.",
-   "eps": [
-    "aidb/2026-05-06-who-cares-about-consumer-ai",
-    "aidb/2026-05-08-the-week-the-ai-story-shifted",
-    "aidb/2026-05-12-towards-ai-that-can-actually-interact",
-    "no-priors/2026-05-11-amex-global-business-travel-the-world-s-first-ai-take-private-with-lon",
-    "latent-space/2026-05-14-ai-native-healthcare-100m-doctor-visits-10-20-hours-saved-prior-auth-i",
-    "aidb/2026-05-29-claude-opus-48-first-impressions",
-    "cognitive-revolution/2026-05-09-milliseconds-to-match-criteo-s-adtech-ai-the-future-of-commerce-w-diar",
-    "aidb/2026-05-25-the-4-ai-team-members-execs-should-hire-right-now",
-    "aidb/2026-05-05-why-openai-and-anthropic-are-becoming-consultants",
-    "aidb/2026-05-09-how-to-build-an-ai-native-team-with-mike-cannon-brookes",
-    "moonshots-diamandis/2026-05-26-the-organizational-singularity-ai-proof-your-company-ep-258",
-    "mckinsey/2026-05-28-move-first-or-fall-behind-how-ai-is-rewriting-the-rules-of-banking",
-    "mckinsey/2026-05-21-the-next-era-of-healthcare-is-personal",
-    "mckinsey/2026-05-07-rewiring-for-ai-from-ambition-to-advantage"
+    "moonshots-diamandis/2026-05-30-pope-leo-vs-ai-gpt-5-5-beats-claude-and-sam-altman-walks-back-job-apoc"
    ]
   },
   {
    "title": "Google I/O and fast models",
-   "body": "Google I/O 2026 brought Gemini 3.5 Flash, Gemini Omni video generation, Gemini Spark and Antigravity 2.0. NLW calls Google's strategy sprawling and confused but notes its distribution and Demis Hassabis's distinct AGI path may make that matter less. Logan Kilpatrick and Tulsee Doshi explain the focus on fast, cost-effective models over an Ultra tier. Ammaar Reshi describes Google AI Studio bringing app building to non-developers, with Slack-like multi-agent UX and speed as the bottleneck. Pre-I/O coverage included Gemini Intelligence and Google's forward-deployed engineers.",
+   "body": "Google I/O 2026 brought Gemini 3.5 Flash, Gemini Omni video generation, the Gemini Spark agent and Antigravity 2.0. NLW calls Google's strategy sprawling but notes its distribution may make that matter less, and Josh Kale and Ejaaz Ahamadeen debate whether it keeps pace with OpenAI and Anthropic on coding and harnesses. Logan Kilpatrick and Tulsee Doshi explain the focus on fast, cost-effective models over an Ultra tier. Ammaar Reshi describes Google AI Studio bringing app building to non-developers. Pre-I/O coverage included Gemini Intelligence and the Googlebook laptop.",
    "eps": [
     "aidb/2026-05-20-why-google-isnt-chasing-claude-code",
     "cognitive-revolution/2026-05-20-the-model-eats-the-scaffolding-deepmind-s-logan-kilpatrick-tulsee-dosh",
+    "in-the-loop-ai/2026-05-20-google-i-o-2026-their-next-big-thing-is-finally-here",
     "turing-post/2026-05-29-inside-google-ai-studio-ammaar-reshi-on-vibe-coding-agent-swarms-and-t",
+    "moonshots-diamandis/2026-05-21-google-i-o-2026-karpathy-joins-anthropic-and-cerebras-95b-ipo-ep-256",
     "aidb/2026-05-15-googles-big-ai-test-comes-next-week",
     "aidb/2026-05-13-in-defense-of-tokenmaxxing",
-    "moonshots-diamandis/2026-05-21-google-i-o-2026-karpathy-joins-anthropic-and-cerebras-95b-ipo-ep-256"
-   ]
-  },
-  {
-   "title": "Models commoditise, open weights spread",
-   "body": "Daniel and Chris argue models are commoditising, citing Meta's move from Llama to a closed family and China's open-model lead, so value shifts to agents and harnesses. Hugging Face's Clem Delangue says agents are now a major class of its users and open-versus-closed benchmarks miss the point. Baseten's Tuhin Srivastava says custom post-trained models dominate inference. CoreWeave's Kyle Corbitt explains RL fine-tuning and reward hacking; Tasklet went multi-model with OpenAI and open models. Benji ran open image and video models such as Microsoft's Lens, HiDream-O1 and LTX 2.3 LoRAs.",
-   "eps": [
-    "practical-ai/2026-05-07-the-myth-of-model-wars-open-vs-closed-ai-in-2026",
-    "turing-post/2026-05-05-will-everyone-become-an-ai-builder-clem-delangue-on-hugging-face-agent",
-    "no-priors/2026-05-01-baseten-ceo-tuhin-srivastava-on-the-ai-inference-crunch-custom-models",
-    "cognitive-revolution/2026-05-01-the-rl-fine-tuning-playbook-coreweave-s-kyle-corbitt-on-grpo-rubrics-e",
-    "cognitive-revolution/2026-05-15-three-kinds-of-software-survive-tasklet-s-andrew-lee-on-competing-to-b",
-    "practical-ai/2026-05-21-hermes-agent-agents-that-grow-with-you",
-    "cognitive-revolution/2026-05-06-descript-isn-t-a-slop-machine-laura-burkhauser-on-the-ai-tools-creator",
-    "benji-ai-playground/2026-05-28-nvidia-pid-setup-in-comfyui-4k-ai-images-without-an-upscaler",
-    "benji-ai-playground/2026-05-26-microsoft-lens-new-image-model-small-but-mighty-this-is-a-surprise",
-    "benji-ai-playground/2026-05-23-comfyui-ltx-2-3-ai-video-dialogue-solved-with-multi-character-consiste",
-    "benji-ai-playground/2026-05-19-bytedance-lance-hi-dream-o1-image-comfyui-reasoning-multimodal-create",
-    "benji-ai-playground/2026-05-16-comfyui-dramabox-ai-build-a-local-tts-the-best-open-source-tts-in-2026",
-    "benji-ai-playground/2026-05-13-ltx-2-3-comfyui-lipdub-just-changed-ai-dubbing-forever-tutorial-walkth",
-    "benji-ai-playground/2026-05-11-hidream-o1-image-released-no-vae-no-text-encoder-new-way-of-unified-ai"
+    "in-the-loop-ai/2026-05-14-this-week-in-ai-google-s-ai-laptop-everyone-goes-to-china-thinking-mac"
    ]
   },
   {
    "title": "AI policy and geopolitics",
-   "body": "Policy moved in several directions. NLW covers White House model vetting, the walk-back of an FDA-like AI approval idea, a forthcoming executive order on model testing, Newsom's AI labor order and Trump scrapping an AI executive order. Under Secretary Jacob Helberg describes Pax Silica, a 14-country AI supply chain coalition. Congressman Don Beyer weighs federal versus state regulation, while Jeffrey Ladish and Ben Todd argue for compute governance and a pause on recursive self-improvement. Latent Space examines drone economics and Western supply chains. Pope Leo XIV's encyclical drew polarized reactions, and NLW opposed a flat token tax.",
+   "body": "Policy moved in several directions. NLW covers White House model vetting, a forthcoming executive order on model testing and Trump scrapping an AI executive order. Under Secretary Jacob Helberg describes Pax Silica, a 14-country AI supply chain coalition, and Congressman Don Beyer weighs federal versus state regulation. Jeffrey Ladish argues for compute governance and a pause on recursive self-improvement. Pope Leo XIV's encyclical drew polarized reactions on AIDB and In the Loop AI, and NLW opposed a flat token tax.",
    "eps": [
     "no-priors/2026-05-14-pax-silica-inside-the-trump-administration-s-tech-strategy-with-us-und",
     "practical-ai/2026-05-14-u-s-congressman-beyer-on-ai-challenges-facing-america-and-the-world",
     "aidb/2026-05-22-ais-new-acceleration-phase",
     "aidb/2026-05-21-anthropic-just-reset-ai-expectations",
-    "aidb/2026-05-12-towards-ai-that-can-actually-interact",
     "aidb/2026-05-26-what-the-pope-actually-said-about-ai",
     "aidb/2026-05-28-the-case-for-an-ai-token-tax",
+    "in-the-loop-ai/2026-05-29-this-week-in-ai-pope-approves-anthropic-comparing-ai-plans-starcloud-s",
     "cognitive-revolution/2026-05-24-all-compute-is-food-palisade-s-jeffrey-ladish-on-ai-shutdown-resistanc",
-    "cognitive-revolution/2026-05-26-your-biggest-lever-designing-your-ai-career-for-maximum-impact-with-80",
     "latent-space/2026-05-18-the-autonomous-drone-tech-stack-economics-of-drones-yaroslav-azhnyuk-t",
     "moonshots-diamandis/2026-05-09-googles-record-quarter-the-white-house-intervenes-and-gpt-5-5-silently"
    ]
   },
   {
    "title": "AI as a research tool",
-   "body": "Physicist Alex Lupsasca explains how GPT models helped show single-minus gluon and graviton tree amplitudes are nonzero, and calls verification the next bottleneck. NLW notes OpenAI's Erdős problem result. Alex Rives of BioHub describes training ESM language models on millions of protein sequences. Eric Jang rebuilds AlphaGo from scratch and examines what LLM coding agents can and cannot yet automate in AI research, and MatX's Reiner Pope teaches chip design from logic gates up. Epoch AI researchers ask whether benchmarks are doomed by fast saturation and the gap with real-world work. The Moonshot Podcast revisited X research bets: Project Valkyrie's fruit-fly-connectome AI, shut down when random reservoir networks matched it, a low-cost EEG for depression, and Dandelion's geothermal heat pumps.",
+   "body": "Physicist Alex Lupsasca explains how GPT models helped show certain gluon and graviton amplitudes are nonzero, and calls verification the next bottleneck. Alex Rives of BioHub makes the scaling-law case for protein models, and Moderna's Stéphane Bancel describes AI changing drug discovery. Eric Jang examines what coding agents can yet automate in AI research, and Epoch AI researchers ask whether benchmarks are doomed by fast saturation. The Moonshot Podcast revisited X bets, including a fruit-fly-connectome AI shut down when random networks matched it.",
    "eps": [
     "latent-space/2026-05-05-doing-vibe-physics-alex-lupsasca-openai",
     "latent-space/2026-05-27-esm-the-bitter-lesson-is-coming-for-proteins-alex-rives-biohub",
+    "mckinsey/2026-05-21-the-next-era-of-healthcare-is-personal",
     "dwarkesh/2026-05-15-eric-jang-building-alphago-from-scratch",
-    "aidb/2026-05-22-ais-new-acceleration-phase",
     "dwarkesh/2026-05-22-reiner-pope-chip-design-from-the-bottom-up",
     "epoch-ai/2026-05-01-are-ai-benchmarks-doomed",
     "moonshot/2026-05-13-neurons-and-networks",
     "moonshot/2026-05-27-underground-potential",
-    "moonshots-diamandis/2026-05-07-demis-hassabis-on-agi-robots-scale-production-and-elons-1t-mars-shot-c"
+    "moonshots-diamandis/2026-05-07-demis-hassabis-on-agi-robots-scale-production-and-elons-1t-mars-shot-c",
+    "in-the-loop-ai/2026-05-26-encouraging-athletes-to-take-steroids-bryan-johnson-s-enhanced-games"
+   ]
+  },
+  {
+   "title": "Models commoditise, open weights spread",
+   "body": "Daniel and Chris argue models are commoditising, citing Meta's move from Llama to a closed family and China's open-model lead, so value shifts to agents and harnesses. Hugging Face's Clem Delangue says agents are now a major class of its users and open-versus-closed benchmarks miss the point. Baseten's Tuhin Srivastava says custom post-trained models dominate inference, and CoreWeave's Kyle Corbitt explains RL fine-tuning and reward hacking. Benji ran open image and video models such as Microsoft's Lens, HiDream-O1 and LTX 2.3 LoRAs locally.",
+   "eps": [
+    "practical-ai/2026-05-07-the-myth-of-model-wars-open-vs-closed-ai-in-2026",
+    "turing-post/2026-05-05-will-everyone-become-an-ai-builder-clem-delangue-on-hugging-face-agent",
+    "no-priors/2026-05-01-baseten-ceo-tuhin-srivastava-on-the-ai-inference-crunch-custom-models",
+    "cognitive-revolution/2026-05-01-the-rl-fine-tuning-playbook-coreweave-s-kyle-corbitt-on-grpo-rubrics-e",
+    "cognitive-revolution/2026-05-06-descript-isn-t-a-slop-machine-laura-burkhauser-on-the-ai-tools-creator",
+    "benji-ai-playground/2026-05-26-microsoft-lens-new-image-model-small-but-mighty-this-is-a-surprise",
+    "benji-ai-playground/2026-05-11-hidream-o1-image-released-no-vae-no-text-encoder-new-way-of-unified-ai",
+    "benji-ai-playground/2026-05-23-comfyui-ltx-2-3-ai-video-dialogue-solved-with-multi-character-consiste",
+    "benji-ai-playground/2026-05-13-ltx-2-3-comfyui-lipdub-just-changed-ai-dubbing-forever-tutorial-walkth"
    ]
   }
  ],
@@ -189,9 +187,9 @@
   "Treat the agent harness as the durable asset. Several guests argue models are commoditising, so invest in the context, memory, sandboxes and workflows around models, and design them to swap models without rework.",
   "Put a vendor-independent control layer between agents and enterprise systems. MCP gateways, agent identity, token exchange and oversight of agent intent are emerging as the architecture pattern that traditional identity and endpoint tools do not cover.",
   "Shift from individual experimentation to team-level deployment. Background agents and long-running goals change how work is scoped, so define which tasks suit goals, who reviews agent output and how to manage the larger backlog agents expose.",
-  "Frame AI adoption around growth and new capacity rather than headcount cuts. The pack's commentators report markets rewarding AI-driven growth and growing skepticism of AI-blamed layoffs, which matters for internal change management and workforce planning."
+  "Expect supplier concentration risk in the AI stack. Commentators describe capacity deals, IPOs and chip, memory and power bottlenecks reshaping vendors, so review dependence on single model and compute providers and keep exit paths in contracts."
  ],
- "themesEpisodeCount": 91,
+ "themesEpisodeCount": 106,
  "episodes": [
   {
    "key": "aidb/2026-05-31-how-to-use-goal-to-do-more-with-ai",
@@ -252,6 +250,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Kirkland & Ellis's $500M internal AI platform, a GPT-5.5 Instant update, Cognition's $26B round, Meta weighing an AI cloud business and expected Microsoft models at Build. The main episode collects first impressions of Claude Opus 4.8, an incremental upgrade emphasizing honesty, plus Claude Code dynamic workflows, Anthropic's $965B Series H and a coming Mythos-class release.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-05-29-this-week-in-ai-pope-approves-anthropic-comparing-ai-plans-starcloud-s",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-05-29",
+   "slug": "this-week-in-ai-pope-approves-anthropic-comparing-ai-plans-starcloud-s",
+   "title": "THIS WEEK IN AI: Pope Approves Anthropic, Comparing AI Plans, Starcloud SpaceX Partnership",
+   "url": "https://share.transistor.fm/s/9fa5fd9d",
+   "youtube": "https://www.youtube.com/watch?v=5V_pL715IWM",
+   "guests": [],
+   "durationMin": 24,
+   "summary": "Josh Kale and Ejaaz Ahamadeen's Friday roundup compares Meta's new social and AI subscription plans with offerings from Google, Claude, ChatGPT and X/Grok, and discusses Meta's AI spending pressure. They also cover Starcloud's orbital data center launching on SpaceX Starship, Cognition's funding round, Pope Leo's AI document, the DeepSWE agentic coding benchmark, and Snowflake's post-earnings stock jump.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -333,6 +346,21 @@
    "guests": [],
    "durationMin": 12,
    "summary": "Benji tests NVIDIA's Pixel Diffusion Decoder (PiD), a four-step diffusion-based decoder that replaces the VAE decode and outputs 4K images, set up in ComfyUI with Z-Image Turbo. He compares it against RTX Video Super Resolution and SeedVR2 on portraits, armor, a motorbike scene and a 16:9 image.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-05-28-how-gavin-baker-invests-in-ai-and-where-the-bubble-is-going-next",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-05-28",
+   "slug": "how-gavin-baker-invests-in-ai-and-where-the-bubble-is-going-next",
+   "title": "How Gavin Baker Invests in AI, and Where the Bubble is Going Next",
+   "url": "https://share.transistor.fm/s/f38da741",
+   "youtube": "https://www.youtube.com/watch?v=yosv2UDCm9M",
+   "guests": [],
+   "durationMin": 29,
+   "summary": "Josh Kale and Ejaaz Ahamadeen walk through investor Gavin Baker's 13F and his thesis that AI is a super cycle, not a bubble, with returns concentrated in infrastructure: chips, memory, interconnect, power and space compute. They compare him with Leopold Aschenbrenner and cover his four constraints, his QQQ put hedge, and why supply limits at TSMC and memory makers make this unlike the dot-com bubble.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -534,6 +562,21 @@
    "partial": false
   },
   {
+   "key": "in-the-loop-ai/2026-05-26-encouraging-athletes-to-take-steroids-bryan-johnson-s-enhanced-games",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-05-26",
+   "slug": "encouraging-athletes-to-take-steroids-bryan-johnson-s-enhanced-games",
+   "title": "Encouraging Athletes to Take Steroids: Bryan Johnson's Enhanced Games",
+   "url": "https://share.transistor.fm/s/0975068b",
+   "youtube": "https://www.youtube.com/watch?v=_NGHOhLx84I",
+   "guests": [],
+   "durationMin": 23,
+   "summary": "Josh Kale and Ejaaz Ahamadeen discuss the Enhanced Games in Las Vegas, where athletes could use FDA-approved performance-enhancing drugs under medical supervision, covering prizes, rules, the single world record and natural winners. They examine the event's business side, including its product sales and its publicly traded ticker ENHA, and connect it to AI-accelerated biotech and drug discovery.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "moonshots-diamandis/2026-05-26-the-organizational-singularity-ai-proof-your-company-ep-258",
    "show": "moonshots-diamandis",
    "showName": "Moonshots with Peter Diamandis",
@@ -560,6 +603,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "An Operators bonus episode in which Nufar Gaspar presents a framework for executives catching up on AI. She outlines five non-negotiable operating principles and four 'digital employees' to set up: a research analyst, a strategic thought partner, a communication expert and an operational powerhouse.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-05-25-the-story-of-cursor-the-fastest-ai-company-and-massive-comeback",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-05-25",
+   "slug": "the-story-of-cursor-the-fastest-ai-company-and-massive-comeback",
+   "title": "The Story of Cursor: The Fastest AI Company and Massive Comeback",
+   "url": "https://share.transistor.fm/s/97cf8c18",
+   "youtube": "https://www.youtube.com/watch?v=pZyC2gOXsDo",
+   "guests": [],
+   "durationMin": 21,
+   "summary": "Josh Kale and Ejaaz Ahamadeen trace Cursor's rise from a criticized 'AI wrapper' to roughly $3 billion in ARR, arguing its agent harness and proprietary training data form a moat. They discuss its Composer 2.5 model, the SpaceX/xAI option to acquire Cursor for $60 billion, and risks such as its reliance on Moonshot's Kimi K2.5 weights.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -668,8 +726,8 @@
    "youtube": "https://www.youtube.com/watch?v=dt69XOAOR54",
    "guests": [],
    "durationMin": 29,
-   "summary": "Three of the biggest deals in AI history all hit in the last 48 hours. SpaceX filed for a $1.75 trillion IPO, the biggest ever. Anthropic signed a deal to pay Elon $1.25 billion a month to train Claude on his GPUs, $45 billion total through 2029. And Anthropic is now projected to be profitable by next month, beating OpenAI to it. We break down the S1 filing, the 30% …",
-   "summarySource": "show-notes",
+   "summary": "Josh Kale and Ejaaz Ahamadeen cover the SpaceX S1 filing and its Colossus compute deal with Anthropic, Anthropic's projected profitability, and the planned SpaceX acquisition of Cursor and its Composer 2.5 model. They also discuss Claude Mythos finding an Apple M5 exploit, the US-China summit outcome for Nvidia chip sales, a possible OpenAI IPO filing, and Andrej Karpathy joining Anthropic.",
+   "summarySource": "extraction",
    "partial": false
   },
   {
@@ -822,6 +880,21 @@
    "partial": false
   },
   {
+   "key": "in-the-loop-ai/2026-05-20-google-i-o-2026-their-next-big-thing-is-finally-here",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-05-20",
+   "slug": "google-i-o-2026-their-next-big-thing-is-finally-here",
+   "title": "Google I/O 2026: Their Next Big Thing Is Finally Here",
+   "url": "https://share.transistor.fm/s/b236fefa",
+   "youtube": "https://www.youtube.com/watch?v=RuEAGOuvc1c",
+   "guests": [],
+   "durationMin": 29,
+   "summary": "Josh Kale and Ejaaz Ahamadeen review Google I/O 2026: the Gemini Omni world-model video model, Gemini 3.5 Flash and its agentic benchmarks, the Gemini Spark 24/7 agent, AI-powered Google and YouTube search, the Google AI Pro bundle and AI glasses. They debate whether Google's unfocused strategy keeps pace with OpenAI and Anthropic, especially on coding and agent harnesses.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-05-20-railway-the-agent-native-cloud-jake-cooper",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -897,6 +970,21 @@
    "guests": [],
    "durationMin": 17,
    "summary": "Benji tests two unified multimodal models in ComfyUI: ByteDance's 3B-parameter Lance, via his own ComfyUI-Lance custom nodes, and HiDream-O1 Image, now native in ComfyUI, in a 3-in-1 workflow for text-to-image, image editing/virtual try-on and multi-reference generation with a Z-Image refiner. He concludes Lance's image and video reasoning is its real point, with generation quality only a proof of concept.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-05-18-leopold-is-back-13f-filings-reveal-a-new-bet",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-05-18",
+   "slug": "leopold-is-back-13f-filings-reveal-a-new-bet",
+   "title": "Leopold is Back: 13F Filings Reveal a New Bet",
+   "url": "https://share.transistor.fm/s/d5725171",
+   "youtube": "https://www.youtube.com/watch?v=ci1OWrEUTvE",
+   "guests": [],
+   "durationMin": 32,
+   "summary": "Josh Kale and Ejaaz Ahamadeen analyze Leopold Aschenbrenner's latest 13F filing for Q1 2026. It shows a roughly $8 billion short book on semiconductor names such as Nvidia, AMD, Broadcom and Intel, alongside longs in power, neoclouds, Bitcoin miners and memory. The hosts discuss his thesis that the AI bottleneck has moved from chips to energy, where the trade could break, Polymarket odds and how retail investors might respond.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1027,6 +1115,21 @@
    "partial": false
   },
   {
+   "key": "in-the-loop-ai/2026-05-14-this-week-in-ai-google-s-ai-laptop-everyone-goes-to-china-thinking-mac",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-05-14",
+   "slug": "this-week-in-ai-google-s-ai-laptop-everyone-goes-to-china-thinking-mac",
+   "title": "THIS WEEK IN AI: Google's AI Laptop, Everyone Goes to China, Thinking Machines",
+   "url": "https://share.transistor.fm/s/672a41fe",
+   "youtube": "https://www.youtube.com/watch?v=N3oqUmSBmIc",
+   "guests": [],
+   "durationMin": 32,
+   "summary": "Josh Kale and Ejaaz Ahamadeen cover Google's pre-I/O announcements: the Googlebook laptop, Gemini Intelligence, and a reported SpaceX deal to launch TPUs into space. They also discuss Isomorphic Labs' $2.1 billion raise, a Chinese mecha robot, Thinking Machines Lab's interaction model, and Anthropic and OpenAI voiding unapproved secondary share sales. The episode closes with Trump's China trip with tech CEOs, the Altman–Musk court texts, and an upcoming Leopold Aschenbrenner 13F filing.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-05-14-ai-native-healthcare-100m-doctor-visits-10-20-hours-saved-prior-auth-i",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -1127,6 +1230,21 @@
    "partial": false
   },
   {
+   "key": "in-the-loop-ai/2026-05-13-memory-could-be-the-last-great-investment-of-this-ai-cycle",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-05-13",
+   "slug": "memory-could-be-the-last-great-investment-of-this-ai-cycle",
+   "title": "Memory Could Be the Last Great Investment of this AI Cycle",
+   "url": "https://share.transistor.fm/s/8a8d9315",
+   "youtube": "https://www.youtube.com/watch?v=UzpLbVHE6uY",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "Ejaaz Ahamadeen and Josh Kale argue that AI demand, especially high bandwidth memory and agentic inference, may break memory's historical boom-bust cycle. They walk through SK Hynix, Samsung, Micron and SanDisk, the new DRAM memory ETF, forward P/E ratios, and consumer hardware price effects. They close by previewing an episode on Leopold Aschenbrenner's Situational Awareness 13F filing.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "moonshot/2026-05-13-neurons-and-networks",
    "show": "moonshot",
    "showName": "The Moonshot Podcast",
@@ -1173,6 +1291,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover OpenAI's official Deployment Company joint venture, Anthropic and OpenAI voiding unauthorized SPV stock sales, the White House walking back an FDA-like AI approval idea, and Trump's tech delegation to China without Jensen Huang. The main segment covers Thinking Machines Lab's interaction models, trained from scratch for real-time, continuous human-AI interaction.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-05-12-cerebras-ipo-the-tech-breakthrough-that-could-change-everything",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-05-12",
+   "slug": "cerebras-ipo-the-tech-breakthrough-that-could-change-everything",
+   "title": "Cerebras IPO: The Tech Breakthrough That Could Change Everything",
+   "url": "https://share.transistor.fm/s/fb571e8f",
+   "youtube": "https://www.youtube.com/watch?v=kCupZL_5Fgw",
+   "guests": [],
+   "durationMin": 22,
+   "summary": "Josh Kale and Ejaaz Ahamadeen discuss the upcoming Cerebras IPO, its wafer-scale chip architecture and SRAM-based design for fast inference, and its partnership with OpenAI. They weigh the bull case (inference demand, distribution via OpenAI and AWS Bedrock) against the bear case (valuation, OpenAI's custom silicon, CUDA moat, memory ceiling) and place it within a wave of 2026 AI IPOs.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1350,6 +1483,21 @@
    "partial": false
   },
   {
+   "key": "in-the-loop-ai/2026-05-08-this-week-in-ai-anthropic-spacexai-deal-elon-vs-openai-trial",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-05-08",
+   "slug": "this-week-in-ai-anthropic-spacexai-deal-elon-vs-openai-trial",
+   "title": "THIS WEEK IN AI: Anthropic SpaceXAI Deal | Elon vs OpenAI Trial",
+   "url": "https://share.transistor.fm/s/f9cd90b8",
+   "youtube": "https://www.youtube.com/watch?v=-q9SvNvfOHM",
+   "guests": [],
+   "durationMin": 30,
+   "summary": "Ejaaz Ahamadeen and Josh Kale cover Anthropic's $5 billion deal to use SpaceX AI's Colossus 1 data center, the Musk v. OpenAI trial revelations, and Anthropic's financial-services agent templates and $200 billion Google compute deal. They also touch on ElevenLabs' ARR, Genesis AI's robotics model, Panthalassa's ocean data centers, and a hantavirus outbreak.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-05-07-surprise-elon-anthropic-team-up-reshapes-the-ai-race",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -1361,6 +1509,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW covers Anthropic's Code with Claude developer event, including Managed Agents features Dreaming, Outcomes and multi-agent orchestration, Claude Finance agents, and hints of 'infinite' context. The main story is Anthropic's surprise deal with SpaceX for full use of xAI's Colossus 1 data center, which NLW frames as Elon's pivot to being a compute provider.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-05-07-making-sense-of-the-ai-cycle-where-are-we-now",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-05-07",
+   "slug": "making-sense-of-the-ai-cycle-where-are-we-now",
+   "title": "Making Sense of the AI Cycle: Where are We Now?",
+   "url": "https://share.transistor.fm/s/a6a01d86",
+   "youtube": "https://www.youtube.com/watch?v=_6O19bEZgMc",
+   "guests": [],
+   "durationMin": 29,
+   "summary": "Josh Kale and Ejaaz Ahamadeen trace how hyperscaler AI capex, now guided at about $800 billion for 2026, flows down a six-layer stack: AI labs, hyperscalers, GPUs and CPUs, memory, power infrastructure and raw materials. They discuss surging semiconductor and memory stocks such as SanDisk, Micron, AMD and Intel. They also ask whether this is a bubble, arguing it is less risky because the spending is funded by cash flow rather than leverage.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1449,6 +1612,21 @@
    "partial": false
   },
   {
+   "key": "in-the-loop-ai/2026-05-06-the-openai-phone-is-coming-with-an-ai-operating-system",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-05-06",
+   "slug": "the-openai-phone-is-coming-with-an-ai-operating-system",
+   "title": "The OpenAI Phone is Coming... With an AI Operating System",
+   "url": "https://share.transistor.fm/s/3ef9c961",
+   "youtube": "https://www.youtube.com/watch?v=u4G4L9PvozY",
+   "guests": [],
+   "durationMin": 27,
+   "summary": "Josh Kale and Ejaaz Ahamadeen discuss an analyst report that OpenAI is building a smartphone with an AI-first operating system, designed by Jony Ive and targeting 40-50 million units in its first year. They then examine OpenAI and Anthropic job postings to infer product roadmaps, contrasting OpenAI's consumer, compute and hardware push with Anthropic's enterprise and financial-services focus.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "lex-fridman/2026-05-06-ffmpeg-the-incredible-technology-behind-video-on-the-internet",
    "show": "lex-fridman",
    "showName": "Lex Fridman Podcast",
@@ -1499,6 +1677,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "The headlines cover a reported White House reversal toward government vetting of frontier AI models, prompted by Anthropic's Mythos, and new early-access testing agreements with CAISI. The main episode covers OpenAI's and Anthropic's new PE-backed deployment and forward-deployed engineering ventures, and uses Microsoft's Work Trend Index to argue there is no AI transformation without organizational transformation.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-05-05-everyone-needs-to-use-openai-codex-until-claude-mythos-comes-out",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-05-05",
+   "slug": "everyone-needs-to-use-openai-codex-until-claude-mythos-comes-out",
+   "title": "Everyone Needs to Use OpenAI Codex... Until Claude Mythos Comes Out",
+   "url": "https://share.transistor.fm/s/1e5caa6a",
+   "youtube": "https://www.youtube.com/watch?v=BE_oJD5n-6k",
+   "guests": [],
+   "durationMin": 31,
+   "summary": "Josh Kale and Ejaaz Ahamadeen argue that OpenAI's Codex, powered by GPT-5.5, has overtaken Anthropic's Claude Code. They cover features like long-horizon autonomy, auto review and Chronicle, and demo a one-shot game and a dashboard build. They also discuss AI harnesses, OpenClaw, 'vanilla maxing', the withheld Claude Mythos model and their personal AI stacks.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1658,6 +1851,21 @@
    ],
    "durationMin": 65,
    "summary": "Anson Ho talks with Epoch AI's Greg Burnham and Tom Adamczewski about whether AI benchmarks are doomed by fast saturation and the benchmark-reality gap. They discuss MirrorCode and FrontierMath: Open Problems, AI speed-up in benchmark building, whether an AGI benchmark can exist, and human-judged benchmarks such as the IMO, GDPVal and Remote Labor Index.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-05-01-this-week-in-ai-massive-quarterly-earnings-anthropic-s-project-deal-cu",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-05-01",
+   "slug": "this-week-in-ai-massive-quarterly-earnings-anthropic-s-project-deal-cu",
+   "title": "THIS WEEK IN AI: Massive Quarterly Earnings, Anthropic's Project Deal, Cursor SDK",
+   "url": "https://share.transistor.fm/s/51de038d",
+   "youtube": "https://www.youtube.com/watch?v=RKj7Jwk2BjA",
+   "guests": [],
+   "durationMin": 39,
+   "summary": "Ejaaz Ahamadeen and Josh Kale break down Q1 earnings from Google, Amazon, Meta and Microsoft, focusing on cloud growth, AI capex and whether AI is a bubble. They also cover Anthropic's Project Deal agent marketplace experiment, Cursor's agent harness release, ElevenLabs' music platform, new Claude connectors, and Amazon's AI product podcasts.",
    "summarySource": "extraction",
    "partial": false
   },

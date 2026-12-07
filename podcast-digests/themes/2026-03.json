@@ -1,11 +1,11 @@
 {
   "period": "2026-03",
-  "episodeCount": 92,
-  "headline": "March was the month personal agents went mainstream: OpenClaw-style 'claws', Claude Cowork and cloud coding agents spread from hobbyists to every major lab and product. Underneath it, the hard questions moved to verification, governance, compute, open versus closed models and who bears the cost for jobs, as AI became a political issue.",
+  "episodeCount": 110,
+  "headline": "March was the month personal agents went mainstream: OpenClaw-style 'claws', Claude Cowork and cloud coding agents spread from hobbyists to every major lab, while Anthropic gained ground and OpenAI narrowed its focus. Underneath it, the hard questions moved to verification, governance, compute supply, open versus closed models and who bears the cost for jobs, as AI became a political issue.",
   "themes": [
     {
       "title": "Claws and personal agents everywhere",
-      "body": "OpenClaw-style agents dominated the month. Karpathy told Sarah Guo he now delegates nearly all coding to agents and runs a home-automation claw called Dobby. Jesse Genet described five OpenClaw agents on separate Mac Minis running her homeschool and household, including one that impersonated her by email. NLW shared ten orchestration lessons from Ramp, Linear and others, and tracked the race to productize claws: Perplexity Computer, Manus My Computer and Nvidia's NemoClaw. Jensen Huang discussed OpenClaw with Lex Fridman.",
+      "body": "OpenClaw-style agents dominated the month. Karpathy told Sarah Guo he now delegates nearly all coding to agents and runs a home-automation claw called Dobby. Jesse Genet described five OpenClaw agents on separate Mac Minis running her homeschool and household. NLW shared ten orchestration lessons from Ramp, Linear and others and tracked the race to productize claws: Perplexity Computer, Manus My Computer and Nvidia's NemoClaw. Josh Kale and Ejaaz Ahamadeen argued Claude itself is becoming a 'Claude OS'.",
       "eps": [
         "no-priors/2026-03-20",
         "cognitive-revolution/2026-03-08",
@@ -13,165 +13,160 @@
         "aidb/2026-03-17",
         "aidb/2026-03-14",
         "latent-space/2026-03-20",
-        "lex-fridman/2026-03-23",
-        "aidb/2026-03-30",
-        "moonshots-diamandis/2026-03-09-openclaw-explained"
+        "moonshots-diamandis/2026-03-09-openclaw-explained-baby-",
+        "in-the-loop-ai/2026-03-13-this-week-in-ai-nvidia-s",
+        "in-the-loop-ai/2026-03-25-claude-is-becoming-openc",
+        "lex-fridman/2026-03-23"
       ]
     },
     {
-      "title": "Anthropic's Claude Code and Cowork push",
-      "body": "NLW called Anthropic's month of launches 'clawdification': Remote Control, Cowork Dispatch, Claude Code Channels, scheduled tasks, computer use and a 1M-token context window. Felix Rieseberg explained on Latent Space that Cowork is Claude Code running in a local VM, because Claude benefits from its own computer. Claude Code Review, priced at $15-25 per review, drew backlash that NLW reads as sticker shock mixed with developer anxiety. A leak also revealed Claude Mythos, and Ramp's AI Index showed Anthropic winning business adoption.",
+      "title": "Anthropic surges, OpenAI narrows",
+      "body": "NLW called Anthropic's run of launches 'clawdification': Remote Control, Cowork Dispatch, Claude Code Channels, scheduled tasks and computer use. Felix Rieseberg explained Cowork as Claude Code in a local VM. Claude Code Review, at $15-25 per review, drew backlash. A leak revealed Claude Mythos, which Kale and Ahamadeen discussed for its cybersecurity implications. OpenAI framed GPT-5.4 as a professional-work model, then renamed its product team AGI Deployment and shut down Sora, which NLW reads as a bet on 'work AGI'.",
       "eps": [
         "aidb/2026-03-25-how-to-use-claudes-massi",
         "latent-space/2026-03-17",
         "aidb/2026-03-10",
-        "aidb/2026-03-18",
         "aidb/2026-03-27",
-        "aidb/2026-03-12",
-        "aidb/2026-03-30",
-        "pragmatic-engineer/2026-03-04-building-claude-code-wit"
+        "aidb/2026-03-25-work-agi-is-the-only-agi",
+        "aidb/2026-03-06-gpt-54-first-test-result",
+        "in-the-loop-ai/2026-03-31-claude-mythos-anthropic-",
+        "in-the-loop-ai/2026-03-27-this-week-in-ai-google-t",
+        "in-the-loop-ai/2026-03-06-this-week-in-ai-anthropi",
+        "moonshots-diamandis/2026-03-21-nvidias-1-trillion-predi"
       ]
     },
     {
       "title": "Engineers become agent managers",
-      "body": "Coding agents are changing how software gets built and reviewed. Cursor engineers demoed cloud agents that run in their own VMs and named code review as the new bottleneck. OpenAI's Michael Bolin told Ksenia Se that harness engineering, from the agent loop and sandboxing to AGENTS.md, matters alongside the model, and that code reading and taste stay essential. Notion's Simon Last rewrites the harness every six months and now works as an agent manager. Steve Klabnik built a language largely with Claude, stressing validation and spec-driven development.",
+      "body": "Cursor engineers demoed cloud agents that run in their own VMs and named code review as the new bottleneck. OpenAI's Michael Bolin told Ksenia Se that harness engineering matters alongside the model, and that code reading and taste stay essential. Boris Cherny described shipping 20-30 PRs a day with parallel agents. Notion's Simon Last now works as an agent manager. Kale and Ahamadeen covered Amazon outages attributed to AI-generated code, and NLW argued AI products converge because coding underpins all knowledge work.",
       "eps": [
         "latent-space/2026-03-06",
         "turing-post/2026-03-17",
         "turing-post/2026-03-24",
+        "pragmatic-engineer/2026-03-04-building-claude-code-wit",
+        "pragmatic-engineer/2026-03-11-from-ides-to-ai-agents-w",
         "no-priors/2026-03-12",
         "practical-ai/2026-03-17",
-        "aidb/2026-03-12",
-        "aidb/2026-03-10",
-        "aidb/2026-03-01",
-        "pragmatic-engineer/2026-03-11-from-ides-to-ai-agents-w"
+        "in-the-loop-ai/2026-03-12-the-good-and-bad-of-ai-c",
+        "aidb/2026-03-20",
+        "aidb/2026-03-12"
       ]
     },
     {
       "title": "Agent plumbing: skills, CLIs, governed access",
-      "body": "Box CEO Aaron Levie argued agents need governed workspaces, identities and access controls over enterprise content. Composio CTO Karan Vaidya described just-in-time tool discovery, managed auth and skills as a hedge against model lock-in. NLW argued the Google Workspace CLI matters because CLIs are the lowest-friction agent interface, amid an MCP 'abstraction tax' debate. Cisco's Vijoy Pandey proposed task-based access control and new network layers for collaborating agents. Benji exposed local ComfyUI as an MCP server for LM Studio and built Muse Studio, a LangGraph agent workspace.",
+      "body": "Box CEO Aaron Levie argued agents need governed workspaces, identities and access controls over enterprise content. Composio CTO Karan Vaidya described just-in-time tool discovery, managed auth and skills as a hedge against model lock-in. NLW argued CLIs are becoming the lowest-friction agent interface, amid an MCP 'abstraction tax' debate. Cisco's Vijoy Pandey proposed task-based access control for agents, and McKinsey's Rich Isenberg recommended centralized governance with federated execution and MCP gateways. Benji exposed local ComfyUI as an MCP server.",
       "eps": [
         "latent-space/2026-03-05",
         "cognitive-revolution/2026-03-22",
         "aidb/2026-03-11",
         "aidb/2026-03-18",
         "cognitive-revolution/2026-03-25",
-        "latent-space/2026-03-10",
-        "latent-space/2026-03-12",
         "mckinsey/2026-03-05-trust-in-the-age-of-agen",
+        "latent-space/2026-03-12",
+        "latent-space/2026-03-10",
         "benji-ai-playground/2026-03-29-comfyui-with-mcp-build-y",
         "benji-ai-playground/2026-03-23-langgraph-ai-agents-with"
       ]
     },
     {
       "title": "The jobs debate gets sharper",
-      "body": "Job loss was a constant thread. NLW argued 'will AI replace all the jobs?' is the wrong question, pointing to AI washing of layoffs and urging focus on task-level impact, role redesign and reskilling. He covered Gina Raimondo's grand bargain, an ECB study showing AI firms hire more and the Acemoglu-Autor-Johnson pro-worker AI paper. Headlines included possible HSBC cuts of 20,000 and FedEx training 400,000 workers. Zvi Mowshowitz discussed the permanent underclass discourse, and Karpathy raised Jevons paradox.",
+      "body": "NLW argued 'will AI replace all the jobs?' is the wrong question, pointing to AI washing of layoffs and urging focus on task-level impact, role redesign and reskilling. He covered an ECB study showing AI firms hire more and the Acemoglu-Autor-Johnson pro-worker AI paper. Kale and Ahamadeen walked through Karpathy's deleted job-exposure visualizer, which rated computer-based, higher-paid jobs most exposed. Ben Thompson argued agents push enterprises toward smaller workforces, and Andrew Yang debated basic income on Moonshots.",
       "eps": [
         "aidb/2026-03-22",
         "aidb/2026-03-13",
         "aidb/2026-03-23",
-        "aidb/2026-03-01",
         "aidb/2026-03-16",
-        "aidb/2026-03-04-the-rise-of-the-zero-hum",
+        "in-the-loop-ai/2026-03-16-will-ai-take-your-job-an",
+        "stratechery/2026-03-16",
         "cognitive-revolution/2026-03-19",
-        "no-priors/2026-03-20",
-        "moonshots-diamandis/2026-03-07-andrew-yang",
-        "moonshots-diamandis/2026-03-26-elons-5-trillion-bet",
-        "moonshots-diamandis/2026-03-31-uber-ceo",
-        "mckinsey/2026-03-19-leadership-lessons-from-"
+        "moonshots-diamandis/2026-03-07-andrew-yang-ubi-before-u",
+        "aidb/2026-03-04-the-rise-of-the-zero-hum",
+        "aidb/2026-03-01"
       ]
     },
     {
       "title": "AI becomes a political fight",
-      "body": "The Anthropic-Pentagon conflict ran through the month: Dario Amodei's leaked memo, ChatGPT uninstalls after OpenAI's Pentagon deal and a judge criticizing the Pentagon over Anthropic. Zvi Mowshowitz discussed Anthropic's revised Responsible Scaling Policy and its clash with the Department of War. NLW covered rising voter concern per Blue Rose Research, the White House National AI Legislative Framework and a Sanders-AOC data center moratorium bill. Ben Buchanan compared Biden and Trump chip export policy on Practical AI.",
+      "body": "The Anthropic-Pentagon conflict ran through the month. Kale and Ahamadeen recapped the Department of War banning Anthropic after Dario Amodei refused mass-surveillance and autonomous-weapons uses, then reportedly using Claude hours later. Ben Thompson argued the US cannot tolerate an unelected company controlling AI's use. NLW covered Amodei's leaked memo, rising voter concern per Blue Rose Research, the White House National AI Legislative Framework and a Sanders-AOC data center moratorium bill. Ben Buchanan compared Biden and Trump chip export policy.",
       "eps": [
         "aidb/2026-03-06-ai-is-officially-politic",
         "aidb/2026-03-02",
-        "aidb/2026-03-23",
-        "aidb/2026-03-25-work-agi-is-the-only-agi",
+        "in-the-loop-ai/2026-03-02-operation-epic-fury-the-",
+        "stratechery/2026-03-02",
+        "moonshots-diamandis/2026-03-02-anthropic-vs-the-pentago",
         "cognitive-revolution/2026-03-19",
+        "aidb/2026-03-23",
         "practical-ai/2026-03-09",
         "aidb/2026-03-26",
-        "aidb/2026-03-28",
-        "moonshots-diamandis/2026-03-02-anthropic-vs-the-pentagon",
-        "stratechery/2026-03-02"
+        "aidb/2026-03-28"
+      ]
+    },
+    {
+      "title": "Compute, chips and power limits",
+      "body": "SemiAnalysis CEO Dylan Patel told Dwarkesh that ASML EUV tool supply is the binding constraint by 2030, with a memory crunch looming. Jensen Huang discussed power and supply chain blockers with Lex Fridman, and at GTC projected a trillion dollars in orders through 2027. Eric Schmidt cited a 92-gigawatt US power shortfall. Kale and Ahamadeen covered Musk's TeraFab chip plan, reports of Anthropic throttling Claude amid compute shortages, and Leopold Aschenbrenner's fund shifting toward energy and infrastructure (their read, not advice).",
+      "eps": [
+        "dwarkesh/2026-03-13",
+        "lex-fridman/2026-03-23",
+        "in-the-loop-ai/2026-03-17-nvidia-gtc-jensen-huang-",
+        "moonshots-diamandis/2026-03-24-eric-schmidt-singularity",
+        "in-the-loop-ai/2026-03-23-elon-musk-s-terafab-the-",
+        "in-the-loop-ai/2026-03-10-human-brain-cells-in-a-p",
+        "in-the-loop-ai/2026-03-03-inside-the-portfolio-of-",
+        "stratechery/2026-03-16",
+        "practical-ai/2026-03-09",
+        "moonshots-diamandis/2026-03-05-financializing-super-int"
       ]
     },
     {
       "title": "Open weights versus closed labs",
-      "body": "Reflection AI CTO Ioannis Antonoglou told Turing Post about pivoting from coding agents to a frontier open-weight agentic model, backed by a $2B Series B, citing Chinese open labs as validation. Ai2's Nathan Lambert argued the US needs open models, said Chinese labs lead open models and expects them to trail closed ones by six to nine months. MiniMax's Olive Song covered open-model failures in production. NLW noted Alibaba and Z.AI shifting toward closed models. Benji ran LTX 2.3 with its LoRAs, SkyReels V3, Helios and FireRed 1.1 in ComfyUI.",
+      "body": "Reflection AI CTO Ioannis Antonoglou told Turing Post about pivoting to a frontier open-weight agentic model, backed by a $2B Series B. Ai2's Nathan Lambert said Chinese labs lead open models and expects open models to trail closed ones by six to nine months. MiniMax's Olive Song covered where open models fail in production. NLW noted Alibaba and Z.AI shifting toward closed models, and Mistral pitched its Forge customization platform. Benji ran open video and speech models such as LTX 2.3 and Fish Speech locally.",
       "eps": [
         "turing-post/2026-03-11-why-reflection-ai-bets-t",
         "turing-post/2026-03-11-what-reflection-ai-offer",
         "turing-post/2026-03-11-why-the-us-need-open-mod",
         "turing-post/2026-03-11-inside-minimax-how-they-",
         "aidb/2026-03-17",
+        "latent-space/2026-03-30",
         "no-priors/2026-03-20",
-        "latent-space/2026-03-30",
         "benji-ai-playground/2026-03-06-ltx-2-3-released-comfyui",
-        "benji-ai-playground/2026-03-10-ltx-2-3-ic-lora-new-cool",
-        "benji-ai-playground/2026-03-25-ltx-2-3-id-lora-comfyui-",
-        "benji-ai-playground/2026-03-03-skyreels-v3-comfyui-loca",
-        "benji-ai-playground/2026-03-12-helios-a-14b-bytedance-r",
-        "benji-ai-playground/2026-03-15-flux-2-klein-kv-firered-"
-      ]
-    },
-    {
-      "title": "Labs refocus on professional work",
-      "body": "OpenAI framed GPT-5.4 as a professional-work model with 1M context, computer use and tool search; NLW found it verbose and weak at UI but strong at error-free deployment. OpenAI then narrowed its focus: the product team was renamed AGI Deployment and Sora was shut down, which NLW reads as 'work AGI'. He argues AI products are converging because coding underpins all knowledge work, and asks whether vertical models like Intercom's Fin Apex and Cursor's Composer 2 are arriving. Mistral pitched its Forge customization platform.",
-      "eps": [
-        "aidb/2026-03-06-gpt-54-first-test-result",
-        "aidb/2026-03-25-work-agi-is-the-only-agi",
-        "aidb/2026-03-20",
-        "aidb/2026-03-27",
-        "aidb/2026-03-17",
-        "latent-space/2026-03-30",
-        "moonshots-diamandis/2026-03-17-meta-buys-moltbook"
-      ]
-    },
-    {
-      "title": "Compute, chips and power limits",
-      "body": "SemiAnalysis CEO Dylan Patel told Dwarkesh that ASML EUV tool supply is the binding constraint by 2030, with a memory crunch looming, while US power can be scaled. Jensen Huang discussed four scaling laws and power and supply chain blockers with Lex Fridman. NVIDIA's Dynamo team described data-center-scale inference with prefill/decode disaggregation. Ben Buchanan argued computing power, not data, drives AI. Edge Impulse's Brandon Shibley covered small models and cascades under edge constraints, and Benji ran DreamID-Omni, Fish Speech S2 Pro and LongCat-AudioDiT locally.",
-      "eps": [
-        "dwarkesh/2026-03-13",
-        "lex-fridman/2026-03-23",
-        "latent-space/2026-03-10",
-        "practical-ai/2026-03-09",
-        "aidb/2026-03-17",
-        "practical-ai/2026-03-25",
-        "moonshots-diamandis/2026-03-05-financializing-super",
-        "moonshots-diamandis/2026-03-21-nvidias-1-trillion",
-        "moonshots-diamandis/2026-03-24-eric-schmidt",
-        "stratechery/2026-03-16",
-        "benji-ai-playground/2026-03-20-comfyui-with-dreamid-omn",
         "benji-ai-playground/2026-03-17-fish-speech-s2-pro-sota-",
         "benji-ai-playground/2026-03-31-longcat-audiodit-in-comf"
       ]
     },
     {
+      "title": "Physical AI, autonomy and the edge",
+      "body": "Uber CEO Dara Khosrowshahi described a hybrid autonomy strategy with 20+ AV partners and an asset-light fleet. NVIDIA's Ali Kani explained an open self-driving stack pairing the Alpamayo reasoning model with the Halos safety stack. Kale and Ahamadeen covered Uber's $1.25 billion Rivian robotaxi deal, Travis Kalanick's Atoms building non-humanoid robots for moving goods, and Apple's M5 chips as local AI hardware. Edge Impulse's Brandon Shibley covered small models and cascades under edge constraints, and Musk gave Optimus 3 timelines.",
+      "eps": [
+        "moonshots-diamandis/2026-03-31-uber-ceo-on-winning-the-",
+        "turing-post/2026-03-31",
+        "in-the-loop-ai/2026-03-20-this-week-in-ai-google-s",
+        "in-the-loop-ai/2026-03-19-the-rise-and-fall-of-tra",
+        "in-the-loop-ai/2026-03-05-apple-s-biggest-ai-annou",
+        "practical-ai/2026-03-25",
+        "moonshots-diamandis/2026-03-17-elon-musk-optimus-3-is-c",
+        "moonshots-diamandis/2026-03-26-elons-5-trillion-bet-the"
+      ]
+    },
+    {
       "title": "Verification, safety and AI for science",
-      "body": "Karpathy's AutoResearch, where an agent edits LLM training code under a five-minute budget and keeps only improvements, led NLW to call agentic loops a new work primitive. Terence Tao told Dwarkesh that idea generation is now nearly free and verification is the bottleneck. UK AISI's Geoffrey Irving argued recent model misbehavior is all reward hacking and safety techniques may fail together; Goodfire described cutting hallucinations with probes and RL. Heather Kulik blamed scarce data for the missing 'AlphaFold for materials', and ARC-AGI-3 launched with frontier models under 1%. The Moonshot Podcast's season 2 opened with X health efforts (Skip's powered pants, Project Iris's glucose lens, Verily's health-data platform), and Rey Banatao described Materra using infrared spectroscopy and AI to identify plastic waste at the molecular level.",
+      "body": "Karpathy's AutoResearch, where an agent edits LLM training code under a five-minute budget and keeps only improvements, led NLW to call agentic loops a new work primitive. Terence Tao told Dwarkesh that idea generation is now nearly free and verification is the bottleneck. UK AISI's Geoffrey Irving argued recent model misbehavior is all reward hacking. Heather Kulik blamed scarce data for the missing 'AlphaFold for materials', ARC-AGI-3 launched with frontier models under 1%, and X's Materra uses AI to identify plastic waste.",
       "eps": [
         "aidb/2026-03-09",
         "dwarkesh/2026-03-20",
-        "no-priors/2026-03-20",
+        "in-the-loop-ai/2026-03-12-the-good-and-bad-of-ai-c",
         "cognitive-revolution/2026-03-01",
         "cognitive-revolution/2026-03-05",
+        "cognitive-revolution/2026-03-11",
         "latent-space/2026-03-24",
         "aidb/2026-03-26",
-        "cognitive-revolution/2026-03-11",
-        "cognitive-revolution/2026-03-16",
         "moonshot/2026-03-30",
-        "moonshot/2026-03-25",
-        "moonshots-diamandis/2026-03-17-elon-musk-optimus-3"
+        "moonshot/2026-03-25"
       ]
     }
   ],
   "implications": [
     "Personal and desktop agents are arriving through vendors whether or not IT plans for them. Decide now which agent runtimes are allowed, where they run (local VM, cloud sandbox) and which accounts and data they can reach.",
-    "Treat agent identity and access as an architecture problem. Guests from Box, Cisco and Composio all pointed to governed workspaces, scoped credentials and task-based permissions as the prerequisite for letting agents touch enterprise systems.",
+    "Treat agent identity and access as an architecture problem. Guests from Box, Cisco, Composio and McKinsey all pointed to governed workspaces, scoped credentials, task-based permissions and central governance as the prerequisite for letting agents touch enterprise systems.",
     "As agents write more code, review and validation become the constraint. Invest in specs, automated tests and evaluation harnesses, and expect review tooling to carry real per-use costs that need budgeting.",
-    "Design the integration layer for agents, not just humans. CLIs, skills and well-documented APIs lower the cost of agent use. Keeping skills portable and evaluating open-weight models alongside closed ones reduces lock-in to any single model vendor.",
-    "AI is now a political and workforce issue. Pair adoption plans with clear messaging on role redesign and reskilling, and track emerging national AI rules and vendor-government disputes as supplier risk."
+    "Design the integration layer for agents, not just humans. CLIs, skills and documented APIs lower the cost of agent use. Keeping skills portable and evaluating open-weight and local models alongside closed ones reduces dependence on a single vendor whose capacity may be constrained.",
+    "AI is now a political and workforce issue. Pair adoption plans with clear messaging on role redesign and reskilling, and track national AI rules and vendor-government disputes as supplier risk."
   ]
 }

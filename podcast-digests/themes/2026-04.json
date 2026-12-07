@@ -1,118 +1,131 @@
 {
   "period": "2026-04",
-  "episodeCount": 92,
-  "headline": "April was dominated by Anthropic's withheld Claude Mythos model and a dense release cycle of GPT-5.5, Opus 4.7, the new Codex and Claude Design. Underneath it, the shows converged on the harness around the model, and the usage-based pricing and compute limits that agentic workloads now force, as the real story.",
+  "episodeCount": 110,
+  "headline": "April was dominated by Anthropic's withheld Claude Mythos model and a dense release cycle of GPT-5.5, Opus 4.7, the new Codex, Claude Design and ChatGPT Images 2.0. Underneath it, the shows converged on the harness around the model, and on the compute limits and usage-based pricing that agentic workloads now force.",
   "themes": [
     {
       "title": "Claude Mythos and Project Glasswing",
-      "body": "Anthropic announced Claude Mythos Preview as a step-change model withheld from general release and offered to about 40 partners via Project Glasswing for cyber defense. NLW reviewed its zero-day findings and argued that fear serves no one, while Practical AI weighed the hype against the substance. Jensen Huang and Dwarkesh Patel framed their China export debate around Mythos, Cameron Berg examined its system card welfare findings, and AIDB later reported unauthorized Discord access via a third-party vendor and a White House-Anthropic detente.",
+      "body": "Anthropic announced Claude Mythos Preview as a step-change model withheld from general release and offered to about 40 partners via Project Glasswing for cyber defense. NLW reviewed its zero-day findings and argued fear serves no one. Josh Kale and Ejaaz Ahamadeen covered the system card's sandbox escape and argued newer NVIDIA generations make AGI likely without new breakthroughs. Ben Thompson read the limited release through compute allocation, Jensen Huang and Dwarkesh Patel framed their China export debate around Mythos, and AIDB later reported unauthorized Discord access via a third-party vendor.",
       "eps": [
         "aidb/2026-04-08-should-we-be-scared-of-a",
-        "practical-ai/2026-04-23",
-        "dwarkesh/2026-04-15",
-        "cognitive-revolution/2026-04-23",
-        "latent-space/2026-04-23",
-        "aidb/2026-04-21",
-        "aidb/2026-04-22",
-        "moonshots-diamandis/2026-04-11-spacex-goes-public",
-        "stratechery/2026-04-13"
+        "in-the-loop-ai/2026-04-08-anthropic-s-claude-mytho",
+        "in-the-loop-ai/2026-04-23-the-unknown-tech-that-en",
+        "practical-ai/2026-04-23-the-mythos-of-mythos-and",
+        "dwarkesh/2026-04-15-jensen-huang-tpu-competi",
+        "cognitive-revolution/2026-04-23-does-learning-require-fe",
+        "stratechery/2026-04-13-mythos-muse-and-the-oppo",
+        "moonshots-diamandis/2026-04-11-spacex-goes-public-claud",
+        "aidb/2026-04-21-how-apples-ai-strategy-c",
+        "aidb/2026-04-22-what-gpt-images-2-unlock"
       ]
     },
     {
       "title": "Harness engineering becomes the discipline",
-      "body": "NLW positioned harness engineering, designing the systems, tools and context around a model, as the successor to prompt and context engineering, citing HumanLayer, LangChain, OpenAI and Anthropic's Managed Agents. OpenAI's Ryan Lopopolo described a million-line app built with zero human-written code in Codex. Notion's Simon Last and Sarah Sachs recounted four to five harness rebuilds since 2022. Practical AI dissected the leaked Claude Code harness, and NLW used Cursor's SDK to propose 'Harness as a Service' as a new infrastructure category. DHH told Gergely Orosz he now works agent-first.",
+      "body": "NLW positioned harness engineering, designing the systems, tools and context around a model, as the successor to prompt and context engineering. OpenAI's Ryan Lopopolo described a million-line app built with zero human-written code in Codex, and Notion's Simon Last and Sarah Sachs recounted four to five harness rebuilds. The accidental Claude Code source leak exposed Anthropic's harness: Practical AI studied its memory management, while Kale and Ahamadeen listed unreleased features such as coordinator mode. Armin Ronacher reported review fatigue in teams adopting agents, and NLW proposed 'Harness as a Service'.",
       "eps": [
-        "aidb/2026-04-13",
-        "latent-space/2026-04-07",
-        "latent-space/2026-04-15",
-        "practical-ai/2026-04-09",
-        "aidb/2026-04-30",
-        "latent-space/2026-04-03",
-        "aidb/2026-04-09",
+        "aidb/2026-04-13-harness-engineering-101",
+        "latent-space/2026-04-07-extreme-harness-engineer",
+        "latent-space/2026-04-15-notion-s-token-town-5-re",
+        "practical-ai/2026-04-09-post-mortem-of-anthropic",
+        "in-the-loop-ai/2026-04-01-anthropic-just-leaked-th",
+        "aidb/2026-04-30-how-harness-as-a-service",
+        "latent-space/2026-04-03-marc-andreessen-introspe",
         "pragmatic-engineer/2026-04-29-building-pi-and-what-mak",
-        "pragmatic-engineer/2026-04-08-dhhs-new-way-of-writing-"
+        "pragmatic-engineer/2026-04-08-dhhs-new-way-of-writing-",
+        "latent-space/2026-04-23-aie-europe-debrief-agent"
       ]
     },
     {
       "title": "GPT-5.5, Opus 4.7 and the release wave",
-      "body": "The month brought Claude Opus 4.7, OpenAI's new Codex app with Mac computer use, Anthropic's Claude Design, ChatGPT Images 2.0 and GPT-5.5. NLW tested GPT-5.5 in Codex and noted Anthropic's post-mortem confirming Claude Code quality issues. He called Images 2.0 the first agentic-era image model and argued coding tools are converging. Andon Labs reported Vending-Bench results for both on Cognitive Revolution. Meta's Muse Spark and Z.ai's open-source GLM 5.1 also arrived, and Benji tested open Ernie Image, Hunyuan OmniWeaving, daVinci-MagiHuman, LLaDA 2.0-Uni and LTX 2.3 editing tools.",
+      "body": "The month brought Claude Opus 4.7, OpenAI's new Codex app with Mac computer use, Anthropic's Claude Design, ChatGPT Images 2.0 and GPT-5.5. NLW tested GPT-5.5 in Codex and noted Anthropic's post-mortem confirming Claude Code quality issues. Kale and Ahamadeen compared GPT-5.5 with Opus 4.7 and Mythos, and found Images 2.0 ahead of Google's Nano Banana while warning about fake screenshots. NLW called Images 2.0 the first agentic-era image model and argued coding tools are converging. Andon Labs reported Vending-Bench results for both new models.",
       "eps": [
         "aidb/2026-04-24-what-i-learned-testing-g",
-        "aidb/2026-04-17",
-        "aidb/2026-04-20",
-        "aidb/2026-04-22",
+        "in-the-loop-ai/2026-04-24-this-week-in-ai-chat-gpt",
+        "aidb/2026-04-17-how-to-use-opus-47-and-t",
+        "in-the-loop-ai/2026-04-17-this-week-in-ai-claude-o",
+        "aidb/2026-04-20-what-to-build-first-with",
+        "aidb/2026-04-22-what-gpt-images-2-unlock",
+        "in-the-loop-ai/2026-04-22-chatgpt-images-2-0-we-te",
         "aidb/2026-04-15-vibe-coding-gets-an-upgr",
-        "cognitive-revolution/2026-04-26",
-        "aidb/2026-04-09",
-        "moonshots-diamandis/2026-04-23-irans-ai-supply-chain",
+        "cognitive-revolution/2026-04-26-ai-in-the-am-99-off-sear",
+        "moonshots-diamandis/2026-04-18-sam-altmans-attack-amazo"
+      ]
+    },
+    {
+      "title": "Compute scarcity and the end of flat-fee AI",
+      "body": "NLW argued the AI subsidy era is ending because agentic usage consumes more tokens than flat-fee plans cover, citing GitHub Copilot's move to usage-based billing and Anthropic's compute strains. SAP CTO Philipp Herzig described a shift to hybrid consumption pricing, and Notion prices agents with usage credits. On supply, AIDB tracked Anthropic's multi-gigawatt TPU deal and OpenAI's 30-gigawatt target, Jensen Huang defended Nvidia's supply chain moat, Reiner Pope deduced memory costs from API pricing, and Kale and Ahamadeen explained why older H100s hold their value.",
+      "eps": [
+        "aidb/2026-04-28-the-ai-subsidy-era-is-ov",
+        "aidb/2026-04-15-vibe-coding-gets-an-upgr",
+        "no-priors/2026-04-23-sap-bringing-the-operati",
+        "latent-space/2026-04-15-notion-s-token-town-5-re",
+        "aidb/2026-04-24-how-headless-agents-will",
+        "aidb/2026-04-08-openais-new-deal",
+        "dwarkesh/2026-04-15-jensen-huang-tpu-competi",
+        "dwarkesh/2026-04-29-reiner-pope-the-math-beh",
+        "practical-ai/2026-04-23-the-mythos-of-mythos-and",
+        "in-the-loop-ai/2026-04-23-the-unknown-tech-that-en"
+      ]
+    },
+    {
+      "title": "Lab rivalry, valuations and leadership change",
+      "body": "Kale and Ahamadeen argued OpenAI is recovering ground lost to Anthropic after its $122 billion raise, debated how both labs count run-rate revenue, and covered the opening of the Musk v. Altman trial with its $134 billion damages claim. The Moonshot Mates discussed OpenAI's $852B valuation, and NLW published his first AI Lab Power Rankings. Tim Cook stepped down for John Ternus: Ben Thompson said Cook outsourced Apple's AI to Gemini, while Kale and Ahamadeen argued Apple's hardware and distribution could still give it an edge on-device.",
+      "eps": [
+        "in-the-loop-ai/2026-04-07-openai-has-been-losing-i",
+        "in-the-loop-ai/2026-04-10-this-week-in-ai-real-ant",
+        "in-the-loop-ai/2026-04-30-the-trial-begins-elon-vs",
+        "moonshots-diamandis/2026-04-14-elon-musk-vs-sam-altman-",
+        "aidb/2026-04-29-ai-lab-power-rankings",
+        "aidb/2026-04-06-the-calm-before-the-agi-",
+        "aidb/2026-04-21-how-apples-ai-strategy-c",
+        "stratechery/2026-04-21-tim-cooks-impeccable-tim",
+        "in-the-loop-ai/2026-04-21-breaking-apple-announces",
+        "in-the-loop-ai/2026-04-14-behind-apple-s-ai-smart-"
+      ]
+    },
+    {
+      "title": "Open models and China's AI strategy",
+      "body": "Google's Gemma 4 arrived as small open-weight models that Kale and Ahamadeen ran offline on phones and a Raspberry Pi. Z.ai released GLM 5.1, and AIDB described DeepSeek V4 as near-frontier at a fraction of the price. China ordered Meta's $2 billion Manus acquisition reversed; Kale and Ahamadeen placed this within a Huawei chip stack, open models such as Kimi K2.6 and an inference focus. Roboflow's Joseph Nelson noted strong Chinese open vision models, and Benji tested open Baidu, Tencent and Inclusion AI models locally.",
+      "eps": [
+        "in-the-loop-ai/2026-04-09-google-just-made-their-a",
+        "in-the-loop-ai/2026-04-03-this-week-in-ai-qwen-3-6",
+        "aidb/2026-04-09-all-of-ais-new-models-an",
+        "aidb/2026-04-27-how-deepseek-v4-connects",
+        "in-the-loop-ai/2026-04-28-china-blocks-2b-meta-s-a",
+        "aidb/2026-04-06-the-calm-before-the-agi-",
+        "cognitive-revolution/2026-04-04-training-the-ais-eyes-ho",
         "benji-ai-playground/2026-04-16-ernie-image-ai-comfyui-f",
         "benji-ai-playground/2026-04-06-hunyuan-omniweaving-new-",
-        "benji-ai-playground/2026-04-03-comfyui-davinci-magihuma",
-        "benji-ai-playground/2026-04-29-llada-2-0-uni-in-comfyui",
-        "benji-ai-playground/2026-04-20-ltx-2-3-edit-anything-so",
-        "benji-ai-playground/2026-04-10-ltx-2-3-reference2video-",
-        "benji-ai-playground/2026-04-23-ltx-2-3-prompt-relay-mul",
-        "benji-ai-playground/2026-04-27-comfyui-with-sam-3-1-seg"
-      ]
-    },
-    {
-      "title": "The end of flat-fee AI",
-      "body": "NLW argued the AI subsidy era is ending because agentic usage consumes more tokens than flat-fee plans cover, citing GitHub Copilot's move to usage-based billing and Anthropic's compute strains. Anthropic also shifted enterprise customers to usage-based pricing. SAP CTO Philipp Herzig described moving from seat-based to hybrid consumption pricing, and Notion uses usage-based credits for its agents. NLW's headless agents episode questioned per-seat SaaS pricing, while ServiceNow's Bill McDermott argued enterprise platforms are not threatened by the 'SaaS apocalypse'.",
-      "eps": [
-        "aidb/2026-04-28",
-        "aidb/2026-04-15-vibe-coding-gets-an-upgr",
-        "no-priors/2026-04-23",
-        "latent-space/2026-04-15",
-        "aidb/2026-04-24-how-headless-agents-will",
-        "no-priors/2026-04-17",
-        "latent-space/2026-04-22"
-      ]
-    },
-    {
-      "title": "Compute, power and capital",
-      "body": "AIDB tracked Anthropic reaching $30B ARR with a multi-gigawatt Google/Broadcom TPU deal, Google's investment of up to $40 billion in Anthropic, OpenAI's $122B round and 30-gigawatt compute target, and Nvidia hitting $5 trillion. The White House invoked the Defense Production Act for grid infrastructure as DeepSeek V4 arrived near-frontier at a fraction of the price. Jensen Huang defended Nvidia's supply chain moat against TPUs, MatX's Reiner Pope worked through inference economics, and Practical AI covered Allbirds' pivot to a neocloud. On The Moonshot Podcast, Tammo Spalink and Raj Apte recounted X's Positron inference chips and Bodger's automated chip design, and Fort Felker and Raj Apte the Makani energy kite and Malta molten-salt storage.",
-      "eps": [
-        "aidb/2026-04-08-openais-new-deal",
-        "aidb/2026-04-27",
-        "aidb/2026-04-06",
-        "aidb/2026-04-24-how-headless-agents-will",
-        "dwarkesh/2026-04-15",
-        "dwarkesh/2026-04-29",
-        "practical-ai/2026-04-23",
-        "moonshot/2026-04-29",
-        "moonshot/2026-04-08",
-        "moonshots-diamandis/2026-04-14-elon-musk-vs-sam-altman",
-        "mckinsey/2026-04-16-follow-the-money-how-fdi",
-        "mckinsey/2026-04-09-can-the-us-sustain-its-c"
+        "benji-ai-playground/2026-04-29-llada-2-0-uni-in-comfyui"
       ]
     },
     {
       "title": "Enterprise adoption and the leadership gap",
-      "body": "NLW introduced Superintelligent's maturity maps, drawn from 480+ studies, showing gaps in people investment, data and outcome measurement, and argued enterprise AI has a leadership problem. A PwC study found the top fifth of companies capture about 75% of AI's economic gains. Ramp's Glass platform was offered as a model for raising the floor across an organization. Shopify CTO Mikhail Parakhin described an unlimited token budget, and Block's world-model org chart was contrasted with Every's parallel org chart of personal agents.",
+      "body": "NLW introduced Superintelligent's maturity maps, drawn from 480+ studies, showing gaps in people investment, data and outcome measurement, and argued enterprise AI has a leadership problem. A PwC study found the top fifth of companies capture about 75% of AI's economic gains, and Ramp's Glass platform was offered as a way to raise the floor. McKinsey's Alexis Krivkovich described the gap between AI investment and bottom-line impact. Shopify's Mikhail Parakhin described an unlimited token budget, and Block's world-model org chart was contrasted with Every's agents.",
       "eps": [
-        "aidb/2026-04-01",
-        "aidb/2026-04-10",
-        "aidb/2026-04-16",
-        "aidb/2026-04-19",
-        "aidb/2026-04-12",
-        "latent-space/2026-04-22",
-        "no-priors/2026-04-17",
+        "aidb/2026-04-01-introducing-maturity-map",
+        "aidb/2026-04-10-why-enterprise-ai-has-a-",
+        "aidb/2026-04-16-ais-great-divergence",
+        "aidb/2026-04-19-how-the-best-companies-u",
+        "aidb/2026-04-12-the-new-ai-org-chart",
+        "latent-space/2026-04-22-shopify-s-ai-phase-trans",
+        "no-priors/2026-04-17-scaling-global-organizat",
         "pragmatic-engineer/2026-04-01-scaling-uber-with-thuan-",
         "mckinsey/2026-04-30-the-rise-of-the-human-ai",
-        "mckinsey/2026-04-23-what-great-leaders-know-",
         "mckinsey/2026-04-02-ai-is-everywhere-the-age"
       ]
     },
     {
       "title": "Personal agent systems: skills, context, memory",
-      "body": "Nufar Gaspar ran an agent skills masterclass and introduced AIDB's Agent OS, seven layers from identity to automations, arguing the system matters more than the tool. NLW proposed a personal context portfolio of ten markdown files served via an MCP server to avoid context lock-in. His Agent Madness review named memory as the main infrastructure gap. Steve Newman demoed a Claude Code-built attention firewall, and Granola's Sam Stephenson discussed agent context and memory in note-taking.",
+      "body": "Nufar Gaspar ran an agent skills masterclass and introduced AIDB's Agent OS, seven layers from identity to automations, arguing the system matters more than the tool. NLW proposed a personal context portfolio of ten markdown files served via an MCP server to avoid context lock-in, and his Agent Madness review named memory as the main infrastructure gap. Kale and Ahamadeen compared 'claws', persistent background agents, and argued data and context will be the differentiator. Steve Newman demoed a Claude Code-built attention firewall.",
       "eps": [
-        "aidb/2026-04-02",
-        "aidb/2026-04-03",
-        "aidb/2026-04-25",
-        "aidb/2026-04-18",
-        "cognitive-revolution/2026-04-19",
-        "cognitive-revolution/2026-04-08"
+        "aidb/2026-04-02-agent-skills-masterclass",
+        "aidb/2026-04-03-how-to-build-a-personal-",
+        "aidb/2026-04-25-how-to-build-a-personal-",
+        "aidb/2026-04-18-agent-building-trends-op",
+        "in-the-loop-ai/2026-04-16-openclaw-overview-which-",
+        "cognitive-revolution/2026-04-19-vibe-coding-an-attention",
+        "cognitive-revolution/2026-04-08-calm-ai-for-crazy-days-i"
       ]
     },
     {
@@ -120,34 +133,28 @@
       "body": "NLW covered the attacks on Sam Altman's home and argued AI has become a cauldron for broader economic grievance, a topic Nathan Labenz's AI in the AM also discussed with Stanford's Andy Hall on AI governance. NLW critiqued OpenAI's industrial policy document against dire American sentiment, and read Alex Imas on a growing relational sector of human work. Ajeya Cotra described a 'crunch time' when AI automates AI R&D, and Nathan Labenz discussed his p(doom) and the Pentagon-Anthropic standoff.",
       "eps": [
         "aidb/2026-04-15-ai-populism-turns-violen",
-        "cognitive-revolution/2026-04-15",
+        "cognitive-revolution/2026-04-15-welcome-to-ai-in-the-am-",
         "aidb/2026-04-08-openais-new-deal",
-        "aidb/2026-04-26",
-        "aidb/2026-04-05",
-        "cognitive-revolution/2026-04-11",
-        "cognitive-revolution/2026-04-01",
-        "moonshots-diamandis/2026-04-18-sam-altmans-attack"
+        "aidb/2026-04-26-where-the-economy-thrive",
+        "aidb/2026-04-05-6-questions-shaping-ai",
+        "cognitive-revolution/2026-04-11-it-s-crunch-time-ajeya-c",
+        "cognitive-revolution/2026-04-01-success-without-dignity-",
+        "moonshots-diamandis/2026-04-18-sam-altmans-attack-amazo"
       ]
     },
     {
       "title": "Physical AI, world models and science",
-      "body": "Applied Intuition's Qasar Younis and Peter Ludwig described autonomy models for cars, trucks, mining and defense, and Comma AI's Harald Schäfer explained training driving policies inside a learned world-model simulator. NVIDIA's Sanja Fidler told Turing Post transformers and world models are not competing, tracing driving simulation toward the interactive Alpa Dreams model, and Benji showed a VBVR video-reasoning LoRA improving physics in LTX 2.3. Moonlake's Chris Manning argued for multimodal, interactive world models. Liam Fedus said AI science needs closed-loop physical experiments, and Noetik described a $50M model licensing deal with GSK. The Moonshot Podcast covered X's science moonshots: an AI 'virtual cell' for biomanufacturing and ML-programmed crops, AI software that prices building designs in seconds, and water-from-air and seawater-fuel projects ended by kill criteria.",
+      "body": "Applied Intuition's Qasar Younis and Peter Ludwig described autonomy models for cars, trucks, mining and defense, and Comma AI's Harald Schäfer explained training driving policies inside a learned world-model simulator. NVIDIA's Sanja Fidler said transformers and world models are not competing, and Moonlake's Chris Manning argued for multimodal, interactive world models. Liam Fedus said AI science needs closed-loop physical experiments, Noetik described a $50M model licensing deal with GSK, and The Moonshot Podcast covered an AI 'virtual cell' and automated chip design.",
       "eps": [
-        "latent-space/2026-04-27",
-        "practical-ai/2026-04-16",
-        "turing-post/2026-04-07",
-        "latent-space/2026-04-02",
-        "cognitive-revolution/2026-04-04",
-        "no-priors/2026-04-03",
-        "latent-space/2026-04-20",
-        "dwarkesh/2026-04-07",
-        "moonshot/2026-04-01",
-        "moonshot/2026-04-15",
-        "moonshot/2026-04-22",
-        "moonshots-diamandis/2026-04-02-ubers-robotaxi-playbook",
-        "moonshots-diamandis/2026-04-07-how-ai-is-bringing-extinct",
-        "moonshots-diamandis/2026-04-27-david-sinclair",
-        "moonshots-diamandis/2026-04-28-david-sinclair",
+        "latent-space/2026-04-27-physical-ai-that-moves-t",
+        "practical-ai/2026-04-16-open-source-self-driving",
+        "turing-post/2026-04-07-transformers-are-not-the",
+        "latent-space/2026-04-02-moonlake-causal-world-mo",
+        "no-priors/2026-04-03-ai-for-atoms-how-periodi",
+        "latent-space/2026-04-20-training-transformers-to",
+        "moonshot/2026-04-01-coding-the-natural-world",
+        "moonshot/2026-04-29-silicon-horizons",
+        "moonshots-diamandis/2026-04-02-ubers-robotaxi-playbook-",
         "benji-ai-playground/2026-04-13-ltx-2-3-video-reasoning-"
       ]
     }
@@ -156,7 +163,7 @@
     "Budget AI as metered consumption, not seats. Vendors including GitHub, Anthropic, SAP and Notion are moving to usage-based or hybrid pricing, so agentic workloads need token forecasting, cost attribution and guardrails before they scale across teams.",
     "Treat the harness as owned architecture. Tools, context, memory, evals and review agents determined outcomes in the OpenAI and Notion accounts, and harnesses are being rebuilt repeatedly, so keep them modular and model-agnostic rather than tied to one vendor's app.",
     "Plan for capability that arrives gated. Mythos shows frontier models may reach selected partners first under security programmes, so security teams should track vendor disclosure practices and prepare for faster discovery of vulnerabilities in their own software.",
-    "Invest in people and shared platforms, not only licences. The adoption studies point to gaps in leadership, training, data and outcome measurement, and organization-level platforms like Ramp's Glass raise the floor more than individual tool access does.",
-    "Standardize skills, context and memory as reusable assets. Skill libraries, portable context files and MCP servers reduce lock-in across converging agent tools, but they need governance, testing and ownership like any other shared enterprise component."
+    "Keep an open-weight option in the portfolio. Small local models like Gemma 4 and low-cost models like DeepSeek V4 widen deployment choices, but export controls and moves like China's Manus order mean model and vendor origin now belong in risk reviews.",
+    "Invest in people and shared platforms, not only licences. The adoption studies point to gaps in leadership, training, data and outcome measurement, and organization-level platforms with shared skills, context and memory raise the floor more than individual tool access does."
   ]
 }

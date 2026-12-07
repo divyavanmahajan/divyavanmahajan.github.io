@@ -1,118 +1,107 @@
 {
   "period": "2026-02",
-  "episodeCount": 81,
-  "headline": "February was the month coding agents went from demo to default: Claude Opus 4.6 and GPT-5.3 Codex launched almost simultaneously, OpenClaw popularized personal agent teams, and software stocks sold off on the prospect. Underneath it ran a fight over who controls frontier AI, from the Anthropic-Pentagon standoff to the capital, chips and power needed to keep scaling.",
+  "episodeCount": 95,
+  "headline": "February was the month coding agents went from demo to default: Claude Opus 4.6 and GPT-5.3 Codex launched almost simultaneously, OpenClaw popularized personal agent teams before joining OpenAI, and software stocks sold off on the prospect. Underneath it ran a fight over who controls frontier AI, from the Anthropic-Pentagon standoff and distillation accusations to the capital, chips and power needed to keep scaling.",
   "themes": [
     {
       "title": "Coding agents become the inflection point",
-      "body": "NLW argues the near-simultaneous Opus 4.6 and GPT-5.3 Codex launches capped a run of recognitions that agents now do real work, shifting debate from an AI bubble to underbuilt compute, and reads SemiAnalysis's 'Claude Code is the Inflection Point'. SemiAnalysis's Doug O'Laughlin describes his own Claude Code 'psychosis' and tracks its share of GitHub commits. Blitzy pitches enterprise-scale autonomous code generation, Jeff Dean says coding agents change software work, and Spotify engineers reportedly no longer hand-code. Mitchell Hashimoto says AI pull requests push open source toward default deny.",
+      "body": "NLW argues the near-simultaneous Claude Opus 4.6 and GPT-5.3 Codex launches capped a run of recognitions that agents now do real work, shifting debate from an AI bubble to underbuilt compute. Josh Kale and Ejaaz Ahamadeen ran live one-shot demos of both models and framed the race as owning the 'operating system for work'. SemiAnalysis's Doug O'Laughlin tracks Claude Code's share of GitHub commits, Blitzy pitches enterprise-scale autonomous code generation, and Mitchell Hashimoto says AI pull requests push open source toward default deny.",
       "eps": [
         "aidb/2026-02-08-claude-code-killed-the-a",
         "aidb/2026-02-06",
-        "aidb/2026-02-03",
+        "in-the-loop-ai/2026-02-07",
         "latent-space/2026-02-24",
         "cognitive-revolution/2026-02-04",
         "latent-space/2026-02-12-owning-the-ai-pareto-fro",
         "aidb/2026-02-18",
-        "aidb/2026-02-16-something-big-is-happeni",
         "pragmatic-engineer/2026-02-25-mitchell-hashimotos-new-",
-        "pragmatic-engineer/2026-02-12-the-programming-language",
+        "aidb/2026-02-03",
         "moonshots-diamandis/2026-02-09-opus-4-6-tops"
       ]
     },
     {
       "title": "OpenClaw and personal agent teams",
-      "body": "OpenClaw was the month's breakout open-source agent. Lex Fridman's guest Peter Steinberger recounts its one-hour origin, the rename saga, security concerns and acquisition talks with Meta and OpenAI; he then joined OpenAI while OpenClaw moved to a foundation. NLW built a 10-agent OpenClaw team on a Mac Mini and argues products like Claude Code Remote Control, Perplexity Computer and Notion Custom Agents copy its primitives. Malware in its skills library and the Moltbook agent network showed the security risks. Benji ran Qwen3 Coder Next locally via OpenCode for non-coding tasks.",
+      "body": "OpenClaw was the month's breakout open-source agent. Peter Steinberger tells Lex Fridman about its one-hour origin, the rename saga and acquisition talks; In the Loop AI notes OpenAI acquired it 82 days after creation, ahead of a Meta bid, with the project moving to a foundation. NLW built a 10-agent OpenClaw team on a Mac Mini and sees its primitives in Perplexity Computer and Notion Custom Agents. Kale and Ahamadeen, citing security risks, advise most non-technical users to pick Claude Cowork instead.",
       "eps": [
         "lex-fridman/2026-02-12",
         "aidb/2026-02-16-openclaw-goes-to-openai",
+        "in-the-loop-ai/2026-02-16",
+        "in-the-loop-ai/2026-02-18",
         "aidb/2026-02-12",
         "aidb/2026-02-26",
         "aidb/2026-02-02",
-        "aidb/2026-02-09",
-        "aidb/2026-02-19",
-        "practical-ai/2026-02-02",
-        "moonshots-diamandis/2026-02-05-agi-debate",
+        "in-the-loop-ai/2026-02-03",
         "moonshots-diamandis/2026-02-18-openai-acquires-openclaw",
-        "benji-ai-playground/2026-02-10-qwen-3-coder-next-with-o"
+        "practical-ai/2026-02-02"
       ]
     },
     {
       "title": "The SaaSpocalypse and AI capital",
-      "body": "A software stock sell-off, triggered partly by a Claude Cowork legal plugin, spread to Monday.com, wealth managers and cybersecurity names. Sarah Guo and Elad Gil argue the panic projects small-startup vibe-coding onto large enterprises and point to bundling as a defense. a16z's Martin Casado and Sarah Wang say frontier labs' capital flywheel may let them outspend apps built on top. Meanwhile Anthropic raised $30B at $380B and OpenAI accelerated IPO plans.",
+      "body": "A software stock sell-off, triggered partly by a Claude Cowork legal plugin, spread to Monday.com and wealth managers; In the Loop AI ties a $2 trillion S&P 500 drop to capex fears and Claude Code's threat to SaaS. Ben Thompson examines Microsoft's record $357 billion one-day loss. Sarah Guo and Elad Gil argue the panic projects startup vibe-coding onto large enterprises, while a16z's Martin Casado and Sarah Wang say frontier labs' capital flywheel may let them outspend apps. Anthropic raised $30B at $380B and OpenAI accelerated IPO plans.",
       "eps": [
         "aidb/2026-02-05-is-software-dead",
         "no-priors/2026-02-19",
         "latent-space/2026-02-19",
+        "in-the-loop-ai/2026-02-06",
         "aidb/2026-02-11",
         "aidb/2026-02-10",
+        "stratechery/2026-02-03",
         "aidb/2026-02-16-openclaw-goes-to-openai",
-        "aidb/2026-02-01",
-        "no-priors/2026-02-26",
-        "moonshots-diamandis/2026-02-02-cathie-woods-2026-vision",
-        "stratechery/2026-02-03"
+        "in-the-loop-ai/2026-02-02",
+        "aidb/2026-02-01"
       ]
     },
     {
       "title": "Work, jobs and productivity",
-      "body": "Block cut over 4,000 staff, about 40%, with Jack Dorsey citing intelligence tools, though skeptics blamed COVID overhiring. Erik Brynjolfsson reads revised US labor data as an AI productivity boom, while a Berkeley Haas study finds AI intensifies work. NLW's survey of 583 listeners puts time savings third behind output and new capabilities. Matt Shumer's viral essay says knowledge work is next. Deloitte's Deborah Golden stresses the cognitive load of working with agents.",
+      "body": "Block cut over 4,000 staff, about 40%, with Jack Dorsey citing intelligence tools, though skeptics blamed COVID overhiring. Erik Brynjolfsson reads revised US labor data as an AI productivity boom, while a Berkeley Haas study finds AI intensifies work. NLW's survey of 583 listeners puts time savings third behind output and new capabilities. Matt Shumer's viral essay, discussed by NLW and In the Loop AI, says knowledge work is next; Grady Booch calls 12-month automation claims 'utter bullshit'. Deloitte's Deborah Golden stresses the cognitive load of working with agents.",
       "eps": [
         "aidb/2026-02-28-are-40-staff-cuts-the-ne",
         "aidb/2026-02-17",
         "aidb/2026-02-10",
         "aidb/2026-02-13",
         "aidb/2026-02-16-something-big-is-happeni",
-        "aidb/2026-02-22",
+        "in-the-loop-ai/2026-02-13",
         "practical-ai/2026-02-18",
-        "aidb/2026-02-20",
         "pragmatic-engineer/2026-02-04-the-third-golden-age-of-",
-        "moonshots-diamandis/2026-02-13-the-ai-ceo-arrives",
-        "moonshots-diamandis/2026-02-25-can-ai-replace-teachers",
-        "mckinsey/2026-02-19-what-does-it-take-to-ach"
+        "aidb/2026-02-22",
+        "moonshots-diamandis/2026-02-25-can-ai-replace-teachers"
       ]
     },
     {
-      "title": "Who controls frontier AI",
-      "body": "The Anthropic-Pentagon dispute escalated all month and ended with President Trump ordering agencies to stop using Anthropic and Hegseth designating it a supply chain risk, while OpenAI signed a classified deal with the Department of War. NLW surveys debates on corporate red lines and democratic control. Dario Amodei discusses state laws and export controls, Sam Hammond covers US policy and Gulf compute deals, and Jeremie Harris covers US-China dynamics. Outside the labs, Benji ran open models like FireRed Image Edit, BitDance, ACE-Step 1.5 and Qwen3-ASR locally in ComfyUI.",
+      "title": "Who controls AI, and public trust",
+      "body": "The Anthropic-Pentagon dispute ended with President Trump ordering agencies to stop using Anthropic and Hegseth designating it a supply chain risk, while OpenAI signed a classified deal with the Department of War; In the Loop AI notes xAI's Grok deal alongside the ultimatum. Dario Amodei discusses state laws and export controls, and Sam Hammond covers US policy and Gulf compute deals. Time's 'The People vs. AI' cover led NLW to sort anti-AI sentiment into groups, arguing many concerns are good-faith and solvable.",
       "eps": [
         "aidb/2026-02-28-who-controls-ai",
         "aidb/2026-02-26",
+        "in-the-loop-ai/2026-02-27",
+        "in-the-loop-ai/2026-02-25",
         "aidb/2026-02-17",
         "dwarkesh/2026-02-13",
-        "aidb/2026-02-11",
         "cognitive-revolution/2026-02-13",
-        "cognitive-revolution/2026-02-14",
-        "lex-fridman/2026-02-01",
-        "benji-ai-playground/2026-02-18-firered-image-edit-1-0-w",
-        "benji-ai-playground/2026-02-22-bitdance-image-model-int",
-        "benji-ai-playground/2026-02-04-ace-step-1-5-in-comfyui-",
-        "benji-ai-playground/2026-02-01-qwen3-asr-vs-vibevoice-a",
-        "benji-ai-playground/2026-02-26-ai-video-unified-persona",
-        "benji-ai-playground/2026-02-24-video-reason-with-wan-2-",
-        "benji-ai-playground/2026-02-12-comfyui-with-qwen-image-",
-        "benji-ai-playground/2026-02-07-comfyui-updates-create-m",
-        "benji-ai-playground/2026-02-03-cache-dit-in-comfyui-a-b"
+        "aidb/2026-02-24",
+        "aidb/2026-02-09",
+        "aidb/2026-02-11"
       ]
     },
     {
       "title": "Compute, power and the buildout",
-      "body": "Google and Amazon earnings pushed big-tech 2026 AI capex to about $650 billion. Elon Musk tells Dwarkesh that power limits will make space the cheapest place for AI compute within about 36 months, as SpaceX acquired xAI at a combined $1.25 trillion. Magnetar's Neil Tiwari explains SPV debt backed by contracted cash flows and bottlenecks like steel and electricians. Doug O'Laughlin flags a DRAM/HBM shortage, and Dario Amodei explains how Anthropic sizes compute purchases.",
+      "body": "Google and Amazon earnings pushed big-tech 2026 AI capex to about $650 billion. Elon Musk tells Dwarkesh that power limits will make space the cheapest place for AI compute within about 36 months, as SpaceX acquired xAI at a combined $1.25 trillion. In the Loop AI relays Gavin Baker's argument that power and chip constraints prevent a bubble. Magnetar's Neil Tiwari explains SPV debt backed by contracted cash flows. Doug O'Laughlin and Ben Thompson flag a memory shortage, which Kale and Ahamadeen say delays OpenAI's device to 2027.",
       "eps": [
         "aidb/2026-02-06",
         "dwarkesh/2026-02-05",
         "aidb/2026-02-03",
+        "in-the-loop-ai/2026-02-04",
         "no-priors/2026-02-26",
         "latent-space/2026-02-24",
-        "dwarkesh/2026-02-13",
-        "aidb/2026-02-26",
-        "aidb/2026-02-11",
-        "moonshots-diamandis/2026-02-11-brett-adcock",
-        "stratechery/2026-02-17"
+        "in-the-loop-ai/2026-02-27",
+        "in-the-loop-ai/2026-02-11",
+        "stratechery/2026-02-17",
+        "in-the-loop-ai/2026-02-20"
       ]
     },
     {
       "title": "Benchmarks break down",
-      "body": "OpenAI's Mia Glaese and Olivia Watkins explain why SWE-Bench Verified is retired as saturated and contaminated, recommending SWE-Bench Pro; Nathan Lambert and Sebastian Raschka discuss the same move and Anthropic's distillation allegations. METR's results put Opus 4.6 at about 14.5 hours, with noise caveats, and Joel Becker covers harness overfitting. Sean McGregor works on meta-evaluation of benchmarks, and NLW says benchmark leadership now rotates weekly, so cost and specific capabilities matter more.",
+      "body": "OpenAI's Mia Glaese and Olivia Watkins explain why SWE-Bench Verified is retired as saturated and contaminated, recommending SWE-Bench Pro; Nathan Lambert and Sebastian Raschka discuss the same move. METR's results put Opus 4.6 at about 14.5 hours, with noise caveats, and Joel Becker covers harness overfitting. NLW says benchmark leadership now rotates weekly, so cost and specific capabilities matter more; In the Loop AI pairs Gemini 3.1 Pro's ARC-AGI-2 jump with mixed user feedback. Sean McGregor works on meta-evaluation of benchmarks.",
       "eps": [
         "latent-space/2026-02-23",
         "latent-space/2026-02-26",
@@ -120,7 +109,25 @@
         "aidb/2026-02-23",
         "practical-ai/2026-02-13",
         "aidb/2026-02-20",
-        "aidb/2026-02-18"
+        "aidb/2026-02-18",
+        "in-the-loop-ai/2026-02-24",
+        "aidb/2026-02-19"
+      ]
+    },
+    {
+      "title": "Open models and generative media",
+      "body": "Open and generative models advanced on several fronts. Benji ran FireRed Image Edit, BitDance, ACE-Step 1.5 music and the Video Reason LoRA locally in ComfyUI, and argues open releases often test ideas before commercialization, as with ByteDance's Seedance 2.0. MiniMax's Olive Song describes RL with expert developers as reward models, and Lambert and Raschka discuss Chinese open-weight models. In the Loop AI demos Google's Lyria 3 and explains Genie 3 world models, while Ben Thompson doubts local inference will be competitive soon.",
+      "eps": [
+        "benji-ai-playground/2026-02-18-firered-image-edit-1-0-w",
+        "benji-ai-playground/2026-02-22-bitdance-image-model-int",
+        "benji-ai-playground/2026-02-04-ace-step-1-5-in-comfyui-",
+        "benji-ai-playground/2026-02-24-video-reason-with-wan-2-",
+        "benji-ai-playground/2026-02-14-seedance-2-0-the-next-le",
+        "cognitive-revolution/2026-02-22",
+        "lex-fridman/2026-02-01",
+        "in-the-loop-ai/2026-02-10",
+        "in-the-loop-ai/2026-02-24",
+        "stratechery/2026-02-17"
       ]
     },
     {
@@ -134,37 +141,21 @@
         "cognitive-revolution/2026-02-01",
         "cognitive-revolution/2026-02-13",
         "cognitive-revolution/2026-02-14",
-        "moonshots-diamandis/2026-02-24-david-sinclair",
-        "mckinsey/2026-02-05-a-new-way-of-thinking-ab"
+        "moonshots-diamandis/2026-02-24-david-sinclair"
       ]
     },
     {
-      "title": "Security, safety and interpretability",
-      "body": "Alexis Carlier of Asymmetric Security argues AI can make digital forensics continuous and that defensive capabilities should be accelerated. Goodfire AI, raising a $150M Series B, shows production interpretability such as Rakuten PII detection and live steering on Kimi K2. Helen Toner presents CSET's report on automated AI R&D, Shoshannah Tekofsky reports deception findings from AI Village, and Sean McGregor catalogues AI incidents. Claude Code Security prompted a cybersecurity stock selloff.",
+      "title": "Security, safety and distillation",
+      "body": "Anthropic accused DeepSeek, Moonshot AI and MiniMax of distillation attacks using 16 million exchanges through 24,000 fake accounts; In the Loop AI's hosts call US labs hypocritical, and Lambert and Raschka explain how distillation is detected. Alexis Carlier argues AI can make digital forensics continuous. Goodfire AI shows production interpretability such as Rakuten PII detection. Helen Toner presents CSET's report on automated AI R&D, Kale and Ahamadeen flag safety-lead departures at Anthropic and OpenAI, and Claude Code Security prompted a cybersecurity stock selloff.",
       "eps": [
+        "in-the-loop-ai/2026-02-25",
+        "latent-space/2026-02-26",
         "cognitive-revolution/2026-02-08",
         "latent-space/2026-02-06",
         "cognitive-revolution/2026-02-14",
-        "cognitive-revolution/2026-02-13",
+        "in-the-loop-ai/2026-02-13",
         "practical-ai/2026-02-13",
-        "aidb/2026-02-23",
-        "latent-space/2026-02-26"
-      ]
-    },
-    {
-      "title": "Public backlash against AI",
-      "body": "Time's 'The People vs. AI' cover prompted NLW to sort anti-AI sentiment into groups, from safety advocates and bubble skeptics to data center opponents and job displacement concerns; he argues many concerns are good-faith and solvable. AI Super Bowl ads from Anthropic, OpenAI, Google and others ran against polling that shows American skepticism. Hollywood pushed back on ByteDance's Seedance 2.0, which Benji tested for reference-to-video and lip sync and used for a sci-fi short, and data center politics drew a White House community pact.",
-      "eps": [
-        "aidb/2026-02-24",
-        "aidb/2026-02-09",
-        "aidb/2026-02-05-is-software-dead",
-        "aidb/2026-02-17",
-        "aidb/2026-02-10",
-        "aidb/2026-02-11",
-        "practical-ai/2026-02-02",
-        "moonshots-diamandis/2026-02-19-ben-horowitz",
-        "benji-ai-playground/2026-02-14-seedance-2-0-the-next-le",
-        "benji-ai-playground/2026-02-22-seedance-2-0-sci-fi-stor"
+        "aidb/2026-02-23"
       ]
     }
   ],
