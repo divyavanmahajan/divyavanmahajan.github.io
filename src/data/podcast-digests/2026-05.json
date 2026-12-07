@@ -3,8 +3,8 @@
  "start": "2026-05-01",
  "end": "2026-05-31",
  "inProgress": false,
- "generated": "2026-12-04",
- "episodeCount": 91,
+ "generated": "2026-12-07",
+ "episodeCount": 92,
  "counts": {
   "aidb": 27,
   "cognitive-revolution": 8,
@@ -20,6 +20,7 @@
   "pragmatic-engineer": 3,
   "stratechery": 3,
   "dwarkesh": 3,
+  "in-the-loop-ai": 1,
   "epoch-ai": 1
  },
  "headline": "May was dominated by compute scarcity: Anthropic ended subsidised third-party harness usage, signed for xAI's Colossus 1 through SpaceX and posted its first profitable quarter, while inference providers described a severe GPU crunch. Underneath it, agents moved into the background and into the enterprise, which made agent security, harness design and human oversight the practical questions of the month.",
@@ -432,8 +433,8 @@
     "Alex Rives"
    ],
    "durationMin": 70,
-   "summary": "Editor’s note: In our first BioHub pod with Priscilla and Mark they discussed their acquisition of EvoScale, led by Alex Rives, who is now Head of Science at BioHub. With ESM-1 they trained language models on millions of protein sequences drawn from ac...",
-   "summarySource": "show-notes",
+   "summary": "Alex Rives, Head of Science at BioHub, discusses the ESM family of protein language models, the new open-source ESMC world model of protein biology, and the scaling-law case for biology. The conversation also covers a mechanistic interpretability analysis, antibody design, and BioHub's Virtual Biology Initiative for scaling data generation toward virtual cells.",
+   "summarySource": "extraction",
    "partial": false
   },
   {
@@ -654,6 +655,21 @@
    "durationMin": 81,
    "summary": "MatX CEO Reiner Pope gives a blackboard lecture building from logic gates to multiply-accumulate circuits, muxes, systolic arrays, clock cycles and pipeline registers. He then compares FPGAs with ASICs, caches with scratchpads, CPUs with GPUs, chips with brains, and GPUs with TPUs.",
    "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-05-22-roundup-anthropic-pays-elon-45b-spacex-files-1-75t-ipo-claude-mythos-h",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-05-22",
+   "slug": "roundup-anthropic-pays-elon-45b-spacex-files-1-75t-ipo-claude-mythos-h",
+   "title": "ROUNDUP: Anthropic Pays Elon $45B, SpaceX Files $1.75T IPO, Claude Mythos Hacks Apple",
+   "url": "https://share.transistor.fm/s/2d3b4181",
+   "youtube": "https://www.youtube.com/watch?v=dt69XOAOR54",
+   "guests": [],
+   "durationMin": 29,
+   "summary": "Three of the biggest deals in AI history all hit in the last 48 hours. SpaceX filed for a $1.75 trillion IPO, the biggest ever. Anthropic signed a deal to pay Elon $1.25 billion a month to train Claude on his GPUs, $45 billion total through 2029. And Anthropic is now projected to be profitable by next month, beating OpenAI to it. We break down the S1 filing, the 30% …",
+   "summarySource": "show-notes",
    "partial": false
   },
   {

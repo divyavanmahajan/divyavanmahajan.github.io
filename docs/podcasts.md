@@ -37,7 +37,12 @@ Benji's AI Playground (`benji-ai-playground`, labelled "Benji's AI Playground (I
 single-speaker, screen-recorded YouTube tests and tutorials of AI video/image models, ComfyUI workflows,
 upscalers and local open models and agents; ~264 videos from 2025-01, added 2026-12-04; a video channel,
 not a podcast: transcripts = YouTube auto-captions, the video description is kept in the page header; his
-Patreon "Innovate Futures @ Benji" posts the same videos and is locked/unused); their
+Patreon "Innovate Futures @ Benji" posts the same videos and is locked/unused) and In the Loop AI
+(`in-the-loop-ai`: Josh Kale and Ejaaz Ahamadeen on the frontier AI race, AI stocks and markets, chips
+and data centers, SpaceX/xAI; launched 2025-05 as Bankless's "Limitless Podcast", rebranded "In The Loop"
+in October 2026 with mostly Ejaaz solo episodes since; 274 episodes from 2025-05, added 2026-12-07;
+transcripts = the free Transistor publisher transcripts (SRT/txt) in its RSS feed, with first-name
+speaker labels); their
 transcripts live in the blog wiki repo (`~/projects/wiki/blog/<show>/episodes/YYYY/MM/`).
 This section publishes short per-episode summaries of those shows with the same
 shape as AIDB (listing by year/month, one page per episode, RSS, topics,

@@ -2,11 +2,12 @@
  "date": "2026-12-03",
  "month": "2026-12",
  "weekday": "Thursday",
- "generated": "2026-12-04",
- "episodeCount": 6,
+ "generated": "2026-12-07",
+ "episodeCount": 7,
  "counts": {
   "aidb": 1,
   "cognitive-revolution": 1,
+  "in-the-loop-ai": 1,
   "latent-space": 1,
   "mckinsey": 1,
   "no-priors": 1,
@@ -86,6 +87,21 @@
    "partial": false
   },
   {
+   "key": "in-the-loop-ai/2026-12-03-why-jeff-bezos-gave-his-ai-away-for-free-amazon-s-ergo-nvidia-s-nemotr",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-12-03",
+   "slug": "why-jeff-bezos-gave-his-ai-away-for-free-amazon-s-ergo-nvidia-s-nemotr",
+   "title": "Why Jeff Bezos Gave His AI Away for Free: Amazon's Ergo, Nvidia's Nemotron 4 and the Infrastructure Bet",
+   "url": "https://share.transistor.fm/s/9a282368",
+   "youtube": "https://www.youtube.com/watch?v=1Mpde6HWLlM",
+   "guests": [],
+   "durationMin": 22,
+   "summary": "Ejaaz Ahamadeen, solo, covers Amazon's free open model Ergo, Nvidia's Nemotron 4 and Google's CellGemma. He argues that infrastructure companies release open models because every model runs on their chips and clouds. He also discusses chipmakers becoming AI labs, AMD's World Labs acquisition, vertical integration, China's slipping open-source lead, private Claude instances on AWS, and who wins if intelligence is commoditized.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-sri-kos",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -98,8 +114,8 @@
     "Sri Kosuri"
    ],
    "durationMin": 89,
-   "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
-   "summarySource": "show-notes",
+   "summary": "Octant co-founder and CEO Sri Kosuri discusses why biology models are hard to build, his multiplexed sequencing-based toolkit, and how Octant builds small-molecule correctors for misfolded proteins. He also covers biotech business models, the Open ADMET blinded competition for small-molecule safety, and plans for agentic drug-hunting loops.",
+   "summarySource": "extraction",
    "partial": false
   },
   {

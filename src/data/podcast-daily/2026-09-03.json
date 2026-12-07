@@ -1,0 +1,86 @@
+{
+ "date": "2026-09-03",
+ "month": "2026-09",
+ "weekday": "Thursday",
+ "generated": "2026-12-07",
+ "episodeCount": 4,
+ "counts": {
+  "aidb": 1,
+  "mckinsey": 1,
+  "no-priors": 1,
+  "practical-ai": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-03-agentic-loops-for-knowledge-workers",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-03",
+   "slug": "agentic-loops-for-knowledge-workers",
+   "title": "Agentic Loops for Knowledge Workers",
+   "url": "https://www.patreon.com/posts/168545231",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "A webinar with Nufar Gaspar on applying agentic loops and graph engineering to knowledge work. It covers when tasks are loop-worthy, designing verifiable finish lines via a goal card, failure modes, and composing multiple agents into work graphs and org graphs, with demos in Claude Code and n8n.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-09-03-made-in-america-again-rethinking-us-manufacturing-resilience",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-09-03",
+   "slug": "made-in-america-again-rethinking-us-manufacturing-resilience",
+   "title": "Made in America, again? Rethinking US manufacturing resilience",
+   "url": "https://www.mckinsey.com/mgi/our-research/made-in-america-again-rethinking-us-manufacturing-resilience",
+   "youtube": "https://www.youtube.com/watch?v=r8KsueYpnhA",
+   "guests": [
+    "Rebecca J. Anderson",
+    "Shubham Singhal"
+   ],
+   "durationMin": 25,
+   "summary": "MGI chair Shubham Singhal and senior fellow Rebecca J. Anderson discuss MGI's report on ramping up US manufacturing with host Roberta Fusaro. They cover $3 trillion in manufactured imports, 'Achilles' heel' dependencies, the ramp-up factor metric, a possible $2 trillion investment need, AI's role, choke points and friendshoring, and American capacity for innovation.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "no-priors/2026-09-03-redefining-chip-architecture-with-arm-ceo-rene-haas",
+   "show": "no-priors",
+   "showName": "No Priors",
+   "date": "2026-09-03",
+   "slug": "redefining-chip-architecture-with-arm-ceo-rene-haas",
+   "title": "Redefining Chip Architecture with Arm CEO Rene Haas",
+   "url": "https://www.youtube.com/watch?v=85Y6h_jbRfs",
+   "youtube": "https://www.youtube.com/watch?v=85Y6h_jbRfs",
+   "guests": [
+    "Rene Haas"
+   ],
+   "durationMin": 37,
+   "summary": "Sarah Guo and Elad Gil interview Arm and SoftBank Group International CEO Rene Haas about Arm's move from IP licensing to selling its own Arm AGI CPU, first built for Meta, and how AI is changing chip design and verification. They discuss supply-chain and data-center bottlenecks, SoftBank's strategy (including SoftBank Neo), robotics, US semiconductor manufacturing and export controls, data center backlash, and why CPUs remain central for AI inference and agents.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "practical-ai/2026-09-03-less-about-models-more-about-architecture",
+   "show": "practical-ai",
+   "showName": "Practical AI",
+   "date": "2026-09-03",
+   "slug": "less-about-models-more-about-architecture",
+   "title": "Less about Models; More about Architecture",
+   "url": "https://share.transistor.fm/s/ec79b4ac",
+   "youtube": "https://www.youtube.com/watch?v=dZyIjdzZXaE",
+   "guests": [
+    "Chetan Gupta"
+   ],
+   "durationMin": 46,
+   "summary": "Chetan Gupta, chief AI officer at Rackspace and former head of AI research at Hitachi, discusses the evolution from industrial AI to physical AI and the challenges of operationalizing generative AI in enterprises. He argues companies should stop thinking about models and start thinking about AI architectures, covering sovereignty, harnesses, orchestration, governance and custom evals.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

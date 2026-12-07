@@ -1,0 +1,47 @@
+{
+ "date": "2026-09-20",
+ "month": "2026-09",
+ "weekday": "Sunday",
+ "generated": "2026-12-07",
+ "episodeCount": 2,
+ "counts": {
+  "aidb": 1,
+  "benji-ai-playground": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-20-7-ways-how-we-use-ai-is-changing",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-20",
+   "slug": "7-ways-how-we-use-ai-is-changing",
+   "title": "7 Ways How We Use AI Is Changing",
+   "url": "https://www.patreon.com/posts/170055716",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "NLW outlines seven shifts in AI interaction patterns: product simplification, monothreads, chatbots as agent fleet managers, voice interfaces, goals and loops instead of prompts, multi-model personal stacks, and shared/multiplayer agents. Examples include Meta Muse, Claude's merged Chat/Cowork and Projects, Codex compaction, Cursor, Grokbot voice and Claude Tag.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-09-20-make-ai-micro-dramas-from-script-to-video-locally-using-calliope-1-5",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-09-20",
+   "slug": "make-ai-micro-dramas-from-script-to-video-locally-using-calliope-1-5",
+   "title": "Make AI Micro Dramas From Script to Video Locally Using Calliope 1.5",
+   "url": "https://www.youtube.com/watch?v=JcGqt3DYn6c",
+   "youtube": "https://www.youtube.com/watch?v=JcGqt3DYn6c",
+   "guests": [],
+   "durationMin": 20,
+   "summary": "Benji walks through Calliope 1.5, his local AI app for turning stories into video, focused on producing micro dramas. Key features are multi-shot scene breakdown, an AI Canvas story bible, reference-to-video extend for motion continuity using MiniMax H3 via ComfyUI, and configurable multi-agent LLM settings with memory, skills and a human-in-the-loop gate for batch generation.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

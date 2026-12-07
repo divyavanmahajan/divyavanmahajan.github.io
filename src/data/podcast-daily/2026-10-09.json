@@ -1,0 +1,98 @@
+{
+ "date": "2026-10-09",
+ "month": "2026-10",
+ "weekday": "Friday",
+ "generated": "2026-12-07",
+ "episodeCount": 5,
+ "counts": {
+  "aidb": 2,
+  "in-the-loop-ai": 1,
+  "no-priors": 1,
+  "turing-post": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-09-the-most-important-trends-showing-up-in-new-ai-products",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-09",
+   "slug": "the-most-important-trends-showing-up-in-new-ai-products",
+   "title": "The Most Important Trends Showing Up in New AI Products",
+   "url": "https://www.patreon.com/posts/171838818",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Headlines cover Nous Research's $1.5B valuation, big chip financing deals from Oracle, Broadcom and SpaceX, a $1.8B open biological data initiative, Anthropic's Mythos cyber verification program, and Muse on iPad. The main episode uses Ramp's October vendor data plus Grokbot's multi-model backend, Claude Haiku 5.5, and ChatGPT's Intelligent UI to illustrate trends: multi-model architectures, cheap US models, and labs competing on product experience.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "aidb/2026-10-09-what-happens-when-ai-solves-your-lifes-work",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-09",
+   "slug": "what-happens-when-ai-solves-your-lifes-work",
+   "title": "What Happens When AI Solves Your Life’s Work",
+   "url": "https://www.patreon.com/posts/171919764",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Headlines cover OpenAI's revenue being reported at about $50B annualized rather than $68B, The Information's subscriber survey, Anthropic banning abusive users, and Claude Dashboards and Motion. The main episode examines OpenAI's release of 372 novel mathematical results, including 90 of Proof Atlas's top 500 open problems, and debates over absorbing AI-generated math, cryptography, and which fields AI will disrupt next.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-10-09-inside-google-s-ai-slump-can-gemini-4-argon-fix-it",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-10-09",
+   "slug": "inside-google-s-ai-slump-can-gemini-4-argon-fix-it",
+   "title": "Inside Google's AI Slump: Can Gemini 4 Argon Fix It?",
+   "url": "https://share.transistor.fm/s/c3634fd8",
+   "youtube": "https://www.youtube.com/watch?v=X3JxgxfO9zo",
+   "guests": [],
+   "durationMin": 22,
+   "summary": "In a solo episode, Ejaaz Ahamadeen examines Google's recent AI slump: Gemini delays, missing the AI coding wave, and the departures of Demis Hassabis, Jeff Dean and John Jumper. He weighs Google's scale in distribution, cloud and TPUs against its culture problems. He also covers the announced Gemini 4 Argon model and the Nano Banana 2.1 image model.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "no-priors/2026-10-09-beam-the-great-american-open-model-with-reflectionai-co-founder-and-ce",
+   "show": "no-priors",
+   "showName": "No Priors",
+   "date": "2026-10-09",
+   "slug": "beam-the-great-american-open-model-with-reflectionai-co-founder-and-ce",
+   "title": "Beam: The Great American Open Model with ReflectionAI Co-Founder and CEO Misha Laskin",
+   "url": "https://www.youtube.com/watch?v=up4sG9RM20M",
+   "youtube": "https://www.youtube.com/watch?v=up4sG9RM20M",
+   "guests": [
+    "Misha Laskin"
+   ],
+   "durationMin": 70,
+   "summary": "ReflectionAI co-founder and CEO Misha Laskin discusses the launch of Beam, a 500B-parameter open-weight reasoning model, including its pre-training and large-scale reinforcement learning, and the economics of open versus closed models. He covers enterprises moving from renting to owning intelligence, the Chinese open model ecosystem, safety arguments for openness, AI for science, and research headcount-to-compute ratios.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "turing-post/2026-10-09-peter-norvig-disagrees-with-yann-lecun-here-s-why",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-10-09",
+   "slug": "peter-norvig-disagrees-with-yann-lecun-here-s-why",
+   "title": "Peter Norvig Disagrees With Yann LeCun. Here’s Why",
+   "url": "https://www.turingpost.com/podcast/s/turing_post/peter_norvig_disagrees_with_yann_lecun_here_s_why",
+   "youtube": null,
+   "guests": [
+    "Peter Norvig"
+   ],
+   "durationMin": 18,
+   "summary": "Ksenia Se talks with Peter Norvig, co-author of Artificial Intelligence: A Modern Approach, at the AI Conference about four decades of AI. He discusses agents, why he thinks language models are already world models (disagreeing with Yann LeCun on the path forward), Google's layered feedback, AI in education, trust in AI leaders and open-source models.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

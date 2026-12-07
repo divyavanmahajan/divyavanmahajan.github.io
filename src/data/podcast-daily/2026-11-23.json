@@ -2,11 +2,12 @@
  "date": "2026-11-23",
  "month": "2026-11",
  "weekday": "Monday",
- "generated": "2026-12-04",
- "episodeCount": 2,
+ "generated": "2026-12-07",
+ "episodeCount": 3,
  "counts": {
   "aidb": 1,
-  "benji-ai-playground": 1
+  "benji-ai-playground": 1,
+  "in-the-loop-ai": 1
  },
  "headline": "Jensen Huang was reinstated as Nvidia CEO 11 days after resigning, with input from the White House, and NLW argues the episode marks a new kind of 'too big to fail' for AI and a shift in the balance between state and private power.",
  "themes": [
@@ -62,6 +63,21 @@
    "guests": [],
    "durationMin": 22,
    "summary": "Benji explains the ReDiverse paper, which traces diversity collapse in few-step distilled video models to one block in the first denoising step and fixes it with a rank-32 LoRA applied on step one only. He tests the ReDiverse LoRAs for MiniMax H3 and Pika H3 Flex in a two-sampler split-sigmas ComfyUI workflow, and demos his new REA Video custom node that reverse engineers existing videos into shot-by-shot prompts.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-23-what-the-biggest-investors-in-ai-are-doing-right-now-gavin-baker-druck",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-23",
+   "slug": "what-the-biggest-investors-in-ai-are-doing-right-now-gavin-baker-druck",
+   "title": "What the Biggest Investors in AI Are Doing Right Now: Gavin Baker, Druckenmiller and Tepper's 13Fs",
+   "url": "https://share.transistor.fm/s/1e26f4bc",
+   "youtube": "https://www.youtube.com/watch?v=Y0hd3RHY4uQ",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "In a solo episode, Ejaaz Ahamadeen walks through four fears behind a six-week, $6 trillion S&P 500 drawdown: Nvidia without Jensen Huang, neocloud financing, midterm-driven data center slowdowns, and a China chip crackdown. He gives the bull and bear case for each. He then reviews the 13F filings of Gavin Baker, Stan Druckenmiller and David Tepper to show how top AI investors are positioned.",
    "summarySource": "extraction",
    "partial": false
   }

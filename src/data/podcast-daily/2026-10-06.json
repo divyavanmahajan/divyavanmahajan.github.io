@@ -1,0 +1,47 @@
+{
+ "date": "2026-10-06",
+ "month": "2026-10",
+ "weekday": "Tuesday",
+ "generated": "2026-12-07",
+ "episodeCount": 2,
+ "counts": {
+  "aidb": 1,
+  "turing-post": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-06-point-counterpoint-consumers-will-never-pay-for-ai",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-06",
+   "slug": "point-counterpoint-consumers-will-never-pay-for-ai",
+   "title": "Point-Counterpoint: Consumers Will Never Pay for AI",
+   "url": "https://www.patreon.com/posts/171628329",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Headlines cover Reflection AI's Beam open model, a New York City Council hearing on existential risk, a Chinese agent fleet detected by swarm chasers, and Microsoft and Meta cutting Anthropic spend ahead of Anthropic's IPO. The main episode reviews a16z's seventh Top 100 consumer AI apps report and debates whether the 98% of US households not paying for AI ever will.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "turing-post/2026-10-06-ai-that-acts-odyssey-3-helix-2-5-jev-deepmind-s-new-institute",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-10-06",
+   "slug": "ai-that-acts-odyssey-3-helix-2-5-jev-deepmind-s-new-institute",
+   "title": "AI That Acts: Odyssey-3, Helix 2.5, Jev & DeepMind’s New Institute",
+   "url": "https://www.turingpost.com/podcast/s/turing_post/ai_that_acts_odyssey-3_helix_2_5_jev_deepmind_s_new_institute",
+   "youtube": null,
+   "guests": [],
+   "durationMin": 16,
+   "summary": "Solo Attention Span episode in which Ksenia Se reviews AI news from September 14–19 on AI that understands and acts in the world: Odyssey-3, Reka's omni world model, Figure Helix 2.5, Agility Digit 5, the FAMOS and Workspace Models papers, Salesforce's self-evolving AI, Emergence's agent-attack experiment, TypeSafe AI's Jev, Google's household assistant, the Millennium Problems for Biology and the DeepMind Institute.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

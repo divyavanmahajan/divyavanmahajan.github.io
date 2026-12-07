@@ -3,7 +3,7 @@
  "start": "2026-03-01",
  "end": "2026-03-31",
  "inProgress": false,
- "generated": "2026-12-04",
+ "generated": "2026-12-07",
  "episodeCount": 93,
  "counts": {
   "aidb": 28,
@@ -1135,8 +1135,8 @@
     "Jassi Pannu"
    ],
    "durationMin": 103,
-   "summary": "Restricting access to a small slice of high-risk biological data, through tiered controls and trusted research environments, can curb AI-enabled pandemic risk while keeping open science intact.",
-   "summarySource": "blog",
+   "summary": "Johns Hopkins professor Jassi Pannu explains how AI heightens engineered-pandemic risk and proposes a Biosecurity Data Level framework that restricts only the most dangerous functional biological data. They also cover outbreak detection, gain-of-function research, biological AI models, and a Delay/Deter/Detect/Defend defense-in-depth strategy.",
+   "summarySource": "extraction",
    "partial": false
   },
   {

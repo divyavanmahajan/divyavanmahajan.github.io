@@ -1,0 +1,35 @@
+{
+ "date": "2026-10-24",
+ "month": "2026-10",
+ "weekday": "Saturday",
+ "generated": "2026-12-07",
+ "episodeCount": 1,
+ "counts": {
+  "cognitive-revolution": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "cognitive-revolution/2026-10-24-ai-am-highlights-clean-neurons-black-october-the-gpu-credit-crunch-and",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-10-24",
+   "slug": "ai-am-highlights-clean-neurons-black-october-the-gpu-credit-crunch-and",
+   "title": "AI:AM Highlights: Clean Neurons, Black October, the GPU Credit Crunch, and Buying the Supply Chain",
+   "url": "https://www.cognitiverevolution.ai/ai-am-highlights-clean-neurons-black-october-the-gpu-credit-crunch-and-buying-the-supply-chain/",
+   "youtube": "https://www.youtube.com/watch?v=ZLgvW9rqdTM",
+   "guests": [
+    "Zvi Mowshowitz",
+    "Evan Conrad",
+    "Prakash Narayanan"
+   ],
+   "durationMin": 90,
+   "summary": "An AI in the AM weekly highlights episode where Nathan Labenz and Prakash Narayanan, with Zvi Mowshowitz, discuss recursive self-improvement, Nick Cammarata's 'already clean' neurons essay, the cognitive core idea, and Anthropic's leaked federal AI bill. Evan Conrad of SF Compute argues credit is the AI bottleneck, Lonis Hamaili of Cambrian argues the physical supply chain is underpriced, and the hosts discuss Black October security incidents, Elon Musk, adversarial diffusion and Nathan's Helppeer agent project.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

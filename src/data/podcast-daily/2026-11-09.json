@@ -2,10 +2,11 @@
  "date": "2026-11-09",
  "month": "2026-11",
  "weekday": "Monday",
- "generated": "2026-11-28",
- "episodeCount": 2,
+ "generated": "2026-12-07",
+ "episodeCount": 3,
  "counts": {
   "aidb": 1,
+  "in-the-loop-ai": 1,
   "latent-space": 1
  },
  "headline": "NLW led with Jensen Huang's admitted affair with Megaspeed executive Alice Huang, whom US intelligence reportedly suspects of spying for China, and what it means for chip export controls. Latent Space looked at the fast-growing market for expert-authored AI training data.",
@@ -47,6 +48,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Anthropic proceeding with its IPO at falling valuations, OpenAI closing a smaller funding round, Microsoft ending an Oracle compute deal, Google taking over a Crusoe data center site, and lab leaders hinting at accelerating AI-driven science. The main episode covers Jensen Huang's admitted affair with Megaspeed executive Alice Huang, suspected by US intelligence of being a Chinese spy, and its geopolitical, export-control and market implications.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-09-openai-needs-a-miracle-gpt-6-2-astra-and-a-1-25-trillion-bet",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-09",
+   "slug": "openai-needs-a-miracle-gpt-6-2-astra-and-a-1-25-trillion-bet",
+   "title": "OpenAI Needs a Miracle: GPT-6.2 Astra and a $1.25 Trillion Bet",
+   "url": "https://share.transistor.fm/s/1d728d40",
+   "youtube": "https://www.youtube.com/watch?v=6qvfw2FvjTw",
+   "guests": [],
+   "durationMin": 21,
+   "summary": "In a solo episode, Ejaaz Ahamadeen checks in on OpenAI while Anthropic heads toward an IPO. He covers ChatGPT's search share and user growth, poached Claude Code leaders, the upcoming GPT-6.2 Astra model, ads, and cyber models. He also covers the bear case: the Dots agent stumbling on compute, Stargate and SoftBank troubles, a smaller funding round and lower valuation, a delayed IPO, and the 'Ram Altman' memory saga.",
    "summarySource": "extraction",
    "partial": false
   },

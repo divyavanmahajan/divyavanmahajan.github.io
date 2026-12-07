@@ -1,0 +1,79 @@
+{
+ "date": "2026-09-04",
+ "month": "2026-09",
+ "weekday": "Friday",
+ "generated": "2026-12-07",
+ "episodeCount": 4,
+ "counts": {
+  "aidb": 1,
+  "benji-ai-playground": 1,
+  "in-the-loop-ai": 1,
+  "turing-post": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-04-how-ai-changed-this-summer",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-04",
+   "slug": "how-ai-changed-this-summer",
+   "title": "How AI Changed This Summer",
+   "url": "https://www.patreon.com/posts/168630206",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "A retrospective on summer 2026 in AI: the Fable 5/Mythos 5 export-control shutdown and Washington as a release gate, Kimi K3 and open weights, token efficiency and routers, harness and loop engineering, markets and IPOs, data center opposition in the midterms, and cyber risk after the Hugging Face incident.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-09-04-video-deltanet-minimax-h3-in-comfyui-faster-base-model-without-losing",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-09-04",
+   "slug": "video-deltanet-minimax-h3-in-comfyui-faster-base-model-without-losing",
+   "title": "Video DeltaNet Minimax H3 in ComfyUI — Faster Base Model Without Losing Quality",
+   "url": "https://www.youtube.com/watch?v=kqyPTv77j3g",
+   "youtube": "https://www.youtube.com/watch?v=kqyPTv77j3g",
+   "guests": [],
+   "durationMin": 10,
+   "summary": "Benji installs the ComfyUI-VDN-H3 custom node, which patches MiniMax H3 with Video DeltaNet hybrid linear attention, and compares it with the FastVideo fine-tune and Turbo LoRA plus Sage Attention or Comfy Kitchen attention. He reports VDN is slightly slower than the Turbo LoRA setups on 10-second clips but keeps fast-motion areas cleaner.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-09-04-this-week-in-ai-gpt-astra-openai-vs-cursor-the-truth-about-data-center",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-09-04",
+   "slug": "this-week-in-ai-gpt-astra-openai-vs-cursor-the-truth-about-data-center",
+   "title": "THIS WEEK IN AI: GPT Astra, OpenAI vs Cursor, The Truth About Data Centers",
+   "url": "https://share.transistor.fm/s/c4d3d04d",
+   "youtube": "https://www.youtube.com/watch?v=-PnYM22xMRY",
+   "guests": [],
+   "durationMin": 37,
+   "summary": "Josh Kale and Ejaaz Ahamadeen's weekly roundup covers the imminent OpenAI Astra (GPT-6) release and safety worries about looped transformer training, and OpenAI cutting off Cursor after its acquisition by Elon Musk's SpaceX AI. They also review new models from Meta, Google, Anthropic and World Labs, and a de-safeguarded GLM 5.3. Hardware and infrastructure segments cover Sam Altman on data center water use, data center tax revenue, the mystery OpenAI device, Tesla's Cybercab launch in Austin, Dyson's AI toothbrush and Apple's CEO transition.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "turing-post/2026-09-04-nvidia-s-12-9b-plan-to-rule-open-source-ai",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-09-04",
+   "slug": "nvidia-s-12-9b-plan-to-rule-open-source-ai",
+   "title": "NVIDIA’s $12.9B Plan to Rule Open-Source AI",
+   "url": "https://www.turingpost.com/podcast/s/turing_post/nvidia_s_12_9b_plan_to_rule_open-source_ai",
+   "youtube": null,
+   "guests": [],
+   "durationMin": 21,
+   "summary": "In a solo Attention Span episode, Ksenia Se traces NVIDIA's relationship with open source from NV1 and CUDA through deep learning to its reported agreement to buy Hugging Face for about $12.9 billion. She argues NVIDIA has found a commercial model of openness in which open tools and models create workloads for its proprietary computing platform, and raises concerns about Hugging Face's neutrality.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

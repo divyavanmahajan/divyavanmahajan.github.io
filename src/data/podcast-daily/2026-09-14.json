@@ -1,0 +1,81 @@
+{
+ "date": "2026-09-14",
+ "month": "2026-09",
+ "weekday": "Monday",
+ "generated": "2026-12-07",
+ "episodeCount": 4,
+ "counts": {
+  "aidb": 1,
+  "benji-ai-playground": 1,
+  "latent-space": 1,
+  "turing-post": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-14-even-other-ai-labs-are-rallying-around-anthropics-slowdown-proposal",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-14",
+   "slug": "even-other-ai-labs-are-rallying-around-anthropics-slowdown-proposal",
+   "title": "Even Other AI Labs Are Rallying Around Anthropic’s Slowdown Proposal",
+   "url": "https://www.patreon.com/posts/169555255",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Covers Dario Amodei's essay 'We Must Pace the Frontier', proposing embedded third-party evaluators, democratic coordination and global coordination to slow frontier AI. Reviews support from other lab leaders, critiques (regulatory capture, IPO motives, antitrust, METR independence, open source), and political and Chinese reactions.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-09-14-yue2-generate-full-songs-in-comfyui-locally-open-source-suno-alternati",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-09-14",
+   "slug": "yue2-generate-full-songs-in-comfyui-locally-open-source-suno-alternati",
+   "title": "YuE2 Generate Full Songs In ComfyUI Locally - Open Source Suno Alternative",
+   "url": "https://www.youtube.com/watch?v=kzTo8pLUKJY",
+   "youtube": "https://www.youtube.com/watch?v=kzTo8pLUKJY",
+   "guests": [],
+   "durationMin": 12,
+   "summary": "Benji tests YuE2, an open-source ~3.6B-parameter music generation model that writes an editable ABC notation score before generating full songs with vocals. He walks through a ComfyUI workflow, editing the ABC score to change key, and cover/reference mode using SheetSage 2 audio-to-ABC transcription.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-09-14-humanity-s-last-invention-richard-socher-of-recursive",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-09-14",
+   "slug": "humanity-s-last-invention-richard-socher-of-recursive",
+   "title": "Humanity’s Last Invention — Richard Socher of Recursive",
+   "url": "https://www.latent.space/p/recursive",
+   "youtube": null,
+   "guests": [
+    "Richard Socher"
+   ],
+   "durationMin": 92,
+   "summary": "Richard Socher discusses Recursive, his new lab building recursive self-improving AI aimed at a 'Eureka machine' that invents for humanity, and its early results on NanoChat, NanoGPT and kernel benchmarks. The conversation covers AI regulation and pacing, reward hacking, open source, the history of unified NLP models, AI economic simulation, you.com's web search for agents, and his ten spaces of intelligence.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "turing-post/2026-09-14-ai-that-acts-devin-fusion-persimmon-programmable-worlds-amodei-s-slowd",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-09-14",
+   "slug": "ai-that-acts-devin-fusion-persimmon-programmable-worlds-amodei-s-slowd",
+   "title": "AI That Acts: Devin Fusion, Persimmon, Programmable Worlds & Amodei’s Slowdown Call",
+   "url": "https://www.turingpost.com/podcast/s/turing_post/ai_that_acts_devin_fusion_persimmon_programmable_worlds_amodei_s_slowdown_call",
+   "youtube": null,
+   "guests": [],
+   "durationMin": 18,
+   "summary": "In a solo Attention Span weekly news episode covering September 7–13, 2026, Ksenia Se reviews world models (Alaya's programmable world model, World Labs' Atlas, World-in-World), robot learning results from Telexistence's DreamZero and Skild S1, and Cognition's Fusion dual-model setup and SWE-2. She also covers the Persimmon user simulator, Anthropic's cybersecurity incident assessment, and the debate between Dario Amodei and David Sacks over slowing frontier AI.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

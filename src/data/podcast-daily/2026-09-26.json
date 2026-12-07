@@ -1,0 +1,38 @@
+{
+ "date": "2026-09-26",
+ "month": "2026-09",
+ "weekday": "Saturday",
+ "generated": "2026-12-07",
+ "episodeCount": 1,
+ "counts": {
+  "cognitive-revolution": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "cognitive-revolution/2026-09-26-what-is-utopia-presenting-the-receipt-horizon-by-joel-borgen-chapters",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-09-26",
+   "slug": "what-is-utopia-presenting-the-receipt-horizon-by-joel-borgen-chapters",
+   "title": "What is Utopia?  Presenting The Receipt Horizon, by Joel Borgen – Chapters 1–4",
+   "url": "https://www.cognitiverevolution.ai/what-is-utopia-presenting-the-receipt-horizon-by-joel-borgen-chapters-1-4/",
+   "youtube": "https://www.youtube.com/watch?v=BaTTNx8B4r0",
+   "guests": [
+    "Narrator",
+    "Elara",
+    "Nat Lindholm",
+    "Esther",
+    "Bayes",
+    "Sigrid"
+   ],
+   "durationMin": 172,
+   "summary": "Nathan Labenz presents the first four chapters of The Receipt Horizon, Joel Borgen's sci-fi novel co-written with ChatGPT and Claude and narrated entirely by AI voices. The story follows Elara, who leaves her humanist clan for the Fulcrum Institute in a world run by a benevolent singleton superintelligence, raising questions about comfort, control and human disempowerment.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "date": "2026-10-08",
+ "month": "2026-10",
+ "weekday": "Thursday",
+ "generated": "2026-12-07",
+ "episodeCount": 6,
+ "counts": {
+  "cognitive-revolution": 1,
+  "in-the-loop-ai": 1,
+  "latent-space": 1,
+  "mckinsey": 1,
+  "practical-ai": 1,
+  "turing-post": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "cognitive-revolution/2026-10-08-ai-am-a-level-we-shouldn-t-pass-notes-from-the-curve-tokens-vs-salarie",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-10-08",
+   "slug": "ai-am-a-level-we-shouldn-t-pass-notes-from-the-curve-tokens-vs-salarie",
+   "title": "AI:AM: A Level We Shouldn't Pass? Notes from The Curve + Tokens vs. Salaries & Is SaaS Cooked?",
+   "url": "https://www.cognitiverevolution.ai/ai-am-a-level-we-shouldn-t-pass-notes-from-the-curve-tokens-vs-salaries-is-saas-cooked/",
+   "youtube": "https://www.youtube.com/watch?v=g_K9pqbQJwU",
+   "guests": [
+    "Thomas Somers",
+    "Prakash Narayanan",
+    "Sean Wang"
+   ],
+   "durationMin": 88,
+   "summary": "An AI:AM weekly highlights episode: Nathan Labenz relays Chatham House notes from The Curve, including a frontier-lab executive's openness to capping pretraining compute, short timelines and RL-environment distillation. Guest segments cover Positron's memory-centric inference chips and token spend, swyx on software after agents and SaaS replacement, Evan Miyazono on unowned AI risks and formal verification, and Mercor's Edward Hu on training data and reward hacking.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-10-08-meta-muse-grok-bot-openai-dots-which-ai-agent-should-you-use",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-10-08",
+   "slug": "meta-muse-grok-bot-openai-dots-which-ai-agent-should-you-use",
+   "title": "Meta Muse, Grok Bot, OpenAI Dots: Which AI Agent Should You Use?",
+   "url": "https://share.transistor.fm/s/19eb83c3",
+   "youtube": "https://www.youtube.com/watch?v=hNsd76Wsr-8",
+   "guests": [],
+   "durationMin": 34,
+   "summary": "In his first solo episode after the rebrand to In The Loop, Ejaaz Ahamadeen explains what AI agents are and compares four consumer agents: Meta's MetaMuse, SpaceX's GrokBot, Instinct and OpenAI's Dots. He covers setup, use cases, pricing and privacy, recommending MetaMuse for lifestyle use and GrokBot or Dots for work and enterprise.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-10-08-synthesis-superintelligence-from-semiconductors-to-superconductors-per",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-10-08",
+   "slug": "synthesis-superintelligence-from-semiconductors-to-superconductors-per",
+   "title": "🔬 Synthesis Superintelligence: from Semiconductors to Superconductors — Periodic Labs’ Liam Fedus and Ekin Dogus Cubuk",
+   "url": "https://www.latent.space/p/periodic",
+   "youtube": null,
+   "guests": [
+    "Ekin Dogus Cubuk"
+   ],
+   "durationMin": 84,
+   "summary": "Periodic Labs co-founders Liam Fedus and Ekin Dogus Cubuk explain their thesis that scientific discovery requires closing the loop between AI, simulation and high-throughput physical experiments. They discuss uncertainty in materials characterization (XRD, phases), RL environments built from lab data, DFT's limits, lab automation, negative results, forward-deployed engineering for semiconductor customers, and the path to superconductors.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-10-08-the-playbook-for-seeing-around-geopolitical-corners",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-10-08",
+   "slug": "the-playbook-for-seeing-around-geopolitical-corners",
+   "title": "The playbook for seeing around geopolitical corners",
+   "url": "https://www.mckinsey.com/capabilities/geopolitics/our-insights/the-playbook-for-seeing-around-geopolitical-corners",
+   "youtube": "https://www.youtube.com/watch?v=nTm-kZayQ0A",
+   "guests": [
+    "Ziad Haider"
+   ],
+   "durationMin": 17,
+   "summary": "McKinsey geopolitics practice leader Ziad Haider talks with Roberta Fusaro about five foresight tools (horizon scanning, scenario planning, contingency planning, simulations, tabletop exercises) and why few companies use them at scale. They discuss AI's emerging role in geopolitical risk assessment, the value of human intelligence, and how leading organizations pursue both geopolitical opportunity and resilience.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "practical-ai/2026-10-08-narrative-intelligence-and-the-human-advantage",
+   "show": "practical-ai",
+   "showName": "Practical AI",
+   "date": "2026-10-08",
+   "slug": "narrative-intelligence-and-the-human-advantage",
+   "title": "Narrative intelligence and the human advantage",
+   "url": "https://share.transistor.fm/s/f2fcb677",
+   "youtube": "https://www.youtube.com/watch?v=qe1Tu52ccLQ",
+   "guests": [
+    "Reed Frerichs"
+   ],
+   "durationMin": 44,
+   "summary": "Leadership coach Reed Frerichs joins Daniel Whitenack and Chris Benson to discuss narrative intelligence, his 'own, author, act' framework, and how leaders and individuals can adapt their stories and identities amid AI-driven change. Topics include impostor syndrome, emotional intelligence, AI adoption humility, creativity, and helping AI-hesitant people take first steps.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "turing-post/2026-10-08-i-tried-openai-dots-how-much-can-i-hand-over",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-10-08",
+   "slug": "i-tried-openai-dots-how-much-can-i-hand-over",
+   "title": "I Tried OpenAI Dots: How Much Can I Hand Over?",
+   "url": "https://www.turingpost.com/podcast/s/turing_post/i_tried_openai_dots_how_much_can_i_hand_over",
+   "youtube": null,
+   "guests": [],
+   "durationMin": 16,
+   "summary": "Recorded at OpenAI DevDay 2026, Ksenia Se tests OpenAI Dots, an always-on personal assistant running on GPT-6 Astra with its own cloud computer, using her dot 'Turi' to clean up her email inboxes. She discusses proactive read-only background research and permissions, OpenAI's acquisitions behind its cloud infrastructure, competition from Grok Bot, Meta's Muse and Anthropic's Cowork, lock-in risks, and capability overhang.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

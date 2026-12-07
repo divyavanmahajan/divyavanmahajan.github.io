@@ -2,10 +2,11 @@
  "date": "2026-11-20",
  "month": "2026-11",
  "weekday": "Friday",
- "generated": "2026-11-28",
- "episodeCount": 1,
+ "generated": "2026-12-07",
+ "episodeCount": 2,
  "counts": {
-  "aidb": 1
+  "aidb": 1,
+  "in-the-loop-ai": 1
  },
  "headline": "NLW made the case for Google's Gemini 4 Neon, a model he says puts Google back in the race at the top of the table, while the headlines tallied the first trading day after Anthropic's record IPO.",
  "themes": [
@@ -39,6 +40,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover the day after Anthropic's record $107 billion IPO, an AMD short report, Chinese reaction to new US chip export rules, and a White House cybersecurity personnel change. The main episode examines Google's Gemini 4 Neon, its benchmark results, and NLW's view that its different perspective is valuable despite it being a pushover. It closes with Apple's reported computer-use agent plans.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-20-openai-tried-to-ruin-anthropic-s-ipo-and-google-took-its-spot-gpt-6-2",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-20",
+   "slug": "openai-tried-to-ruin-anthropic-s-ipo-and-google-took-its-spot-gpt-6-2",
+   "title": "OpenAI Tried to Ruin Anthropic's IPO and Google Took Its Spot: GPT-6.2 Astra, Gemini 4 Neon and Nvidia's Record Quarter",
+   "url": "https://share.transistor.fm/s/37411694",
+   "youtube": "https://www.youtube.com/watch?v=pPKYtyqFWP0",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "In a solo episode, Ejaaz Ahamadeen reviews OpenAI's GPT-6.2 Astra, which he calls rushed ahead of Anthropic's IPO, and speculates that OpenAI is pivoting toward math, cybersecurity and enterprise contracts. He argues that Google has taken the number two spot behind Anthropic with four Gemini 4 models (Argon, Carbon, Hydrogen, Neon), and says the window for laggards to catch up is closing. He also covers Nvidia's first earnings after Jensen Huang's removal, neocloud financing, the stock's decline, and the effects of the China chip crackdown on GPU prices.",
    "summarySource": "extraction",
    "partial": false
   }

@@ -2,11 +2,12 @@
  "date": "2026-11-26",
  "month": "2026-11",
  "weekday": "Thursday",
- "generated": "2026-11-28",
- "episodeCount": 5,
+ "generated": "2026-12-07",
+ "episodeCount": 6,
  "counts": {
   "aidb": 1,
   "cognitive-revolution": 1,
+  "in-the-loop-ai": 1,
   "latent-space": 1,
   "moonshots-diamandis": 1,
   "practical-ai": 1
@@ -86,6 +87,21 @@
    ],
    "durationMin": 132,
    "summary": "An AI in the AM weekly highlights episode in which Nathan Labenz and Prakash Narayanan debate Paul Christiano's AI takeover warning, what risk threshold would justify going further, and what Jensen Huang's reinstatement at NVIDIA says about markets and power. GiveDirectly's Nick Allardice discusses cash transfers and AI, Tom Davidson assesses intelligence-explosion plausibility, and Mackenzie Arnold covers AI law and regulation.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-26-5-things-to-be-thankful-for-in-ai-jensen-s-return-open-source-google-s",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-26",
+   "slug": "5-things-to-be-thankful-for-in-ai-jensen-s-return-open-source-google-s",
+   "title": "5 Things to Be Thankful for in AI: Jensen's Return, Open Source, Google's Comeback and the Biggest IPO Ever",
+   "url": "https://share.transistor.fm/s/234fff59",
+   "youtube": "https://www.youtube.com/watch?v=hVo3Du2d6n0",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "In a solo Thanksgiving episode, Ejaaz Ahamadeen lists five things he is grateful for in AI: Jensen Huang's return to Nvidia, open-source models (including Thinking Machines' looping-transformer Inkling 2), Google's comeback with Gemini Neon, Anthropic's record IPO, and rapid AI progress toward recursive self-improvement. He closes with sobering concerns about data centers, capex bills and a declining stock market.",
    "summarySource": "extraction",
    "partial": false
   },

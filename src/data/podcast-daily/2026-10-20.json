@@ -1,0 +1,83 @@
+{
+ "date": "2026-10-20",
+ "month": "2026-10",
+ "weekday": "Tuesday",
+ "generated": "2026-12-07",
+ "episodeCount": 4,
+ "counts": {
+  "aidb": 1,
+  "cognitive-revolution": 1,
+  "in-the-loop-ai": 1,
+  "latent-space": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-20-why-ai-companies-are-betting-personality-beats-intelligence",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-20",
+   "slug": "why-ai-companies-are-betting-personality-beats-intelligence",
+   "title": "Why AI Companies Are Betting Personality Beats Intelligence",
+   "url": "https://www.patreon.com/posts/172929435",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "The episode argues that AI personality is becoming a key competitive axis as intelligence commoditizes, prompted by Artificial Analysis's new AA Personality Bench, with historical examples from DeepSeek R1, the GPT-4o backlash, Opus 5, and Meta's Muse mascot. Headlines cover Musk pledging SpaceX shares to every American child via Trump accounts, the Pentagon's Emil Michael threatening export controls, the Al-Fawzan bail hearing, and DHS banning DeepSeek.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "cognitive-revolution/2026-10-20-a-world-model-of-life-biohub-s-alex-rives-on-virtual-cells-measurement",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-10-20",
+   "slug": "a-world-model-of-life-biohub-s-alex-rives-on-virtual-cells-measurement",
+   "title": "A World Model of Life: Biohub's Alex Rives on Virtual Cells, Measurement, & the $1.8B Data Push",
+   "url": "https://www.cognitiverevolution.ai/a-world-model-of-life-biohub-s-alex-rives-on-virtual-cells-measurement-the-1-8b-data-push/",
+   "youtube": "https://www.youtube.com/watch?v=l6DPAwgUr-8",
+   "guests": [
+    "Alex Rives"
+   ],
+   "durationMin": 65,
+   "summary": "Nathan Labenz interviews Biohub Head of Science Alex Rives on why current virtual cell models fall short, arguing measurement and data quality are the core bottleneck. They discuss Biohub's $1.8B Virtual Biology Initiative expansion, the laser phase plate for electron microscopy, model organisms, pretraining and RLVR for biology, and whether biological and language models will share latent spaces.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-10-20-why-anthropic-is-giving-away-20-of-its-equity-and-why-everyone-s-mad",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-10-20",
+   "slug": "why-anthropic-is-giving-away-20-of-its-equity-and-why-everyone-s-mad",
+   "title": "Why Anthropic Is Giving Away 20% of Its Equity (And Why Everyone's Mad)",
+   "url": "https://share.transistor.fm/s/776a01bb",
+   "youtube": "https://www.youtube.com/watch?v=-4_ePpZeeM8",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "Ejaaz Ahamadeen, solo, breaks down Anthropic's pledge of 5% of its equity to a new public benefit LLC, part of roughly 20% committed to the public good. He traces the history of AI-funded universal basic income proposals and covers critiques from David Sacks, Palmer Luckey, Travis Kalanick and Elon Musk. He closes with reflections on human purpose, universal high income and how such payouts should be structured.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-10-20-the-programmable-data-center-evan-conrad-sf-compute",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-10-20",
+   "slug": "the-programmable-data-center-evan-conrad-sf-compute",
+   "title": "The Programmable Data Center — Evan Conrad, SF Compute",
+   "url": "https://www.latent.space/p/sfcompute2",
+   "youtube": null,
+   "guests": [
+    "Evan Conrad"
+   ],
+   "durationMin": 37,
+   "summary": "swyx interviews SF Compute's Evan Conrad at AIE about the state of compute markets. They cover physical versus cash settlement, order book design, forward price curves, GPU heterogeneity, why Nvidia and clouds can't run a neutral exchange, and SF Compute's programmable data center features.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

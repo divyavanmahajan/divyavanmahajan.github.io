@@ -2,11 +2,12 @@
  "date": "2026-11-02",
  "month": "2026-11",
  "weekday": "Monday",
- "generated": "2026-12-04",
- "episodeCount": 3,
+ "generated": "2026-12-07",
+ "episodeCount": 4,
  "counts": {
   "aidb": 1,
   "benji-ai-playground": 1,
+  "in-the-loop-ai": 1,
   "latent-space": 1
  },
  "headline": "Quality of AI-assisted work ran through two of the day's shows: on The AI Daily Brief, Nufar laid out how to stop producing AI slop, while Legora CTO Jacob Lauritzen told Latent Space how his legal AI company runs evals without ever seeing its customers' confidential data.",
@@ -71,6 +72,21 @@
    "guests": [],
    "durationMin": 14,
    "summary": "Benji tests Pika's H3 Flex fine-tune of MiniMax H3 in ComfyUI, comparing its turbo LoRA side by side with the LightX2V turbo LoRA on outfit, dialogue and high-action reference-to-video scenes. He then applies split-sigma sampling for action scenes and compares a latent upscale to 1080p against NVIDIA Regenerate 2K, preferring the latent upscale.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-02-is-ai-the-dot-com-bubble-again-1-trillion-gone-record-earnings-bull-vs",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-02",
+   "slug": "is-ai-the-dot-com-bubble-again-1-trillion-gone-record-earnings-bull-vs",
+   "title": "Is AI the Dot-Com Bubble Again? $1 Trillion Gone, Record Earnings, Bull vs Bear",
+   "url": "https://share.transistor.fm/s/8619b180",
+   "youtube": "https://www.youtube.com/watch?v=PWAVyyIYmn8",
+   "guests": [],
+   "durationMin": 20,
+   "summary": "In a solo episode, Ejaaz Ahamadeen examines a sharp AI stock selloff that hit Amazon, Google, Intel, CoreWeave and Reddit, despite record hyperscaler cloud earnings. He covers search breaking under AI, walls going up around Reddit and Amazon, and financing pressure on the AI buildout. He then weighs the bear and bull cases and argues the moment looks more like a correction than a dot-com style collapse.",
    "summarySource": "extraction",
    "partial": false
   },

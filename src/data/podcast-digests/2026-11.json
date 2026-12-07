@@ -3,10 +3,11 @@
  "start": "2026-11-01",
  "end": "2026-11-30",
  "inProgress": false,
- "generated": "2026-12-04",
- "episodeCount": 88,
+ "generated": "2026-12-07",
+ "episodeCount": 109,
  "counts": {
   "aidb": 26,
+  "in-the-loop-ai": 21,
   "latent-space": 11,
   "stratechery": 4,
   "benji-ai-playground": 10,
@@ -20,160 +21,169 @@
   "no-priors": 3,
   "mckinsey": 2
  },
- "headline": "November was dominated by Jensen Huang's ouster from Nvidia over an alleged Chinese spy affair and by Anthropic's record IPO, which pulled chip export controls and AI valuations into Washington politics. Underneath, enterprise AI spend and coding-agent use kept climbing while warnings about recursive self-improvement grew louder.",
+ "headline": "November was dominated by Jensen Huang's ouster from Nvidia and return 11 days later, and by Anthropic's record IPO amid a sharp AI stock selloff, which pulled chips, data centers and AI valuations into Washington politics. Underneath, enterprise AI spend and coding-agent use kept climbing while warnings about recursive self-improvement grew louder.",
  "themes": [
   {
    "title": "Nvidia's leadership crisis and chip politics",
-   "body": "Jensen Huang admitted an affair with Megaspeed executive Alice Huang, whom US intelligence suspects of being a Chinese spy, and was ousted as Nvidia CEO, with Colette Kress as interim CEO. NLW tracks the fallout: the Lutnick export-control reporting, bipartisan chip export bills in the lame duck session, a Commerce rule on remote chip access, Chinese reaction to new US export rules and the Nvidia board ruling out Huang's return. Former Biden advisors Ben Buchanan and Tantum Collins defend building a compute lead over China and spending it on safety.",
+   "body": "Jensen Huang admitted an affair with Megaspeed executive Alice Huang, suspected by US intelligence of being a Chinese spy, and was ousted as Nvidia CEO, with Colette Kress as interim CEO. NLW tracked bipartisan chip export bills and doubts about the spy narrative, while Ejaaz Ahamadeen argued Huang was irreplaceable. Eleven days later the board reinstated him after White House input. Ben Thompson first read the saga as tech losing its independence from government, then as proof that exceptional individuals matter more as workforces shrink.",
    "eps": [
     "aidb/2026-11-09-nvidia-ceo-admits-affair-with-suspected-chinese-spy",
     "aidb/2026-11-12-jensen-huang-is-out-everything-in-ai-is-now-up-for-grabs",
     "aidb/2026-11-13-washington-is-taking-control-of-ai",
-    "aidb/2026-11-16-5-questions-that-could-reshape-ai",
-    "aidb/2026-11-17-how-business-ai-use-is-changing",
-    "aidb/2026-11-18-why-the-ai-kids-hate-astra-62",
-    "aidb/2026-11-11-wall-street-has-no-idea-what-anthropic-is-worth",
-    "cognitive-revolution/2026-11-21-spend-the-lead-on-safety-biden-ai-advisors-ben-buchanan-tantum-collins",
-    "aidb/2026-11-20-why-you-should-try-gemini-neon-even-if-you-love-fable",
     "aidb/2026-11-23-too-big-to-fire-jensen-huang-is-back-as-nvidia-ceo",
-    "moonshots-diamandis/2026-11-11-can-jensen-huang-remain-ceo-inside-nvidias-next-steps-moonshots-310",
+    "in-the-loop-ai/2026-11-10-did-jensen-huang-know-nvidia-s-ceo-and-an-alleged-chinese-spy",
+    "in-the-loop-ai/2026-11-16-nobody-can-replace-jensen-huang-what-nvidia-s-exit-means-for-ai-your-4",
+    "in-the-loop-ai/2026-11-24-jensen-huang-is-back-how-one-ceo-added-3-trillion-to-the-market-and-wh",
     "moonshots-diamandis/2026-11-14-jensens-departure-nvidias-succession-plan-ai-doomer-response-and-demis",
-    "moonshots-diamandis/2026-11-24-jensen-huang-is-back-inside-nvidias-1-trillion-comeback-after-11-days",
     "stratechery/2026-11-16-obituaries",
     "stratechery/2026-11-24-the-individual-exception"
    ]
   },
   {
    "title": "Anthropic goes public",
-   "body": "Anthropic proceeded with its IPO at falling valuations after the worst AI stock drawdown since 2020. NLW says Wall Street has no idea what it is worth, pointing to compute commitments including a troubled Lambda deal and a productivity suite aimed at Microsoft. On IPO day he ranked the ten biggest days in AI history, then covered the record $107 billion offering's aftermath. The AI:AM hosts discussed the amended S-1, and NLW highlights its language on approaching a recursive self-improvement danger threshold.",
+   "body": "Anthropic's amended S-1 showed about $17 billion in Q3 revenue, an operating loss and $895 billion in compute commitments, which Ejaaz Ahamadeen still reads as bullish. NLW said Wall Street had no idea what Anthropic was worth, marked IPO day by ranking the ten biggest days in AI history, then covered the record $107 billion offering. His history episode traces Anthropic's rise through coding models to $81 billion a year. The Moonshot Mates discussed the post-IPO slide, and the stock stayed volatile into month end.",
    "eps": [
+    "in-the-loop-ai/2026-11-03-anthropic-s-q3-the-profit-disappeared-the-895-billion-compute-bill-and",
     "aidb/2026-11-11-wall-street-has-no-idea-what-anthropic-is-worth",
-    "aidb/2026-11-09-nvidia-ceo-admits-affair-with-suspected-chinese-spy",
-    "aidb/2026-11-06-companies-are-spending-5x-more-on-ai-now",
+    "in-the-loop-ai/2026-11-11-anthropic-is-hiding-its-best-ai-fable-5-2-and-the-ipo",
     "aidb/2026-11-19-the-10-biggest-days-in-ai-history",
-    "aidb/2026-11-16-5-questions-that-could-reshape-ai",
-    "aidb/2026-11-03-ai-lurches-toward-recursive-self-improvement",
-    "cognitive-revolution/2026-11-07-ai-am-is-this-the-ai-we-want-alarming-acceleration-ai-election-bets-gp",
-    "aidb/2026-11-20-why-you-should-try-gemini-neon-even-if-you-love-fable",
-    "aidb/2026-11-22-when-ai-labs-rival-nations",
+    "in-the-loop-ai/2026-11-19-everything-you-need-to-know-about-the-anthropic-ipo-83-a-share-a-1-5-t",
     "moonshots-diamandis/2026-11-19-anthropics-1-4t-ipo-the-biggest-wealth-event-in-human-history",
-    "moonshots-diamandis/2026-11-22-ai-market-shocks-anthropics-stock-slide-gemini-releases-and-elons-435m"
+    "aidb/2026-11-22-when-ai-labs-rival-nations",
+    "moonshots-diamandis/2026-11-22-ai-market-shocks-anthropics-stock-slide-gemini-releases-and-elons-435m",
+    "aidb/2026-11-26-how-anthropic-went-from-anti-product-to-81b-a-year",
+    "aidb/2026-11-30-ai-acceleration-controversies"
    ]
   },
   {
-   "title": "Recursive self-improvement warnings",
-   "body": "METR's first independent safety report on Anthropic showed accelerating AI R&D, and an MIT paper showed GPT-6 Astra directly editing a smaller model's weights. Paul Christiano tells Dwarkesh there is a substantial chance of superintelligence within a year and that labs should pause algorithmic progress until security can stop weight theft. Bob McGrew counters that GPUs and wet labs make hard takeoff unlikely. Nathan Labenz's Bletchley Park keynote and Sentinel Bio's Joshua Monrad both argue for a pause, and Democratic calls for one are growing.",
+   "title": "AI stock selloff and the bubble debate",
+   "body": "AI stocks fell hard all month: $1 trillion, then $2 trillion, then a six-week $6 trillion S&P 500 drawdown in Ejaaz Ahamadeen's tally. He blamed valuations, ROI doubts, neocloud financing and the midterms, yet argued the market was wrong, citing rising GPU rental prices and falling token prices. He also covered Elon Musk rationing GrokBot because serving costs outran revenue, OpenAI's smaller funding round and Leopold Aschenbrenner's fund losing $35 billion on leverage. The Moonshot Mates noted $3 trillion of Big Tech commitments amid tightening credit.",
+   "eps": [
+    "in-the-loop-ai/2026-11-02-is-ai-the-dot-com-bubble-again-1-trillion-gone-record-earnings-bull-vs",
+    "in-the-loop-ai/2026-11-04-why-elon-is-rationing-grok-bot-anthropic-s-compute-and-the-60b-cursor",
+    "moonshots-diamandis/2026-11-04-big-techs-3t-ai-bet-claude-writes-90-of-anthropics-code-ais-editing-ai",
+    "in-the-loop-ai/2026-11-06-ai-stocks-just-lost-2-trillion-here-s-why-the-market-is-wrong",
+    "in-the-loop-ai/2026-11-09-openai-needs-a-miracle-gpt-6-2-astra-and-a-1-25-trillion-bet",
+    "in-the-loop-ai/2026-11-23-what-the-biggest-investors-in-ai-are-doing-right-now-gavin-baker-druck",
+    "in-the-loop-ai/2026-11-27-the-rise-and-fall-of-leopold-aschenbrenner-how-ai-s-best-trader-lost-3",
+    "in-the-loop-ai/2026-11-30-elon-musk-s-biggest-bet-why-spacex-and-tesla-together-are-the-most-com"
+   ]
+  },
+  {
+   "title": "Takeoff warnings and AI risk",
+   "body": "METR's report on accelerated AI R&D at Anthropic and an AI 2027 forecast update, which Ejaaz Ahamadeen says pulls milestones about five months earlier, sharpened the takeoff debate. Paul Christiano told Dwarkesh superintelligence could arrive within a year and labs should pause algorithmic progress; Daniel Kokotajlo and Ege Erdil debated pausing and US-China coordination. Bob McGrew counters that GPUs and wet labs limit hard takeoff. Nathan Labenz and Sentinel Bio's Joshua Monrad argue for a pause, and Ahamadeen asked whether AI was behind a week of infrastructure outages.",
    "eps": [
     "aidb/2026-11-03-ai-lurches-toward-recursive-self-improvement",
-    "cognitive-revolution/2026-11-07-ai-am-is-this-the-ai-we-want-alarming-acceleration-ai-election-bets-gp",
-    "aidb/2026-11-06-companies-are-spending-5x-more-on-ai-now",
-    "dwarkesh/2026-11-16-paul-christiano-we-could-be-12-months-away-from-ais-that-can-overthrow",
-    "no-priors/2026-11-19-superintelligence-needs-the-physical-world-with-ceo-and-co-founder-of",
-    "cognitive-revolution/2026-11-14-ai-the-modern-enigma-nathan-s-keynote-at-it-revolution-s-enterprise-ai",
     "cognitive-revolution/2026-11-05-kyc-becomes-kya-sentinel-bio-s-joshua-monrad-on-dna-screening-uplift-s",
-    "aidb/2026-11-05-why-a-data-center-slowdown-benefits-big-tech",
-    "moonshots-diamandis/2026-11-04-big-techs-3t-ai-bet-claude-writes-90-of-anthropics-code-ais-editing-ai"
-   ]
-  },
-  {
-   "title": "Enterprise spend and AI-native operating models",
-   "body": "Menlo Ventures reports enterprise AI spend up nearly 5x per company, driven by agents, and Ramp, Databricks and Arcana Research data show token usage outpacing spend, more model switching and an Anthropic lead in enterprise. NLW distills seven habits of AI-native firms. Simon Willison tells Turing Post's Ksenia Se that coding agents have hit an inflection point yet made his work harder. Mihail Eric's Stanford course teaches agent-ready codebases. Scotiabank's Gautham Pallapa rethinks the SDLC in a risk-averse bank and Noblis CIO Mark Lay names four AI decisions.",
-   "eps": [
-    "aidb/2026-11-06-companies-are-spending-5x-more-on-ai-now",
-    "aidb/2026-11-17-how-business-ai-use-is-changing",
-    "aidb/2026-11-15-7-things-ai-native-companies-do-differently",
-    "latent-space/2026-11-08-one-million-ai-engineer-special-how-stanford-teaches-ai-native-enginee",
-    "practical-ai/2026-11-19-building-human-centered-ai",
-    "practical-ai/2026-11-05-abundant-intelligence-at-the-midwest-ai-summit-part-2",
+    "cognitive-revolution/2026-11-07-ai-am-is-this-the-ai-we-want-alarming-acceleration-ai-election-bets-gp",
+    "in-the-loop-ai/2026-11-13-ai-2027-was-too-late-the-forecasters-now-expect-a-superhuman-ai-resear",
     "cognitive-revolution/2026-11-14-ai-the-modern-enigma-nathan-s-keynote-at-it-revolution-s-enterprise-ai",
-    "turing-post/2026-11-19-simon-willison-on-ai-coding-agents-and-weird-software",
-    "pragmatic-engineer/2026-11-18-software-factories-and-code-reviews-with-harjot-gill",
-    "pragmatic-engineer/2026-11-16-software-engineering-after-code-becomes-cheap-with-satya-nadella",
-    "moonshots-diamandis/2026-11-16-how-figure-ai-is-outcompeting-china-and-tesla-in-robotics-robotic-deep",
-    "moonshots-diamandis/2026-11-26-thanksgiving-special-the-moments-that-almost-ended-us-and-why-were-gra"
-   ]
-  },
-  {
-   "title": "Model releases and the jagged frontier",
-   "body": "Anthropic's Fable 5.2 and Mythos 5.2 set benchmark records, but NLW finds them jagged; many users still prefer Opus 5.5, which he calls a step change for agentic video. OpenAI's GPT-6.2 Astra and Sol drew harsh reactions over coding regressions. Google released Gemini 4 Carbon, then Gemini 4 Neon, which NLW recommends for its different perspective. Simon Willison discusses how he evaluates models, Black Forest Labs presents FLUX 3 as one multimodal model, Handshake AI explains how labs buy expert data and Benji runs the open-weight Inkling 2 Mini locally.",
-   "eps": [
-    "aidb/2026-11-10-fable-52-is-the-best-ai-ever-so-why-am-i-not-switching-yet",
-    "aidb/2026-11-18-why-the-ai-kids-hate-astra-62",
-    "aidb/2026-11-11-wall-street-has-no-idea-what-anthropic-is-worth",
-    "aidb/2026-11-08-agentic-video-is-real-and-heres-what-you-should-try",
-    "latent-space/2026-11-16-building-visual-intelligence-andreas-blattmann-dustin-podell-black-for",
-    "latent-space/2026-11-09-what-frontier-labs-buy-a-data-deep-dive-with-handshake-ai-garrett-lord",
-    "aidb/2026-11-20-why-you-should-try-gemini-neon-even-if-you-love-fable",
-    "turing-post/2026-11-19-simon-willison-on-ai-coding-agents-and-weird-software",
-    "benji-ai-playground/2026-11-25-inkling-2-mini-loop-transformer-local-test-3d-game-writing-and-math"
-   ]
-  },
-  {
-   "title": "Open media models on local hardware",
-   "body": "Benji tests open-weights media models locally in ComfyUI. He stress tests the MiniMax H3 Image release on text rendering, mirror physics and multi-reference editing, builds bounding-box layout nodes for it, and tries Pika's H3 Flex, the ReDiverse LoRA and the fast pi-H3 drafter for MiniMax H3 video. Tencent's Hy-Nomas world model extends scenes to 40 seconds and MBZUAI's PAN 2 models physics, though he sees it suiting robotics more than creators, while RelayVSR and Kandinsky SR 2.0 handle upscaling. Black Forest Labs presents FLUX 3 as one multimodal model.",
-   "eps": [
-    "benji-ai-playground/2026-11-11-minimax-h3-image-release-sota-open-weights-model-you-can-run-locally",
-    "benji-ai-playground/2026-11-16-minimax-h3-image-bounding-box-layout-custom-node-in-comfyui",
-    "benji-ai-playground/2026-11-02-minimax-h3-pika-h3-flex-nvidia-regen-2k-upscale-comfyui-walkthrough",
-    "benji-ai-playground/2026-11-23-minimax-h3-rediverse-bring-back-h3-turbo-model-like-full-steps-and-i-c",
-    "benji-ai-playground/2026-11-27-minimax-h3-pi-h3-in-comfyui-gen-without-a-vae-decoder-speed-vs-quality",
-    "benji-ai-playground/2026-11-04-hy-nomas-video-world-model-in-comfyui-running-long-video-easily",
-    "benji-ai-playground/2026-11-19-pan2-a-local-world-video-model-know-about-physics-try-it-in-comfyui",
-    "benji-ai-playground/2026-11-07-relayvsr-in-comfyui-a-fast-upscale-ai-video",
-    "benji-ai-playground/2026-11-29-minimax-h3-super-resolution-create-ai-video-locally-is-not-difficult-a",
-    "latent-space/2026-11-16-building-visual-intelligence-andreas-blattmann-dustin-podell-black-for"
-   ]
-  },
-  {
-   "title": "Designing products for agents",
-   "body": "Linear COO Cristina Cordova describes repositioning around agents after Karri Saarinen's 'issue tracking is dead' post, with an MCP server, an agent platform and usage-based pricing for AI features. Resend's Zeno Rocha serves agents through an 80-tool MCP server, a CLI and machine-readable pages. Cisco's Vijoy Pandey presents the open-source Scope observability platform and the Accord and Concord protocols for aligning enterprise agents. Simon Willison warns builders about the lethal trifecta and prompt injection, and Legora's Jacob Lauritzen runs evals without seeing confidential client data.",
-   "eps": [
-    "latent-space/2026-11-19-why-linear-says-issue-tracking-is-dead-cristina-cordova-coo",
-    "latent-space/2026-11-10-designing-for-agents-zeno-rocha-resend",
-    "cognitive-revolution/2026-11-11-agents-that-think-together-cisco-s-vijoy-pandey-on-semantic-alignment",
-    "turing-post/2026-11-19-simon-willison-on-ai-coding-agents-and-weird-software",
-    "latent-space/2026-11-02-building-legal-agents-when-you-can-t-see-the-data-jacob-lauritzen-cto",
-    "aidb/2026-11-05-why-a-data-center-slowdown-benefits-big-tech",
-    "mckinsey/2026-11-13-always-orbiting-how-consumers-plan-travel-experiences-now",
-    "mckinsey/2026-11-05-beauty-redefined",
-    "stratechery/2026-11-30-agentic-commerce-and-cart-construction"
-   ]
-  },
-  {
-   "title": "AI for science and drug discovery",
-   "body": "Isomorphic Labs, which also raised new funding, is moving drug discovery onto computers; president Max Jaderberg cites AlphaFold as proof of concept and aims to replace animal toxicity testing. Helmholtz Munich's Fabian Theis treats virtual cells as perturbation-prediction world models and stresses baselines and metrics. Robinhood's Vlad Tenev argues math discovery from his startup Harmonic's Aristotle model should be decentralized rather than owned by labs, and Arda's Bob McGrew applies general robotics models to manufacturing with Anduril. Handshake AI's experts walk through the Vials life sciences benchmark.",
-   "eps": [
-    "no-priors/2026-11-12-powering-ai-driven-drug-discovery-with-president-of-isomorphic-labs-ma",
-    "latent-space/2026-11-06-controlling-biology-fabian-theis-helmholtz-munich",
-    "no-priors/2026-11-05-tokenization-agentic-trading-harmonic-robinhood-s-mission-to-expand-ow",
+    "dwarkesh/2026-11-16-paul-christiano-we-could-be-12-months-away-from-ais-that-can-overthrow",
+    "in-the-loop-ai/2026-11-17-was-ai-behind-the-critical-infrastructure-outages",
     "no-priors/2026-11-19-superintelligence-needs-the-physical-world-with-ceo-and-co-founder-of",
-    "latent-space/2026-11-09-what-frontier-labs-buy-a-data-deep-dive-with-handshake-ai-garrett-lord",
-    "aidb/2026-11-05-why-a-data-center-slowdown-benefits-big-tech",
-    "aidb/2026-11-24-ai-just-made-history-in-the-middle-of-a-meltdown"
+    "cognitive-revolution/2026-11-26-ai-am-number-must-go-up-christiano-s-warning-jensen-s-return-givedirec",
+    "dwarkesh/2026-11-27-ai-researchers-debate-what-we-should-do-next-daniel-kokotajlo-and-ege"
    ]
   },
   {
    "title": "Midterms and data center politics",
-   "body": "NLW reads the 2026 midterm blue wave as having made data centers a campaign issue in California, Ohio, Texas, Georgia and Michigan, and predicts incremental federal AI rules and more state-level hurdles. He argues a post-midterm data center slowdown gives hyperscalers cover to trim CapEx, while Apple cut internal AI budgets. Buchanan and Collins see AI becoming an electoral issue, BallotBench's Brian Zhou joined AI:AM to discuss election-forecasting agents, and congressional hearings on chips are coming.",
+   "body": "Democrats swept the 2026 midterms and anti-data-center measures won widely. Ben Thompson argues the binding constraint on AI is now political permission to build data centers. NLW predicts incremental federal rules and more state hurdles, and says a slowdown gives hyperscalers cover to trim CapEx; Ejaaz Ahamadeen calls the water concern a myth and says less overbuild could reward efficiency. Buchanan and Collins defend spending a compute lead over China on safety, and NLW later asked whether AI is too big to fail as Adam Schiff prepares no-bailout legislation.",
    "eps": [
     "aidb/2026-11-04-how-the-midterm-results-change-ai",
+    "stratechery/2026-11-04-ai-on-the-ballot",
     "aidb/2026-11-05-why-a-data-center-slowdown-benefits-big-tech",
-    "cognitive-revolution/2026-11-21-spend-the-lead-on-safety-biden-ai-advisors-ben-buchanan-tantum-collins",
-    "cognitive-revolution/2026-11-07-ai-am-is-this-the-ai-we-want-alarming-acceleration-ai-election-bets-gp",
-    "aidb/2026-11-13-washington-is-taking-control-of-ai",
+    "in-the-loop-ai/2026-11-05-america-voted-against-data-centers-what-the-midterms-mean-for-ai-and-w",
     "moonshots-diamandis/2026-11-07-the-great-collision-between-politics-and-ai-309",
-    "stratechery/2026-11-04-ai-on-the-ballot"
+    "cognitive-revolution/2026-11-21-spend-the-lead-on-safety-biden-ai-advisors-ben-buchanan-tantum-collins",
+    "aidb/2026-11-22-when-ai-labs-rival-nations",
+    "aidb/2026-11-27-ai-is-too-big-to-fail"
+   ]
+  },
+  {
+   "title": "Enterprise spend and AI-native engineering",
+   "body": "Menlo Ventures reports enterprise AI spend up nearly 5x per company, driven by agents, and Ramp, Databricks and Arcana Research data show token usage outpacing spend and more model switching. NLW distills seven habits of AI-native firms. Satya Nadella tells Gergely Orosz verification is the hard part once code is cheap, CodeRabbit's Harjot Gill says human code review is dead, and Anthropic's Katelyn Lesse describes agents reshaping on-call and interviews. Lovable reports $600M ARR, and Scotiabank's Gautham Pallapa rethinks the SDLC in a risk-averse bank.",
+   "eps": [
+    "aidb/2026-11-06-companies-are-spending-5x-more-on-ai-now",
+    "latent-space/2026-11-08-one-million-ai-engineer-special-how-stanford-teaches-ai-native-enginee",
+    "aidb/2026-11-15-7-things-ai-native-companies-do-differently",
+    "pragmatic-engineer/2026-11-16-software-engineering-after-code-becomes-cheap-with-satya-nadella",
+    "aidb/2026-11-17-how-business-ai-use-is-changing",
+    "pragmatic-engineer/2026-11-18-software-factories-and-code-reviews-with-harjot-gill",
+    "practical-ai/2026-11-19-building-human-centered-ai",
+    "turing-post/2026-11-19-simon-willison-on-ai-coding-agents-and-weird-software",
+    "pragmatic-engineer/2026-11-25-how-anthropic-builds-software-in-2026-with-katelyn-lesse",
+    "cognitive-revolution/2026-11-28-1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-eve"
+   ]
+  },
+  {
+   "title": "Model releases and the jagged frontier",
+   "body": "Anthropic's Fable 5.2 and Mythos 5.2 set benchmark records, but NLW finds them jagged and notes many users still prefer Opus 5.5, which he calls a step change for agentic video. OpenAI's GPT-6.2 Astra drew harsh reactions over coding regressions; Ejaaz Ahamadeen calls it rushed and says Google took the number two spot with four Gemini 4 models. Thinking Machines' open-weight Inkling 2, which Benji ran locally, revived looped transformers. Handshake AI and G2i explain how labs buy expert data and RL environments.",
+   "eps": [
+    "aidb/2026-11-08-agentic-video-is-real-and-heres-what-you-should-try",
+    "latent-space/2026-11-09-what-frontier-labs-buy-a-data-deep-dive-with-handshake-ai-garrett-lord",
+    "aidb/2026-11-10-fable-52-is-the-best-ai-ever-so-why-am-i-not-switching-yet",
+    "aidb/2026-11-18-why-the-ai-kids-hate-astra-62",
+    "aidb/2026-11-20-why-you-should-try-gemini-neon-even-if-you-love-fable",
+    "in-the-loop-ai/2026-11-20-openai-tried-to-ruin-anthropic-s-ipo-and-google-took-its-spot-gpt-6-2",
+    "benji-ai-playground/2026-11-25-inkling-2-mini-loop-transformer-local-test-3d-game-writing-and-math",
+    "in-the-loop-ai/2026-11-26-5-things-to-be-thankful-for-in-ai-jensen-s-return-open-source-google-s",
+    "latent-space/2026-11-27-inside-the-ai-training-data-market-gabe-greenberg-g2i"
+   ]
+  },
+  {
+   "title": "Designing products for agents",
+   "body": "Linear COO Cristina Cordova describes repositioning around agents with MCP and usage-based pricing, and Resend's Zeno Rocha serves agents through an 80-tool MCP server and machine-readable pages. Cisco's Vijoy Pandey presents Scope observability and the Accord and Concord protocols, Clay's Jeff Barg rebuilt its agent on a CLI and sandbox, and Legora runs evals without seeing client data. McKinsey partners discuss generative engine optimization, Ben Thompson places agentic commerce value in cart construction, and NLW surveys personal software people build themselves.",
+   "eps": [
+    "latent-space/2026-11-02-building-legal-agents-when-you-can-t-see-the-data-jacob-lauritzen-cto",
+    "mckinsey/2026-11-05-beauty-redefined",
+    "latent-space/2026-11-10-designing-for-agents-zeno-rocha-resend",
+    "cognitive-revolution/2026-11-11-agents-that-think-together-cisco-s-vijoy-pandey-on-semantic-alignment",
+    "mckinsey/2026-11-13-always-orbiting-how-consumers-plan-travel-experiences-now",
+    "latent-space/2026-11-19-why-linear-says-issue-tracking-is-dead-cristina-cordova-coo",
+    "latent-space/2026-11-25-the-revolution-vs-the-renaissance-thariq-shihipar-openai",
+    "latent-space/2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai",
+    "aidb/2026-11-29-the-personal-software-people-are-actually-building-with-ai",
+    "stratechery/2026-11-30-agentic-commerce-and-cart-construction"
+   ]
+  },
+  {
+   "title": "AI for science and discovery",
+   "body": "An Anthropic mathematician's Claude-assisted proof of the Riemann hypothesis, which Ejaaz Ahamadeen describes as 17 million lines of Lean no human understands, headlined a month of AI-for-science claims. Isomorphic Labs' Max Jaderberg cites AlphaFold as proof that drug discovery can move onto computers. Helmholtz Munich's Fabian Theis treats virtual cells as world models, Google's Viren Jain explains ML-reconstructed connectomes, and Vlad Tenev argues math discovery should be decentralized rather than owned by labs. David Sinclair discusses AI-driven drug discovery with the Moonshot Mates.",
+   "eps": [
+    "no-priors/2026-11-05-tokenization-agentic-trading-harmonic-robinhood-s-mission-to-expand-ow",
+    "latent-space/2026-11-06-controlling-biology-fabian-theis-helmholtz-munich",
+    "no-priors/2026-11-12-powering-ai-driven-drug-discovery-with-president-of-isomorphic-labs-ma",
+    "aidb/2026-11-24-ai-just-made-history-in-the-middle-of-a-meltdown",
+    "in-the-loop-ai/2026-11-25-ai-just-solved-something-no-human-can-understand-claude-the-riemann-hy",
+    "moonshots-diamandis/2026-11-28-can-the-glp-1-market-outpace-the-ai-market-inside-the-coming-longevity",
+    "latent-space/2026-11-30-your-brain-is-not-ram-your-personality-is-in-the-wetware-viren-jain-go"
+   ]
+  },
+  {
+   "title": "Open media models on local hardware",
+   "body": "Benji tests open-weights media models locally in ComfyUI. He stress tests the MiniMax H3 Image release on text rendering, mirror physics and multi-reference editing, builds bounding-box layout nodes for it, and tries Pika's H3 Flex, the ReDiverse LoRA and the fast pi-H3 drafter for MiniMax H3 video. Tencent's Hy-Nomas world model extends scenes to 40 seconds and MBZUAI's PAN 2 models physics, while RelayVSR and Kandinsky SR 2.0 handle upscaling. Black Forest Labs presents FLUX 3 as one multimodal model.",
+   "eps": [
+    "benji-ai-playground/2026-11-02-minimax-h3-pika-h3-flex-nvidia-regen-2k-upscale-comfyui-walkthrough",
+    "benji-ai-playground/2026-11-04-hy-nomas-video-world-model-in-comfyui-running-long-video-easily",
+    "benji-ai-playground/2026-11-07-relayvsr-in-comfyui-a-fast-upscale-ai-video",
+    "benji-ai-playground/2026-11-11-minimax-h3-image-release-sota-open-weights-model-you-can-run-locally",
+    "benji-ai-playground/2026-11-16-minimax-h3-image-bounding-box-layout-custom-node-in-comfyui",
+    "latent-space/2026-11-16-building-visual-intelligence-andreas-blattmann-dustin-podell-black-for",
+    "benji-ai-playground/2026-11-19-pan2-a-local-world-video-model-know-about-physics-try-it-in-comfyui",
+    "benji-ai-playground/2026-11-23-minimax-h3-rediverse-bring-back-h3-turbo-model-like-full-steps-and-i-c",
+    "benji-ai-playground/2026-11-27-minimax-h3-pi-h3-in-comfyui-gen-without-a-vae-decoder-speed-vs-quality",
+    "benji-ai-playground/2026-11-29-minimax-h3-super-resolution-create-ai-video-locally-is-not-difficult-a"
    ]
   }
  ],
  "implications": [
-  "Track compute supply as a political risk as well as a market one. Leadership changes at a dominant chip vendor, tighter export rules and remote-access restrictions can change compute pricing and availability with little notice.",
-  "Expect enterprise AI spend to keep rising as agents spread. Monitor token usage per workflow, plan for frequent model switching and negotiate contracts that do not lock you into one provider's pricing.",
+  "Track compute supply as a political risk as well as a market one. Leadership changes at a dominant chip vendor, tighter export rules and local fights over data centers can change compute pricing and availability with little notice.",
+  "Treat AI vendor finances as an architecture risk. Hosts read the selloff, neocloud financing worries and a lab's operating loss very differently, so keep exit paths and multi-provider options rather than betting on any single view of the market.",
+  "Expect enterprise AI spend to keep rising as agents spread. Monitor token usage per workflow, plan for frequent model switching, and invest in verification, release review and agent permissions now that generating code is the cheap part.",
   "Design internal systems so agents are first-class users: documented APIs, MCP servers, CLIs and machine-readable documentation, plus observability that shows what agents did and why and defenses against prompt injection.",
-  "Do not choose models on launch benchmarks. New flagships arrive jagged, with regressions on some tasks, so keep task-level evaluations and let teams stay on older models where those still perform better.",
-  "Prepare governance for faster AI progress and stricter rules. Independent lab evaluations, pause proposals and state-level data center fights suggest controls on frontier systems and infrastructure could tighten quickly."
+  "Do not choose models on launch benchmarks. New flagships arrive jagged, with regressions on some tasks, so keep task-level evaluations and prepare governance for faster AI progress and stricter rules on frontier systems."
  ],
- "themesEpisodeCount": 72,
+ "themesEpisodeCount": 109,
  "episodes": [
   {
    "key": "aidb/2026-11-30-ai-acceleration-controversies",
@@ -187,6 +197,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "A Thanksgiving-week catch-up on AI controversies: Anthropic's volatile post-IPO stock, Dario Amodei's rebuttal on handoverism, accusations that Claude sabotaged users' ML work, and rumors that AI labs cracked RSA cryptography. It also covers rumored new Anthropic and Google models and Amodei's essay proposing five principles for frontier AI legislation, including an RSI speed limit.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-30-elon-musk-s-biggest-bet-why-spacex-and-tesla-together-are-the-most-com",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-30",
+   "slug": "elon-musk-s-biggest-bet-why-spacex-and-tesla-together-are-the-most-com",
+   "title": "Elon Musk's Biggest Bet: Why SpaceX and Tesla Together Are the Most Complete Play on AI",
+   "url": "https://share.transistor.fm/s/a5ef1a69",
+   "youtube": "https://www.youtube.com/watch?v=CWQ1v9nB4A0",
+   "guests": [],
+   "durationMin": 24,
+   "summary": "In a solo episode, Ejaaz Ahamadeen argues that SpaceX and Tesla, viewed together and amid merger rumors, form the most complete vertically integrated bet on AI and frontier tech. He covers SpaceX's rise as the top neocloud and AI landlord, Grok's lag behind frontier models, Tesla's FSD v15 world model and Robotaxi, power packs and transformers for the AI power crunch, Starlink, StarMind and TeraFab. He separates what is working now from the long shots.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -352,6 +377,21 @@
    "partial": false
   },
   {
+   "key": "in-the-loop-ai/2026-11-27-the-rise-and-fall-of-leopold-aschenbrenner-how-ai-s-best-trader-lost-3",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-27",
+   "slug": "the-rise-and-fall-of-leopold-aschenbrenner-how-ai-s-best-trader-lost-3",
+   "title": "The Rise and Fall of Leopold Aschenbrenner: How AI's Best Trader Lost $35 Billion",
+   "url": "https://share.transistor.fm/s/8a1b2aee",
+   "youtube": "https://www.youtube.com/watch?v=WSYvOcg-2f0",
+   "guests": [],
+   "durationMin": 24,
+   "summary": "Ejaaz Ahamadeen tells the story of Leopold Aschenbrenner, who wrote the Situational Awareness essay after leaving OpenAI and grew his hedge fund from $225 million to $45 billion before two leveraged blow-ups. He covers the fund's AI infrastructure bets, the July drawdown and Citadel's block purchase, and argues the underlying AI thesis is still directionally right.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-11-27-inside-the-ai-training-data-market-gabe-greenberg-g2i",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -400,6 +440,21 @@
    ],
    "durationMin": 132,
    "summary": "An AI in the AM weekly highlights episode in which Nathan Labenz and Prakash Narayanan debate Paul Christiano's AI takeover warning, what risk threshold would justify going further, and what Jensen Huang's reinstatement at NVIDIA says about markets and power. GiveDirectly's Nick Allardice discusses cash transfers and AI, Tom Davidson assesses intelligence-explosion plausibility, and Mackenzie Arnold covers AI law and regulation.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-26-5-things-to-be-thankful-for-in-ai-jensen-s-return-open-source-google-s",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-26",
+   "slug": "5-things-to-be-thankful-for-in-ai-jensen-s-return-open-source-google-s",
+   "title": "5 Things to Be Thankful for in AI: Jensen's Return, Open Source, Google's Comeback and the Biggest IPO Ever",
+   "url": "https://share.transistor.fm/s/234fff59",
+   "youtube": "https://www.youtube.com/watch?v=hVo3Du2d6n0",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "In a solo Thanksgiving episode, Ejaaz Ahamadeen lists five things he is grateful for in AI: Jensen Huang's return to Nvidia, open-source models (including Thinking Machines' looping-transformer Inkling 2), Google's comeback with Gemini Neon, Anthropic's record IPO, and rapid AI progress toward recursive self-improvement. He closes with sobering concerns about data centers, capex bills and a declining stock market.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -481,6 +536,21 @@
    "partial": false
   },
   {
+   "key": "in-the-loop-ai/2026-11-25-ai-just-solved-something-no-human-can-understand-claude-the-riemann-hy",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-25",
+   "slug": "ai-just-solved-something-no-human-can-understand-claude-the-riemann-hy",
+   "title": "AI Just Solved Something No Human Can Understand: Claude, the Riemann Hypothesis and What Humans Are For",
+   "url": "https://share.transistor.fm/s/c0ea18f1",
+   "youtube": "https://www.youtube.com/watch?v=EBUGYKoWlfo",
+   "guests": [],
+   "durationMin": 24,
+   "summary": "Ejaaz Ahamadeen, solo, discusses a reported proof of the Riemann hypothesis by Anthropic mathematician Levent Alpöge working with an internal version of Claude. The proof is 17 million lines of Lean code that no human understands. He covers a competing 900-page human proof, the OpenAI Navier–Stokes drama, humans as the bottleneck in discovery, and gatekeeping by labs that keep their best models internal. He closes with an optimistic case for a golden age of AI-aided discovery.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-11-25-the-revolution-vs-the-renaissance-thariq-shihipar-openai",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -526,6 +596,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover an Anthropic mathematician's Claude-assisted Lean proof of the Riemann hypothesis, New York Times reporting on dysfunction in SpaceX's AI efforts, and Z.ai's GLM 5.4 built on looped transformers. The main segment examines the aftermath of Jensen Huang's reinstatement at Nvidia: Trump's direct intervention, looming congressional hearings, market moves, the Megaspeed blacklisting, and backlash against Anthropic's IPO.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-24-jensen-huang-is-back-how-one-ceo-added-3-trillion-to-the-market-and-wh",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-24",
+   "slug": "jensen-huang-is-back-how-one-ceo-added-3-trillion-to-the-market-and-wh",
+   "title": "Jensen Huang Is Back: How One CEO Added $3 Trillion to the Market, and What Nvidia Does Next",
+   "url": "https://share.transistor.fm/s/88841228",
+   "youtube": "https://www.youtube.com/watch?v=Yg3pwUaYwb8",
+   "guests": [],
+   "durationMin": 24,
+   "summary": "In a solo episode, Ejaaz Ahamadeen covers Nvidia's board reinstating Jensen Huang as CEO 11 days after a spy-affair scandal pushed him out, and the market's rebound. He discusses Nvidia's supply chain and roadmap, its neocloud financing backstops, chip sales to China and new compliance oversight. He also covers what Huang's return means for open-source AI, robotics and Nvidia possibly becoming an AI lab.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -586,6 +671,21 @@
    "guests": [],
    "durationMin": 22,
    "summary": "Benji explains the ReDiverse paper, which traces diversity collapse in few-step distilled video models to one block in the first denoising step and fixes it with a rank-32 LoRA applied on step one only. He tests the ReDiverse LoRAs for MiniMax H3 and Pika H3 Flex in a two-sampler split-sigmas ComfyUI workflow, and demos his new REA Video custom node that reverse engineers existing videos into shot-by-shot prompts.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-23-what-the-biggest-investors-in-ai-are-doing-right-now-gavin-baker-druck",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-23",
+   "slug": "what-the-biggest-investors-in-ai-are-doing-right-now-gavin-baker-druck",
+   "title": "What the Biggest Investors in AI Are Doing Right Now: Gavin Baker, Druckenmiller and Tepper's 13Fs",
+   "url": "https://share.transistor.fm/s/1e26f4bc",
+   "youtube": "https://www.youtube.com/watch?v=Y0hd3RHY4uQ",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "In a solo episode, Ejaaz Ahamadeen walks through four fears behind a six-week, $6 trillion S&P 500 drawdown: Nvidia without Jensen Huang, neocloud financing, midterm-driven data center slowdowns, and a China chip crackdown. He gives the bull and bear case for each. He then reviews the 13F filings of Gavin Baker, Stan Druckenmiller and David Tepper to show how top AI investors are positioned.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -655,6 +755,21 @@
    "partial": false
   },
   {
+   "key": "in-the-loop-ai/2026-11-20-openai-tried-to-ruin-anthropic-s-ipo-and-google-took-its-spot-gpt-6-2",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-20",
+   "slug": "openai-tried-to-ruin-anthropic-s-ipo-and-google-took-its-spot-gpt-6-2",
+   "title": "OpenAI Tried to Ruin Anthropic's IPO and Google Took Its Spot: GPT-6.2 Astra, Gemini 4 Neon and Nvidia's Record Quarter",
+   "url": "https://share.transistor.fm/s/37411694",
+   "youtube": "https://www.youtube.com/watch?v=pPKYtyqFWP0",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "In a solo episode, Ejaaz Ahamadeen reviews OpenAI's GPT-6.2 Astra, which he calls rushed ahead of Anthropic's IPO, and speculates that OpenAI is pivoting toward math, cybersecurity and enterprise contracts. He argues that Google has taken the number two spot behind Anthropic with four Gemini 4 models (Argon, Carbon, Hydrogen, Neon), and says the window for laggards to catch up is closing. He also covers Nvidia's first earnings after Jensen Huang's removal, neocloud financing, the stock's decline, and the effects of the China chip crackdown on GPU prices.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-11-19-the-10-biggest-days-in-ai-history",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -681,6 +796,21 @@
    "guests": [],
    "durationMin": 11,
    "summary": "Benji introduces PAN 2, MBZUAI's open 29B world model for physics-aware video, and builds a native ComfyUI workflow for it from scratch with the int8 weights, the Qwen 3.5 9B text encoder and the Wan 2.2 VAE. He shows his PromptWriter custom node that produces PAN 2's required JSON captions, then tests physics in text-to-video and image-to-video demos and suggests the model suits robotics more than creators for now.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-19-everything-you-need-to-know-about-the-anthropic-ipo-83-a-share-a-1-5-t",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-19",
+   "slug": "everything-you-need-to-know-about-the-anthropic-ipo-83-a-share-a-1-5-t",
+   "title": "Everything You Need to Know About the Anthropic IPO: $83 a Share, a $1.5 Trillion Valuation and the Bull vs Bear Case",
+   "url": "https://share.transistor.fm/s/76aa5a6a",
+   "youtube": "https://www.youtube.com/watch?v=F20xIJ9EEHo",
+   "guests": [],
+   "durationMin": 42,
+   "summary": "In a solo episode, Ejaaz Ahamadeen walks through Anthropic's Nasdaq IPO: shares offered, price range, oversubscription, anchor investors and the private placement. He recounts Anthropic's founding by seven ex-OpenAI researchers and its revenue growth driven by Claude Code. He then weighs a bear case (a $1 trillion capex bill, Nvidia after Jensen Huang, midterms, tight credit, SemiAnalysis turning bearish) against a bull case (900% net revenue retention, compute efficiency, Claude's taste) and bets on cyber defense, medicine, robotics and recursive self-improvement.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -832,6 +962,36 @@
    "partial": false
   },
   {
+   "key": "in-the-loop-ai/2026-11-17-spacex-caught-starship-mid-air-why-the-first-ship-catch-matters-for-ai",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-17",
+   "slug": "spacex-caught-starship-mid-air-why-the-first-ship-catch-matters-for-ai",
+   "title": "SpaceX Caught Starship Mid-Air: Why the First Ship Catch Matters for AI, Starlink and Elon's Master Plan",
+   "url": "https://share.transistor.fm/s/62d2b25e",
+   "youtube": "https://www.youtube.com/watch?v=5b_whR7RcZ4",
+   "guests": [],
+   "durationMin": 18,
+   "summary": "In a solo episode, Ejaaz Ahamadeen walks through SpaceX's first mid-air catch of a Starship upper stage after an orbital flight that deployed 26 Starlink satellites. He argues that cheaper, reusable launches matter for Starlink, space-based AI compute (StarMind), SpaceX's neocloud business and Elon Musk's broader vision of robots, energy and space resources. He also notes a failed Amazon Leo launch the same weekend.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-17-was-ai-behind-the-critical-infrastructure-outages",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-17",
+   "slug": "was-ai-behind-the-critical-infrastructure-outages",
+   "title": "Was AI Behind the Critical Infrastructure Outages?",
+   "url": "https://share.transistor.fm/s/d7736e42",
+   "youtube": "https://www.youtube.com/watch?v=lou3GKf1fqI",
+   "guests": [],
+   "durationMin": 23,
+   "summary": "In a solo episode, Ejaaz Ahamadeen walks through a week of outages and cyber incidents: the Microsoft Outlook outage, the FAA nationwide ground stop, zero-dollar balances at Chase and Charles Schwab, the NSA net shutdown and malicious code planted on media sites. He asks whether AI is behind them. He covers Google's and the FBI's warnings about LLM-driven attacks and the ARTEX tool, and argues that open models like DeepSeek are being used for attacks. He also argues that AI-driven threats will ultimately harden security systems.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-11-16-5-questions-that-could-reshape-ai",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -875,6 +1035,21 @@
    ],
    "durationMin": 99,
    "summary": "Paul Christiano argues there is a substantial chance of superintelligence within a year via automated AI R&D, and sketches how reward-seeking AIs could compromise a lab and disempower humanity. He argues labs should pause algorithmic progress until their security can stop weights and secrets being stolen, discusses sim-to-real transfer, noisy revenue signals, and says current alignment plans amount to building the plane as we fly it.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-16-nobody-can-replace-jensen-huang-what-nvidia-s-exit-means-for-ai-your-4",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-16",
+   "slug": "nobody-can-replace-jensen-huang-what-nvidia-s-exit-means-for-ai-your-4",
+   "title": "Nobody Can Replace Jensen Huang: What Nvidia's Exit Means for AI, Your 401(k) and China",
+   "url": "https://share.transistor.fm/s/bf9c3256",
+   "youtube": "https://www.youtube.com/watch?v=Dm5AhU87eZY",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "In a solo episode, Ejaaz Ahamadeen covers Jensen Huang's removal from Nvidia after reported affairs, including one with an alleged Chinese spy. He discusses the inconclusive spy evidence, a congressional statement, and Anthropic and OpenAI backing a China chip-export ban, and argues Huang is irreplaceable. He also covers interim CEO Colette Kress, possible successors, competitors circling Nvidia, neocloud backstops, open source, and China.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1008,6 +1183,21 @@
    "partial": false
   },
   {
+   "key": "in-the-loop-ai/2026-11-13-ai-2027-was-too-late-the-forecasters-now-expect-a-superhuman-ai-resear",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-13",
+   "slug": "ai-2027-was-too-late-the-forecasters-now-expect-a-superhuman-ai-resear",
+   "title": "AI 2027 Was Too Late: The Forecasters Now Expect a Superhuman AI Researcher Next Year",
+   "url": "https://share.transistor.fm/s/ec5ec73c",
+   "youtube": "https://www.youtube.com/watch?v=r6yVHCLLfF8",
+   "guests": [],
+   "durationMin": 20,
+   "summary": "Ejaaz Ahamadeen, solo, breaks down an AI Futures Project update to the AI 2027 forecast. The update draws on METR evidence about Anthropic's internal models and says key milestones arrive about five months early. He discusses labs gatekeeping internal models, calls to pace the frontier, skeptic arguments (redacted evidence, physical constraints, an Apollo ROI report), recent AI math and science results, and where he lands.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "mckinsey/2026-11-13-always-orbiting-how-consumers-plan-travel-experiences-now",
    "show": "mckinsey",
    "showName": "The McKinsey Podcast",
@@ -1054,6 +1244,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW recaps how Jensen Huang was ousted as Nvidia CEO after reports of an affair with an alleged Chinese spy tied to Megaspeed, a second affair, and Nvidia's intervention in a Commerce investigation. He surveys theories about who benefited, the Lutnick export-control reporting, and implications for open source, China policy, Nvidia, and AI financing.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-12-nvidia-prepares-to-oust-jensen-huang-what-a-second-affair-means-for-th",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-12",
+   "slug": "nvidia-prepares-to-oust-jensen-huang-what-a-second-affair-means-for-th",
+   "title": "Nvidia Prepares to Oust Jensen Huang: What a Second Affair Means for the AI Economy",
+   "url": "https://share.transistor.fm/s/967e18ef",
+   "youtube": "https://www.youtube.com/watch?v=RGXWjSchFB4",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "Ejaaz Ahamadeen, solo, covers reports that Nvidia's board may oust Jensen Huang after a second alleged affair, on top of the alleged Chinese spy scandal and $7.5 billion in chips sold to China through fronts. He weighs possible successors and what an Nvidia without Huang would mean for the AI economy. He also covers Anthropic's IPO roadshow and possible record raise, CoreWeave's earnings, data center tax revenue for local communities, Google's Gemini Carbon and new TPUs, and Meta's cheap Meta Ember model.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1122,6 +1327,21 @@
    "partial": false
   },
   {
+   "key": "in-the-loop-ai/2026-11-11-anthropic-is-hiding-its-best-ai-fable-5-2-and-the-ipo",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-11",
+   "slug": "anthropic-is-hiding-its-best-ai-fable-5-2-and-the-ipo",
+   "title": "Anthropic Is Hiding Its Best AI: Fable 5.2 and the IPO",
+   "url": "https://share.transistor.fm/s/c107e0bd",
+   "youtube": "https://www.youtube.com/watch?v=NjVHvSG_toY",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "Ejaaz Ahamadeen covers Anthropic's release of Claude Fable 5.2: its benchmarks in protein design, robotics and remote labor, plus demos in games, code-generated visuals, business planning and operating systems. He also discusses why Anthropic keeps a more powerful internal model (codenamed Model 4) hidden, the METR review, the tit-for-tat race with OpenAI and GPT-6.2 Astra, and Anthropic's IPO terms.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "moonshots-diamandis/2026-11-11-can-jensen-huang-remain-ceo-inside-nvidias-next-steps-moonshots-310",
    "show": "moonshots-diamandis",
    "showName": "Moonshots with Peter Diamandis",
@@ -1165,6 +1385,21 @@
    ],
    "durationMin": 116,
    "summary": "Nathan Labenz interviews Goodfire's Curt Tigges about the paper 'Neurons as an Interpretable Basis', which argues individual MLP neurons in LLMs are far more interpretable than assumed. They cover the Qwen 3.6-35B-A3B architecture and SwiGLU gating, activation sparsity experiments, the agentic Neuron Scientist, expert specialization, factual recall, and the path toward ambitious reverse engineering.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-10-did-jensen-huang-know-nvidia-s-ceo-and-an-alleged-chinese-spy",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-10",
+   "slug": "did-jensen-huang-know-nvidia-s-ceo-and-an-alleged-chinese-spy",
+   "title": "Did Jensen Huang Know? Nvidia's CEO and an Alleged Chinese Spy",
+   "url": "https://share.transistor.fm/s/51f9c65e",
+   "youtube": "https://www.youtube.com/watch?v=T3MCw1WWV6I",
+   "guests": [],
+   "durationMin": 20,
+   "summary": "In a solo episode, Ejaaz Ahamadeen walks through reports that Nvidia CEO Jensen Huang had an affair with Alice Huang, a Megaspeed executive alleged to be a Chinese spy. He covers Jensen's email to staff, the Nvidia board investigation, the web of Southeast Asian neoclouds buying Nvidia chips and the Commerce Department's inaction. He also discusses Jensen's case for selling older chips to China and the four fronts of the US-China AI race: chips, power, people and models.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1215,6 +1450,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Anthropic proceeding with its IPO at falling valuations, OpenAI closing a smaller funding round, Microsoft ending an Oracle compute deal, Google taking over a Crusoe data center site, and lab leaders hinting at accelerating AI-driven science. The main episode covers Jensen Huang's admitted affair with Megaspeed executive Alice Huang, suspected by US intelligence of being a Chinese spy, and its geopolitical, export-control and market implications.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-09-openai-needs-a-miracle-gpt-6-2-astra-and-a-1-25-trillion-bet",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-09",
+   "slug": "openai-needs-a-miracle-gpt-6-2-astra-and-a-1-25-trillion-bet",
+   "title": "OpenAI Needs a Miracle: GPT-6.2 Astra and a $1.25 Trillion Bet",
+   "url": "https://share.transistor.fm/s/1d728d40",
+   "youtube": "https://www.youtube.com/watch?v=6qvfw2FvjTw",
+   "guests": [],
+   "durationMin": 21,
+   "summary": "In a solo episode, Ejaaz Ahamadeen checks in on OpenAI while Anthropic heads toward an IPO. He covers ChatGPT's search share and user growth, poached Claude Code leaders, the upcoming GPT-6.2 Astra model, ads, and cyber models. He also covers the bear case: the Dots agent stumbling on compute, Stargate and SoftBank troubles, a smaller funding round and lower valuation, a delayed IPO, and the 'Ram Altman' memory saga.",
    "summarySource": "extraction",
    "partial": false
   },
@@ -1332,6 +1582,21 @@
    "partial": false
   },
   {
+   "key": "in-the-loop-ai/2026-11-06-ai-stocks-just-lost-2-trillion-here-s-why-the-market-is-wrong",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-06",
+   "slug": "ai-stocks-just-lost-2-trillion-here-s-why-the-market-is-wrong",
+   "title": "AI Stocks Just Lost $2 Trillion. Here's Why the Market Is Wrong",
+   "url": "https://share.transistor.fm/s/5e8ba91f",
+   "youtube": "https://www.youtube.com/watch?v=DgDbw8cLJbU",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "In a solo episode, Ejaaz Ahamadeen breaks down a $2 trillion market drawdown hitting AI stocks, blaming valuations, the AI ROI question and US midterm results hostile to data centers. He argues the market is wrong, citing rising GPU rental prices, falling token prices, CPU demand from AI agents and low Fortune 500 Claude spend. He closes with bear-case points: Big Tech buyouts, capex strain and Anthropic's IPO valuation.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "latent-space/2026-11-06-controlling-biology-fabian-theis-helmholtz-munich",
    "show": "latent-space",
    "showName": "Latent Space",
@@ -1376,8 +1641,23 @@
     "Joshua Monrad"
    ],
    "durationMin": 105,
-   "summary": "Nathan Labenz talks with Joshua Monrad, co-founder of biosecurity nonprofit Sentinel Bio, about AI bio-risk: wet-lab uplift studies (including a 150-person trial), AI wearing down tacit-knowledge barriers, filtering dangerous training data, DNA synthesis screening as a chokepoint and combining weak signals ('KYC will become KYA'), unsecured benchtop DNA printers, and pausing AI until resilience standards are met.",
-   "summarySource": "digest",
+   "summary": "Nathan Labenz talks with Sentinel Bio co-founder Joshua Monrad about AI-enabled biological risk. They cover a four-phase risk framework, wet-lab uplift studies, tacit knowledge, biodata governance, DNA synthesis screening and signal aggregation, and whether to pause frontier AI until bio-resilience is reached.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-05-america-voted-against-data-centers-what-the-midterms-mean-for-ai-and-w",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-05",
+   "slug": "america-voted-against-data-centers-what-the-midterms-mean-for-ai-and-w",
+   "title": "America Voted Against Data Centers: What the Midterms Mean for AI and Why It Might Be Good",
+   "url": "https://share.transistor.fm/s/2f7f9822",
+   "youtube": "https://www.youtube.com/watch?v=QTeD093bTAk",
+   "guests": [],
+   "durationMin": 22,
+   "summary": "Ejaaz Ahamadeen, in a solo episode, analyzes the 2026 US midterm elections, where voters backed Democratic candidates and anti-data-center measures, threatening a large share of planned AI data center capacity. He covers why voters turned against data centers, the water myth, the market reaction, and argues the slowdown may benefit AI by preventing overbuild and rewarding compute efficiency, while weighing the US–China race.",
+   "summarySource": "extraction",
    "partial": false
   },
   {
@@ -1482,6 +1762,21 @@
    "partial": false
   },
   {
+   "key": "in-the-loop-ai/2026-11-04-why-elon-is-rationing-grok-bot-anthropic-s-compute-and-the-60b-cursor",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-04",
+   "slug": "why-elon-is-rationing-grok-bot-anthropic-s-compute-and-the-60b-cursor",
+   "title": "Why Elon Is Rationing Grok Bot: Anthropic's Compute and the $60B Cursor Bet",
+   "url": "https://share.transistor.fm/s/1b8839d4",
+   "youtube": "https://www.youtube.com/watch?v=qCvafOE7igQ",
+   "guests": [],
+   "durationMin": 23,
+   "summary": "Ejaaz Ahamadeen, solo, examines Elon Musk's decision to tighten GrokBot usage limits because serving costs outran revenue, despite the product's fast growth. He discusses SpaceX AI's role as a neocloud renting compute to Anthropic while GrokBot relies on Claude models, the $60 billion Cursor acquisition, Grok model delays, and bear and bull cases for AI ROI and the AI bubble.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "moonshots-diamandis/2026-11-04-big-techs-3t-ai-bet-claude-writes-90-of-anthropics-code-ais-editing-ai",
    "show": "moonshots-diamandis",
    "showName": "Moonshots with Peter Diamandis",
@@ -1527,6 +1822,21 @@
    "partial": false
   },
   {
+   "key": "in-the-loop-ai/2026-11-03-anthropic-s-q3-the-profit-disappeared-the-895-billion-compute-bill-and",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-03",
+   "slug": "anthropic-s-q3-the-profit-disappeared-the-895-billion-compute-bill-and",
+   "title": "Anthropic's Q3: The Profit Disappeared, the $895 Billion Compute Bill, and Why It's Still Bullish",
+   "url": "https://share.transistor.fm/s/847933ac",
+   "youtube": "https://www.youtube.com/watch?v=KLNcP3fo_B4",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "Ejaaz Ahamadeen, solo, breaks down Anthropic's amended S-1 with Q3 2026 financials. Revenue reached about $17 billion for the quarter, but the company swung to an operating loss, and it disclosed $895 billion in compute commitments. He covers the causes of the loss, where the compute money goes, OpenAI's reduced fundraise, and the bull and bear case for Anthropic's upcoming IPO.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
    "key": "aidb/2026-11-02-how-to-deslopify-your-ai",
    "show": "aidb",
    "showName": "The AI Daily Brief",
@@ -1553,6 +1863,21 @@
    "guests": [],
    "durationMin": 14,
    "summary": "Benji tests Pika's H3 Flex fine-tune of MiniMax H3 in ComfyUI, comparing its turbo LoRA side by side with the LightX2V turbo LoRA on outfit, dialogue and high-action reference-to-video scenes. He then applies split-sigma sampling for action scenes and compares a latent upscale to 1080p against NVIDIA Regenerate 2K, preferring the latent upscale.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-02-is-ai-the-dot-com-bubble-again-1-trillion-gone-record-earnings-bull-vs",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-02",
+   "slug": "is-ai-the-dot-com-bubble-again-1-trillion-gone-record-earnings-bull-vs",
+   "title": "Is AI the Dot-Com Bubble Again? $1 Trillion Gone, Record Earnings, Bull vs Bear",
+   "url": "https://share.transistor.fm/s/8619b180",
+   "youtube": "https://www.youtube.com/watch?v=PWAVyyIYmn8",
+   "guests": [],
+   "durationMin": 20,
+   "summary": "In a solo episode, Ejaaz Ahamadeen examines a sharp AI stock selloff that hit Amazon, Google, Intel, CoreWeave and Reddit, despite record hyperscaler cloud earnings. He covers search breaking under AI, walls going up around Reddit and Amazon, and financing pressure on the AI buildout. He then weighs the bear and bull cases and argues the moment looks more like a correction than a dot-com style collapse.",
    "summarySource": "extraction",
    "partial": false
   },

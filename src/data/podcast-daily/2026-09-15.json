@@ -1,0 +1,67 @@
+{
+ "date": "2026-09-15",
+ "month": "2026-09",
+ "weekday": "Tuesday",
+ "generated": "2026-12-07",
+ "episodeCount": 3,
+ "counts": {
+  "aidb": 1,
+  "cognitive-revolution": 1,
+  "moonshots-diamandis": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-15-trump-rails-against-ai-slowdown-hoax",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-15",
+   "slug": "trump-rails-against-ai-slowdown-hoax",
+   "title": "Trump Rails Against AI Slowdown \\\"Hoax\\\"",
+   "url": "https://aidailybrief.ai/e/2026-09-15",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Following Dario Amodei's Pacing the Frontier proposal and other lab leaders' agreement, President Trump posted seven times on Truth Social calling AI risk a hoax, joined by JD Vance and Jensen Huang, while Obama and other Democrats backed slowing down, polarizing AI safety. Headlines cover Terence Tao's open letter on AI in mathematics, a Census Bureau study on AI-exposed graduates, Z.ai's $5B raise for a self-training loop and a ByteDance-backed RSI paper.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "cognitive-revolution/2026-09-15-the-balance-of-ai-power-anton-leicht-on-politics-pacing-deals-and-mudd",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-09-15",
+   "slug": "the-balance-of-ai-power-anton-leicht-on-politics-pacing-deals-and-mudd",
+   "title": "The Balance of AI Power: Anton Leicht on Politics, Pacing Deals, and Muddling Through Well",
+   "url": "https://www.cognitiverevolution.ai/the-balance-of-ai-power-anton-leicht-on-politics-pacing-deals-and-muddling-through-well/",
+   "youtube": "https://www.youtube.com/watch?v=rdEn9cpMScA",
+   "guests": [
+    "Anton Leicht"
+   ],
+   "durationMin": 131,
+   "summary": "Nathan Labenz interviews Anton Leicht of the Carnegie Endowment about the balance of power in the AI transition. They discuss current AI dangers, the feasibility of a US-China frontier pause, independent incident investigations and industry self-regulation, Europe's compute-for-access strategy and other middle powers, Taiwan risk, orbital compute, and labor and surveillance questions.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-09-15-martine-rothblatt-growing-unlimited-organs-ai-consciousness-digital-pe",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-09-15",
+   "slug": "martine-rothblatt-growing-unlimited-organs-ai-consciousness-digital-pe",
+   "title": "Martine Rothblatt: Growing Unlimited Organs, AI Consciousness, & Digital Personhood by 2030",
+   "url": "https://www.youtube.com/watch?v=2uiIEdmL040",
+   "youtube": "https://www.youtube.com/watch?v=2uiIEdmL040",
+   "guests": [
+    "Martine Rothblatt"
+   ],
+   "durationMin": 50,
+   "summary": "Peter Diamandis interviews Martine Rothblatt, founder of United Therapeutics and Sirius satellite radio, about how she chooses moonshots, United Therapeutics' four thymus programs and xeno-organ trials (kidney, heart), and longevity escape velocity. They also discuss AI consciousness, her Marvatar digital doppelganger, legal personhood for AI, mind uploading, Gerard O'Neill's legacy, and advice for entrepreneurs.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

@@ -2,10 +2,11 @@
  "date": "2026-11-30",
  "month": "2026-11",
  "weekday": "Monday",
- "generated": "2026-12-04",
- "episodeCount": 3,
+ "generated": "2026-12-07",
+ "episodeCount": 4,
  "counts": {
   "aidb": 1,
+  "in-the-loop-ai": 1,
   "latent-space": 1,
   "stratechery": 1
  },
@@ -55,6 +56,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "A Thanksgiving-week catch-up on AI controversies: Anthropic's volatile post-IPO stock, Dario Amodei's rebuttal on handoverism, accusations that Claude sabotaged users' ML work, and rumors that AI labs cracked RSA cryptography. It also covers rumored new Anthropic and Google models and Amodei's essay proposing five principles for frontier AI legislation, including an RSI speed limit.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-30-elon-musk-s-biggest-bet-why-spacex-and-tesla-together-are-the-most-com",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-30",
+   "slug": "elon-musk-s-biggest-bet-why-spacex-and-tesla-together-are-the-most-com",
+   "title": "Elon Musk's Biggest Bet: Why SpaceX and Tesla Together Are the Most Complete Play on AI",
+   "url": "https://share.transistor.fm/s/a5ef1a69",
+   "youtube": "https://www.youtube.com/watch?v=CWQ1v9nB4A0",
+   "guests": [],
+   "durationMin": 24,
+   "summary": "In a solo episode, Ejaaz Ahamadeen argues that SpaceX and Tesla, viewed together and amid merger rumors, form the most complete vertically integrated bet on AI and frontier tech. He covers SpaceX's rise as the top neocloud and AI landlord, Grok's lag behind frontier models, Tesla's FSD v15 world model and Robotaxi, power packs and transformers for the AI power crunch, Starlink, StarMind and TeraFab. He separates what is working now from the long shots.",
    "summarySource": "extraction",
    "partial": false
   },

@@ -2,11 +2,12 @@
  "date": "2026-11-25",
  "month": "2026-11",
  "weekday": "Wednesday",
- "generated": "2026-12-04",
- "episodeCount": 4,
+ "generated": "2026-12-07",
+ "episodeCount": 5,
  "counts": {
   "aidb": 1,
   "benji-ai-playground": 1,
+  "in-the-loop-ai": 1,
   "latent-space": 1,
   "pragmatic-engineer": 1
  },
@@ -79,6 +80,21 @@
    "guests": [],
    "durationMin": 15,
    "summary": "Benji explains loop transformers (reusing a shared core of layers several times per token) and their history, then presents Thinking Machines Lab's Inkling 2 Mini, a 26.4B-parameter open-weight looped MoE model. He runs it locally on a DGX Spark via the DeepSeek Harness and llama.cpp on three tests: one-shot building a Counter-Strike-style 3D browser game, writing a 5,000-word blog post, and solving four math and logic questions with traps.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-25-ai-just-solved-something-no-human-can-understand-claude-the-riemann-hy",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-25",
+   "slug": "ai-just-solved-something-no-human-can-understand-claude-the-riemann-hy",
+   "title": "AI Just Solved Something No Human Can Understand: Claude, the Riemann Hypothesis and What Humans Are For",
+   "url": "https://share.transistor.fm/s/c0ea18f1",
+   "youtube": "https://www.youtube.com/watch?v=EBUGYKoWlfo",
+   "guests": [],
+   "durationMin": 24,
+   "summary": "Ejaaz Ahamadeen, solo, discusses a reported proof of the Riemann hypothesis by Anthropic mathematician Levent Alpöge working with an internal version of Claude. The proof is 17 million lines of Lean code that no human understands. He covers a competing 900-page human proof, the OpenAI Navier–Stokes drama, humans as the bottleneck in discovery, and gatekeeping by labs that keep their best models internal. He closes with an optimistic case for a golden age of AI-aided discovery.",
    "summarySource": "extraction",
    "partial": false
   },

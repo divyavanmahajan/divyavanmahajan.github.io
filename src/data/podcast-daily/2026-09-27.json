@@ -1,0 +1,54 @@
+{
+ "date": "2026-09-27",
+ "month": "2026-09",
+ "weekday": "Sunday",
+ "generated": "2026-12-07",
+ "episodeCount": 2,
+ "counts": {
+  "aidb": 1,
+  "cognitive-revolution": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-27-the-rise-of-the-ai-moderates",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-27",
+   "slug": "the-rise-of-the-ai-moderates",
+   "title": "The Rise of the AI Moderates",
+   "url": "https://www.patreon.com/posts/170700747",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "NLW argues a group of 'AI moderates'—neither doomers nor accelerationists—is finding its voice amid a sharply negative US AI discourse. He reads and discusses Francis Fukuyama's essay on changing his mind about AI risk, the AI as Normal Technology authors' analysis of the Hugging Face incident, and Jeffrey Katzenberg's essay on AI and creativity.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "cognitive-revolution/2026-09-27-ai-am-what-if-it-works-too-well-colluding-agents-200m-safety-orgs-virt",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-09-27",
+   "slug": "ai-am-what-if-it-works-too-well-colluding-agents-200m-safety-orgs-virt",
+   "title": "AI:AM: What If It Works Too Well? Colluding Agents, $200M Safety Orgs, Virtual Cells Saturate at 2%",
+   "url": "https://www.cognitiverevolution.ai/ai-am-what-if-it-works-too-well-colluding-agents-200m-safety-orgs-virtual-cells-saturate-at-2/",
+   "youtube": "https://www.youtube.com/watch?v=WPHfPiz6kkk",
+   "guests": [
+    "Lewis Hammond",
+    "Max Nadeau",
+    "Wayne Nelms",
+    "Nick Gillian",
+    "Andre Georgescu",
+    "Prakash"
+   ],
+   "durationMin": 107,
+   "summary": "A weekly AI in the AM highlights episode in which Nathan Labenz and Prakash talk with five guests about multi-agent collusion after the OpenAI–Hugging Face incident, AI safety funding at Coefficient Giving, GPU compute price indices, sensor-data foundation models, and robotic human tissue testing. It closes with a debate over specialist versus generalist models.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

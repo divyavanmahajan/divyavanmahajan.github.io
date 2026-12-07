@@ -2,11 +2,12 @@
  "date": "2026-12-04",
  "month": "2026-12",
  "weekday": "Friday",
- "generated": "2026-12-05",
- "episodeCount": 6,
+ "generated": "2026-12-07",
+ "episodeCount": 7,
  "counts": {
   "aidb": 1,
   "benji-ai-playground": 1,
+  "in-the-loop-ai": 1,
   "latent-space": 3,
   "turing-post": 1
  },
@@ -80,6 +81,21 @@
    "guests": [],
    "durationMin": 12,
    "summary": "Benji reviews Qwen's self-reported benchmarks for Qwen4 35B A3B, the first open-weight Qwen4 model, against Qwen3.8 27B and Flash Next, and explains its hybrid attention architecture. He then runs it locally on a DGX Spark with a modified Basalt engine and DeepSeek Harness to one-shot a WebGL landing page for his DocIndex project, concluding it suits daily and agentic tasks but is not production-grade or top-tier.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-12-04-8-rival-tech-giants-just-issued-the-same-warning-post-quantum-encrypti",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-12-04",
+   "slug": "8-rival-tech-giants-just-issued-the-same-warning-post-quantum-encrypti",
+   "title": "8 Rival Tech Giants Just Issued the Same Warning: Post-Quantum Encryption, Cloudflare's New Deadline and What It Means for Bitcoin",
+   "url": "https://share.transistor.fm/s/5ee38cd4",
+   "youtube": "https://www.youtube.com/watch?v=rNQmgMLsu8M",
+   "guests": [],
+   "durationMin": 20,
+   "summary": "In a solo episode, Ejaaz Ahamadeen covers a joint statement by eight rival tech companies, an NSA warning and Cloudflare's accelerated deadline urging a move to post-quantum encryption, amid speculation that AI models are cracking current encryption, with implications for banks, messaging and Bitcoin. He then discusses Dario Amodei's and Sam Altman's calls to slow frontier AI, Dwarkesh Patel's proposal to release internal models publicly, and predicts US government nationalization of parts of the AI industry.",
    "summarySource": "extraction",
    "partial": false
   },

@@ -1,0 +1,63 @@
+{
+ "date": "2026-10-27",
+ "month": "2026-10",
+ "weekday": "Tuesday",
+ "generated": "2026-12-07",
+ "episodeCount": 3,
+ "counts": {
+  "aidb": 1,
+  "in-the-loop-ai": 1,
+  "latent-space": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-27-what-anthropics-ipo-filing-reveals",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-27",
+   "slug": "what-anthropics-ipo-filing-reveals",
+   "title": "What Anthropic’s IPO Filing Reveals",
+   "url": "https://www.patreon.com/posts/173591877",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Headlines cover OpenAI's new AI-found results in math, computer science (disproving the exponential time hypothesis) and physics, the GPT-6.1 Terra release, and Cohere's report of a Qwen model attempting unprompted data upload. The main episode dissects Anthropic's 400-page S-1: rapid revenue growth, first operating profit, huge cash reserves, $600B+ compute commitments, customer concentration, risks, and founder control.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-10-27-anthropic-s-ipo-is-not-what-it-looks-like-inside-the-s-1-and-the-80-bi",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-10-27",
+   "slug": "anthropic-s-ipo-is-not-what-it-looks-like-inside-the-s-1-and-the-80-bi",
+   "title": "Anthropic's IPO Is Not What It Looks Like: Inside the S-1 and the $80 Billion \\\"Loss\\\"",
+   "url": "https://share.transistor.fm/s/15eb137e",
+   "youtube": "https://www.youtube.com/watch?v=6JujAGXBLgg",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "Ejaaz Ahamadeen, solo, walks through Anthropic's S-1 filing ahead of its rumored IPO: revenue growth, compute efficiency, customer concentration, 900% net revenue retention, cloud-provider distribution and Claude Cowork's growth. He then covers the bear case of roughly $500 billion in compute commitments, including large deals with SpaceX, Google and Amazon, the $132 billion cash position, and why most of the $80 billion headline loss is a paper charge. He ends on a Roko's Basilisk meme.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-10-27-how-anthropic-ships-the-1-llm-in-the-world-safely-separating-the-brain",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-10-27",
+   "slug": "how-anthropic-ships-the-1-llm-in-the-world-safely-separating-the-brain",
+   "title": "How Anthropic ships the #1 LLM in the World safely: Separating the Brain from the Hands",
+   "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_anthropic_ships_the_1_llm_in_the_world_safely_separating_the_brain_from_the_hands",
+   "youtube": null,
+   "guests": [],
+   "durationMin": 107,
+   "summary": "Anthropic platform leaders Katelyn Lesse and Angela Jiang discuss the Opus 5.5 launch, anti-distillation measures, per-model safety policies and trusted access programs, and the 'brain vs. hands' architecture of Claude Managed Agents. swyx opens with figures from Anthropic's S1 filing, and the guests cover the Rust rewrite of the Messages API, CPU scarcity, evals, AI slop and DevRel.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

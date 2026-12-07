@@ -1,0 +1,66 @@
+{
+ "date": "2026-09-11",
+ "month": "2026-09",
+ "weekday": "Friday",
+ "generated": "2026-12-07",
+ "episodeCount": 3,
+ "counts": {
+  "aidb": 1,
+  "dwarkesh": 1,
+  "in-the-loop-ai": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-11-what-to-use-the-latest-ai-tools-for",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-11",
+   "slug": "what-to-use-the-latest-ai-tools-for",
+   "title": "What to Use the Latest AI Tools For",
+   "url": "https://www.patreon.com/posts/169270265",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Headlines cover Anthropic's misuse report (distillation, Moonshot relaying requests, a blocked bio grant), Altman's openness to a coordinated slowdown, OpenAI pausing $200 Pro signups amid Astra demand, Microsoft's capacity plan, Nvidia's growth forecast and DOJ probe of its Groq deal, and Muse traction. The main segment reviews GPT Live 1 API, Devin Voice, SWE-2, DeepSeek V4.1 Flash, OpenAI vertical products and Cursor Projects.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "dwarkesh/2026-09-11-ai-researchers-debate-how-close-we-are-to-recursive-self-improvement",
+   "show": "dwarkesh",
+   "showName": "Dwarkesh Podcast",
+   "date": "2026-09-11",
+   "slug": "ai-researchers-debate-how-close-we-are-to-recursive-self-improvement",
+   "title": "AI researchers debate how close we are to recursive self-improvement",
+   "url": "https://www.dwarkesh.com/p/john-beren-charlie",
+   "youtube": "https://www.youtube.com/watch?v=PrSf7IOYu-I",
+   "guests": [
+    "Beren Millidge",
+    "John Schulman"
+   ],
+   "durationMin": 97,
+   "summary": "Dwarkesh Patel hosts John Schulman, Beren Millidge and Charlie O'Neill to debate how close AI is to recursive self-improvement. They discuss distillation and Chinese labs, training automated researchers, sim-to-real and continual learning, data versus architecture progress, why RL works, entropy collapse, and timeline predictions.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-09-11-this-week-in-ai-viral-doomer-tweet-apple-s-new-releases-ai-is-solving",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-09-11",
+   "slug": "this-week-in-ai-viral-doomer-tweet-apple-s-new-releases-ai-is-solving",
+   "title": "THIS WEEK IN AI: Viral Doomer Tweet, Apple's New Releases, AI is Solving Math",
+   "url": "https://share.transistor.fm/s/86feb5f5",
+   "youtube": "https://www.youtube.com/watch?v=csGrYnvj6q0",
+   "guests": [],
+   "durationMin": 47,
+   "summary": "Ejaaz Ahamadeen and Josh Kale discuss a viral post from a researcher who resigned from Anthropic warning AI labs are reckless on alignment, and Apple's hardware event (iPhone 18 Pro, Apple Watch, AirPods 5, foldable iPhone Duo, new Siri). They close with OpenAI's internal model reportedly solving the Navier-Stokes problem amid a credit dispute, plus a ChatGPT-designed schizophrenia drug.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

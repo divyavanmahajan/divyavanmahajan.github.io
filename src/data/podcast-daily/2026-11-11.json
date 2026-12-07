@@ -2,12 +2,13 @@
  "date": "2026-11-11",
  "month": "2026-11",
  "weekday": "Wednesday",
- "generated": "2026-12-04",
- "episodeCount": 4,
+ "generated": "2026-12-07",
+ "episodeCount": 5,
  "counts": {
   "aidb": 1,
   "benji-ai-playground": 1,
   "cognitive-revolution": 1,
+  "in-the-loop-ai": 1,
   "moonshots-diamandis": 1
  },
  "headline": "Anthropic's IPO road show, at a valuation of roughly $1.25-1.4 trillion, drew debate on two shows, while the Moonshots hosts also weighed the scandal around Jensen Huang and Nvidia. The Cognitive Revolution looked at why enterprise multi-agent systems fail quietly.",
@@ -97,6 +98,21 @@
    ],
    "durationMin": 92,
    "summary": "Nathan Labenz interviews Vijoy Pandey of Outshift by Cisco about enterprise multi-agent deployments and the semantic misalignments that degrade them. Pandey presents Cisco's open-source Scope observability platform and the Accord and Concord protocols, compares personal agent setups, and discusses latent-space agent communication and Harari's 'cow' analogy.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-11-anthropic-is-hiding-its-best-ai-fable-5-2-and-the-ipo",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-11",
+   "slug": "anthropic-is-hiding-its-best-ai-fable-5-2-and-the-ipo",
+   "title": "Anthropic Is Hiding Its Best AI: Fable 5.2 and the IPO",
+   "url": "https://share.transistor.fm/s/c107e0bd",
+   "youtube": "https://www.youtube.com/watch?v=NjVHvSG_toY",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "Ejaaz Ahamadeen covers Anthropic's release of Claude Fable 5.2: its benchmarks in protein design, robotics and remote labor, plus demos in games, code-generated visuals, business planning and operating systems. He also discusses why Anthropic keeps a more powerful internal model (codenamed Model 4) hidden, the METR review, the tit-for-tat race with OpenAI and GPT-6.2 Astra, and Anthropic's IPO terms.",
    "summarySource": "extraction",
    "partial": false
   },

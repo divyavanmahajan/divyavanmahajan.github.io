@@ -1,0 +1,86 @@
+{
+ "date": "2026-09-24",
+ "month": "2026-09",
+ "weekday": "Thursday",
+ "generated": "2026-12-07",
+ "episodeCount": 4,
+ "counts": {
+  "aidb": 1,
+  "mckinsey": 1,
+  "no-priors": 1,
+  "practical-ai": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-24-ai-agents-are-moving-into-the-real-world",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-24",
+   "slug": "ai-agents-are-moving-into-the-real-world",
+   "title": "AI Agents Are Moving Into the Real World",
+   "url": "https://www.patreon.com/posts/170473318",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Headlines cover Anthropic's claim that Claude discovered a CRISPR-like enzyme system, Trump's UN speech rebranding AI as 'superintelligence' and rejecting global governance, and Altman and Amodei addressing the UN Security Council. The main episode debates whether consumers want personal agents (Ben Thompson's skepticism vs. counterarguments) and covers Muse's expansion via partnerships, Ray-Ban glasses and the MuseCharm device, plus Grokbot in Teslas.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-09-24-democratized-superintelligence-is-coming-the-world-needs-to-get-ready",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-09-24",
+   "slug": "democratized-superintelligence-is-coming-the-world-needs-to-get-ready",
+   "title": "Democratized superintelligence is coming: The world needs to get ready",
+   "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/democratized-superintelligence-is-coming-the-world-needs-to-get-ready",
+   "youtube": "https://www.youtube.com/watch?v=Idb6s66kK_c",
+   "guests": [
+    "Eric Kutcher",
+    "Bret Taylor"
+   ],
+   "durationMin": 24,
+   "summary": "McKinsey's Eric Kutcher interviews OpenAI chair and Sierra cofounder Bret Taylor on AI approaching superintelligence and where AI agents are reshaping customer service, sales and software engineering. They discuss short-term cybersecurity risk, open-weight versus frontier models, the risks and financing of the data center buildout and community pushback, and AI's effect on jobs and productivity.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "no-priors/2026-09-24-re-founding-incumbents-for-the-ai-era-with-sequence-holdings-co-founde",
+   "show": "no-priors",
+   "showName": "No Priors",
+   "date": "2026-09-24",
+   "slug": "re-founding-incumbents-for-the-ai-era-with-sequence-holdings-co-founde",
+   "title": "Re-Founding Incumbents for the AI Era with Sequence Holdings Co-Founder and CEO Michael Lee",
+   "url": "https://www.youtube.com/watch?v=TCpRwJBQvW0",
+   "youtube": "https://www.youtube.com/watch?v=TCpRwJBQvW0",
+   "guests": [
+    "Michael Lee"
+   ],
+   "durationMin": 43,
+   "summary": "Sarah Guo interviews Michael Lee, co-founder and CEO of Sequence Holdings, a permanent holding company that buys stakes in incumbents and re-founds them with frontier engineering and AI. They discuss the $7.7 billion take-private of insurance broker Baldwin with the Dell family office, why consulting and software fall short for AI transformation, Sequence's Atlas platform, results at community bank BankSouth, and Lee's lessons from Apollo, Lone Pine and founding a company.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "practical-ai/2026-09-24-from-agents-md-to-enterprise-deployment",
+   "show": "practical-ai",
+   "showName": "Practical AI",
+   "date": "2026-09-24",
+   "slug": "from-agents-md-to-enterprise-deployment",
+   "title": "From AGENTS.md to Enterprise Deployment",
+   "url": "https://share.transistor.fm/s/74934e48",
+   "youtube": "https://www.youtube.com/watch?v=Pr9O6MYJCRs",
+   "guests": [
+    "Nick Kuhn"
+   ],
+   "durationMin": 49,
+   "summary": "Nick Kuhn of Broadcom's VMware Tanzu, co-host of Cloud Foundry Weekly, explains how platform-as-a-service practices for enterprise apps carry over to AI agents. He describes the Tanzu Agent Buildpack that deploys agents from an AGENTS.md file, MCP gateways, shared memory services, sandboxing lessons from a recent agent-swarm incident, and organizational advice for adopting agents.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "date": "2026-09-18",
+ "month": "2026-09",
+ "weekday": "Friday",
+ "generated": "2026-12-07",
+ "episodeCount": 2,
+ "counts": {
+  "aidb": 1,
+  "no-priors": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-18-the-ai-challenges-businesses-are-actually-focused-on-right-now",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-18",
+   "slug": "the-ai-challenges-businesses-are-actually-focused-on-right-now",
+   "title": "The AI Challenges Businesses Are Actually Focused On Right Now",
+   "url": "https://www.patreon.com/posts/169936506",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Headlines cover Anthropic's proposed three-axis measures of AI development pace, Z.ai's RSI post, Greg Jensen's call to regulate compute concentration, a possible antitrust carve-out for safety coordination, Andrew Ng's dismissal of extinction risk, a Mistral leak and Gemini 3.8 Live. The main episode examines how enterprises view the AI safety debate and their actual concerns: cyber and agent security, model battles, architecture churn, and owned or open-weight models.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "no-priors/2026-09-18-why-diffusion-will-win-ai-inference-with-inception-co-founder-and-ceo",
+   "show": "no-priors",
+   "showName": "No Priors",
+   "date": "2026-09-18",
+   "slug": "why-diffusion-will-win-ai-inference-with-inception-co-founder-and-ceo",
+   "title": "Why Diffusion Will Win AI Inference with Inception Co-Founder and CEO Stefano Ermon",
+   "url": "https://www.youtube.com/watch?v=N1rjtDs8blY",
+   "youtube": "https://www.youtube.com/watch?v=N1rjtDs8blY",
+   "guests": [
+    "Stefano Ermon"
+   ],
+   "durationMin": 38,
+   "summary": "Sarah Guo interviews Stanford professor and Inception co-founder and CEO Stefano Ermon about applying diffusion models to text and code. Ermon explains why parallel diffusion generation scales better at inference than autoregressive LLMs, describes Inception's Mercury models, its custom serving engine and voice-agent customers, controllability and data efficiency of diffusion, and academia's role in AI breakthroughs such as diffusion, FlashAttention and DPO.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

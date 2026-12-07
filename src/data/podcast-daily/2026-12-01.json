@@ -2,10 +2,11 @@
  "date": "2026-12-01",
  "month": "2026-12",
  "weekday": "Tuesday",
- "generated": "2026-12-03",
- "episodeCount": 3,
+ "generated": "2026-12-07",
+ "episodeCount": 4,
  "counts": {
   "aidb": 1,
+  "in-the-loop-ai": 1,
   "latent-space": 1,
   "lex-fridman": 1
  },
@@ -57,6 +58,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover agentic shopping data from Black Friday, Amazon–Meta talks over the Muse agent, the SpaceX–Tesla merger, Cursor's rebrand to Grok Build, and DeepSeek's first third-party safety assessment. The main episode examines OpenAI's post 'People Must Remain in Control of the Future', Anthropic's follow-up on Dario Amodei's pacing essay, reactions ranging from calls for action to regulatory-capture critiques, and UK PM Andy Burnham's push for global AI guardrails.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-12-01-ai-found-a-crack-in-quantum-proof-encryption-what-the-anthropic-rumor",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-12-01",
+   "slug": "ai-found-a-crack-in-quantum-proof-encryption-what-the-anthropic-rumor",
+   "title": "AI Found a Crack in Quantum-Proof Encryption: What the Anthropic Rumor Really Means",
+   "url": "https://share.transistor.fm/s/1a16a52e",
+   "youtube": "https://www.youtube.com/watch?v=oVZ56TxW29w",
+   "guests": [],
+   "durationMin": 23,
+   "summary": "In a solo episode, Ejaaz Ahamadeen explains the Thanksgiving-week rumor that an AI lab, reportedly using Claude, had broken RSA encryption. The reported result turned out to target post-quantum cryptography instead. He argues that AI will stress-test long-standing human systems, discusses concentration of power in frontier labs, Dario Amodei's six-week training pause, OpenAI's call for limits, the open-source dilemma and possible nationalization, and closes with three predictions.",
    "summarySource": "extraction",
    "partial": false
   },

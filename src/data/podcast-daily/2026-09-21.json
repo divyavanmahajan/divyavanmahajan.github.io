@@ -1,0 +1,81 @@
+{
+ "date": "2026-09-21",
+ "month": "2026-09",
+ "weekday": "Monday",
+ "generated": "2026-12-07",
+ "episodeCount": 4,
+ "counts": {
+  "aidb": 1,
+  "benji-ai-playground": 1,
+  "latent-space": 1,
+  "stratechery": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-21-the-state-of-the-ai-debate",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-21",
+   "slug": "the-state-of-the-ai-debate",
+   "title": "The State of the AI Debate",
+   "url": "https://www.patreon.com/posts/170191386",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Headlines cover Anthropic delaying its IPO, its financials and a new wet lab, plus signs of stress in data center debt markets. The main episode surveys the US AI regulatory debate—Trump's proposed AI Force and rebranding, kill switch bills, Virginia data center rules—and China's stance ahead of Xi's Washington visit, including an AI incident alert proposal and China's focus on data security over existential risk.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-09-21-qwen-image-2-1-release-text-to-image-and-image-edit-in-comfyui",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-09-21",
+   "slug": "qwen-image-2-1-release-text-to-image-and-image-edit-in-comfyui",
+   "title": "Qwen Image 2.1 Release! Text To Image and Image Edit in ComfyUI",
+   "url": "https://www.youtube.com/watch?v=F7VeVDunaok",
+   "youtube": "https://www.youtube.com/watch?v=F7VeVDunaok",
+   "guests": [],
+   "durationMin": 17,
+   "summary": "Benji introduces Qwen Image 2.1, a 7B open-weights model doing text-to-image, image editing, native RGBA transparency and up to ten reference images, and runs it locally in ComfyUI with the official workflow and his own prompt enhancer node. He stress-tests it with complex diagram and text prompts, try-on, interior design and camera angle edits, noting limits such as nonsensical numbers and unreliable spatial sizing.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-09-21-jev-system-one-models-for-prod-not-god-with-diogo-almeida-ceo-typesafe",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-09-21",
+   "slug": "jev-system-one-models-for-prod-not-god-with-diogo-almeida-ceo-typesafe",
+   "title": "Jev: System One models for Prod, not God — with Diogo Almeida, CEO, TypeSafe AI",
+   "url": "https://www.latent.space/p/jev",
+   "youtube": null,
+   "guests": [
+    "Diogo Almeida"
+   ],
+   "durationMin": 141,
+   "summary": "Diogo Almeida, CEO of TypeSafe AI and InstructGPT co-author, discusses the launch of Jev, a 'System One' large programmable model optimized for intelligence per dollar and consumption by code. Topics include RLCD versus RLHF and RLVR, calibration, refusals and safety alignment in APIs, opposition to public benchmarks, API primitives, use cases, coding agents and the KV cache, and his OpenAI history.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-09-21-frontier-overhangs",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-09-21",
+   "slug": "frontier-overhangs",
+   "title": "Frontier Overhangs",
+   "url": "https://stratechery.com/2026/frontier-overhangs/",
+   "youtube": "https://www.youtube.com/watch?v=6ggcBUtERtk",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson rejects the Effective Altruism-influenced philosophy behind Dario Amodei's call to 'pace the frontier', and argues that slowing model progress would conveniently address several overhangs facing frontier labs: capability, product, pricing and capital. He contends the real present safety risk, AI-enabled cyberattacks, argues for pushing the frontier, and suggests the call is ultimately about competition with OpenAI.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

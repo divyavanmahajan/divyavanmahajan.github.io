@@ -1,0 +1,31 @@
+{
+ "date": "2026-09-06",
+ "month": "2026-09",
+ "weekday": "Sunday",
+ "generated": "2026-12-07",
+ "episodeCount": 1,
+ "counts": {
+  "aidb": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-06-how-to-build-an-ai-native-company-today",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-06",
+   "slug": "how-to-build-an-ai-native-company-today",
+   "title": "How to Build an AI-Native Company Today",
+   "url": "https://www.patreon.com/posts/168759254",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "NLW walks through Alex Lieberman's post '30 Features of an AI-Native Company,' adding commentary on process blueprints, daily-driver harnesses, intelligence layers, model routing, skills distribution, loops, evals, governance and earned agent autonomy. He closes with the need for clear ownership as a new management discipline.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

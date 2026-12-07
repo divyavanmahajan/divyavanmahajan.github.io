@@ -2,12 +2,13 @@
  "date": "2026-11-27",
  "month": "2026-11",
  "weekday": "Friday",
- "generated": "2026-12-04",
- "episodeCount": 4,
+ "generated": "2026-12-07",
+ "episodeCount": 5,
  "counts": {
   "aidb": 1,
   "benji-ai-playground": 1,
   "dwarkesh": 1,
+  "in-the-loop-ai": 1,
   "latent-space": 1
  },
  "headline": "NLW asked whether AI has become too big to fail as Senator Adam Schiff prepares a no-AI-bailout resolution after the Nvidia and Jensen Huang affair. Dwarkesh hosted a debate on superintelligence timelines and whether to slow AI, and Latent Space looked inside the market for human training data.",
@@ -97,6 +98,21 @@
    ],
    "durationMin": 96,
    "summary": "Dwarkesh Patel hosts Google DeepMind researcher Ege Erdil and AI Futures Project author Daniel Kokotajlo to identify cruxes on superintelligence timelines, whether to pause or slow AI, and US–China coordination. They debate whether superintelligent AIs will be like descendants or invaders, whether AIs care about humans by default, denial about current AI capabilities, predictions for 2027, and the cost of verifying AI research.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-27-the-rise-and-fall-of-leopold-aschenbrenner-how-ai-s-best-trader-lost-3",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-27",
+   "slug": "the-rise-and-fall-of-leopold-aschenbrenner-how-ai-s-best-trader-lost-3",
+   "title": "The Rise and Fall of Leopold Aschenbrenner: How AI's Best Trader Lost $35 Billion",
+   "url": "https://share.transistor.fm/s/8a1b2aee",
+   "youtube": "https://www.youtube.com/watch?v=WSYvOcg-2f0",
+   "guests": [],
+   "durationMin": 24,
+   "summary": "Ejaaz Ahamadeen tells the story of Leopold Aschenbrenner, who wrote the Situational Awareness essay after leaving OpenAI and grew his hedge fund from $225 million to $45 billion before two leveraged blow-ups. He covers the fund's AI infrastructure bets, the July drawdown and Citadel's block purchase, and argues the underlying AI thesis is still directionally right.",
    "summarySource": "extraction",
    "partial": false
   },

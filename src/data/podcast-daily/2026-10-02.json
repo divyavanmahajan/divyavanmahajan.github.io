@@ -1,0 +1,85 @@
+{
+ "date": "2026-10-02",
+ "month": "2026-10",
+ "weekday": "Friday",
+ "generated": "2026-12-07",
+ "episodeCount": 4,
+ "counts": {
+  "aidb": 1,
+  "latent-space": 1,
+  "moonshots-diamandis": 1,
+  "no-priors": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-02-what-the-best-business-ai-users-are-doing-different",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-02",
+   "slug": "what-the-best-business-ai-users-are-doing-different",
+   "title": "What the Best Business AI Users Are Doing Different",
+   "url": "https://www.patreon.com/posts/171245045",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Headlines cover Meta's stock surge on Muse, Anthropic's planned pre-Thanksgiving IPO, Trump's warming to Dario Amodei and use of Grok, Google's Suncatcher space TPU launch, OpenAI firing three safety staff, and Fable 5.5 sightings. The main episode reviews Ramp token spend data and KPMG's Q3 AI Pulse survey contrasting experimenting organizations with those that have established AI ROI.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-10-02-academia-is-for-ambition-alex-zhang-mit",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-10-02",
+   "slug": "academia-is-for-ambition-alex-zhang-mit",
+   "title": "Academia is for Ambition — Alex Zhang, MIT",
+   "url": "https://www.latent.space/p/rlm",
+   "youtube": null,
+   "guests": [
+    "Alex Zhang"
+   ],
+   "durationMin": 101,
+   "summary": "MIT PhD student Alex Zhang discusses GPU Mode and AI-written GPU kernels, why academics should take big bets, and recursive language models (RLMs) as a harness design that aids compositional generalization. He also covers Prime Agent with Prime Intellect, Jev and decision models, OpenAI's agent swarm, open-endedness, and Sakana.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-10-02-can-we-still-build-ai-safely-the-white-house-thinks-so-moonshots-298",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-10-02",
+   "slug": "can-we-still-build-ai-safely-the-white-house-thinks-so-moonshots-298",
+   "title": "Can We Still Build AI Safely? The White House Thinks So | MOONSHOTS #298",
+   "url": "https://www.youtube.com/watch?v=mZh8IUuNnvs",
+   "youtube": "https://www.youtube.com/watch?v=mZh8IUuNnvs",
+   "guests": [
+    "Emad Mostaque"
+   ],
+   "durationMin": 145,
+   "summary": "Peter Diamandis, Salim Ismail, Alexander Wissner-Gross, Emad Mostaque and (late) Dave Blundin discuss the White House superintelligence accord signed by US AI leaders, alignment and the orthogonality thesis, and Elon Musk's case for abundance and universal high income. They also cover Anthropic's $2 trillion IPO filing, OpenAI's DevDay (Dots, GPT-6.1 Sol), AMD's acquisition of World Labs, Starship reaching orbit with V3 Starlink satellites, Anthropic's meetings with religious scholars, and the FTC chair's stance on AI agent liability.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "no-priors/2026-10-02-frontier-chips-for-frontier-ai-labs-with-walter-goodwin-founder-ceo-of",
+   "show": "no-priors",
+   "showName": "No Priors",
+   "date": "2026-10-02",
+   "slug": "frontier-chips-for-frontier-ai-labs-with-walter-goodwin-founder-ceo-of",
+   "title": "Frontier Chips for Frontier AI Labs, with Walter Goodwin, Founder/CEO of Fractile",
+   "url": "https://www.youtube.com/watch?v=OpeCP4wCxkA",
+   "youtube": "https://www.youtube.com/watch?v=OpeCP4wCxkA",
+   "guests": [
+    "Walter Goodwin"
+   ],
+   "durationMin": 36,
+   "summary": "Sarah Guo interviews Walter Goodwin, founder and CEO of full-stack AI inference chip company Fractile, about the AI ASIC landscape, why Fractile moved from SRAM to high-bandwidth DRAM designs, and why memory bandwidth matters for fast long-running agents. They discuss compressing the chip design cycle with AI, experiment bottlenecks akin to recursive self-improvement, scaling laws for bandwidth, and why frontier labs will keep buying from third-party chip vendors.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

@@ -2,10 +2,11 @@
  "date": "2026-11-06",
  "month": "2026-11",
  "weekday": "Friday",
- "generated": "2026-11-28",
- "episodeCount": 2,
+ "generated": "2026-12-07",
+ "episodeCount": 3,
  "counts": {
   "aidb": 1,
+  "in-the-loop-ai": 1,
   "latent-space": 1
  },
  "headline": "Menlo Ventures' enterprise AI report, as NLW reads it, shows spending per enterprise up nearly fivefold, driven by agents and token use, even as AI stocks had their worst drawdown since 2020. Latent Space looked at AI models of cell biology.",
@@ -47,6 +48,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover the worst AI stock drawdown since 2020 driven by hedge fund deleveraging, doubts about Anthropic's IPO timing and valuation, METR's first independent safety report on Anthropic showing accelerated progress, and product updates from Anthropic, Meta and OpenAI. The main episode walks through ten stats from Menlo Ventures' state of enterprise AI report, showing spend up nearly 5x per enterprise driven by agents.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-06-ai-stocks-just-lost-2-trillion-here-s-why-the-market-is-wrong",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-06",
+   "slug": "ai-stocks-just-lost-2-trillion-here-s-why-the-market-is-wrong",
+   "title": "AI Stocks Just Lost $2 Trillion. Here's Why the Market Is Wrong",
+   "url": "https://share.transistor.fm/s/5e8ba91f",
+   "youtube": "https://www.youtube.com/watch?v=DgDbw8cLJbU",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "In a solo episode, Ejaaz Ahamadeen breaks down a $2 trillion market drawdown hitting AI stocks, blaming valuations, the AI ROI question and US midterm results hostile to data centers. He argues the market is wrong, citing rising GPU rental prices, falling token prices, CPU demand from AI agents and low Fortune 500 Claude spend. He closes with bear-case points: Big Tech buyouts, capex strain and Anthropic's IPO valuation.",
    "summarySource": "extraction",
    "partial": false
   },

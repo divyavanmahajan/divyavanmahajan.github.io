@@ -1,0 +1,117 @@
+{
+ "date": "2026-10-14",
+ "month": "2026-10",
+ "weekday": "Wednesday",
+ "generated": "2026-12-07",
+ "episodeCount": 6,
+ "counts": {
+  "aidb": 1,
+  "benji-ai-playground": 1,
+  "cognitive-revolution": 1,
+  "in-the-loop-ai": 1,
+  "latent-space": 1,
+  "pragmatic-engineer": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-14-what-gemini-4-argon-is-actually-good-for",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-14",
+   "slug": "what-gemini-4-argon-is-actually-good-for",
+   "title": "What Gemini 4 Argon Is Actually Good For",
+   "url": "https://www.patreon.com/posts/172372729",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "The episode assesses Google's newly available Gemini 4 Argon: strong knowledge-work benchmarks, mixed coding results heavily dependent on harness, impressive multimodal/3D demos, and praise as a writing partner. Headlines cover an OpenAI employee arrested for planting a recording device, JPMorgan blocking third-party agents, Shopify opening to all agents, and Character AI's bankruptcy.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-10-14-minimax-h3-local-ai-video-character-swap-lora-with-facial-expressions",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-10-14",
+   "slug": "minimax-h3-local-ai-video-character-swap-lora-with-facial-expressions",
+   "title": "Minimax H3 Local AI Video Character Swap LoRA With Facial Expressions",
+   "url": "https://www.youtube.com/watch?v=CxfuCZNDb4o",
+   "youtube": "https://www.youtube.com/watch?v=CxfuCZNDb4o",
+   "guests": [],
+   "durationMin": 5,
+   "summary": "Benji tests an updated MiniMax H3 character swap LoRA in ComfyUI that now follows facial expressions from the reference video. He runs video-to-video swaps with the Singularity model and Veda sparse attention, including faces with overlapping objects and eye contact at different angles, using a single sampler at 0.5-0.7 megapixels.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "cognitive-revolution/2026-10-14-governing-ai-agents-alan-chan-of-govai-on-monitoring-agent-ids-rogue-a",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-10-14",
+   "slug": "governing-ai-agents-alan-chan-of-govai-on-monitoring-agent-ids-rogue-a",
+   "title": "Governing AI Agents: Alan Chan of GovAI on Monitoring, Agent IDs, Rogue Agents & Preparing for RSI",
+   "url": "https://www.cognitiverevolution.ai/governing-ai-agents-alan-chan-of-govai-on-monitoring-agent-ids-rogue-agents-preparing-for-rsi/",
+   "youtube": "https://www.youtube.com/watch?v=SBlVJyoT3IM",
+   "guests": [
+    "Alan Chan"
+   ],
+   "durationMin": 139,
+   "summary": "A two-part interview with GovAI's Alan Chan. Part 1 reviews his agent governance proposals (monitoring, logging, agent identifiers) against recent incidents, rogue agents, and takeover risk; part 2 covers his multi-author paper on automated AI R&D and intelligence explosion, pacing commitments, embedded auditors, insurance mutuals, and AI whistleblowing.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-10-14-i-used-to-hate-meta-muse-wonder-changed-my-mind",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-10-14",
+   "slug": "i-used-to-hate-meta-muse-wonder-changed-my-mind",
+   "title": "I Used to Hate Meta: Muse Wonder Changed My Mind",
+   "url": "https://share.transistor.fm/s/15f879d5",
+   "youtube": null,
+   "guests": [],
+   "durationMin": 24,
+   "summary": "In a solo episode recorded in Kyoto, Ejaaz Ahamadeen reviews Meta's new Muse Wonder AI models, covering benchmarks, pricing, active memory and active focus features, and the Meta Muse personal agent. He traces Meta's AI journey from costly failures to a comeback and argues Meta's product DNA and focus on personal AI differentiate it from OpenAI, Anthropic and Google.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-10-14-lab-in-the-loop-at-compute-speed-ian-quigley-leash-bio",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-10-14",
+   "slug": "lab-in-the-loop-at-compute-speed-ian-quigley-leash-bio",
+   "title": "🔬 Lab-in-the-Loop at Compute Speed — Ian Quigley, Leash Bio",
+   "url": "https://www.latent.space/p/lab-in-the-loop-at-compute-speed",
+   "youtube": null,
+   "guests": [
+    "Ian Quigley"
+   ],
+   "durationMin": 110,
+   "summary": "Ian Quigley, co-founder and CEO of Leash Bio, explains how the company screens thousands of proteins against DNA-encoded small-molecule libraries to build machine-learning training data. The conversation covers the Kaggle competition, the Hermes model, dataset pitfalls like chemist-authorship fingerprints and Clever Hans effects, mutation-based activity cliffs, and a new language-model agent loop over the screening database.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "pragmatic-engineer/2026-10-14-ubers-ai-infra-from-the-inside",
+   "show": "pragmatic-engineer",
+   "showName": "The Pragmatic Engineer",
+   "date": "2026-10-14",
+   "slug": "ubers-ai-infra-from-the-inside",
+   "title": "Uber’s AI infra, from the inside",
+   "url": "https://newsletter.pragmaticengineer.com/p/ubers-ai-infra-from-the-inside",
+   "youtube": "https://www.youtube.com/watch?v=MDUYSMJmi8A",
+   "guests": [
+    "Uday Kiran Medisetty"
+   ],
+   "durationMin": 93,
+   "summary": "Gergely Orosz talks with Uber Distinguished Engineer Uday Kiran Medisetty about Uber's internal developer tooling, from pre-AI systems like DevPods, M3DB, Cadence, Morpheus, Jaeger and Slate to AI-era systems such as Model Gateway, AIFX, MCP Gateway, the context graph, the Minion background agent, Code Inbox, Capri, Shepherd/Fox and Wisdom. They discuss AI spend tiers, code review as a bottleneck, measuring feature velocity instead of diff velocity, and how the engineer's job is shifting toward context engineering and verification.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

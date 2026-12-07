@@ -1,0 +1,47 @@
+{
+ "date": "2026-10-12",
+ "month": "2026-10",
+ "weekday": "Monday",
+ "generated": "2026-12-07",
+ "episodeCount": 2,
+ "counts": {
+  "aidb": 1,
+  "in-the-loop-ai": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-12-how-to-go-from-ai-power-user-to-ai-leader",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-12",
+   "slug": "how-to-go-from-ai-power-user-to-ai-leader",
+   "title": "How to Go from AI Power User to AI Leader",
+   "url": "https://www.patreon.com/posts/172135966",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "An Operator's Cut episode in which Nufar Gaspar explains how to build internal AI champion networks, which NLW calls the highest-ROI AI transformation activity he has seen. She defines a spectrum from ambassadors to internal forward-deployed engineers, covers goal-setting, nomination, training, sponsorship and community upkeep, and gives champions playbooks on use case identification, ROI, deployment and evaluation.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-10-12-openai-s-unreleased-model-solved-math-is-biology-next",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-10-12",
+   "slug": "openai-s-unreleased-model-solved-math-is-biology-next",
+   "title": "OpenAI’s Unreleased Model Solved Math: Is Biology Next?",
+   "url": "https://share.transistor.fm/s/f7239269",
+   "youtube": "https://www.youtube.com/watch?v=pa5tvI-0WFc",
+   "guests": [],
+   "durationMin": 19,
+   "summary": "In a solo episode recorded in Japan, Ejaaz Ahamadeen discusses OpenAI's announcement that an internal model solved about 90 of 500 of the hardest open math problems, following its earlier Navier-Stokes result. He covers mathematicians' reactions, the human verification bottleneck, Justin Drake's cryptography 'bunker mode' warning, and argues biology and pharma are the next fields AI reasoning will transform.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

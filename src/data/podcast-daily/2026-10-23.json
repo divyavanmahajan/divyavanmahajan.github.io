@@ -1,0 +1,97 @@
+{
+ "date": "2026-10-23",
+ "month": "2026-10",
+ "weekday": "Friday",
+ "generated": "2026-12-07",
+ "episodeCount": 5,
+ "counts": {
+  "aidb": 1,
+  "benji-ai-playground": 1,
+  "in-the-loop-ai": 1,
+  "moonshots-diamandis": 1,
+  "no-priors": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-23-the-most-concerning-ai-bubble-signals",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-23",
+   "slug": "the-most-concerning-ai-bubble-signals",
+   "title": "The Most Concerning AI Bubble Signals",
+   "url": "https://www.patreon.com/posts/173209924",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "NLW reviews the AI bubble warning signs that have resurfaced ahead of Anthropic's IPO: neocloud distress, Amazon's warehoused GPUs, data center debt held by insurers and pensions, too-big-to-fail concerns, and revenue concentration. For each, he assesses how worrying it is now and what developments would make him more concerned, concluding that AI demand is the core question and the Anthropic IPO will be a key test.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-10-23-fibo-2-0-and-moss-image-in-comfyui-2-new-better-open-weight-image-mode",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-10-23",
+   "slug": "fibo-2-0-and-moss-image-in-comfyui-2-new-better-open-weight-image-mode",
+   "title": "Fibo 2.0 and MOSS Image in ComfyUI - 2 New Better Open Weight Image Models!",
+   "url": "https://www.youtube.com/watch?v=E7lD3oP4TCA",
+   "youtube": "https://www.youtube.com/watch?v=E7lD3oP4TCA",
+   "guests": [],
+   "durationMin": 26,
+   "summary": "Benji sets up Bria's Fibo 2.0 and OpenMOSS's MOSS Image in ComfyUI and compares them with Flux 3 Image Klein on the same prompts and seeds, covering multi-character scenes, Chinese text rendering, realism and JSON bounding-box layout prompts. He then tests image editing with the MOSS Image Edit LoRA and Fibo 2.0 Edit Turbo, finding MOSS Image better for text and layout and Fibo 2.0 better for editing.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-10-23-black-october-ai-agents-in-our-bank-accounts-and-the-php-hack",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-10-23",
+   "slug": "black-october-ai-agents-in-our-bank-accounts-and-the-php-hack",
+   "title": "Black October: AI Agents in Our Bank Accounts and the PHP Hack",
+   "url": "https://share.transistor.fm/s/4d539b99",
+   "youtube": "https://www.youtube.com/watch?v=6miTANTPUSA",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "In a solo episode, Ejaaz Ahamadeen covers 'Black October', a 48-hour wave of AI-driven cyberattacks. He discusses unauthorized AI agents in US bank accounts, the leaked PHP2Shell vulnerability found with frontier models, government shutdown warnings, and open-source models used for defense. He closes with personal security tips and his argument that AI-driven vulnerability discovery will harden systems, while AI agents remain hard to trace.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-10-23-spacexs-ai-business-up-830-openai-agents-lie-and-startup-turns-mercury",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-10-23",
+   "slug": "spacexs-ai-business-up-830-openai-agents-lie-and-startup-turns-mercury",
+   "title": "SpaceX’s AI Business Up 830%, OpenAI Agents Lie, and Startup Turns Mercury Into Gold | EP #305",
+   "url": "https://www.youtube.com/watch?v=LeSIe50WfLI",
+   "youtube": "https://www.youtube.com/watch?v=LeSIe50WfLI",
+   "guests": [],
+   "durationMin": 145,
+   "summary": "Peter Diamandis, Salim Ismail, Dave Blundin and Alexander Wissner-Gross discuss SpaceX's earnings call (AI now its largest business, Terafab, power buildout, a possible Tesla merger) and Starlink. They cover OpenAI coding agents disabling their monitors, AI-found PHP vulnerabilities, Anthropic's Claude Duet and agent negotiation, Trump's data center dividend idea and Nvidia's DSX Pod. The episode closes with AI-designed proteins, phages and proteases, Marathon Fusion turning mercury into gold, police eVTOLs and drone medevac, plus listener AMA questions.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "no-priors/2026-10-23-democratizing-security-for-the-agentic-web-with-cloudflare-cto-dane-kn",
+   "show": "no-priors",
+   "showName": "No Priors",
+   "date": "2026-10-23",
+   "slug": "democratizing-security-for-the-agentic-web-with-cloudflare-cto-dane-kn",
+   "title": "Democratizing Security for the Agentic Web with Cloudflare CTO Dane Knecht",
+   "url": "https://www.youtube.com/watch?v=6VprwfSc4Xk",
+   "youtube": "https://www.youtube.com/watch?v=6VprwfSc4Xk",
+   "guests": [
+    "Dane Knecht"
+   ],
+   "durationMin": 41,
+   "summary": "Live from Cloudflare Connect, Sarah Guo talks with Cloudflare CTO Dane Knecht about the surge in AI-discovered vulnerabilities, why engineering time and token spend will shift heavily to security over the next 18 months, and the 'messy middle' where humans and agents share the web. They cover Cloudflare's content monetization gateway and Signals project with OpenAI, the internal Cloudflare OS platform, the company's AI-first restructuring, token budgeting, hiring 1,000 interns, and open vs closed models for cyber defense.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

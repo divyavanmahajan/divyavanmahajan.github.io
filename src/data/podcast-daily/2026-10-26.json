@@ -1,0 +1,99 @@
+{
+ "date": "2026-10-26",
+ "month": "2026-10",
+ "weekday": "Monday",
+ "generated": "2026-12-07",
+ "episodeCount": 5,
+ "counts": {
+  "aidb": 1,
+  "benji-ai-playground": 1,
+  "in-the-loop-ai": 1,
+  "lex-fridman": 1,
+  "stratechery": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-26-4-questions-for-ai-this-week",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-26",
+   "slug": "4-questions-for-ai-this-week",
+   "title": "4 Questions for AI This Week",
+   "url": "https://www.patreon.com/posts/173484511",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "NLW frames the week around four questions: how to respond to Moonshot's Kimi K3.1 Pro and its influencer controversy, whether AI-driven cyber chaos is the new normal, whether data center and neocloud funding is drying up, and how the Anthropic IPO will price. He also notes OpenAI and Anthropic moving frontier training into internet-isolated environments and Anthropic's commercial resurgence with Opus 5.5.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-10-26-minimax-h3-new-videotovideo-animation-pipeline-using-solarrenderer-fas",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-10-26",
+   "slug": "minimax-h3-new-videotovideo-animation-pipeline-using-solarrenderer-fas",
+   "title": "Minimax H3 New VideoToVideo Animation Pipeline Using SolarRenderer + FastH3-Omni + Singularity V2",
+   "url": "https://www.youtube.com/watch?v=1tETo9M6OrQ",
+   "youtube": "https://www.youtube.com/watch?v=1tETo9M6OrQ",
+   "guests": [],
+   "durationMin": 16,
+   "summary": "Benji builds a ComfyUI video-to-video pipeline around SolarRenderer, a control LoRA and four-step LoRA pair for MiniMax H3 that renders grey-box, normal-map or skeleton structure videos into finished clips. He combines it with FastH3-Omni, MiniMax H3 Singularity V2, the SelfLift progressive sampler and NVIDIA RTX VFX nodes, and finds that descriptive prompts are needed when the camera turns away from the first frame.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-10-26-claude-duet-is-here-anthropic-s-24-7-ai-agent-48-hour-test",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-10-26",
+   "slug": "claude-duet-is-here-anthropic-s-24-7-ai-agent-48-hour-test",
+   "title": "Claude Duet is Here: Anthropic's 24/7 AI Agent (48 Hour Test)",
+   "url": "https://share.transistor.fm/s/98b67f8b",
+   "youtube": "https://www.youtube.com/watch?v=fAKAdFFdsJU",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "Ejaaz reviews Claude Duet, Anthropic's always-on personal AI agent, after 48 hours of early access, with demos, a comparison to GrokBot, OpenAI Dots and Meta Muse, pricing and trust. He then covers OpenAI's $30 billion raise, DeepSeek's $15 billion raise, Meta turning cash-flow negative, and concerns about levered AI capex heading into 2027.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "lex-fridman/2026-10-26-math-ai-crisis-ai-crisis-in-math-navier-stokes-riemann-hypothesis-comp",
+   "show": "lex-fridman",
+   "showName": "Lex Fridman Podcast",
+   "date": "2026-10-26",
+   "slug": "math-ai-crisis-ai-crisis-in-math-navier-stokes-riemann-hypothesis-comp",
+   "title": "#503 – AI Crisis in Math: Navier-Stokes, Riemann Hypothesis & Complexity Theory",
+   "url": "https://lexfridman.com/math-ai-crisis/",
+   "youtube": "https://www.youtube.com/watch?v=ZAzWPE9CItg",
+   "guests": [
+    "Alex Kontorovich",
+    "Ankur Moitra",
+    "Steven Brunton"
+   ],
+   "durationMin": 223,
+   "summary": "An 'emergency' panel episode with mathematicians Alex Kontorovich, Ankur Moitra and Steven Brunton on a drop of roughly 700 AI-generated proofs by OpenAI (including the quasi-Riemann hypothesis, a Navier-Stokes blowup and the Unique Games Conjecture) and Anthropic's 13-million-line Lean formalization of Fermat's Last Theorem. They explain the mathematics behind each result, debate whether AI is 'solving' or 'killing' math, and discuss what mathematicians, journals, prizes, education and young researchers should value next.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-10-26-the-end-of-the-internet",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-10-26",
+   "slug": "the-end-of-the-internet",
+   "title": "The End of the Internet",
+   "url": "https://stratechery.com/2026/the-end-of-the-internet/",
+   "youtube": "https://www.youtube.com/watch?v=a08XGPld8XM",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson argues that the open Internet, where anyone could run a server or publish, is ending as AI-driven hacking and AI's consumption of content turn the public web into a battle zone or wasteland. He traces how blogging and social media survived by going smaller (subscriptions, group chats) and argues software will follow, with AI enabling apps built for individuals and small trusted groups. Drawing on Venkatesh Rao and de Tocqueville, he is optimistic that smallness at scale creates infinite local markets.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

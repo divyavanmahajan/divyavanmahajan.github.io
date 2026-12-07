@@ -1,0 +1,81 @@
+{
+ "date": "2026-10-05",
+ "month": "2026-10",
+ "weekday": "Monday",
+ "generated": "2026-12-07",
+ "episodeCount": 4,
+ "counts": {
+  "aidb": 1,
+  "moonshots-diamandis": 1,
+  "stratechery": 1,
+  "turing-post": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-05-why-companies-want-ai-they-can-own",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-05",
+   "slug": "why-companies-want-ai-they-can-own",
+   "title": "Why Companies Want AI They Can Own",
+   "url": "https://www.patreon.com/posts/171531046",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Headlines cover Amazon's $1B data center community pledge, Sam Altman's 'accept some bad things' remark, Scott Bessent on lab responsibility, and Meta open-sourcing Muse gadget firmware. The main episode explores the US open-weight model discourse across enterprise, safety and national security lenses, including Reflection AI's upcoming model, Nvidia's open-source push, enterprise sovereignty arguments from Alex Karp and Satya Nadella, and Jay Clayton's appointment as AI czar.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-10-05-google-xs-astro-teller-the-1b-bet-no-ceo-will-back-moonshots-3x-cheape",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-10-05",
+   "slug": "google-xs-astro-teller-the-1b-bet-no-ceo-will-back-moonshots-3x-cheape",
+   "title": "Google X's Astro Teller: The $1B Bet No CEO Will Back, Moonshots 3x Cheaper in 16 Yrs, and Clean Water at 1¢/L| EP #300",
+   "url": "https://www.youtube.com/watch?v=FO8VXvS8aw4",
+   "youtube": "https://www.youtube.com/watch?v=FO8VXvS8aw4",
+   "guests": [
+    "Astro Teller"
+   ],
+   "durationMin": 40,
+   "summary": "Recorded live at Moonshots Live 2026, the Moonshot Mates interview Astro Teller, Captain of Moonshots at X, Alphabet's moonshot factory. Teller explains X's definition of a moonshot, its kill-early culture and roughly 2% graduation rate, the origins of Google Brain, falling costs of moonshots, and problems X keeps returning to such as clean water, energy shifting and education.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-10-05-apple-and-a-hackers-future",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-10-05",
+   "slug": "apple-and-a-hackers-future",
+   "title": "Apple and a Hacker’s Future",
+   "url": "https://stratechery.com/2026/apple-and-a-hackers-future/",
+   "youtube": "https://www.youtube.com/watch?v=_8O_R_GPSnQ",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson recounts how his agent-only Mac Mini was hacked via a macOS screen-sharing vulnerability and how Claude detected the intrusion, then argues macOS's TCC permission system and Apple's mislabeled security updates are hostile to headless agent use. He says he is unenthused by Apple's coming smarthome product, sees Apple's app-centric paradigm as a handicap against agents and Meta's open Muse Gadgets, and for the first time envisions not buying Apple by default because AI agents make everyone a hacker.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "turing-post/2026-10-05-is-jev-what-ai-has-been-missing-i-tested-it",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-10-05",
+   "slug": "is-jev-what-ai-has-been-missing-i-tested-it",
+   "title": "Is Jev What AI Has Been Missing? I Tested It.",
+   "url": "https://www.turingpost.com/podcast/s/turing_post/is_jev_what_ai_has_been_missing_i_tested_it",
+   "youtube": null,
+   "guests": [],
+   "durationMin": 17,
+   "summary": "Solo Attention Span episode in which Ksenia Se demos TypeSafe AI's Jev, a 'System One' decision model, in its playground and paired with Codex. She explains its RLCD training for calibrated decisions, founder Diogo Almeida's InstructGPT background, the 'just a classifier' debate, and early uses at Vercel and OpenCode.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

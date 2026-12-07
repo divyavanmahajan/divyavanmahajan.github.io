@@ -1,0 +1,67 @@
+{
+ "date": "2026-10-10",
+ "month": "2026-10",
+ "weekday": "Saturday",
+ "generated": "2026-12-07",
+ "episodeCount": 3,
+ "counts": {
+  "benji-ai-playground": 1,
+  "cognitive-revolution": 1,
+  "latent-space": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "benji-ai-playground/2026-10-10-minimax-h3-in-comfyui-3x-faster-with-veda-sparse-attention",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-10-10",
+   "slug": "minimax-h3-in-comfyui-3x-faster-with-veda-sparse-attention",
+   "title": "MiniMax H3 in ComfyUI 3X Faster With Veda Sparse Attention",
+   "url": "https://www.youtube.com/watch?v=r39Ej4L2dO4",
+   "youtube": "https://www.youtube.com/watch?v=r39Ej4L2dO4",
+   "guests": [],
+   "durationMin": 15,
+   "summary": "Benji explains Veda, a learned sparse attention method for MiniMax H3 that uses a small predictor to skip about 90% of attention tiles, and shows how to install its ComfyUI custom node and predictor files. He compares reference-to-video generation with Veda plus Sage Attention against Sage Attention alone, finding faster renders with comparable quality for talking scenes but weaker handling of complex, high-action motion.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "cognitive-revolution/2026-10-10-how-agents-decide-goodfire-s-eric-bigelow-on-critical-tokens-phase-shi",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-10-10",
+   "slug": "how-agents-decide-goodfire-s-eric-bigelow-on-critical-tokens-phase-shi",
+   "title": "How Agents Decide: Goodfire's Eric Bigelow on Critical Tokens, Phase Shifts, & In-Context Learning",
+   "url": "https://www.cognitiverevolution.ai/how-agents-decide-goodfire-s-eric-bigelow-on-critical-tokens-phase-shifts-in-context-learning/",
+   "youtube": "https://www.youtube.com/watch?v=LgX0QF2D9y0",
+   "guests": [
+    "Eric Bigelow"
+   ],
+   "durationMin": 122,
+   "summary": "Nathan Labenz interviews Goodfire researcher Eric Bigelow on how LLMs make decisions during generation, from his Forking Paths work on critical tokens and phase shifts to reasoning as in-context learning. They discuss how post-training and RL changed models, choosing models (including Chinese open-weights) for interpretability, anthropomorphism and beliefs, drifting chain-of-thought language, and using Goodfire's Silico research agent.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-10-10-why-alphafold-didn-t-solve-protein-folding-pushmeet-kohli-google-deepm",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-10-10",
+   "slug": "why-alphafold-didn-t-solve-protein-folding-pushmeet-kohli-google-deepm",
+   "title": "🔬 Why AlphaFold Didn't Solve Protein Folding — Pushmeet Kohli, Google DeepMind & Sal Candido, Biohub",
+   "url": "https://www.latent.space/p/biohub-deepmind",
+   "youtube": null,
+   "guests": [
+    "Pushmeet Kohli"
+   ],
+   "durationMin": 32,
+   "summary": "A panel at a Biohub event with Google DeepMind's Pushmeet Kohli and Biohub's Sal Candido on data and modeling for biology. They discuss the bitter lesson recast for data, why AlphaFold didn't fully solve protein folding, interpretability versus behavioral characterization, and timelines for AI impact in the clinic.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

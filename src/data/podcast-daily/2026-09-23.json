@@ -1,0 +1,81 @@
+{
+ "date": "2026-09-23",
+ "month": "2026-09",
+ "weekday": "Wednesday",
+ "generated": "2026-12-07",
+ "episodeCount": 4,
+ "counts": {
+  "aidb": 1,
+  "benji-ai-playground": 1,
+  "latent-space": 1,
+  "pragmatic-engineer": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-23-opus-55-vs-gpt-6-sol-and-luna",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-23",
+   "slug": "opus-55-vs-gpt-6-sol-and-luna",
+   "title": "Opus 5.5 vs GPT-6 Sol and Luna",
+   "url": "https://www.patreon.com/posts/170386800",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Covers same-day releases of Anthropic's Claude Opus 5.5 and OpenAI's GPT-6 Sol and Luna: pricing, benchmarks, early reactions and use cases. Opus 5.5 dominated discourse for its writing and personality fixes and top Intelligence Index score, while OpenAI emphasized cost efficiency. NLW closes with observations on personality as UX, model stacks, harnesses, Muse abstracting models, and what pacing the frontier looks like.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-09-23-qwen-image-2-1-upscale-to-4k-without-upscaler-models",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-09-23",
+   "slug": "qwen-image-2-1-upscale-to-4k-without-upscaler-models",
+   "title": "Qwen Image 2.1 Upscale To 4K Without Upscaler Models",
+   "url": "https://www.youtube.com/watch?v=Q0GsBOIJotY",
+   "youtube": "https://www.youtube.com/watch?v=Q0GsBOIJotY",
+   "guests": [],
+   "durationMin": 14,
+   "summary": "Benji shows a ComfyUI workflow that upscales Qwen Image 2.1 generations from 1 megapixel to 2K and 4K using a second KSampler pass driven by the model's own image edit mode, with no upscaler models, followed by an NVIDIA DLSS5 refinement pass for texture and lighting. Demos include a fisherman, a rainy cyberpunk scene, character sheet generation for MiniMax H3 references, hand-pose image editing and multi-reference composition.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-09-23-bio-security-is-an-ai-arms-race-eric-nguyen-ceo-radical-numerics",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-09-23",
+   "slug": "bio-security-is-an-ai-arms-race-eric-nguyen-ceo-radical-numerics",
+   "title": "🔬 Bio-security is an AI Arms Race - Eric Nguyen (CEO, Radical Numerics)",
+   "url": "https://www.latent.space/p/bio-security-is-an-ai-arms-race-eric",
+   "youtube": null,
+   "guests": [],
+   "durationMin": 92,
+   "summary": "Eric Nguyen, CEO of Radical Numerics, discusses genomic language models from HyenaDNA through Evo and Evo 2 to the new Omni model, which he says sets state of the art on human variant-effect benchmarks. The conversation covers chain-of-thought for DNA, mechanistic interpretability in biology, and the company's dual mandate of pairing biological design with biodefense tools against AI-enabled biological threats.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "pragmatic-engineer/2026-09-23-design-engineering-with-maggie-appleton",
+   "show": "pragmatic-engineer",
+   "showName": "The Pragmatic Engineer",
+   "date": "2026-09-23",
+   "slug": "design-engineering-with-maggie-appleton",
+   "title": "Design Engineering with Maggie Appleton",
+   "url": "https://newsletter.pragmaticengineer.com/p/design-engineering-with-maggie-appleton",
+   "youtube": "https://www.youtube.com/watch?v=KZSzF0KEFRg",
+   "guests": [
+    "Maggie Appleton"
+   ],
+   "durationMin": 87,
+   "summary": "Gergely Orosz talks with Maggie Appleton, a design engineer prototyping agentic tools at GitHub Next, about what designers and design engineers do, why she still sketches in notebooks, and how she builds 'jigs' with agents to tweak live prototypes. They also cover capability gaslighting, collaborative multiplayer agent work, AI design tells, digital gardens, home-cooked software and barefoot developers, and lessons from anthropology.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

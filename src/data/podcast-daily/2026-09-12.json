@@ -1,0 +1,50 @@
+{
+ "date": "2026-09-12",
+ "month": "2026-09",
+ "weekday": "Saturday",
+ "generated": "2026-12-07",
+ "episodeCount": 2,
+ "counts": {
+  "benji-ai-playground": 1,
+  "cognitive-revolution": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "benji-ai-playground/2026-09-12-minimax-h3-fix-blurry-faces-actually-by-segment-video-refinement-trick",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-09-12",
+   "slug": "minimax-h3-fix-blurry-faces-actually-by-segment-video-refinement-trick",
+   "title": "MiniMax H3 Fix Blurry Faces (Actually By Segment) - Video Refinement Tricks",
+   "url": "https://www.youtube.com/watch?v=zmSeO6GjBBM",
+   "youtube": "https://www.youtube.com/watch?v=zmSeO6GjBBM",
+   "guests": [],
+   "durationMin": 9,
+   "summary": "Benji demonstrates ComfyUI-H3-FaceRefine, a custom node pack that detects faces per frame with YOLO, crops them, re-samples them through MiniMax H3 and stitches them back to fix blurry mid/far-shot faces. He tests face versus full-person detection at 960x544 and recommends denoise between 0.35 and 0.45.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "cognitive-revolution/2026-09-12-ai-am-highlights-astra-as-agi-openai-s-pause-mythos-mozilla-human-agen",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-09-12",
+   "slug": "ai-am-highlights-astra-as-agi-openai-s-pause-mythos-mozilla-human-agen",
+   "title": "AI:AM Highlights: Astra as AGI, OpenAI's Pause, Mythos @ Mozilla & Human Agency vs Technocapitalism",
+   "url": "https://www.cognitiverevolution.ai/ai-am-highlights-astra-as-agi-openai-s-pause-mythos-mozilla-human-agency-vs-technocapitalism/",
+   "youtube": "https://www.youtube.com/watch?v=wqQ5kIwe1nQ",
+   "guests": [
+    "Prakash Narayanan",
+    "Kasinya Se"
+   ],
+   "durationMin": 102,
+   "summary": "Weekly highlights from the AI in the AM live show with Nathan Labenz and Prakash Narayanan, covering GPT-6 Astra's capabilities, OpenAI's partial RL pause, external auditing and proposals for pacing the frontier. Guest clips feature Mozilla CTO Raffi Krikorian on Project Glasswing and Mythos, Baseten's Amir Haghighat on agent sandboxes, Snorble's Mike Rizkalla on kids' tech without generative AI, and Collin Hogue-Spears on China, closing with a debate on human agency versus technocapitalism. Many guest segments are mislabelled with Prakash's speaker tag in the transcript.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

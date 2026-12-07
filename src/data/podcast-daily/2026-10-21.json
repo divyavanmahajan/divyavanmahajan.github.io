@@ -1,0 +1,118 @@
+{
+ "date": "2026-10-21",
+ "month": "2026-10",
+ "weekday": "Wednesday",
+ "generated": "2026-12-07",
+ "episodeCount": 6,
+ "counts": {
+  "aidb": 1,
+  "in-the-loop-ai": 1,
+  "latent-space": 1,
+  "moonshots-diamandis": 1,
+  "pragmatic-engineer": 1,
+  "stratechery": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-21-how-ai-is-changing-what-work-means",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-21",
+   "slug": "how-ai-is-changing-what-work-means",
+   "title": "How AI Is Changing What Work Means",
+   "url": "https://www.patreon.com/posts/173024315",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Headlines cover Meta's Muse reaching a million US downloads in 40 days and a share-link privacy flaw, Gemini in Android Auto, the leaked Anthropic prospectus showing an $80B accounting loss, and OpenAI's rushed fundraise. The main episode uses Citrini Research's Claude-powered scorpion antivenom experiment and OpenAI's Orchestra Bio acquisition to ask whether labs will internalize science, whether discoveries change public opinion, and how AI changes what work people do.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-10-21-coreweave-s-crash-looks-like-2008-here-s-why-it-isn-t",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-10-21",
+   "slug": "coreweave-s-crash-looks-like-2008-here-s-why-it-isn-t",
+   "title": "CoreWeave's Crash Looks Like 2008. Here's Why It Isn't.",
+   "url": "https://share.transistor.fm/s/397347f0",
+   "youtube": "https://www.youtube.com/watch?v=aIPeB2XLqlU",
+   "guests": [],
+   "durationMin": 23,
+   "summary": "Ejaaz Ahamadeen, hosting solo, breaks down the sell-off in AI and semiconductor stocks that followed Chamath Palihapitiya's chart of CoreWeave's rising bond yields and Elon Musk's \"yikes\" reply. He explains how neoclouds finance data centers and lays out the bear case (debt, customer concentration, the \"bank of Nvidia\") and the bull case (demand past 2028, rising GPU prices, power constraints). He concludes that the market overreacted and that the situation is not 2008.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-10-21-ai-for-the-fortune-2000-how-tenex-builds-an-ai-native-sdlc-alex-lieber",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-10-21",
+   "slug": "ai-for-the-fortune-2000-how-tenex-builds-an-ai-native-sdlc-alex-lieber",
+   "title": "AI for the Fortune 2000: How Tenex Builds an AI-Native SDLC — Alex Lieberman & CJ Hess",
+   "url": "https://www.latent.space/p/tenex",
+   "youtube": null,
+   "guests": [
+    "Alex Lieberman",
+    "CJ Hess"
+   ],
+   "durationMin": 44,
+   "summary": "swyx talks with Tenex co-founder Alex Lieberman and special projects lead CJ Hess at AI Engineer New York. They discuss paying engineers by story points, Tenex's internal meta harness, model preferences, enterprise AI adoption stages, vertical AI and SaaS replacement, and AI's effect on jobs.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-10-21-chamath-agi-is-here-anthropics-100b-giveaway-elons-spacex-shares-for-7",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-10-21",
+   "slug": "chamath-agi-is-here-anthropics-100b-giveaway-elons-spacex-shares-for-7",
+   "title": "Chamath: AGI Is Here, Anthropic’s $100B Giveaway, Elon’s SpaceX Shares for 72M Kids | EP #304",
+   "url": "https://www.youtube.com/watch?v=kAwG9E1W_ME",
+   "youtube": "https://www.youtube.com/watch?v=kAwG9E1W_ME",
+   "guests": [
+    "Chamath Palihapitiya"
+   ],
+   "durationMin": 122,
+   "summary": "Peter Diamandis, Salim Ismail, Dave Blundin and Alexander Wissner-Gross host All-In co-host Chamath Palihapitiya in a crossover episode. They discuss Anthropic's Public Benefit Fund, Elon Musk's pledge of SpaceX shares to American kids via Trump accounts, Musk's views on post-money economics, AI control and the national debt, Chamath's power and data center bet and the compute shortage, Bill Gross's idealab.ai, an alleged spying case at OpenAI, and Chamath's views on Bitcoin, the S&P 500, chips and investing.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "pragmatic-engineer/2026-10-21-the-revised-rules-of-engineering-management-with-will-larson",
+   "show": "pragmatic-engineer",
+   "showName": "The Pragmatic Engineer",
+   "date": "2026-10-21",
+   "slug": "the-revised-rules-of-engineering-management-with-will-larson",
+   "title": "The revised rules of engineering management with Will Larson",
+   "url": "https://newsletter.pragmaticengineer.com/p/the-revised-rules-of-engineering",
+   "youtube": "https://www.youtube.com/watch?v=Prl858_AovM",
+   "guests": [
+    "Will Larson"
+   ],
+   "durationMin": 116,
+   "summary": "Gergely Orosz talks with Will Larson, CTO of Imprint and former CTO of Carta and Calm, about his career from Yahoo and Digg's troubled v4 rewrite through Uber and Stripe. They discuss how ZIRP shaped 2010s engineering management, why managers are expected to be technical again, career ladders, the CTO role as technologist plus bureaucrat, and Larson's advice that middle managers reskill. The episode closes on writing in the AI era.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-10-21-presented-by-stripe",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-10-21",
+   "slug": "presented-by-stripe",
+   "title": "Presented by Stripe",
+   "url": "https://stratechery.com/2026/presented-by-stripe/",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson announces that Stratechery is, from October 2026, presented by Stripe as an exclusive sponsor, completing the subscriptions-plus-advertising Unified Content Business Model he has long advocated. He discloses his longstanding informal conflicts with Stripe, updates his ethics policy, details where ads will run and promises total editorial independence. He says the revenue will fund new products, starting with Sharp Tech becoming an in-person video podcast.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

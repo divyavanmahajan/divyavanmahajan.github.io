@@ -1,0 +1,100 @@
+{
+ "date": "2026-10-15",
+ "month": "2026-10",
+ "weekday": "Thursday",
+ "generated": "2026-12-07",
+ "episodeCount": 5,
+ "counts": {
+  "aidb": 1,
+  "mckinsey": 1,
+  "moonshots-diamandis": 1,
+  "no-priors": 1,
+  "practical-ai": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-15-how-the-latest-ai-leap-is-disrupting-business-models",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-15",
+   "slug": "how-the-latest-ai-leap-is-disrupting-business-models",
+   "title": "How the Latest AI Leap Is Disrupting Business Models",
+   "url": "https://www.patreon.com/posts/172481099",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "The episode explores how models like Astra and Opus 5.5 enable decompiling and rebuilding software and games, and how Adobe, Epic, Xbox, Bumble's buyers, Bending Spoons and David's Bridal are responding. Headlines cover Anthropic's pre-IPO Q3 revenue, CoreWeave's distressed bonds, ASML supply constraints, Jensen Huang on AI safety, and Bank of America's Mythos patching effort.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-10-15-place-purpose-and-the-path-to-economic-mobility",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-10-15",
+   "slug": "place-purpose-and-the-path-to-economic-mobility",
+   "title": "Place, purpose, and the path to economic mobility",
+   "url": "https://www.mckinsey.com/institute-for-economic-mobility/our-insights/place-purpose-and-the-path-to-economic-mobility",
+   "youtube": "https://www.youtube.com/watch?v=sMa14nfkU_c",
+   "guests": [
+    "JP Julien",
+    "Diana Ellsworth"
+   ],
+   "durationMin": 22,
+   "summary": "McKinsey's Diana Ellsworth and JP Julien discuss a McKinsey Institute for Economic Mobility survey of 30,000 Americans, finding two-thirds share financial security as their top aspiration and cost of living as the biggest barrier. They cover life-stage differences, health, community connection, the role of place, and actions for employers, educators and policymakers.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-10-15-openai-bulk-solves-722-math-problems-anthropics-cruelty-policy-and-elo",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-10-15",
+   "slug": "openai-bulk-solves-722-math-problems-anthropics-cruelty-policy-and-elo",
+   "title": "OpenAI Bulk-Solves 722 Math Problems, Anthropic’s Cruelty Policy, and Elon’s Quadrillion-Dollar SpaceX | EP #302",
+   "url": "https://www.youtube.com/watch?v=A5YVqEpbgaU",
+   "youtube": "https://www.youtube.com/watch?v=A5YVqEpbgaU",
+   "guests": [],
+   "durationMin": 121,
+   "summary": "The Moonshot Mates (Peter Diamandis, Salim Ismail, Dave Blundin, Alexander Wissner-Gross) discuss Anthropic's ban on cruelty toward Claude and AI moral status, Meta's Muse Wonder model, and OpenAI's release of 722 math solutions, which they call math being 'cooked'. They also cover the $1.8B virtual cell initiative and longevity advances, Atomic Machines' matter compiler, brain-computer interfaces from Paradromics and Sabi, Elon Musk's claim that SpaceX could be worth more than the human economy, and listener questions on AI personhood, alignment and encryption.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "no-priors/2026-10-15-the-changing-physics-of-cybersecurity-and-drug-development-with-openai",
+   "show": "no-priors",
+   "showName": "No Priors",
+   "date": "2026-10-15",
+   "slug": "the-changing-physics-of-cybersecurity-and-drug-development-with-openai",
+   "title": "The Changing Physics of Cybersecurity and Drug Development with OpenAI President Greg Brockman",
+   "url": "https://www.youtube.com/watch?v=AwuTTOJGEi0",
+   "youtube": "https://www.youtube.com/watch?v=AwuTTOJGEi0",
+   "guests": [
+    "Greg Brockman"
+   ],
+   "durationMin": 39,
+   "summary": "Sarah Guo and Elad Gil interview OpenAI president Greg Brockman about OpenAI's math results (nearly 400 open problems resolved), AI for biology and drug discovery, and regulation. They discuss the proactive agent Dots, unifying consumer and enterprise assistants, 'no UI' and generative UI, and Brockman's view that cybersecurity is in a 'defender's window' where security spend should outstrip software spend.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "practical-ai/2026-10-15-is-education-failing-our-students-in-this-ai-driven-world",
+   "show": "practical-ai",
+   "showName": "Practical AI",
+   "date": "2026-10-15",
+   "slug": "is-education-failing-our-students-in-this-ai-driven-world",
+   "title": "Is Education Failing our Students in this AI-Driven World?",
+   "url": "https://share.transistor.fm/s/4f81adfa",
+   "youtube": "https://www.youtube.com/watch?v=9H1rwzV41fw",
+   "guests": [],
+   "durationMin": 44,
+   "summary": "In a Fully Connected episode, Daniel Whitenack and Chris Benson discuss how schools and universities are lagging in adapting to AI. They debate which foundational skills still matter, the value of struggle, teachers' lack of authority to innovate, personalized AI tutoring, studies on AI in learning, Purdue's AI competency requirement, and the role of the PhD.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

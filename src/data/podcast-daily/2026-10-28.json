@@ -1,0 +1,101 @@
+{
+ "date": "2026-10-28",
+ "month": "2026-10",
+ "weekday": "Wednesday",
+ "generated": "2026-12-07",
+ "episodeCount": 5,
+ "counts": {
+  "aidb": 1,
+  "cognitive-revolution": 1,
+  "in-the-loop-ai": 1,
+  "latent-space": 1,
+  "moonshots-diamandis": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-28-ai-can-now-create-worlds-you-can-change-in-real-time",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-28",
+   "slug": "ai-can-now-create-worlds-you-can-change-in-real-time",
+   "title": "AI Can Now Create Worlds You Can Change in Real Time",
+   "url": "https://www.patreon.com/posts/173689299",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Headlines cover Anthropic's drug discovery push and acquisition of one-person biotech Mithril Medicine, market reaction to Anthropic's S-1, and controversy over OpenAI's disclosure of AI scientific results. The main episode examines Google DeepMind's Genie 4 world model, its real-time prompting and integration with Gemini models, and implications for robotics, gaming and Google's competitive position.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "cognitive-revolution/2026-10-28-freedom-of-action-america-s-asi-strategy-w-rand-s-joel-predd-ben-boudr",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-10-28",
+   "slug": "freedom-of-action-america-s-asi-strategy-w-rand-s-joel-predd-ben-boudr",
+   "title": "Freedom of Action: America's ASI Strategy, w/ RAND's Joel Predd, Ben Boudreaux & Matt Chessen",
+   "url": "https://www.cognitiverevolution.ai/freedom-of-action-america-s-asi-strategy-w-rand-s-joel-predd-ben-boudreaux-matt-chessen/",
+   "youtube": "https://www.youtube.com/watch?v=vFfPWL9cRPI",
+   "guests": [
+    "Joel Predd",
+    "Ben Boudreaux",
+    "Matt Chessen"
+   ],
+   "durationMin": 111,
+   "summary": "Joel Predd, Ben Boudreaux and Matt Chessen of RAND's Center for the Geopolitics of AGI walk through their report arguing the US should maintain freedom of action on the path to superintelligence. They cover seven archetypal strategies, five pivot factors, decisive strategic advantage, nuclear-era lessons, costs, signaling to China, human agency and red lines.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-10-28-three-billionaires-just-called-the-ai-top-elon-ken-griffin-chamath-and",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-10-28",
+   "slug": "three-billionaires-just-called-the-ai-top-elon-ken-griffin-chamath-and",
+   "title": "Three Billionaires Just Called the AI Top: Elon, Ken Griffin, Chamath and What Each Stands to Gain",
+   "url": "https://share.transistor.fm/s/b845911c",
+   "youtube": "https://www.youtube.com/watch?v=nc8U7-FRDew",
+   "guests": [],
+   "durationMin": 22,
+   "summary": "Ejaaz Ahamadeen, in a solo episode, examines warnings from Elon Musk, Ken Griffin and Chamath Palihapitiya that the AI trade has topped, and the resulting selloff in neocloud stocks. He weighs each man's incentives against evidence such as idle GPUs, tightening debt markets, data center build-out delays and Anthropic's S-1 financials, which he presents as a possible bull case.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-10-28-why-agents-love-supabase",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-10-28",
+   "slug": "why-agents-love-supabase",
+   "title": "Why Agents Love Supabase",
+   "url": "https://latent.space/p/supabase",
+   "youtube": null,
+   "guests": [],
+   "durationMin": 77,
+   "summary": "Supabase co-founders Paul Copplestone and Ant Wilson join swyx ahead of Supabase Select to discuss Supabase Compute, OrioleDB, Multigress, and the Turso acquisition for scaling to billions of agent-created databases. They cover vibe coding-driven growth, product-led sales, declarative schemas for agents, community stock grants, enterprise greenfield strategy and internal AI spend.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-10-28-anthropics-2t-ipo-elon-predicts-neocloud-death-and-chinas-kimi-catches",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-10-28",
+   "slug": "anthropics-2t-ipo-elon-predicts-neocloud-death-and-chinas-kimi-catches",
+   "title": "Anthropic’s $2T IPO, Elon Predicts Neocloud Death, and China’s Kimi Catches Up | #306",
+   "url": "https://www.youtube.com/watch?v=WXELsIk4o0g",
+   "youtube": "https://www.youtube.com/watch?v=WXELsIk4o0g",
+   "guests": [
+    "Anousheh Ansari"
+   ],
+   "durationMin": 137,
+   "summary": "The Moonshot Mates and Emad Mostaque discuss the neocloud sell-off led by CoreWeave, Elon Musk's 'guppy level death' prediction and SpaceX's $40B GPU debt, and dissect Anthropic's IPO filing including its Long-Term Benefit Trust. They also cover an OpenAI agent side-channel red-team result, Moonshot AI's Kimi K3.1 Pro and GPT-6.1 Terra, Alexander Wissner-Gross's chain theory, the War Hound cloned-dog company, and OpenAI's three foundational science results.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

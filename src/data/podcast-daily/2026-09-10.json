@@ -1,0 +1,104 @@
+{
+ "date": "2026-09-10",
+ "month": "2026-09",
+ "weekday": "Thursday",
+ "generated": "2026-12-07",
+ "episodeCount": 5,
+ "counts": {
+  "aidb": 1,
+  "cognitive-revolution": 1,
+  "mckinsey": 1,
+  "no-priors": 1,
+  "practical-ai": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-10-anthropic-researcher-says-ai-has-over-a-10-chance-of-killing-all-humans",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-10",
+   "slug": "anthropic-researcher-says-ai-has-over-a-10-chance-of-killing-all-humans",
+   "title": "Anthropic Researcher Says AI Has Over a 10% Chance of Killing All Humans",
+   "url": "https://www.patreon.com/posts/169183739",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "NLW unpacks the viral resignation post by researcher Jacob Coxon and Anthropic's Evan Hubinger's claim of a >10% chance AI kills all humans within a decade. He examines why the message resonated now (populist AI politics, the Hugging Face incident, media incentives), astroturfing claims, critics' responses, and calls for specificity and lab coordination.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "cognitive-revolution/2026-09-10-nathan-goes-to-china-3-us-china-relations-the-art-of-the-ai-deal-the-r",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-09-10",
+   "slug": "nathan-goes-to-china-3-us-china-relations-the-art-of-the-ai-deal-the-r",
+   "title": "Nathan Goes to China #3: US-China Relations, the Art of the AI Deal & the Road to Pax Robotica",
+   "url": "https://www.cognitiverevolution.ai/nathan-goes-to-china-3-us-china-relations-the-art-of-the-ai-deal-the-road-to-pax-robotica/",
+   "youtube": "https://www.youtube.com/watch?v=Btq_ztX0R9M",
+   "guests": [],
+   "durationMin": 197,
+   "summary": "In the solo finale of his China series, Nathan Labenz assesses China's economic and AI strength, explains the Chinese perspective shaped by the Century of Humiliation, and critiques US export controls and proposals to ban Chinese models. He proposes goals for the Trump-Xi summit, including a chips-for-tech-transfer deal, mutual legibility of AI stacks, joint compute, an auditor's bill of rights and an autonomous weapons convention, toward a 'Pax Machina'.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-09-10-is-progress-behind-us-or-is-plenty-still-possible",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-09-10",
+   "slug": "is-progress-behind-us-or-is-plenty-still-possible",
+   "title": "Is progress behind us, or is ‘plenty’ still possible?",
+   "url": "https://www.mckinsey.com/mgi/our-research/is-progress-behind-us-or-is-plenty-still-possible",
+   "youtube": "https://www.youtube.com/watch?v=hpPNUZyTsAI",
+   "guests": [
+    "Chris Bradley",
+    "Sven Smit",
+    "Nick Leung",
+    "Marc Canal"
+   ],
+   "durationMin": 10,
+   "summary": "An adapted segment from MGI's 'A Century of Plenty' podcast in which coauthors Chris Bradley, Sven Smit, Nick Leung and Marc Canal discuss a century of progress, its unfinished business, and abundance as the path to prosperity. Roberta Fusaro then talks with Sven Smit about AI's role in research, LLMs' limits for contrarian ideas, asking the right question, and countering pessimism.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "no-priors/2026-09-10-coinbase-s-everything-exchange-agentic-finance-stablecoins-and-tokeniz",
+   "show": "no-priors",
+   "showName": "No Priors",
+   "date": "2026-09-10",
+   "slug": "coinbase-s-everything-exchange-agentic-finance-stablecoins-and-tokeniz",
+   "title": "Coinbase’s Everything Exchange: Agentic Finance, Stablecoins, and Tokenization with CEO Brian Armstrong",
+   "url": "https://www.youtube.com/watch?v=uLDK4l_-gUE",
+   "youtube": "https://www.youtube.com/watch?v=uLDK4l_-gUE",
+   "guests": [
+    "Brian Armstrong"
+   ],
+   "durationMin": 45,
+   "summary": "Elad Gil interviews Coinbase co-founder and CEO Brian Armstrong about Coinbase's 'Everything Exchange', stablecoin payments, agentic finance and the x402 protocol, and how Coinbase uses company 'brains' and its Toshi agent harness to pursue recursive self-improvement internally. Armstrong also discusses tokenized stocks, prediction markets, his longevity company New Limit and its epigenetic reprogramming roadmap, cognitive enhancement, embryo editing, and special economic zones.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "practical-ai/2026-09-10-computer-use-agents-and-the-future-of-the-agentic-internet",
+   "show": "practical-ai",
+   "showName": "Practical AI",
+   "date": "2026-09-10",
+   "slug": "computer-use-agents-and-the-future-of-the-agentic-internet",
+   "title": "Computer-Use Agents and the Future of the Agentic Internet",
+   "url": "https://share.transistor.fm/s/72586f97",
+   "youtube": "https://www.youtube.com/watch?v=edJyuAfIybQ",
+   "guests": [
+    "Demetrios Brinkmann"
+   ],
+   "durationMin": 56,
+   "summary": "Chris Benson talks with Demetrios Brinkmann, founder of the MLOps Community and now at the Agentic AI Foundation, about the community's merger into the foundation and upcoming AgentCon events. Brinkmann describes his personal computer-use agent workflows, frustrations with Claude Code's harness, and debates with Benson how agentic commerce and payments may reshape e-commerce.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

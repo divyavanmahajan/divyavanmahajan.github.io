@@ -1,0 +1,87 @@
+{
+ "date": "2026-09-29",
+ "month": "2026-09",
+ "weekday": "Tuesday",
+ "generated": "2026-12-07",
+ "episodeCount": 4,
+ "counts": {
+  "aidb": 1,
+  "cognitive-revolution": 1,
+  "latent-space": 1,
+  "moonshots-diamandis": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-29-how-to-build-team-agents",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-29",
+   "slug": "how-to-build-team-agents",
+   "title": "How to Build Team Agents",
+   "url": "https://www.patreon.com/posts/170926809",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "An Operator's Cut episode in which Nufar Gaspar explains team agents: shared agents with common knowledge, memory and configuration. She covers a private-to-shared spectrum, four team agent archetypes, signs not to build, and five design decisions (what it does, where it lives, what it knows, what it can touch, how to run it).",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "cognitive-revolution/2026-09-29-obsolete-or-irreplaceable-garrison-lovely-on-stopping-the-race-to-repl",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-09-29",
+   "slug": "obsolete-or-irreplaceable-garrison-lovely-on-stopping-the-race-to-repl",
+   "title": "Obsolete or Irreplaceable? Garrison Lovely on Stopping the Race to Replace Human Labor",
+   "url": "https://www.cognitiverevolution.ai/obsolete-or-irreplaceable-garrison-lovely-on-stopping-the-race-to-replace-human-labor/",
+   "youtube": "https://www.youtube.com/watch?v=PiBNrW7Q_Ws",
+   "guests": [
+    "Garrison Lovely"
+   ],
+   "durationMin": 135,
+   "summary": "Nathan Labenz interviews journalist Garrison Lovely about his book Obsolete, which argues the AI industry is racing to build labor-replacing machines and should be stopped. They discuss why the left dismissed AI, a 'Third New Deal' and 'Cures for All', AI researcher unionizing and whistleblowing, the limits of technical alignment, freezing the frontier, US–China dynamics, and the organization Irreplaceable.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-09-29-claude-code-s-next-era-thariq-shihipar-anthropic",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-09-29",
+   "slug": "claude-code-s-next-era-thariq-shihipar-anthropic",
+   "title": "Claude Code’s Next Era — Thariq Shihipar, Anthropic",
+   "url": "https://www.latent.space/p/thariq",
+   "youtube": null,
+   "guests": [
+    "Thariq Shihipar"
+   ],
+   "durationMin": 92,
+   "summary": "Thariq Shihipar of Anthropic discusses how to use Claude Code well (prompting, surfacing unknowns, effort settings), new harness features such as artifacts, Claude Mods, Projects and Claude Tag, and the security incidents behind Anthropic's 'pacing the frontier' proposal, including probes and fallbacks.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-09-29-cathie-wood-on-tesla-spacex-merger-1m-bitcoin-more-ais-than-humans-ep",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-09-29",
+   "slug": "cathie-wood-on-tesla-spacex-merger-1m-bitcoin-more-ais-than-humans-ep",
+   "title": "Cathie Wood on Tesla-SpaceX Merger, $1M Bitcoin, More AIs Than Humans | EP #296 | Moonshots Live",
+   "url": "https://www.youtube.com/watch?v=orUDz9N9Q48",
+   "youtube": "https://www.youtube.com/watch?v=orUDz9N9Q48",
+   "guests": [
+    "Emad Mostaque",
+    "Cathie Wood",
+    "Nikhil Chandhok"
+   ],
+   "durationMin": 61,
+   "summary": "Recorded on stage at Moonshots Live 2026, Peter Diamandis and Emad Mostaque talk with ARK Invest's Cathie Wood and Circle's Nikhil Chandhok. They cover a possible Tesla-SpaceX merger, AI agents outnumbering humans online and needing identity and payment rails, USDC, the Genius Act and Circle's Arc blockchain, tokenization, humanoid robot timelines, robotaxi safety, public fear of AI, AI in healthcare, and ARK's $1 million Bitcoin forecast.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

@@ -3,7 +3,7 @@
  "start": "2026-06-01",
  "end": "2026-06-30",
  "inProgress": false,
- "generated": "2026-12-04",
+ "generated": "2026-12-07",
  "episodeCount": 89,
  "counts": {
   "aidb": 30,
@@ -1114,8 +1114,8 @@
     "Mark Zuckerberg"
    ],
    "durationMin": 56,
-   "summary": "Biohub's founders argue that pairing frontier AI with frontier wet-lab biology, and releasing the resulting models as open source, will speed up the whole field's work on curing disease.",
-   "summarySource": "blog",
+   "summary": "Sarah Guo and Elad Gil talk with Biohub co-founders Mark Zuckerberg and Priscilla Chan and Head of Science Alex Rives about Biohub's virtual biology initiative, which pairs frontier AI with wet-lab work. They cover the newly released open-source ESMFold2, why Biohub is a nonprofit, hierarchical modeling from proteins to cells, and personalized medicine.",
+   "summarySource": "extraction",
    "partial": false
   },
   {

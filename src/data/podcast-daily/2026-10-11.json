@@ -1,0 +1,31 @@
+{
+ "date": "2026-10-11",
+ "month": "2026-10",
+ "weekday": "Sunday",
+ "generated": "2026-12-07",
+ "episodeCount": 1,
+ "counts": {
+  "aidb": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-11-the-5-debates-shaping-ai",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-11",
+   "slug": "the-5-debates-shaping-ai",
+   "title": "The 5 Debates Shaping AI",
+   "url": "https://www.patreon.com/posts/172045094",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "NLW revisits his 'five debates' format a year later. The debates: whether AI money math works against record capex, whether AI is a mass market or power-user market, whether sovereign AI or just cheap AI matters to businesses, self-regulation versus government regulation, and whether data centers can win over their neighbors.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

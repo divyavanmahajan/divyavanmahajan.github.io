@@ -1,0 +1,31 @@
+{
+ "date": "2026-09-07",
+ "month": "2026-09",
+ "weekday": "Monday",
+ "generated": "2026-12-07",
+ "episodeCount": 1,
+ "counts": {
+  "aidb": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-07-the-multiplayer-ai-sprint-build-your-teams-first-shared-agent",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-07",
+   "slug": "the-multiplayer-ai-sprint-build-your-teams-first-shared-agent",
+   "title": "The Multiplayer AI Sprint: Build Your Team’s First Shared Agent",
+   "url": "https://www.patreon.com/posts/168851559",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "NLW argues agents will shift from single-player individual tools to multiplayer team AI with shared context and sessions, citing Every, Anthropic's Claude Tag, OpenClaw 2.0 and a Y Combinator request for startups. He launches the free four-week Multiplayer AI Sprint for Teams to help teams build their first shared agent.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

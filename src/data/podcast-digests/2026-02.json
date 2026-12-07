@@ -3,7 +3,7 @@
  "start": "2026-02-01",
  "end": "2026-02-28",
  "inProgress": false,
- "generated": "2026-12-04",
+ "generated": "2026-12-07",
  "episodeCount": 81,
  "counts": {
   "aidb": 25,
@@ -927,8 +927,8 @@
    "youtube": null,
    "guests": [],
    "durationMin": 81,
-   "summary": "This podcast features Gabriele Corso and Jeremy Wohlwend, co-founders of Boltz and authors of the Boltz Manifesto, discussing the rapid evolution of structural biology models from AlphaFold to their own open-source suite, Boltz-1 and Boltz-2. The centr...",
-   "summarySource": "show-notes",
+   "summary": "Boltz co-founders Gabriele Corso and Jeremy Wohlwend trace the path from AlphaFold 2 and 3 to their open-source Boltz-1, Boltz-2 and BoltzGen models. They also discuss wet-lab validation, community, and the new Boltz Lab platform with design agents, GPU infrastructure and a collaborative interface.",
+   "summarySource": "extraction",
    "partial": false
   },
   {

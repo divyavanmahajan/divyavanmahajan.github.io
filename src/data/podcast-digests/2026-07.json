@@ -3,7 +3,7 @@
  "start": "2026-07-01",
  "end": "2026-07-31",
  "inProgress": false,
- "generated": "2026-12-04",
+ "generated": "2026-12-07",
  "episodeCount": 79,
  "counts": {
   "aidb": 27,
@@ -672,8 +672,8 @@
     "Ci Chu"
    ],
    "durationMin": 90,
-   "summary": "Bet on information If test loss flatlines after 1.5B parameters while training loss continues to drop as you scale, that tells you that your model is limited by the amount of information in your data. Training on a single, smallish data set exposed an ...",
-   "summarySource": "show-notes",
+   "summary": "Xaira Therapeutics' Bo Wang and Chu (Ci Chu) discuss X-Cell, a virtual cell model trained on large genome-wide Perturb-seq data. They cover why causal rather than observational data is needed, the diffusion-language-model architecture with diverse biological priors, generalization to unseen cell contexts, and open science and academia versus industry.",
+   "summarySource": "extraction",
    "partial": false
   },
   {
@@ -831,8 +831,8 @@
     "Rafa Gómez-Bombarelli"
    ],
    "durationMin": 101,
-   "summary": "Imagine a dark warehouse. Racks and racks of devices with wires, tubes, and electronics sticking out. The next AI data center? No. This is Lila Sciences ‘ dream for the future of science. A dark warehouse full of AI-guided robotics and lab equipment, c...",
-   "summarySource": "show-notes",
+   "summary": "Lila Sciences' CTO Andy Beam and co-founder Rafa Gómez-Bombarelli explain their bet on the bitter lesson: using automated 'AI science factories' as scaled verifiers to generate experimentally verified reasoning tokens for a general scientific reasoning model. They cover lab architecture, safety, in vivo CAR T and electrocatalyst examples, the virtual-startup business model, Flagship lineage, and the challenges of scaling materials and bio.",
+   "summarySource": "extraction",
    "partial": false
   },
   {
@@ -1405,8 +1405,8 @@
     "Sergey Edunov"
    ],
    "durationMin": 109,
-   "summary": "This episode has a fun personal twist: There’s a counterfactual world where I was employee #1 at Genesis Molecular AI, the company behind today’s episode. A certain introduction happened a few weeks too late and I had already happily signed at Atomwise...",
-   "summarySource": "show-notes",
+   "summary": "An AI-for-science episode with Genesis Molecular AI's CEO Evan Feinberg and CTO Sergey Edunov. They cover the Pearl co-folding model, diffusion for 3D protein-ligand structure prediction, why sub-angstrom accuracy matters, synthetic physics data, inference-time scaling, the Insitro partnership, and the agentic platform for drug discovery.",
+   "summarySource": "extraction",
    "partial": false
   },
   {

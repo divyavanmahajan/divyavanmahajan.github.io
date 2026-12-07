@@ -2,11 +2,12 @@
  "date": "2026-11-10",
  "month": "2026-11",
  "weekday": "Tuesday",
- "generated": "2026-11-28",
- "episodeCount": 4,
+ "generated": "2026-12-07",
+ "episodeCount": 5,
  "counts": {
   "aidb": 1,
   "cognitive-revolution": 1,
+  "in-the-loop-ai": 1,
   "latent-space": 1,
   "lex-fridman": 1
  },
@@ -73,6 +74,21 @@
    ],
    "durationMin": 116,
    "summary": "Nathan Labenz interviews Goodfire's Curt Tigges about the paper 'Neurons as an Interpretable Basis', which argues individual MLP neurons in LLMs are far more interpretable than assumed. They cover the Qwen 3.6-35B-A3B architecture and SwiGLU gating, activation sparsity experiments, the agentic Neuron Scientist, expert specialization, factual recall, and the path toward ambitious reverse engineering.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-10-did-jensen-huang-know-nvidia-s-ceo-and-an-alleged-chinese-spy",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-10",
+   "slug": "did-jensen-huang-know-nvidia-s-ceo-and-an-alleged-chinese-spy",
+   "title": "Did Jensen Huang Know? Nvidia's CEO and an Alleged Chinese Spy",
+   "url": "https://share.transistor.fm/s/51f9c65e",
+   "youtube": "https://www.youtube.com/watch?v=T3MCw1WWV6I",
+   "guests": [],
+   "durationMin": 20,
+   "summary": "In a solo episode, Ejaaz Ahamadeen walks through reports that Nvidia CEO Jensen Huang had an affair with Alice Huang, a Megaspeed executive alleged to be a Chinese spy. He covers Jensen's email to staff, the Nvidia board investigation, the web of Southeast Asian neoclouds buying Nvidia chips and the Commerce Department's inaction. He also discusses Jensen's case for selling older chips to China and the four fronts of the US-China AI race: chips, power, people and models.",
    "summarySource": "extraction",
    "partial": false
   },

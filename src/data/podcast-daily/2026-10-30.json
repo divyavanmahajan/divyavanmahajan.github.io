@@ -2,11 +2,12 @@
  "date": "2026-10-30",
  "month": "2026-10",
  "weekday": "Friday",
- "generated": "2026-11-28",
- "episodeCount": 2,
+ "generated": "2026-12-07",
+ "episodeCount": 3,
  "counts": {
   "aidb": 1,
-  "dwarkesh": 1
+  "dwarkesh": 1,
+  "in-the-loop-ai": 1
  },
  "headline": "NLW's account of Spawn, a 10-person gaming startup whose persistent agent fleet spent $3.1 million on tokens in a month, led the day. Dwarkesh Patel's interview with biographer Robert Caro on how Robert Moses and Lyndon Johnson used power offered a different view of what it takes to build.",
  "themes": [
@@ -64,6 +65,21 @@
    ],
    "durationMin": 61,
    "summary": "Dwarkesh Patel interviews biographer Robert Caro about Robert Moses and Lyndon Johnson, how power is acquired, used and lost, and whether America needs a Moses-type builder today. Caro also discusses his interviewing and writing methods, material cut from his books, his archive, and the loneliness of the Texas Hill Country and of his own work.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-10-30-google-has-the-1-ai-model-but-the-stock-just-fell-12",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-10-30",
+   "slug": "google-has-the-1-ai-model-but-the-stock-just-fell-12",
+   "title": "Google Has the #1 AI Model but the Stock Just Fell 12%",
+   "url": "https://share.transistor.fm/s/01b7bba0",
+   "youtube": "https://www.youtube.com/watch?v=CDsgnefZXlw",
+   "guests": [],
+   "durationMin": 21,
+   "summary": "Ejaaz Ahamadeen's solo roundup covers Google's new Gemini Carbon model topping benchmarks while Alphabet stock fell 12% on slowing search growth, an ad auction change, talent departures and a SpaceX paper loss. He also discusses Google's Genie 4 world model, Microsoft's potential 60,000-person buyouts, SK Hynix's sold-out memory and China's tech stock slump amid AI bubble worries.",
    "summarySource": "extraction",
    "partial": false
   }

@@ -3,7 +3,7 @@
  "start": "2026-08-01",
  "end": "2026-08-31",
  "inProgress": false,
- "generated": "2026-12-04",
+ "generated": "2026-12-07",
  "episodeCount": 87,
  "counts": {
   "aidb": 26,
@@ -1138,8 +1138,8 @@
     "Neil Patil"
    ],
    "durationMin": 95,
-   "summary": "This January, four big AI × Pharma tools deals were announced at the huge JPM Pharma conference that takes over San Francisco every year. OpenAI-backed Chai Discovery (now worth $4B) was somehow at the heart despite being all of 2 years old. The Scienc...",
-   "summarySource": "show-notes",
+   "summary": "An AI-for-science episode with Chai Discovery's Matthew McPartlon and Neil Patil on the Chai-1 and Chai-2 models, de novo antibody design, and the design-suite product. They also cover pharma partnerships, compute and infrastructure challenges, validation bottlenecks, and why they pursue a neutral platform model.",
+   "summarySource": "extraction",
    "partial": false
   },
   {

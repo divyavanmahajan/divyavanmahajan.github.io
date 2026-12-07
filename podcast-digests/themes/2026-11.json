@@ -1,157 +1,166 @@
 {
   "period": "2026-11",
-  "episodeCount": 72,
-  "headline": "November was dominated by Jensen Huang's ouster from Nvidia over an alleged Chinese spy affair and by Anthropic's record IPO, which pulled chip export controls and AI valuations into Washington politics. Underneath, enterprise AI spend and coding-agent use kept climbing while warnings about recursive self-improvement grew louder.",
+  "episodeCount": 109,
+  "headline": "November was dominated by Jensen Huang's ouster from Nvidia and return 11 days later, and by Anthropic's record IPO amid a sharp AI stock selloff, which pulled chips, data centers and AI valuations into Washington politics. Underneath, enterprise AI spend and coding-agent use kept climbing while warnings about recursive self-improvement grew louder.",
   "themes": [
     {
       "title": "Nvidia's leadership crisis and chip politics",
-      "body": "Jensen Huang admitted an affair with Megaspeed executive Alice Huang, whom US intelligence suspects of being a Chinese spy, and was ousted as Nvidia CEO, with Colette Kress as interim CEO. NLW tracks the fallout: the Lutnick export-control reporting, bipartisan chip export bills in the lame duck session, a Commerce rule on remote chip access, Chinese reaction to new US export rules and the Nvidia board ruling out Huang's return. Former Biden advisors Ben Buchanan and Tantum Collins defend building a compute lead over China and spending it on safety.",
+      "body": "Jensen Huang admitted an affair with Megaspeed executive Alice Huang, suspected by US intelligence of being a Chinese spy, and was ousted as Nvidia CEO, with Colette Kress as interim CEO. NLW tracked bipartisan chip export bills and doubts about the spy narrative, while Ejaaz Ahamadeen argued Huang was irreplaceable. Eleven days later the board reinstated him after White House input. Ben Thompson first read the saga as tech losing its independence from government, then as proof that exceptional individuals matter more as workforces shrink.",
       "eps": [
         "aidb/2026-11-09",
         "aidb/2026-11-12",
         "aidb/2026-11-13",
-        "aidb/2026-11-16",
-        "aidb/2026-11-17",
-        "aidb/2026-11-18",
-        "aidb/2026-11-11",
-        "cognitive-revolution/2026-11-21",
-        "aidb/2026-11-20",
         "aidb/2026-11-23",
-        "moonshots-diamandis/2026-11-11-can-jensen-huang-remain-ceo",
-        "moonshots-diamandis/2026-11-14-jensens-departure",
-        "moonshots-diamandis/2026-11-24-jensen-huang-is-back",
+        "in-the-loop-ai/2026-11-10",
+        "in-the-loop-ai/2026-11-16",
+        "in-the-loop-ai/2026-11-24",
+        "moonshots-diamandis/2026-11-14-jensens-departure-nvidia",
         "stratechery/2026-11-16",
         "stratechery/2026-11-24"
       ]
     },
     {
       "title": "Anthropic goes public",
-      "body": "Anthropic proceeded with its IPO at falling valuations after the worst AI stock drawdown since 2020. NLW says Wall Street has no idea what it is worth, pointing to compute commitments including a troubled Lambda deal and a productivity suite aimed at Microsoft. On IPO day he ranked the ten biggest days in AI history, then covered the record $107 billion offering's aftermath. The AI:AM hosts discussed the amended S-1, and NLW highlights its language on approaching a recursive self-improvement danger threshold.",
+      "body": "Anthropic's amended S-1 showed about $17 billion in Q3 revenue, an operating loss and $895 billion in compute commitments, which Ejaaz Ahamadeen still reads as bullish. NLW said Wall Street had no idea what Anthropic was worth, marked IPO day by ranking the ten biggest days in AI history, then covered the record $107 billion offering. His history episode traces Anthropic's rise through coding models to $81 billion a year. The Moonshot Mates discussed the post-IPO slide, and the stock stayed volatile into month end.",
       "eps": [
+        "in-the-loop-ai/2026-11-03",
         "aidb/2026-11-11",
-        "aidb/2026-11-09",
-        "aidb/2026-11-06",
+        "in-the-loop-ai/2026-11-11",
         "aidb/2026-11-19",
-        "aidb/2026-11-16",
-        "aidb/2026-11-03",
-        "cognitive-revolution/2026-11-07",
-        "aidb/2026-11-20",
+        "in-the-loop-ai/2026-11-19",
+        "moonshots-diamandis/2026-11-19-anthropics-1-4t-ipo-the-",
         "aidb/2026-11-22",
-        "moonshots-diamandis/2026-11-19-anthropics-1-4t-ipo",
-        "moonshots-diamandis/2026-11-22-ai-market-shocks"
+        "moonshots-diamandis/2026-11-22-ai-market-shocks-anthrop",
+        "aidb/2026-11-26",
+        "aidb/2026-11-30"
       ]
     },
     {
-      "title": "Recursive self-improvement warnings",
-      "body": "METR's first independent safety report on Anthropic showed accelerating AI R&D, and an MIT paper showed GPT-6 Astra directly editing a smaller model's weights. Paul Christiano tells Dwarkesh there is a substantial chance of superintelligence within a year and that labs should pause algorithmic progress until security can stop weight theft. Bob McGrew counters that GPUs and wet labs make hard takeoff unlikely. Nathan Labenz's Bletchley Park keynote and Sentinel Bio's Joshua Monrad both argue for a pause, and Democratic calls for one are growing.",
+      "title": "AI stock selloff and the bubble debate",
+      "body": "AI stocks fell hard all month: $1 trillion, then $2 trillion, then a six-week $6 trillion S&P 500 drawdown in Ejaaz Ahamadeen's tally. He blamed valuations, ROI doubts, neocloud financing and the midterms, yet argued the market was wrong, citing rising GPU rental prices and falling token prices. He also covered Elon Musk rationing GrokBot because serving costs outran revenue, OpenAI's smaller funding round and Leopold Aschenbrenner's fund losing $35 billion on leverage. The Moonshot Mates noted $3 trillion of Big Tech commitments amid tightening credit.",
+      "eps": [
+        "in-the-loop-ai/2026-11-02",
+        "in-the-loop-ai/2026-11-04",
+        "moonshots-diamandis/2026-11-04-big-techs-3t-ai-bet-clau",
+        "in-the-loop-ai/2026-11-06",
+        "in-the-loop-ai/2026-11-09",
+        "in-the-loop-ai/2026-11-23",
+        "in-the-loop-ai/2026-11-27",
+        "in-the-loop-ai/2026-11-30"
+      ]
+    },
+    {
+      "title": "Takeoff warnings and AI risk",
+      "body": "METR's report on accelerated AI R&D at Anthropic and an AI 2027 forecast update, which Ejaaz Ahamadeen says pulls milestones about five months earlier, sharpened the takeoff debate. Paul Christiano told Dwarkesh superintelligence could arrive within a year and labs should pause algorithmic progress; Daniel Kokotajlo and Ege Erdil debated pausing and US-China coordination. Bob McGrew counters that GPUs and wet labs limit hard takeoff. Nathan Labenz and Sentinel Bio's Joshua Monrad argue for a pause, and Ahamadeen asked whether AI was behind a week of infrastructure outages.",
       "eps": [
         "aidb/2026-11-03",
-        "cognitive-revolution/2026-11-07",
-        "aidb/2026-11-06",
-        "dwarkesh/2026-11-16",
-        "no-priors/2026-11-19",
-        "cognitive-revolution/2026-11-14",
         "cognitive-revolution/2026-11-05",
-        "aidb/2026-11-05",
-        "moonshots-diamandis/2026-11-04-big-techs-3t-ai-bet"
-      ]
-    },
-    {
-      "title": "Enterprise spend and AI-native operating models",
-      "body": "Menlo Ventures reports enterprise AI spend up nearly 5x per company, driven by agents, and Ramp, Databricks and Arcana Research data show token usage outpacing spend, more model switching and an Anthropic lead in enterprise. NLW distills seven habits of AI-native firms. Simon Willison tells Turing Post's Ksenia Se that coding agents have hit an inflection point yet made his work harder. Mihail Eric's Stanford course teaches agent-ready codebases. Scotiabank's Gautham Pallapa rethinks the SDLC in a risk-averse bank and Noblis CIO Mark Lay names four AI decisions.",
-      "eps": [
-        "aidb/2026-11-06",
-        "aidb/2026-11-17",
-        "aidb/2026-11-15",
-        "latent-space/2026-11-08",
-        "practical-ai/2026-11-19",
-        "practical-ai/2026-11-05",
+        "cognitive-revolution/2026-11-07",
+        "in-the-loop-ai/2026-11-13",
         "cognitive-revolution/2026-11-14",
-        "turing-post/2026-11-19",
-        "pragmatic-engineer/2026-11-18",
-        "pragmatic-engineer/2026-11-16",
-        "moonshots-diamandis/2026-11-16-how-figure-ai",
-        "moonshots-diamandis/2026-11-26-thanksgiving-special"
-      ]
-    },
-    {
-      "title": "Model releases and the jagged frontier",
-      "body": "Anthropic's Fable 5.2 and Mythos 5.2 set benchmark records, but NLW finds them jagged; many users still prefer Opus 5.5, which he calls a step change for agentic video. OpenAI's GPT-6.2 Astra and Sol drew harsh reactions over coding regressions. Google released Gemini 4 Carbon, then Gemini 4 Neon, which NLW recommends for its different perspective. Simon Willison discusses how he evaluates models, Black Forest Labs presents FLUX 3 as one multimodal model, Handshake AI explains how labs buy expert data and Benji runs the open-weight Inkling 2 Mini locally.",
-      "eps": [
-        "aidb/2026-11-10",
-        "aidb/2026-11-18",
-        "aidb/2026-11-11",
-        "aidb/2026-11-08",
-        "latent-space/2026-11-16",
-        "latent-space/2026-11-09",
-        "aidb/2026-11-20",
-        "turing-post/2026-11-19",
-        "benji-ai-playground/2026-11-25-inkling-2-mini-loop-tran"
-      ]
-    },
-    {
-      "title": "Open media models on local hardware",
-      "body": "Benji tests open-weights media models locally in ComfyUI. He stress tests the MiniMax H3 Image release on text rendering, mirror physics and multi-reference editing, builds bounding-box layout nodes for it, and tries Pika's H3 Flex, the ReDiverse LoRA and the fast pi-H3 drafter for MiniMax H3 video. Tencent's Hy-Nomas world model extends scenes to 40 seconds and MBZUAI's PAN 2 models physics, though he sees it suiting robotics more than creators, while RelayVSR and Kandinsky SR 2.0 handle upscaling. Black Forest Labs presents FLUX 3 as one multimodal model.",
-      "eps": [
-        "benji-ai-playground/2026-11-11-minimax-h3-image-release",
-        "benji-ai-playground/2026-11-16-minimax-h3-image-boundin",
-        "benji-ai-playground/2026-11-02-minimax-h3-pika-h3-flex-",
-        "benji-ai-playground/2026-11-23-minimax-h3-rediverse-bri",
-        "benji-ai-playground/2026-11-27-minimax-h3-pi-h3-in-comf",
-        "benji-ai-playground/2026-11-04-hy-nomas-video-world-mod",
-        "benji-ai-playground/2026-11-19-pan2-a-local-world-video",
-        "benji-ai-playground/2026-11-07-relayvsr-in-comfyui-a-fa",
-        "benji-ai-playground/2026-11-29-minimax-h3-super-resolut",
-        "latent-space/2026-11-16"
-      ]
-    },
-    {
-      "title": "Designing products for agents",
-      "body": "Linear COO Cristina Cordova describes repositioning around agents after Karri Saarinen's 'issue tracking is dead' post, with an MCP server, an agent platform and usage-based pricing for AI features. Resend's Zeno Rocha serves agents through an 80-tool MCP server, a CLI and machine-readable pages. Cisco's Vijoy Pandey presents the open-source Scope observability platform and the Accord and Concord protocols for aligning enterprise agents. Simon Willison warns builders about the lethal trifecta and prompt injection, and Legora's Jacob Lauritzen runs evals without seeing confidential client data.",
-      "eps": [
-        "latent-space/2026-11-19",
-        "latent-space/2026-11-10",
-        "cognitive-revolution/2026-11-11",
-        "turing-post/2026-11-19",
-        "latent-space/2026-11-02",
-        "aidb/2026-11-05",
-        "mckinsey/2026-11-13-always-orbiting-how-cons",
-        "mckinsey/2026-11-05-beauty-redefined",
-        "stratechery/2026-11-30"
-      ]
-    },
-    {
-      "title": "AI for science and drug discovery",
-      "body": "Isomorphic Labs, which also raised new funding, is moving drug discovery onto computers; president Max Jaderberg cites AlphaFold as proof of concept and aims to replace animal toxicity testing. Helmholtz Munich's Fabian Theis treats virtual cells as perturbation-prediction world models and stresses baselines and metrics. Robinhood's Vlad Tenev argues math discovery from his startup Harmonic's Aristotle model should be decentralized rather than owned by labs, and Arda's Bob McGrew applies general robotics models to manufacturing with Anduril. Handshake AI's experts walk through the Vials life sciences benchmark.",
-      "eps": [
-        "no-priors/2026-11-12",
-        "latent-space/2026-11-06",
-        "no-priors/2026-11-05",
+        "dwarkesh/2026-11-16",
+        "in-the-loop-ai/2026-11-17-was-ai-behind-the-critic",
         "no-priors/2026-11-19",
-        "latent-space/2026-11-09",
-        "aidb/2026-11-05",
-        "aidb/2026-11-24"
+        "cognitive-revolution/2026-11-26",
+        "dwarkesh/2026-11-27"
       ]
     },
     {
       "title": "Midterms and data center politics",
-      "body": "NLW reads the 2026 midterm blue wave as having made data centers a campaign issue in California, Ohio, Texas, Georgia and Michigan, and predicts incremental federal AI rules and more state-level hurdles. He argues a post-midterm data center slowdown gives hyperscalers cover to trim CapEx, while Apple cut internal AI budgets. Buchanan and Collins see AI becoming an electoral issue, BallotBench's Brian Zhou joined AI:AM to discuss election-forecasting agents, and congressional hearings on chips are coming.",
+      "body": "Democrats swept the 2026 midterms and anti-data-center measures won widely. Ben Thompson argues the binding constraint on AI is now political permission to build data centers. NLW predicts incremental federal rules and more state hurdles, and says a slowdown gives hyperscalers cover to trim CapEx; Ejaaz Ahamadeen calls the water concern a myth and says less overbuild could reward efficiency. Buchanan and Collins defend spending a compute lead over China on safety, and NLW later asked whether AI is too big to fail as Adam Schiff prepares no-bailout legislation.",
       "eps": [
         "aidb/2026-11-04",
+        "stratechery/2026-11-04",
         "aidb/2026-11-05",
+        "in-the-loop-ai/2026-11-05",
+        "moonshots-diamandis/2026-11-07-the-great-collision-betw",
         "cognitive-revolution/2026-11-21",
-        "cognitive-revolution/2026-11-07",
-        "aidb/2026-11-13",
-        "moonshots-diamandis/2026-11-07-the-great-collision",
-        "stratechery/2026-11-04"
+        "aidb/2026-11-22",
+        "aidb/2026-11-27"
+      ]
+    },
+    {
+      "title": "Enterprise spend and AI-native engineering",
+      "body": "Menlo Ventures reports enterprise AI spend up nearly 5x per company, driven by agents, and Ramp, Databricks and Arcana Research data show token usage outpacing spend and more model switching. NLW distills seven habits of AI-native firms. Satya Nadella tells Gergely Orosz verification is the hard part once code is cheap, CodeRabbit's Harjot Gill says human code review is dead, and Anthropic's Katelyn Lesse describes agents reshaping on-call and interviews. Lovable reports $600M ARR, and Scotiabank's Gautham Pallapa rethinks the SDLC in a risk-averse bank.",
+      "eps": [
+        "aidb/2026-11-06",
+        "latent-space/2026-11-08",
+        "aidb/2026-11-15",
+        "pragmatic-engineer/2026-11-16",
+        "aidb/2026-11-17",
+        "pragmatic-engineer/2026-11-18",
+        "practical-ai/2026-11-19",
+        "turing-post/2026-11-19",
+        "pragmatic-engineer/2026-11-25",
+        "cognitive-revolution/2026-11-28"
+      ]
+    },
+    {
+      "title": "Model releases and the jagged frontier",
+      "body": "Anthropic's Fable 5.2 and Mythos 5.2 set benchmark records, but NLW finds them jagged and notes many users still prefer Opus 5.5, which he calls a step change for agentic video. OpenAI's GPT-6.2 Astra drew harsh reactions over coding regressions; Ejaaz Ahamadeen calls it rushed and says Google took the number two spot with four Gemini 4 models. Thinking Machines' open-weight Inkling 2, which Benji ran locally, revived looped transformers. Handshake AI and G2i explain how labs buy expert data and RL environments.",
+      "eps": [
+        "aidb/2026-11-08",
+        "latent-space/2026-11-09",
+        "aidb/2026-11-10",
+        "aidb/2026-11-18",
+        "aidb/2026-11-20",
+        "in-the-loop-ai/2026-11-20",
+        "benji-ai-playground/2026-11-25-inkling-2-mini-loop-tran",
+        "in-the-loop-ai/2026-11-26",
+        "latent-space/2026-11-27"
+      ]
+    },
+    {
+      "title": "Designing products for agents",
+      "body": "Linear COO Cristina Cordova describes repositioning around agents with MCP and usage-based pricing, and Resend's Zeno Rocha serves agents through an 80-tool MCP server and machine-readable pages. Cisco's Vijoy Pandey presents Scope observability and the Accord and Concord protocols, Clay's Jeff Barg rebuilt its agent on a CLI and sandbox, and Legora runs evals without seeing client data. McKinsey partners discuss generative engine optimization, Ben Thompson places agentic commerce value in cart construction, and NLW surveys personal software people build themselves.",
+      "eps": [
+        "latent-space/2026-11-02",
+        "mckinsey/2026-11-05-beauty-redefined",
+        "latent-space/2026-11-10",
+        "cognitive-revolution/2026-11-11",
+        "mckinsey/2026-11-13-always-orbiting-how-cons",
+        "latent-space/2026-11-19",
+        "latent-space/2026-11-25",
+        "latent-space/2026-11-26",
+        "aidb/2026-11-29",
+        "stratechery/2026-11-30"
+      ]
+    },
+    {
+      "title": "AI for science and discovery",
+      "body": "An Anthropic mathematician's Claude-assisted proof of the Riemann hypothesis, which Ejaaz Ahamadeen describes as 17 million lines of Lean no human understands, headlined a month of AI-for-science claims. Isomorphic Labs' Max Jaderberg cites AlphaFold as proof that drug discovery can move onto computers. Helmholtz Munich's Fabian Theis treats virtual cells as world models, Google's Viren Jain explains ML-reconstructed connectomes, and Vlad Tenev argues math discovery should be decentralized rather than owned by labs. David Sinclair discusses AI-driven drug discovery with the Moonshot Mates.",
+      "eps": [
+        "no-priors/2026-11-05",
+        "latent-space/2026-11-06",
+        "no-priors/2026-11-12",
+        "aidb/2026-11-24",
+        "in-the-loop-ai/2026-11-25",
+        "moonshots-diamandis/2026-11-28-can-the-glp-1-market-out",
+        "latent-space/2026-11-30"
+      ]
+    },
+    {
+      "title": "Open media models on local hardware",
+      "body": "Benji tests open-weights media models locally in ComfyUI. He stress tests the MiniMax H3 Image release on text rendering, mirror physics and multi-reference editing, builds bounding-box layout nodes for it, and tries Pika's H3 Flex, the ReDiverse LoRA and the fast pi-H3 drafter for MiniMax H3 video. Tencent's Hy-Nomas world model extends scenes to 40 seconds and MBZUAI's PAN 2 models physics, while RelayVSR and Kandinsky SR 2.0 handle upscaling. Black Forest Labs presents FLUX 3 as one multimodal model.",
+      "eps": [
+        "benji-ai-playground/2026-11-02-minimax-h3-pika-h3-flex-",
+        "benji-ai-playground/2026-11-04-hy-nomas-video-world-mod",
+        "benji-ai-playground/2026-11-07-relayvsr-in-comfyui-a-fa",
+        "benji-ai-playground/2026-11-11-minimax-h3-image-release",
+        "benji-ai-playground/2026-11-16-minimax-h3-image-boundin",
+        "latent-space/2026-11-16",
+        "benji-ai-playground/2026-11-19-pan2-a-local-world-video",
+        "benji-ai-playground/2026-11-23-minimax-h3-rediverse-bri",
+        "benji-ai-playground/2026-11-27-minimax-h3-pi-h3-in-comf",
+        "benji-ai-playground/2026-11-29-minimax-h3-super-resolut"
       ]
     }
   ],
   "implications": [
-    "Track compute supply as a political risk as well as a market one. Leadership changes at a dominant chip vendor, tighter export rules and remote-access restrictions can change compute pricing and availability with little notice.",
-    "Expect enterprise AI spend to keep rising as agents spread. Monitor token usage per workflow, plan for frequent model switching and negotiate contracts that do not lock you into one provider's pricing.",
+    "Track compute supply as a political risk as well as a market one. Leadership changes at a dominant chip vendor, tighter export rules and local fights over data centers can change compute pricing and availability with little notice.",
+    "Treat AI vendor finances as an architecture risk. Hosts read the selloff, neocloud financing worries and a lab's operating loss very differently, so keep exit paths and multi-provider options rather than betting on any single view of the market.",
+    "Expect enterprise AI spend to keep rising as agents spread. Monitor token usage per workflow, plan for frequent model switching, and invest in verification, release review and agent permissions now that generating code is the cheap part.",
     "Design internal systems so agents are first-class users: documented APIs, MCP servers, CLIs and machine-readable documentation, plus observability that shows what agents did and why and defenses against prompt injection.",
-    "Do not choose models on launch benchmarks. New flagships arrive jagged, with regressions on some tasks, so keep task-level evaluations and let teams stay on older models where those still perform better.",
-    "Prepare governance for faster AI progress and stricter rules. Independent lab evaluations, pause proposals and state-level data center fights suggest controls on frontier systems and infrastructure could tighten quickly."
+    "Do not choose models on launch benchmarks. New flagships arrive jagged, with regressions on some tasks, so keep task-level evaluations and prepare governance for faster AI progress and stricter rules on frontier systems."
   ]
 }

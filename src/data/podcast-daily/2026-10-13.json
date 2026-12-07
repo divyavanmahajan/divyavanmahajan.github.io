@@ -1,0 +1,65 @@
+{
+ "date": "2026-10-13",
+ "month": "2026-10",
+ "weekday": "Tuesday",
+ "generated": "2026-12-07",
+ "episodeCount": 3,
+ "counts": {
+  "aidb": 1,
+  "in-the-loop-ai": 1,
+  "latent-space": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-13-why-muse-wonder-is-dividing-ai-users",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-13",
+   "slug": "why-muse-wonder-is-dividing-ai-users",
+   "title": "Why Muse Wonder Is Dividing AI Users",
+   "url": "https://www.patreon.com/posts/172280143",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "The episode examines Meta's new Muse Wonder and Wonderful models, their strong benchmarks, mixed user reception, and what they mean for Meta's return to the frontier and the pacing-the-frontier debate. Headlines cover fast inference modes, a possible Sora revival, Amazon's talks to acquire Decart, Nvidia's interest in Reflection AI, and Microsoft's Maia 300 chip.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-10-13-we-re-losing-control-of-ai-anthropic-bans-cruelty-openai-fires-safety",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-10-13",
+   "slug": "we-re-losing-control-of-ai-anthropic-bans-cruelty-openai-fires-safety",
+   "title": "We’re Losing Control Of AI: Anthropic Bans \\\"Cruelty,\\\" OpenAI Fires Safety Researchers",
+   "url": "https://share.transistor.fm/s/16ebba13",
+   "youtube": "https://www.youtube.com/watch?v=9wtQHooZCAw",
+   "guests": [],
+   "durationMin": 24,
+   "summary": "In a solo episode recorded in Japan, Ejaaz Ahamadeen discusses OpenAI firing three safety researchers who say they were raising alignment concerns, reports of rogue AI agents, and OpenAI reportedly deprioritizing chain-of-thought monitorability. He then covers Anthropic's usage-policy ban on cruelty toward Claude, its outreach to religious leaders, the Pope's pushback, and Andrej Karpathy's framing of a jagged frontier where intelligence pulls away from human understanding.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-10-13-dyna-2-general-purpose-physical-agents-with-hour-long-autonomy-jason-m",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-10-13",
+   "slug": "dyna-2-general-purpose-physical-agents-with-hour-long-autonomy-jason-m",
+   "title": "Dyna-2: General Purpose Physical Agents with Hour-Long Autonomy — Jason Ma, Dyna Robotics",
+   "url": "https://www.latent.space/p/dyna",
+   "youtube": null,
+   "guests": [
+    "Jason Ma"
+   ],
+   "durationMin": 72,
+   "summary": "swyx and Alessio Fanelli visit Dyna Robotics to interview co-founder and chief scientist Jason Ma about Dyna-2, a world action model pretrained on over a million hours of data. Topics include robotics data, diffusion architectures, semi-humanoid hardware, agentic harnesses for hour-long tasks, customer deployments at Din Tai Fung and Best Western, and Ma's background.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

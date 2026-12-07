@@ -1,0 +1,69 @@
+{
+ "date": "2026-09-19",
+ "month": "2026-09",
+ "weekday": "Saturday",
+ "generated": "2026-12-07",
+ "episodeCount": 3,
+ "counts": {
+  "cognitive-revolution": 1,
+  "moonshots-diamandis": 2
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "cognitive-revolution/2026-09-19-ai-am-highlights-zvi-on-pacing-trump-xi-astra-better-behaved-than-fabl",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-09-19",
+   "slug": "ai-am-highlights-zvi-on-pacing-trump-xi-astra-better-behaved-than-fabl",
+   "title": "AI:AM Highlights: Zvi on Pacing & Trump-Xi, Astra better behaved than Fable? + a new LLM Pain Axis??",
+   "url": "https://www.cognitiverevolution.ai/ai-am-highlights-zvi-on-pacing-trump-xi-astra-better-behaved-than-fable-a-new-llm-pain-axis/",
+   "youtube": "https://www.youtube.com/watch?v=UkBooMFYtT0",
+   "guests": [
+    "Prakash",
+    "Zvi Mowshowitz",
+    "Axel Backland",
+    "Unknown"
+   ],
+   "durationMin": 102,
+   "summary": "A weekly highlights compilation from the AI:AM live show, hosted by Nathan Labenz with co-host Prakash. Segments feature Zvi Mowshowitz on Dario Amodei's frontier-pacing essay, bio risk and a Trump-Xi deal; Andon Labs founders on Astra versus Fable behavior and autonomous agent businesses; Malcolm and Simone Collins on AI identity and meme-layer risk; Justin McCarthy on compliance; Cameron Berg on a 'pain axis' paper; and Prakash on an LLM-assisted study of Singapore civil-servant property purchases.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-09-19-frontier-labs-want-to-slow-down-openai-delays-its-2026-ipo-anthropic-f",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-09-19",
+   "slug": "frontier-labs-want-to-slow-down-openai-delays-its-2026-ipo-anthropic-f",
+   "title": "Frontier Labs Want to Slow Down, OpenAI Delays Its 2026 IPO, Anthropic Flags 5 Bioweapon Cases | EP #291",
+   "url": "https://www.youtube.com/watch?v=DrV4WwNEAZE",
+   "youtube": "https://www.youtube.com/watch?v=DrV4WwNEAZE",
+   "guests": [],
+   "durationMin": 143,
+   "summary": "The Moonshot Mates debate Dario Amodei's essay calling for pacing frontier AI, the other lab leaders' endorsements, the White House's 'no cartels' response, Paul Christiano joining OpenAI's board, Anthropic's threat report on bioweapon-related misuse, foreign amplification of a safety resignation, and the Irregular sandbox incident. They also cover OpenAI postponing its IPO past 2026, AI-run businesses (SpaceX AI's Grokbot livestream, Vending-Bench 2), MIT's report on AI in education and falling PISA scores, and a short AMA.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-09-19-robinhoods-vlad-tenev-on-tokenizing-everything-openais-6-misalignment",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-09-19",
+   "slug": "robinhoods-vlad-tenev-on-tokenizing-everything-openais-6-misalignment",
+   "title": "Robinhood's Vlad Tenev on Tokenizing Everything, OpenAI's 6 Misalignment Reports, Figure's Robot Makes Beds | EP #292",
+   "url": "https://www.youtube.com/watch?v=LNBzLTLuLUo",
+   "youtube": "https://www.youtube.com/watch?v=LNBzLTLuLUo",
+   "guests": [
+    "Vlad Tenev"
+   ],
+   "durationMin": 127,
+   "summary": "Peter Diamandis, Dave Blundin and Alexander Wissner-Gross host Robinhood CEO Vlad Tenev for a news roundtable. They discuss Treasury Secretary Bessent rejecting AI lab liability waivers, OpenAI's misalignment disclosures, formal verification with Lean, Trump Accounts, tokenization and retail access to private companies, agentic trading, Figure's Helix 2.5, Anthropic's recursive self-improvement data, AI IQ per watt, and OpenAI's moves into finance and law.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

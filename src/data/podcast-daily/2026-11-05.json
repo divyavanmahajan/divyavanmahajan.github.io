@@ -2,11 +2,12 @@
  "date": "2026-11-05",
  "month": "2026-11",
  "weekday": "Thursday",
- "generated": "2026-12-03",
- "episodeCount": 6,
+ "generated": "2026-12-07",
+ "episodeCount": 7,
  "counts": {
   "aidb": 1,
   "cognitive-revolution": 1,
+  "in-the-loop-ai": 1,
   "mckinsey": 1,
   "no-priors": 1,
   "practical-ai": 1,
@@ -83,8 +84,23 @@
     "Joshua Monrad"
    ],
    "durationMin": 105,
-   "summary": "Nathan Labenz talks with Joshua Monrad, co-founder of biosecurity nonprofit Sentinel Bio, about AI bio-risk: wet-lab uplift studies (including a 150-person trial), AI wearing down tacit-knowledge barriers, filtering dangerous training data, DNA synthesis screening as a chokepoint and combining weak signals ('KYC will become KYA'), unsecured benchtop DNA printers, and pausing AI until resilience standards are met.",
-   "summarySource": "digest",
+   "summary": "Nathan Labenz talks with Sentinel Bio co-founder Joshua Monrad about AI-enabled biological risk. They cover a four-phase risk framework, wet-lab uplift studies, tacit knowledge, biodata governance, DNA synthesis screening and signal aggregation, and whether to pause frontier AI until bio-resilience is reached.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-05-america-voted-against-data-centers-what-the-midterms-mean-for-ai-and-w",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-05",
+   "slug": "america-voted-against-data-centers-what-the-midterms-mean-for-ai-and-w",
+   "title": "America Voted Against Data Centers: What the Midterms Mean for AI and Why It Might Be Good",
+   "url": "https://share.transistor.fm/s/2f7f9822",
+   "youtube": "https://www.youtube.com/watch?v=QTeD093bTAk",
+   "guests": [],
+   "durationMin": 22,
+   "summary": "Ejaaz Ahamadeen, in a solo episode, analyzes the 2026 US midterm elections, where voters backed Democratic candidates and anti-data-center measures, threatening a large share of planned AI data center capacity. He covers why voters turned against data centers, the water myth, the market reaction, and argues the slowdown may benefit AI by preventing overbuild and rewarding compute efficiency, while weighing the US–China race.",
+   "summarySource": "extraction",
    "partial": false
   },
   {

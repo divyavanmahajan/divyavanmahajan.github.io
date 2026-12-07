@@ -1,0 +1,47 @@
+{
+ "date": "2026-10-18",
+ "month": "2026-10",
+ "weekday": "Sunday",
+ "generated": "2026-12-07",
+ "episodeCount": 2,
+ "counts": {
+  "aidb": 1,
+  "benji-ai-playground": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-18-a-potentially-historic-ai-breakthrough",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-18",
+   "slug": "a-potentially-historic-ai-breakthrough",
+   "title": "A Potentially Historic AI Breakthrough",
+   "url": "https://www.patreon.com/posts/172699350",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "The episode explains Nick Cammarata's essay 'Neural Networks Are Already Clean', which argues most neurons in large models are interpretable and that superposition was largely a tooling artifact. It covers his evidence (V-detector, pose detectors, branching, bigger models being more legible) and pushback from Liv Gorton, Neel Nanda and others, plus implications for alignment.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-10-18-flux-3-image-klein-in-comfyui-setup-and-test-against-qwen-image-2-1",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-10-18",
+   "slug": "flux-3-image-klein-in-comfyui-setup-and-test-against-qwen-image-2-1",
+   "title": "Flux 3 Image Klein In ComfyUI - Setup And Test Against Qwen Image 2.1",
+   "url": "https://www.youtube.com/watch?v=VtA9vfOVWnU",
+   "youtube": "https://www.youtube.com/watch?v=VtA9vfOVWnU",
+   "guests": [],
+   "durationMin": 22,
+   "summary": "Benji sets up Black Forest Labs' Flux 3 Image Klein, a 5.6B distilled image model with a separate prompt upsampler, in ComfyUI and tests it raw against Qwen Image 2.1 with the same prompts and seeds. Tests cover short versus long prompts, water and rain textures, anatomy, text rendering and single and multi-reference image editing; Qwen Image 2.1 generally wins on structure and detail while Flux 3 Klein does better on some text rendering and font styling.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

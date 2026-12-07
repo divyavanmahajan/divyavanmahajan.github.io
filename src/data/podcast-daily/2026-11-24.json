@@ -2,10 +2,11 @@
  "date": "2026-11-24",
  "month": "2026-11",
  "weekday": "Tuesday",
- "generated": "2026-12-04",
- "episodeCount": 3,
+ "generated": "2026-12-07",
+ "episodeCount": 4,
  "counts": {
   "aidb": 1,
+  "in-the-loop-ai": 1,
   "moonshots-diamandis": 1,
   "stratechery": 1
  },
@@ -58,6 +59,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover an Anthropic mathematician's Claude-assisted Lean proof of the Riemann hypothesis, New York Times reporting on dysfunction in SpaceX's AI efforts, and Z.ai's GLM 5.4 built on looped transformers. The main segment examines the aftermath of Jensen Huang's reinstatement at Nvidia: Trump's direct intervention, looming congressional hearings, market moves, the Megaspeed blacklisting, and backlash against Anthropic's IPO.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-24-jensen-huang-is-back-how-one-ceo-added-3-trillion-to-the-market-and-wh",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-24",
+   "slug": "jensen-huang-is-back-how-one-ceo-added-3-trillion-to-the-market-and-wh",
+   "title": "Jensen Huang Is Back: How One CEO Added $3 Trillion to the Market, and What Nvidia Does Next",
+   "url": "https://share.transistor.fm/s/88841228",
+   "youtube": "https://www.youtube.com/watch?v=Yg3pwUaYwb8",
+   "guests": [],
+   "durationMin": 24,
+   "summary": "In a solo episode, Ejaaz Ahamadeen covers Nvidia's board reinstating Jensen Huang as CEO 11 days after a spy-affair scandal pushed him out, and the market's rebound. He discusses Nvidia's supply chain and roadmap, its neocloud financing backstops, chip sales to China and new compliance oversight. He also covers what Huang's return means for open-source AI, robotics and Nvidia possibly becoming an AI lab.",
    "summarySource": "extraction",
    "partial": false
   },

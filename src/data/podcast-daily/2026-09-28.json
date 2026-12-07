@@ -1,0 +1,145 @@
+{
+ "date": "2026-09-28",
+ "month": "2026-09",
+ "weekday": "Monday",
+ "generated": "2026-12-07",
+ "episodeCount": 8,
+ "counts": {
+  "aidb": 1,
+  "benji-ai-playground": 1,
+  "moonshots-diamandis": 5,
+  "stratechery": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-28-the-real-risks-of-ai-agents",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-28",
+   "slug": "the-real-risks-of-ai-agents",
+   "title": "The Real Risks of AI Agents",
+   "url": "https://www.patreon.com/posts/170825725",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Headlines cover the Trump–Xi summit ending without an AI safety deal, Trump's dinner with Dario Amodei, Google's agent features and Microsoft's Copilot Super App. The main episode examines OpenAI's agent security incidents, Meta Muse vulnerabilities, and how agents removing economic friction (bank deposits, healthcare billing) could cause disruption, framed as 'AI realism'.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-09-28-minimax-h3-singularity-new-sampling-settings-for-fast-motion",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-09-28",
+   "slug": "minimax-h3-singularity-new-sampling-settings-for-fast-motion",
+   "title": "MiniMax H3 Singularity: New Sampling Settings for Fast Motion",
+   "url": "https://www.youtube.com/watch?v=RXZtimmlrng",
+   "youtube": "https://www.youtube.com/watch?v=RXZtimmlrng",
+   "guests": [],
+   "durationMin": 16,
+   "summary": "Benji tests a new split-sigma multi-sampling workflow for the MiniMax H3 Singularity fine-tune in ComfyUI against the traditional two-pass sampling with latent upscale. Using the same prompts and characters, he finds the split-sigma method gives sharper, smoother fast-motion and fight scenes despite a lower-resolution first pass. He also covers LoRA stacking (Combat V2, Motion Repair, LMS, turbo) and tips for avoiding plasticky textures.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-09-28-palmer-luckey-autonomous-weapons-are-ancient-and-why-anduril-wont-buil",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-09-28",
+   "slug": "palmer-luckey-autonomous-weapons-are-ancient-and-why-anduril-wont-buil",
+   "title": "Palmer Luckey: Autonomous Weapons Are Ancient and Why Anduril Won't Build Humanoids | Moonshots Live | EP #295",
+   "url": "https://www.youtube.com/watch?v=wRY9XCrT0eg",
+   "youtube": "https://www.youtube.com/watch?v=wRY9XCrT0eg",
+   "guests": [
+    "Palmer Luckey"
+   ],
+   "durationMin": 37,
+   "summary": "Recorded at Moonshots Live 2026, the Moonshot Mates interview Palmer Luckey after Anduril wins the XPRIZE wildfire prize. Luckey discusses AI doom versus misuse by bad actors, edge autonomy and the long history of autonomous weapons, why Anduril will not build humanoids, defense procurement, the new Meta VR glasses, and advice for founders in the AI era.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-09-28-should-we-slow-down-ai-progress-moonshots-288",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-09-28",
+   "slug": "should-we-slow-down-ai-progress-moonshots-288",
+   "title": "Should we slow down AI progress? | MOONSHOTS #288",
+   "url": "https://www.youtube.com/watch?v=AxzcWOxzkiw",
+   "youtube": "https://www.youtube.com/watch?v=AxzcWOxzkiw",
+   "guests": [
+    "Emad Mostaque"
+   ],
+   "durationMin": 164,
+   "summary": "Peter Diamandis, Salim Ismail, Dave Blundin, Alexander Wissner-Gross and Emad Mostaque debate calls from inside AI labs to slow down, including a researcher's resignation, an Anthropic alignment lead's 10% doom estimate and Sam Altman's reaction to OpenAI's claimed Navier-Stokes solution. They also cover data versus architecture gains, falling AI costs, rising H100 rental prices, ByteDance's world model, DeepSeek memory efficiency, Anthropic withholding a model from the UK AI Security Institute, Anthropic's economic impact scenarios, Insilico's AI-designed longevity drug and DeepMind's AlphaGenome Atlas.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-09-28-we-gave-away-2-000-000-to-5-ai-builders-moonshots-live",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-09-28",
+   "slug": "we-gave-away-2-000-000-to-5-ai-builders-moonshots-live",
+   "title": "We Gave Away $2,000,000 To 5 AI Builders | MOONSHOTS Live",
+   "url": "https://www.youtube.com/watch?v=ZOhUSIaa2MA",
+   "youtube": "https://www.youtube.com/watch?v=ZOhUSIaa2MA",
+   "guests": [],
+   "durationMin": 22,
+   "summary": "At Moonshots Live, Peter Diamandis presents the Build with Gemini XPRIZE, which challenged teams to build a profitable AI business in 90 days for a problem affecting 100,000 people. Judges Palmer Luckey, Cathie Wood, Logan Kilpatrick and Mark Pincus each say what they would build if starting from zero. The five finalists are then ranked: Polyfork wins, ahead of Tishan Sierra, MyFixam, Launchbridge and Dodo Prep.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-09-28-why-jensen-and-zuck-think-the-doomers-are-wrong-plus-ai-gets-a-rebrand",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-09-28",
+   "slug": "why-jensen-and-zuck-think-the-doomers-are-wrong-plus-ai-gets-a-rebrand",
+   "title": "Why Jensen and Zuck think the doomers are wrong (plus AI get’s a rebrand) | #294 MOONSHOTS Live",
+   "url": "https://www.youtube.com/watch?v=Cbk7hdOwJj4",
+   "youtube": "https://www.youtube.com/watch?v=Cbk7hdOwJj4",
+   "guests": [
+    "Emad Mostaque"
+   ],
+   "durationMin": 52,
+   "summary": "Recorded live at the first Moonshots Live event, Peter Diamandis, Salim Ismail, Dave Blundin, Alexander Wissner-Gross and Emad Mostaque react to Jensen Huang and Mark Zuckerberg pushing back on AI doomers. They also cover the Xi-Trump AI talks, the US rebranding AGI as \"superintelligence\" and Bernie Sanders' proposed superintelligence ban. Other segments cover new releases (Meta Muse, Claude Opus 5.5, GPT-6 Astra), the Driving Bench robotics benchmark, Anthropic's wet lab enzyme discovery and Edison Scientific's Millennium Problems for Biology.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-09-28-why-we-gave-away-3-500-000-00-for-someone-to-build-the-next-star-trek",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-09-28",
+   "slug": "why-we-gave-away-3-500-000-00-for-someone-to-build-the-next-star-trek",
+   "title": "Why We Gave Away $3,500,000.00 for Someone to Build the Next Star Trek | Moonshots Live",
+   "url": "https://www.youtube.com/watch?v=_8pHsq0YoNE",
+   "youtube": "https://www.youtube.com/watch?v=_8pHsq0YoNE",
+   "guests": [],
+   "durationMin": 26,
+   "summary": "At Moonshots Live, Peter Diamandis explains why he created the Future Vision XPRIZE, a film competition for hopeful visions of the future, and introduces the judges: Rod Roddenberry, Mira Lane, Neil deGrasse Tyson and Neal Stephenson. The judges talk about the shows that shaped them and whether art or science is more powerful. The five finalists are announced, and The Gifted wins.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-09-28-apps-agents-and-aggregation",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-09-28",
+   "slug": "apps-agents-and-aggregation",
+   "title": "Apps, Agents, and Aggregation",
+   "url": "https://stratechery.com/2026/apps-agents-and-aggregation/",
+   "youtube": "https://www.youtube.com/watch?v=mkxrTaNtXmM",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson argues that agents with their own computers, messaging interfaces and generative UI are turning apps into abstracted implementation details, shifting scarcity from discovery to inspiration. He sees Meta's Muse and Microsoft's new Copilot as bids to be both platform and Aggregator, and argues their distribution gives them the advantage in the fight to be the one agent users talk to.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

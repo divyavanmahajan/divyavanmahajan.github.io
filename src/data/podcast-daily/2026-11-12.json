@@ -2,10 +2,11 @@
  "date": "2026-11-12",
  "month": "2026-11",
  "weekday": "Thursday",
- "generated": "2026-11-28",
- "episodeCount": 2,
+ "generated": "2026-12-07",
+ "episodeCount": 3,
  "counts": {
   "aidb": 1,
+  "in-the-loop-ai": 1,
   "no-priors": 1
  },
  "headline": "Jensen Huang's ouster as Nvidia CEO dominated the day, with NLW arguing it reopens questions on chip export controls, open source and AI financing. No Priors covered a quieter story: Isomorphic Labs' effort to move drug discovery onto computers.",
@@ -40,6 +41,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW recaps how Jensen Huang was ousted as Nvidia CEO after reports of an affair with an alleged Chinese spy tied to Megaspeed, a second affair, and Nvidia's intervention in a Commerce investigation. He surveys theories about who benefited, the Lutnick export-control reporting, and implications for open source, China policy, Nvidia, and AI financing.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-12-nvidia-prepares-to-oust-jensen-huang-what-a-second-affair-means-for-th",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-12",
+   "slug": "nvidia-prepares-to-oust-jensen-huang-what-a-second-affair-means-for-th",
+   "title": "Nvidia Prepares to Oust Jensen Huang: What a Second Affair Means for the AI Economy",
+   "url": "https://share.transistor.fm/s/967e18ef",
+   "youtube": "https://www.youtube.com/watch?v=RGXWjSchFB4",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "Ejaaz Ahamadeen, solo, covers reports that Nvidia's board may oust Jensen Huang after a second alleged affair, on top of the alleged Chinese spy scandal and $7.5 billion in chips sold to China through fronts. He weighs possible successors and what an Nvidia without Huang would mean for the AI economy. He also covers Anthropic's IPO roadshow and possible record raise, CoreWeave's earnings, data center tax revenue for local communities, Google's Gemini Carbon and new TPUs, and Meta's cheap Meta Ember model.",
    "summarySource": "extraction",
    "partial": false
   },

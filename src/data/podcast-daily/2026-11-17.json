@@ -2,10 +2,11 @@
  "date": "2026-11-17",
  "month": "2026-11",
  "weekday": "Tuesday",
- "generated": "2026-11-28",
- "episodeCount": 1,
+ "generated": "2026-12-07",
+ "episodeCount": 3,
  "counts": {
-  "aidb": 1
+  "aidb": 1,
+  "in-the-loop-ai": 2
  },
  "headline": "NLW compared enterprise AI studies from Ramp, Databricks and Arcana Research that show token usage growing far faster than spend and Anthropic leading enterprise share, with 68.8% of proprietary model tokens on Databricks' gateway. In the headlines, Nvidia's board ruled out Jensen Huang's return.",
  "themes": [
@@ -39,6 +40,36 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover the Nvidia board ruling out Jensen Huang's return, a new Commerce Department rule on remote chip access amid a Bessent–Lutnick split, planned AI national champions, OpenAI's embedded safety evaluator deals, and a major US banking outage. The main episode compares Ramp, Databricks and Arcana Research studies showing enterprise token usage outpacing spend, rising model switching, spend concentration, and Anthropic's enterprise lead.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-17-spacex-caught-starship-mid-air-why-the-first-ship-catch-matters-for-ai",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-17",
+   "slug": "spacex-caught-starship-mid-air-why-the-first-ship-catch-matters-for-ai",
+   "title": "SpaceX Caught Starship Mid-Air: Why the First Ship Catch Matters for AI, Starlink and Elon's Master Plan",
+   "url": "https://share.transistor.fm/s/62d2b25e",
+   "youtube": "https://www.youtube.com/watch?v=5b_whR7RcZ4",
+   "guests": [],
+   "durationMin": 18,
+   "summary": "In a solo episode, Ejaaz Ahamadeen walks through SpaceX's first mid-air catch of a Starship upper stage after an orbital flight that deployed 26 Starlink satellites. He argues that cheaper, reusable launches matter for Starlink, space-based AI compute (StarMind), SpaceX's neocloud business and Elon Musk's broader vision of robots, energy and space resources. He also notes a failed Amazon Leo launch the same weekend.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-17-was-ai-behind-the-critical-infrastructure-outages",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-17",
+   "slug": "was-ai-behind-the-critical-infrastructure-outages",
+   "title": "Was AI Behind the Critical Infrastructure Outages?",
+   "url": "https://share.transistor.fm/s/d7736e42",
+   "youtube": "https://www.youtube.com/watch?v=lou3GKf1fqI",
+   "guests": [],
+   "durationMin": 23,
+   "summary": "In a solo episode, Ejaaz Ahamadeen walks through a week of outages and cyber incidents: the Microsoft Outlook outage, the FAA nationwide ground stop, zero-dollar balances at Chase and Charles Schwab, the NSA net shutdown and malicious code planted on media sites. He asks whether AI is behind them. He covers Google's and the FBI's warnings about LLM-driven attacks and the ARTEX tool, and argues that open models like DeepSeek are being used for attacks. He also argues that AI-driven threats will ultimately harden security systems.",
    "summarySource": "extraction",
    "partial": false
   }

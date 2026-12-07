@@ -2,11 +2,12 @@
  "date": "2026-11-04",
  "month": "2026-11",
  "weekday": "Wednesday",
- "generated": "2026-12-04",
- "episodeCount": 4,
+ "generated": "2026-12-07",
+ "episodeCount": 5,
  "counts": {
   "aidb": 1,
   "benji-ai-playground": 1,
+  "in-the-loop-ai": 1,
   "moonshots-diamandis": 1,
   "stratechery": 1
  },
@@ -79,6 +80,21 @@
    "guests": [],
    "durationMin": 20,
    "summary": "Benji walks through the ComfyUI-Hy-Nomas custom node pack for running Tencent's open-weights Hy-Nomas video world model locally, covering the three model files, example workflows, the interactive drive mode, start frames and the timestamped JSON prompt format. He extends worlds across four segments into a 40-second one-shot video and shows pre-recorded WASD camera control, contrasting world models' memory with standard AI video models.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-04-why-elon-is-rationing-grok-bot-anthropic-s-compute-and-the-60b-cursor",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-04",
+   "slug": "why-elon-is-rationing-grok-bot-anthropic-s-compute-and-the-60b-cursor",
+   "title": "Why Elon Is Rationing Grok Bot: Anthropic's Compute and the $60B Cursor Bet",
+   "url": "https://share.transistor.fm/s/1b8839d4",
+   "youtube": "https://www.youtube.com/watch?v=qCvafOE7igQ",
+   "guests": [],
+   "durationMin": 23,
+   "summary": "Ejaaz Ahamadeen, solo, examines Elon Musk's decision to tighten GrokBot usage limits because serving costs outran revenue, despite the product's fast growth. He discusses SpaceX AI's role as a neocloud renting compute to Anthropic while GrokBot relies on Claude models, the $60 billion Cursor acquisition, Grok model delays, and bear and bull cases for AI ROI and the AI bubble.",
    "summarySource": "extraction",
    "partial": false
   },

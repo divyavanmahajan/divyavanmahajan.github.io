@@ -1,0 +1,144 @@
+{
+ "date": "2026-09-17",
+ "month": "2026-09",
+ "weekday": "Thursday",
+ "generated": "2026-12-07",
+ "episodeCount": 7,
+ "counts": {
+  "aidb": 1,
+  "cognitive-revolution": 1,
+  "dwarkesh": 1,
+  "lex-fridman": 1,
+  "mckinsey": 1,
+  "practical-ai": 1,
+  "pragmatic-engineer": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-17-why-everyone-is-getting-excited-about-personal-ai-agents",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-17",
+   "slug": "why-everyone-is-getting-excited-about-personal-ai-agents",
+   "title": "Why Everyone Is Getting Excited About Personal AI Agents",
+   "url": "https://www.patreon.com/posts/169831657",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Headlines cover a Fed rate hike's potential impact on debt-funded AI build-out, OpenAI's new misalignment disclosure framework, the DeepMind Institute, Apple server chips with Nvidia, a stealth coding model, and NVIDIA-based pediatric heart modeling. The main episode examines the recent shift toward consumer personal agents, led by Meta's Muse, plus Instinct, Grokbot, AssistantBenchmark and Anthropic merging Claude Chat and Cowork.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "cognitive-revolution/2026-09-17-no-code-is-code-zapier-ceo-wade-foster-on-headless-tools-zapier-mcp-au",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-09-17",
+   "slug": "no-code-is-code-zapier-ceo-wade-foster-on-headless-tools-zapier-mcp-au",
+   "title": "No Code Is Code: Zapier CEO Wade Foster on Headless Tools, Zapier MCP & Automation Bench",
+   "url": "https://www.cognitiverevolution.ai/no-code-is-code-zapier-ceo-wade-foster-on-headless-tools-zapier-mcp-automation-bench/",
+   "youtube": "https://www.youtube.com/watch?v=2ayx_3mHPgU",
+   "guests": [
+    "Mercury Command",
+    "Athena",
+    "OutSystems",
+    "Claude"
+   ],
+   "durationMin": 68,
+   "summary": "Nathan Labenz talks with Zapier co-founder and CEO Wade Foster about how AI usage has consolidated around daily-driver tools and headless integrations like Zapier MCP. They cover Zapier's Automation Bench, the role of deterministic code versus agents, AI-driven workflow recommendations, pricing, internal AI transformation, token spending, security and AI-assisted writing.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "dwarkesh/2026-09-17-noam-brown-agent-swarms-alignment-recursive-self-improvement",
+   "show": "dwarkesh",
+   "showName": "Dwarkesh Podcast",
+   "date": "2026-09-17",
+   "slug": "noam-brown-agent-swarms-alignment-recursive-self-improvement",
+   "title": "Noam Brown – Agent swarms, alignment, & recursive self-improvement",
+   "url": "https://www.dwarkesh.com/p/noam-brown",
+   "youtube": "https://www.youtube.com/watch?v=6AgOfiZOWiY",
+   "guests": [
+    "Noam Brown"
+   ],
+   "durationMin": 80,
+   "summary": "Dwarkesh Patel interviews OpenAI researcher Noam Brown about the multi-agent system that solved a Millennium Prize Problem (Navier-Stokes), how AI firms might work, and what rapid math progress implies for recursive self-improvement. They discuss the Hugging Face incident, alignment, the internal/external model gap, and degrading chain-of-thought monitoring.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "lex-fridman/2026-09-17-andrew-scull-psychiatry-insane-asylums-mental-illness-ect-lobotomies-f",
+   "show": "lex-fridman",
+   "showName": "Lex Fridman Podcast",
+   "date": "2026-09-17",
+   "slug": "andrew-scull-psychiatry-insane-asylums-mental-illness-ect-lobotomies-f",
+   "title": "#502 – Psychiatry, Insane Asylums, Mental Illness, ECT, Lobotomies, Freud & Jung",
+   "url": "https://lexfridman.com/andrew-scull/",
+   "youtube": "https://www.youtube.com/watch?v=s7d2d8FhevU",
+   "guests": [
+    "Andrew Scull"
+   ],
+   "durationMin": 224,
+   "summary": "Historian of psychiatry Andrew Scull traces psychiatry from the asylum era through eugenics and the Nazi T4 killings, the 'desperate remedies' of lobotomy, malaria therapy, focal sepsis surgery, insulin coma and ECT, to Freud, Jung, CBT, antipsychotics and antidepressants. He argues modern psychiatry is in crisis: its DSM diagnostic system lacks validity, drugs are symptomatic and only partially effective, and public policy has abandoned the seriously mentally ill.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-09-17-why-transformations-stall-and-where-only-ceos-make-the-difference",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-09-17",
+   "slug": "why-transformations-stall-and-where-only-ceos-make-the-difference",
+   "title": "Why transformations stall—and where only CEOs make the difference",
+   "url": "https://www.mckinsey.com/capabilities/transformation/our-insights/why-transformations-stall-and-where-only-ceos-make-the-difference",
+   "youtube": "https://www.youtube.com/watch?v=mQewpKD9_SA",
+   "guests": [
+    "Kurt Strovink",
+    "Mathew Lee"
+   ],
+   "durationMin": 24,
+   "summary": "Kurt Strovink and Mathew Lee join Lucia Rahilly to discuss five collective-action problems that stall organizational transformations: the negotiated settlement, the hoarding habit, the lure of the local, the trustworthy few, and the finite program. They describe early warning signs, CEO interventions such as full-potential targets, radical transparency and enterprise-wide incentives, and why the CEO's role in transformation is nondelegable.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "practical-ai/2026-09-17-how-to-get-discovered-in-ai-search",
+   "show": "practical-ai",
+   "showName": "Practical AI",
+   "date": "2026-09-17",
+   "slug": "how-to-get-discovered-in-ai-search",
+   "title": "How to get discovered in AI search",
+   "url": "https://share.transistor.fm/s/66185604",
+   "youtube": "https://www.youtube.com/watch?v=KWEu2zJlTYs",
+   "guests": [
+    "Liam Dunne",
+    "Ben Moore"
+   ],
+   "durationMin": 55,
+   "summary": "Liam Dunne and Ben Moore, co-founders of the organic search agency Discovered Labs, explain answer engine optimization and how brands surface in LLM answers. They cover the mechanics of retrieval, query fan-out and citation, research on Reddit's role, measurement under stochastic outputs, and a coming shift to agents taking actions on websites.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "pragmatic-engineer/2026-09-17-ai-skills-with-matt-pocock",
+   "show": "pragmatic-engineer",
+   "showName": "The Pragmatic Engineer",
+   "date": "2026-09-17",
+   "slug": "ai-skills-with-matt-pocock",
+   "title": "AI Skills with Matt Pocock",
+   "url": "https://newsletter.pragmaticengineer.com/p/ai-skills-with-matt-pocock",
+   "youtube": "https://www.youtube.com/watch?v=4DhcSPkEbwI",
+   "guests": [
+    "Matt Pocock"
+   ],
+   "durationMin": 96,
+   "summary": "Gergely Orosz talks with Matt Pocock, former voice coach turned TypeScript educator (Total TypeScript) and creator of the popular 'grill me' AI coding skill, about his path into tech, Vercel and building a course business. They discuss his skills (grill me, Wayfinder, spec-to-tickets), smart vs dumb context zones, 'leading words' mined from classic software books, cloud vs local agents, TDD with agents, tech debt, and why software fundamentals matter more with AI.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

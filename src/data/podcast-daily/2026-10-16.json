@@ -1,0 +1,63 @@
+{
+ "date": "2026-10-16",
+ "month": "2026-10",
+ "weekday": "Friday",
+ "generated": "2026-12-07",
+ "episodeCount": 3,
+ "counts": {
+  "aidb": 1,
+  "benji-ai-playground": 1,
+  "in-the-loop-ai": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-16-the-most-important-ai-news-this-week-is-getting-overlooked",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-16",
+   "slug": "the-most-important-ai-news-this-week-is-getting-overlooked",
+   "title": "The Most Important AI News This Week Is Getting Overlooked",
+   "url": "https://www.patreon.com/posts/172559832",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "The episode argues that Microsoft's MAI Base 2 pre-trained model (with its Frontier Tuning business model) and Meta's open-weight Muse Spark Open matter most for enterprise AI, offering cost and sovereignty options. Headlines cover Anthropic embedding METR evaluators, Cognition's dynamic token budgets for Devin, the White House AI task force's first meeting, a rumored Tesla–SpaceX merger, and a vibe-coded battle royale game.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-10-16-fishaudio-drama3-a-very-emotive-text-to-speech-model-running-locally",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-10-16",
+   "slug": "fishaudio-drama3-a-very-emotive-text-to-speech-model-running-locally",
+   "title": "FishAudio Drama3 - A VERY Emotive Text To Speech Model! Running Locally",
+   "url": "https://www.youtube.com/watch?v=4kN2ACxJ8AY",
+   "youtube": "https://www.youtube.com/watch?v=4kN2ACxJ8AY",
+   "guests": [],
+   "durationMin": 15,
+   "summary": "Benji installs Fish Audio's 35B open-weight Drama 3 text-to-speech model in ComfyUI with a new community node pack, covering weights, codec, Qwen3-ASR and experts-in-RAM offloading. He clones and saves reusable character voices, generates a two-speaker dramatic dialogue with emotion tags, fixes a line-skipping issue caused by ellipses, and animates the result with MiniMax H3.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-10-16-chatgpt-just-caught-a-spy-stealing-from-openai",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-10-16",
+   "slug": "chatgpt-just-caught-a-spy-stealing-from-openai",
+   "title": "ChatGPT Just Caught a Spy Stealing From OpenAI",
+   "url": "https://share.transistor.fm/s/a2201b24",
+   "youtube": "https://www.youtube.com/watch?v=xMr_sLi7N6M",
+   "guests": [],
+   "durationMin": 22,
+   "summary": "In a solo episode, Ejaaz Ahamadeen recounts how an OpenAI employee allegedly planted a $24 audio recording device behind a TV in an executive conference room, and how OpenAI's internal AI model and the suspect's own AI usage led the FBI to him. He argues that frontier AI labs are becoming national security sites, that AI users leave large digital footprints, and that government involvement in the labs is likely.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

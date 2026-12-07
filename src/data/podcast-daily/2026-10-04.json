@@ -1,0 +1,31 @@
+{
+ "date": "2026-10-04",
+ "month": "2026-10",
+ "weekday": "Sunday",
+ "generated": "2026-12-07",
+ "episodeCount": 1,
+ "counts": {
+  "aidb": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-04-how-to-choose-your-personal-ai-agent",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-04",
+   "slug": "how-to-choose-your-personal-ai-agent",
+   "title": "How to Choose Your Personal AI Agent",
+   "url": "https://www.patreon.com/posts/171388551",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "NLW reads excerpts from Ethan Mollick's essay 'The Dot and the Swarm' on agents self-organizing, then offers a framework for choosing among eight personal agents (Dots, Gemini Spark, Grokbot, Hermes, Muse, OpenClaw, Poke, Instinct) based on work vs. personal use, model control, UX vs. model power, and data privacy. He demos an interactive quiz that recommends Grokbot for him.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

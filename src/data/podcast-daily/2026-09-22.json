@@ -1,0 +1,63 @@
+{
+ "date": "2026-09-22",
+ "month": "2026-09",
+ "weekday": "Tuesday",
+ "generated": "2026-12-07",
+ "episodeCount": 3,
+ "counts": {
+  "aidb": 1,
+  "latent-space": 1,
+  "moonshots-diamandis": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-22-agent-wars",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-22",
+   "slug": "agent-wars",
+   "title": "Agent Wars!",
+   "url": "https://www.patreon.com/posts/170282278",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Headlines cover SpaceX AI's Grok 4.7 launch and its poor early reception, Scott Bessent insisting labs bear liability for AI harms, and a scrapped OpenAI–Anthropic mutual testing deal. The main episode covers Meta's Muse hitting #1 on the App Store, Amazon blocking Muse from shopping, Shopify partnering with Meta, debate over agentic shopping and aggregation, and OpenAI's reported personal agent.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-09-22-an-oscar-two-asteroids-and-the-algorithm-in-your-sklearn-john-platt-on",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-09-22",
+   "slug": "an-oscar-two-asteroids-and-the-algorithm-in-your-sklearn-john-platt-on",
+   "title": "🔬 An Oscar, Two Asteroids, and the Algorithm in Your sklearn: John Platt on AI for Science",
+   "url": "https://www.latent.space/p/john-platt",
+   "youtube": null,
+   "guests": [],
+   "durationMin": 121,
+   "summary": "On Latent Space Science, hosts Brandon and RJ interview John Platt, Google fellow and head of Applied Science at Google Research, about ERA, a Gemini-powered system that maps scientific problems into scorable tasks and searches over code. Topics include overfitting and rigor, contrail avoidance, CO2 and climate vs. weather modeling, FireSat wildfire detection, fusion, quantum computing, advice for young scientists, and stories about Feynman, asteroids and his Academy Award.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-09-22-ask-the-mates-anything-round-2-moonshots-ama-293",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-09-22",
+   "slug": "ask-the-mates-anything-round-2-moonshots-ama-293",
+   "title": "Ask the Mates Anything Round #2 | MOONSHOTS AMA #293",
+   "url": "https://www.youtube.com/watch?v=s5BFumpCH_Q",
+   "youtube": "https://www.youtube.com/watch?v=s5BFumpCH_Q",
+   "guests": [],
+   "durationMin": 87,
+   "summary": "The Moonshot Mates take live listener questions in their second AMA. Topics include steering and trusting AI, p(doom) versus p(bloom), the future of universities, longevity awareness, AI-driven cybersecurity risk for boards, agent-facing websites, lunar manufacturing, fine-tuning for companion AIs, Europe's AI lag and whether coordination between rival nations can be engineered.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

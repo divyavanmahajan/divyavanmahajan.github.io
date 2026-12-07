@@ -1,0 +1,31 @@
+{
+ "date": "2026-10-25",
+ "month": "2026-10",
+ "weekday": "Sunday",
+ "generated": "2026-12-07",
+ "episodeCount": 1,
+ "counts": {
+  "aidb": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-25-how-im-actually-using-ai-right-now-including-claude-duet",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-25",
+   "slug": "how-im-actually-using-ai-right-now-including-claude-duet",
+   "title": "How I'm Actually Using AI Right Now (Including Claude Duet)",
+   "url": "https://www.patreon.com/posts/173349697",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "NLW walks through his current AI stack by use case: strategy, research, copywriting, image generation, data analysis and building, including the AI-built production pipelines behind the AI Daily Brief and his new show How We Got Here. He then assesses the new personal agents, finding OpenAI's Dots flat and weak at proactivity while Anthropic's Claude Duet is promising for proactive work tasks.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

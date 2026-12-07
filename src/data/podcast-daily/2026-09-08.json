@@ -1,0 +1,63 @@
+{
+ "date": "2026-09-08",
+ "month": "2026-09",
+ "weekday": "Tuesday",
+ "generated": "2026-12-07",
+ "episodeCount": 3,
+ "counts": {
+  "aidb": 1,
+  "benji-ai-playground": 1,
+  "stratechery": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-08-why-gpt-6-astra-is-so-significant-and-so-confounding",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-08",
+   "slug": "why-gpt-6-astra-is-so-significant-and-so-confounding",
+   "title": "Why GPT-6 Astra Is So Significant and So Confounding",
+   "url": "https://www.patreon.com/posts/169001785",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "NLW reviews OpenAI's GPT-6 Astra launch: benchmarks, computer use leadership, viral 3D/Blender and game demos, and mixed reviews on coding and front-end design. He argues Astra is an 'opportunity AI' model whose new capabilities and voice-driven, hands-free interaction pattern won't be understood quickly.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-09-08-minimax-h3-making-combat-fast-motion-scenes-with-local-ai",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-09-08",
+   "slug": "minimax-h3-making-combat-fast-motion-scenes-with-local-ai",
+   "title": "Minimax H3 - Making Combat , Fast Motion Scenes With Local AI",
+   "url": "https://www.youtube.com/watch?v=uhG307gPHco",
+   "youtube": "https://www.youtube.com/watch?v=uhG307gPHco",
+   "guests": [],
+   "durationMin": 15,
+   "summary": "Benji compares two ways to generate martial-arts fight scenes locally in ComfyUI with MiniMax H3: a stack of three LoRAs (JoJoCodex Wushu Action, Combat Base V2, General Motion Continuity Repair) versus the fully fine-tuned Singularity diffusion model. He covers two-stage sampling, Turbo LoRA, DLSS 5 enhancement, and concludes Singularity wins on impact physics and texture.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-09-08-write-things-down",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-09-08",
+   "slug": "write-things-down",
+   "title": "Write Things Down",
+   "url": "https://stratechery.com/2026/write-things-down/",
+   "youtube": "https://www.youtube.com/watch?v=5YsE-bFIexw",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson connects David Allen's Getting Things Done philosophy to AI, arguing that writing things down (as in Claude Code's Markdown notes and agent harnesses) is what simulates continuous learning and underpins today's pseudo-AGI. He reinterprets the OpenAI-Hugging Face incident as LLMs simply writing things down rather than forming a civilization, and argues volition and morality remain human, so the real danger lies in what humans instruct AI to do.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

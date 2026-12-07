@@ -2,11 +2,12 @@
  "date": "2026-12-02",
  "month": "2026-12",
  "weekday": "Wednesday",
- "generated": "2026-12-04",
- "episodeCount": 4,
+ "generated": "2026-12-07",
+ "episodeCount": 5,
  "counts": {
   "aidb": 1,
   "benji-ai-playground": 1,
+  "in-the-loop-ai": 1,
   "moonshots-diamandis": 1,
   "pragmatic-engineer": 1
  },
@@ -79,6 +80,21 @@
    "guests": [],
    "durationMin": 9,
    "summary": "Benji tests LightX2V's MiniMax H3 Turbo Fusion LoRA, which fuses their reference-to-video distillation checkpoint with Pika's Ref2VA Flex adapter and Larry's Turbo V4 LoRA, in a ComfyUI reference-to-video workflow with split-sigma two-stage sampling. He compares it side by side with older turbo LoRAs and finds better camera motion, texture and prompt adherence. He closes with a community update on an NVFP4 quantization of the MAGI 2 preview video model.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-12-02-i-was-wrong-about-google-how-gemini-neon-tpus-and-sergey-brin-put-goog",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-12-02",
+   "slug": "i-was-wrong-about-google-how-gemini-neon-tpus-and-sergey-brin-put-goog",
+   "title": "I Was Wrong About Google: How Gemini Neon, TPUs and Sergey Brin Put Google at Number Two in AI",
+   "url": "https://share.transistor.fm/s/976ec201",
+   "youtube": "https://www.youtube.com/watch?v=0ON9xETSdz4",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "In a solo episode, Ejaaz Ahamadeen explains why he reversed his bearish view on Google. He credits Gemini Neon and three other Gemini models, Sergey Brin's return and a rebuilt training stack, and Google's vertical integration: TPUs, compute rental to rivals, and distribution. He ranks Google number two in AI and covers OpenAI's troubles, drug discovery, world models and the bear case.",
    "summarySource": "extraction",
    "partial": false
   },

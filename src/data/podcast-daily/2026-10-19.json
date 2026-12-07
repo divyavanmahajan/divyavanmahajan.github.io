@@ -1,0 +1,63 @@
+{
+ "date": "2026-10-19",
+ "month": "2026-10",
+ "weekday": "Monday",
+ "generated": "2026-12-07",
+ "episodeCount": 3,
+ "counts": {
+  "aidb": 1,
+  "in-the-loop-ai": 1,
+  "stratechery": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-19-the-ai-wealth-problem",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-19",
+   "slug": "the-ai-wealth-problem",
+   "title": "The AI Wealth Problem",
+   "url": "https://www.patreon.com/posts/172832143",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "The episode examines Anthropic's new Public Benefit Fund committing roughly 20% of its shares to public good, the debate it sparked about AI wealth, philanthropy, private UBI and democracy, and Anthropic's circulating federal AI safety bill. Headlines cover the OpenCode agentic-swarm breach, AI bubble fears and neocloud pain, Microsoft cancelling an Nscale UK data center, and NYC's comptroller urging Anthropic to pause its IPO.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-10-19-tesla-s-flying-roadster-is-really-about-spacex",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-10-19",
+   "slug": "tesla-s-flying-roadster-is-really-about-spacex",
+   "title": "Tesla's Flying Roadster Is Really About SpaceX",
+   "url": "https://share.transistor.fm/s/68d500b8",
+   "youtube": "https://www.youtube.com/watch?v=RJMHmd_BEEo",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "Ejaaz Ahamadeen, solo from Japan, breaks down the new Tesla Roadster demo (fan suction, SpaceX-derived thrusters, track-mode wings) and argues it signals a coming Tesla–SpaceX merger. He then covers Anthropic's slowing quarterly growth ahead of its IPO and talk of recursive self-improvement, Meta open-sourcing Muse Spark, and early reviews of Google's Gemini 4 Argon.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "stratechery/2026-10-19-do-you-trust-apple",
+   "show": "stratechery",
+   "showName": "Stratechery (Articles)",
+   "date": "2026-10-19",
+   "slug": "do-you-trust-apple",
+   "title": "Do You Trust Apple?",
+   "url": "https://stratechery.com/2026/do-you-trust-apple/",
+   "youtube": "https://www.youtube.com/watch?v=MTOiXBgHNgE",
+   "guests": [],
+   "durationMin": null,
+   "summary": "Ben Thompson reviews Apple's HomeView smarthome display and Apple Home Collection accessories, arguing the products are compelling because they lean on Apple's trust dividend in integration and privacy, echoing the 1999 AirPort launch. He weighs this against Apple's trust deficit (abandoning AirPort, services monetization) and, above all, the risk of committing to a lagging Siri AI, framing HomeView as emblematic of shortcomings in Tim Cook's tenure.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

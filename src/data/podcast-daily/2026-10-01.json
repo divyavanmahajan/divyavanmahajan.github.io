@@ -1,0 +1,89 @@
+{
+ "date": "2026-10-01",
+ "month": "2026-10",
+ "weekday": "Thursday",
+ "generated": "2026-12-07",
+ "episodeCount": 4,
+ "counts": {
+  "aidb": 1,
+  "cognitive-revolution": 1,
+  "dwarkesh": 1,
+  "practical-ai": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-01-gemini-4-argon-sonnet-55-and-what-matters-with-ai-models",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-01",
+   "slug": "gemini-4-argon-sonnet-55-and-what-matters-with-ai-models",
+   "title": "Gemini 4 Argon, Sonnet 5.5 and What Matters with AI Models",
+   "url": "https://www.patreon.com/posts/171153554",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Headlines cover the White House superintelligence accord signed by frontier lab CEOs, executive orders creating America.gov, and an FTC investigation into OpenAI and Anthropic rogue agents. The main episode examines Google's announced-but-unreleased Gemini 4 Argon and its benchmarks, Anthropic's Sonnet 5.5, Muse's growth, and whether model quality or product UX wins.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "cognitive-revolution/2026-10-01-ai-am-was-trump-xi-anything-what-counts-as-utopia-aws-gpus-cost-3x-ai",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-10-01",
+   "slug": "ai-am-was-trump-xi-anything-what-counts-as-utopia-aws-gpus-cost-3x-ai",
+   "title": "AI:AM: Was Trump-Xi Anything? What Counts as Utopia? + AWS GPUs Cost 3X & AI Diagnoses Rare Diseases",
+   "url": "https://www.cognitiverevolution.ai/ai-am-was-trump-xi-anything-what-counts-as-utopia-aws-gpus-cost-3x-ai-diagnoses-rare-diseases/",
+   "youtube": "https://www.youtube.com/watch?v=4Sc8dSezPa4",
+   "guests": [
+    "Ed Harris",
+    "Steve Ho",
+    "Prakash",
+    "Joel Borgan",
+    "Jeremy Harris"
+   ],
+   "durationMin": 89,
+   "summary": "A weekly AI in the AM highlights episode: Jeremy and Ed Harris of Gladstone AI discuss US–China AI incident channels and verification after the Trump–Xi talks; Steve Ho of Silicon Data explains GPU and token price indexes and why hyperscalers charge 2-3x more. Nathan Labenz and Prakash discuss OpenAI Dev Day, novelist Joel Borgan describes co-writing with AI, and Daniel McKinnon explains using AI agents to diagnose rare genetic diseases.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "dwarkesh/2026-10-01-si-sheppard-how-did-a-few-hundred-spanish-soldiers-topple-two-empires",
+   "show": "dwarkesh",
+   "showName": "Dwarkesh Podcast",
+   "date": "2026-10-01",
+   "slug": "si-sheppard-how-did-a-few-hundred-spanish-soldiers-topple-two-empires",
+   "title": "Si Sheppard – How did a few hundred Spanish soldiers topple two empires?",
+   "url": "https://www.dwarkesh.com/p/si-sheppard",
+   "youtube": "https://www.youtube.com/watch?v=LwQQ7nBCGSs",
+   "guests": [
+    "Si Sheppard"
+   ],
+   "durationMin": 97,
+   "summary": "Military historian Si Sheppard walks Dwarkesh Patel through Cortés's conquest of the Aztec Empire and Pizarro's conquest of the Inca Empire, analyzing horses, steel, disease and native alliances. They also discuss why Spain lost economically in the long run, conquistador motivation, and why Mughal India fell to the corporate British East India Company. Dwarkesh frames the conquests as a historical analogy for AI takeover.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "practical-ai/2026-10-01-open-models-and-the-future-of-physical-ai-with-nvidia",
+   "show": "practical-ai",
+   "showName": "Practical AI",
+   "date": "2026-10-01",
+   "slug": "open-models-and-the-future-of-physical-ai-with-nvidia",
+   "title": "Open models and the future of Physical AI with NVIDIA",
+   "url": "https://share.transistor.fm/s/217445d3",
+   "youtube": "https://www.youtube.com/watch?v=W1DSS-Sz3Fo",
+   "guests": [
+    "Ming-Yu Liu"
+   ],
+   "durationMin": 47,
+   "summary": "Ming-Yu Liu, vice president of the Cosmos Lab at NVIDIA, explains why NVIDIA promotes open models and how they enable physical AI. He defines physical AI, explains world models as world simulation and world understanding, describes Cosmos 3 as an omni model, and envisions multi-agent physical systems while noting robots are not yet commercially ready.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

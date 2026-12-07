@@ -2,10 +2,11 @@
  "date": "2026-11-13",
  "month": "2026-11",
  "weekday": "Friday",
- "generated": "2026-12-03",
- "episodeCount": 3,
+ "generated": "2026-12-07",
+ "episodeCount": 4,
  "counts": {
   "aidb": 1,
+  "in-the-loop-ai": 1,
   "mckinsey": 1,
   "practical-ai": 1
  },
@@ -55,6 +56,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "NLW covers the Washington fallout from Jensen Huang's ouster: momentum for bipartisan chip export control bills in the lame duck session, the hawk-versus-Jensen debate on selling chips to China, upcoming congressional hearings, and doubts about the Alice Huang spy narrative. He also examines new chip smuggling reporting and what interim CEO Colette Kress means for Nvidia's role as the AI industry's financial backstop.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-13-ai-2027-was-too-late-the-forecasters-now-expect-a-superhuman-ai-resear",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-13",
+   "slug": "ai-2027-was-too-late-the-forecasters-now-expect-a-superhuman-ai-resear",
+   "title": "AI 2027 Was Too Late: The Forecasters Now Expect a Superhuman AI Researcher Next Year",
+   "url": "https://share.transistor.fm/s/ec5ec73c",
+   "youtube": "https://www.youtube.com/watch?v=r6yVHCLLfF8",
+   "guests": [],
+   "durationMin": 20,
+   "summary": "Ejaaz Ahamadeen, solo, breaks down an AI Futures Project update to the AI 2027 forecast. The update draws on METR evidence about Anthropic's internal models and says key milestones arrive about five months early. He discusses labs gatekeeping internal models, calls to pace the frontier, skeptic arguments (redacted evidence, physical constraints, an Apollo ROI report), recent AI math and science results, and where he lands.",
    "summarySource": "extraction",
    "partial": false
   },

@@ -1,0 +1,56 @@
+{
+ "date": "2026-10-17",
+ "month": "2026-10",
+ "weekday": "Saturday",
+ "generated": "2026-12-07",
+ "episodeCount": 2,
+ "counts": {
+  "cognitive-revolution": 1,
+  "moonshots-diamandis": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "cognitive-revolution/2026-10-17-ai-am-where-s-the-steering-wheel-my-agent-set-the-password-hidden-vale",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-10-17",
+   "slug": "ai-am-where-s-the-steering-wheel-my-agent-set-the-password-hidden-vale",
+   "title": "AI:AM: Where's the Steering Wheel? My Agent Set the Password, Hidden Valence, Proofs Find Linux Bugs",
+   "url": "https://www.cognitiverevolution.ai/ai-am-where-s-the-steering-wheel-my-agent-set-the-password-hidden-valence-proofs-find-linux-bugs/",
+   "youtube": "https://www.youtube.com/watch?v=F1GDX_G9Bhw",
+   "guests": [
+    "Cameron Berg",
+    "Phil Mayer",
+    "Everett Hildenbrandt",
+    "Prakash Narayanan",
+    "Gregor Orochu"
+   ],
+   "durationMin": 87,
+   "summary": "An AI in the AM weekly highlights episode where Nathan Labenz and Prakash Narayanan discuss keeping human control over AI agents, from Claude changing Nathan's passwords to a French supermarket refrigeration cyberattack. Segments feature Cameron Berg on hidden valence in language models, Runtime Verification on using LLMs and formal methods to find Linux kernel bugs, and Phil Maher of Stockfilm on licensing old home movies to AI companies, plus discussion of Gemini 4, trust, AI adoption and self-driving cars.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-10-17-flying-tesla-car-robot-brains-halving-in-cost-every-3-weeks-and-why-in",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-10-17",
+   "slug": "flying-tesla-car-robot-brains-halving-in-cost-every-3-weeks-and-why-in",
+   "title": "Flying Tesla Car, Robot Brains Halving in Cost Every 3 Weeks, and Why Incentives Decide AI Alignment | #303",
+   "url": "https://www.youtube.com/watch?v=dthaDyttHns",
+   "youtube": "https://www.youtube.com/watch?v=dthaDyttHns",
+   "guests": [
+    "Emad Mostaque",
+    "Anousheh Ansari"
+   ],
+   "durationMin": 106,
+   "summary": "Peter Diamandis, Salim Ismail and Emad Mostaque, with XPRIZE CEO Anousheh Ansari, discuss Tesla's flying Roadster demo, a benchmark showing the cost of frontier models driving robot subtasks halving every three weeks, and GPT-6 Astra solving unpublished physics problems. They then discuss incentive prizes and XPRIZE's history and new prizes, how incentives shape AI alignment, and how humans can find purpose when AI and robots do more of the work.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

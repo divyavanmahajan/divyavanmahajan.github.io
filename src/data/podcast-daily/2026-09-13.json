@@ -1,0 +1,63 @@
+{
+ "date": "2026-09-13",
+ "month": "2026-09",
+ "weekday": "Sunday",
+ "generated": "2026-12-07",
+ "episodeCount": 3,
+ "counts": {
+  "aidb": 1,
+  "moonshots-diamandis": 1,
+  "turing-post": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-13-10-ways-to-think-bigger-with-opportunity-ai",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-13",
+   "slug": "10-ways-to-think-bigger-with-opportunity-ai",
+   "title": "10 Ways to Think Bigger with Opportunity AI",
+   "url": "https://www.patreon.com/posts/169406949",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "NLW contrasts efficiency AI with opportunity AI in light of GPT-6 Astra's mixed reception, then walks through thought starters for new use cases: playable marketing games, video production pipelines, explorable demos, shapeable proposals, business decision simulators, 3D, customer films, practice simulations, physical prototypes and expertise as a product.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-09-13-ask-the-mates-anything-moonshots-ama-289",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-09-13",
+   "slug": "ask-the-mates-anything-moonshots-ama-289",
+   "title": "Ask the Mates anything | MOONSHOTS AMA #289",
+   "url": "https://www.youtube.com/watch?v=H5ZLorBJCDk",
+   "youtube": "https://www.youtube.com/watch?v=H5ZLorBJCDk",
+   "guests": [],
+   "durationMin": 87,
+   "summary": "The first Moonshots AMA: Peter Diamandis, Salim Ismail, Dave Blundin and Alexander Wissner-Gross take live Zoom questions from listeners. Topics include brain-computer interfaces, AI consciousness, selling proprietary data to AI labs, advice for young hardware founders and mid-career professionals, AI regulation risk, AI in education and disability services, post-fusion energy, what comes after transformers, navigating the transition period, and religion and simulation theory.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "turing-post/2026-09-13-the-agent-can-rewrite-itself-so-who-controls-it",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-09-13",
+   "slug": "the-agent-can-rewrite-itself-so-who-controls-it",
+   "title": "The Agent Can Rewrite Itself. So Who Controls It?",
+   "url": "https://www.turingpost.com/podcast/s/turing_post/the_agent_can_rewrite_itself_so_who_controls_it",
+   "youtube": null,
+   "guests": [],
+   "durationMin": 17,
+   "summary": "In a solo Attention Span episode, Ksenia Se examines the security architecture of Meta's new personal agent Muse: its Secure VM, the separate Sentinel permission system, surrogate credential tokens and tainted-egress tracking. She links it to 1975 security principles, notes unresolved problems like permission fatigue and Meta's own access, and contrasts it with DeepSeek Harness.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

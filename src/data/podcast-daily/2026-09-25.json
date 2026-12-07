@@ -1,0 +1,80 @@
+{
+ "date": "2026-09-25",
+ "month": "2026-09",
+ "weekday": "Friday",
+ "generated": "2026-12-07",
+ "episodeCount": 4,
+ "counts": {
+  "aidb": 1,
+  "cognitive-revolution": 1,
+  "latent-space": 2
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-09-25-how-people-are-actually-using-jev",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-09-25",
+   "slug": "how-people-are-actually-using-jev",
+   "title": "How People Are Actually Using Jev",
+   "url": "https://www.patreon.com/posts/170560357",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "A practical review of TypeSafe's Jev, a 'System 1' judgment model, ten days after launch. NLW explains its three question types (choice, score, Bernoulli) and six use-case categories—analyzing archives, searching by meaning, triage, checking work against rules, speeding up agents, and instant response—plus cautions and criteria for good Jev tasks.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "cognitive-revolution/2026-09-25-zero-to-one-in-ai-safety-halcyon-s-mike-mccormick-on-launching-30-new",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-09-25",
+   "slug": "zero-to-one-in-ai-safety-halcyon-s-mike-mccormick-on-launching-30-new",
+   "title": "Zero to One in AI Safety: Halcyon's Mike McCormick on Launching 30 New Orgs & the Founder Bottleneck",
+   "url": "https://www.cognitiverevolution.ai/zero-to-one-in-ai-safety-halcyon-s-mike-mccormick-on-launching-30-new-orgs-the-founder-bottleneck/",
+   "youtube": "https://www.youtube.com/watch?v=HRZ82qpKcOs",
+   "guests": [
+    "Mike McCormick"
+   ],
+   "durationMin": 110,
+   "summary": "Nathan Labenz interviews Halcyon founder Mike McCormick about incubating AI safety, cybersecurity and biosecurity organizations, including Goodfire, AIUC, Transluce and Hadrian. They discuss the founder bottleneck, verification for pacing agreements, mission-preserving governance, open-weight model safety, AI consciousness, coordination mechanisms, and career transitions into AI safety.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-09-25-openrouter-from-seed-to-stripe-with-openrouter-s-alex-atallah-amp-s-an",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-09-25",
+   "slug": "openrouter-from-seed-to-stripe-with-openrouter-s-alex-atallah-amp-s-an",
+   "title": "OpenRouter: from Seed to Stripe — with OpenRouter’s Alex Atallah & AMP’s Anjney Midha",
+   "url": "https://www.latent.space/p/openrouter",
+   "youtube": null,
+   "guests": [],
+   "durationMin": 81,
+   "summary": "OpenRouter co-founder and CEO Alex Atallah and investor Anjney Midha recount OpenRouter's origins, from the Alpaca moment and the Window AI browser extension to becoming a neutral multi-model routing marketplace with over 10 million developers. They discuss model launches that drove growth, the Fusion multi-model feature, token fraud, and Stripe's acquisition of OpenRouter.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-09-25-runway-s-worldprompt-and-the-engineering-of-real-time-worlds",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-09-25",
+   "slug": "runway-s-worldprompt-and-the-engineering-of-real-time-worlds",
+   "title": "Runway’s WorldPrompt and the Engineering of Real-Time Worlds",
+   "url": "https://www.latent.space/p/runway",
+   "youtube": null,
+   "guests": [],
+   "durationMin": 96,
+   "summary": "Runway co-founder Anastasis Germanidis traces Runway's path from creative tools and Gen-1/Gen-2 video models through the race to answer Sora with Gen-3, to its general world models (GWM). He discusses real-time step-distilled autoregressive video, interface world models that render software as pixels, world models for robotics, and the case for scaling pixel prediction.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

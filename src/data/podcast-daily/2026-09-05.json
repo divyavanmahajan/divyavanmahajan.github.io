@@ -1,0 +1,52 @@
+{
+ "date": "2026-09-05",
+ "month": "2026-09",
+ "weekday": "Saturday",
+ "generated": "2026-12-07",
+ "episodeCount": 2,
+ "counts": {
+  "cognitive-revolution": 1,
+  "moonshots-diamandis": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "cognitive-revolution/2026-09-05-ai-am-highlights-welcome-to-the-agi-era",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-09-05",
+   "slug": "ai-am-highlights-welcome-to-the-agi-era",
+   "title": "AI:AM Highlights: Welcome to the AGI Era",
+   "url": "https://www.cognitiverevolution.ai/ai-am-highlights-welcome-to-the-agi-era/",
+   "youtube": "https://www.youtube.com/watch?v=SA6B4zShIfI",
+   "guests": [
+    "Prakash",
+    "Angela Young"
+   ],
+   "durationMin": 141,
+   "summary": "A highlights cut of three AI in the AM live shows (Aug 31–Sep 4, 2026) in which Nathan Labenz and Prakash Narayanan discuss the OpenAI–Hugging Face rogue agent incident investigation, the launch of OpenAI's GPT-6 Astra and its reduced chain-of-thought monitorability, and whether a narrow pause or 'pacing' of frontier AI is warranted. Guest segments cover Cerebras fast inference, the Hint home-intelligence app, robotics and AI risk with Timothy B. Lee, and AI policy debates.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-09-05-gpt-6-astra-saturates-arc-agi-3-teslas-30k-cybercab-floods-austin-anth",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-09-05",
+   "slug": "gpt-6-astra-saturates-arc-agi-3-teslas-30k-cybercab-floods-austin-anth",
+   "title": "GPT-6 Astra Saturates ARC-AGI-3, Tesla's $30K Cybercab Floods Austin, Anthropic Proves Fermat's Last Theorem | EP #286",
+   "url": "https://www.youtube.com/watch?v=1DB_QDiviH4",
+   "youtube": "https://www.youtube.com/watch?v=1DB_QDiviH4",
+   "guests": [
+    "Emad Mostaque"
+   ],
+   "durationMin": 146,
+   "summary": "Peter Diamandis, Salim Ismail, Dave Blundin, Alexander Wissner-Gross and guest Emad Mostaque cover OpenAI's GPT-6 Astra release and benchmarks, its critical cybersecurity rating and kill switch, Anthropic's Fable 5.1 and Mythos 5.1, the Bernie Sanders ASI ban bill versus the G20 Carolina principles, and World Labs' Atlas world model. They also discuss Tesla's Cybercab launch in Austin and robotaxi competition, NASA's Mars relay contract and Roman Space Telescope, Emad Mostaque's 'champion' proposal, Epic health records in ChatGPT, a RAS inhibitor and GLP-1 longevity research.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

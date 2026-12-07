@@ -2,10 +2,11 @@
  "date": "2026-11-03",
  "month": "2026-11",
  "weekday": "Tuesday",
- "generated": "2026-11-28",
- "episodeCount": 1,
+ "generated": "2026-12-07",
+ "episodeCount": 2,
  "counts": {
-  "aidb": 1
+  "aidb": 1,
+  "in-the-loop-ai": 1
  },
  "headline": "NLW tied the day's stories to recursive self-improvement: an MIT paper in which GPT-6 Astra edits a smaller model's weights, Anthropic's S-1 warning that it may soon hit an RSI danger threshold, and Elon Musk calling Grokbot's serving costs unsustainable.",
  "themes": [
@@ -46,6 +47,21 @@
    "guests": [],
    "durationMin": null,
    "summary": "The episode links three stories through recursive self-improvement: Elon Musk saying Grokbot's serving costs are unsustainable and the debate over personal agent economics and the AI subsidy era; new personal agent benchmarks from SemiAnalysis and OpenAI; and an MIT paper showing GPT-6 Astra can directly edit a smaller model's weights. It also covers Anthropic's S-1 language on approaching an RSI danger threshold.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-11-03-anthropic-s-q3-the-profit-disappeared-the-895-billion-compute-bill-and",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-11-03",
+   "slug": "anthropic-s-q3-the-profit-disappeared-the-895-billion-compute-bill-and",
+   "title": "Anthropic's Q3: The Profit Disappeared, the $895 Billion Compute Bill, and Why It's Still Bullish",
+   "url": "https://share.transistor.fm/s/847933ac",
+   "youtube": "https://www.youtube.com/watch?v=KLNcP3fo_B4",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "Ejaaz Ahamadeen, solo, breaks down Anthropic's amended S-1 with Q3 2026 financials. Revenue reached about $17 billion for the quarter, but the company swung to an operating loss, and it disclosed $895 billion in compute commitments. He covers the causes of the loss, where the compute money goes, OpenAI's reduced fundraise, and the bull and bear case for Anthropic's upcoming IPO.",
    "summarySource": "extraction",
    "partial": false
   }

@@ -1,0 +1,157 @@
+{
+ "date": "2026-10-22",
+ "month": "2026-10",
+ "weekday": "Thursday",
+ "generated": "2026-12-07",
+ "episodeCount": 8,
+ "counts": {
+  "aidb": 1,
+  "dwarkesh": 1,
+  "in-the-loop-ai": 1,
+  "latent-space": 2,
+  "mckinsey": 1,
+  "no-priors": 1,
+  "practical-ai": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-22-the-ai-vs-ai-battle-for-the-internet",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-22",
+   "slug": "the-ai-vs-ai-battle-for-the-internet",
+   "title": "The AI vs AI Battle for the Internet",
+   "url": "https://www.patreon.com/posts/173119311",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Headlines cover Anthropic's Claude Duet personal agent, Walmart opening its platform to third-party shopping agents, and Meta's new non-voting stock class to fund AI build-out. The main episode examines a wave of AI-era cyber incidents, centered on the PHP2 Shell vulnerability found with GPT-5.6 Sol, the Railway and OpenCode key-theft attacks, and the argument that cybersecurity is becoming AI agents versus AI agents.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "dwarkesh/2026-10-22-what-will-computer-chips-look-like-in-2045",
+   "show": "dwarkesh",
+   "showName": "Dwarkesh Podcast",
+   "date": "2026-10-22",
+   "slug": "what-will-computer-chips-look-like-in-2045",
+   "title": "What will computer chips look like in 2045?",
+   "url": "https://www.dwarkesh.com/p/intel-tour",
+   "youtube": "https://www.youtube.com/watch?v=frYSOKvNiiE",
+   "guests": [
+    "Pushkar Ranade",
+    "Chris Auth",
+    "Jack Kavalieros",
+    "Kevin Fischer",
+    "Tyler Osborn"
+   ],
+   "durationMin": 69,
+   "summary": "Dwarkesh Patel tours Intel's most advanced fab and research labs, interviewing Intel engineers and leaders on process-node development, gate-all-around transistors, backside power, High-NA EUV, ruthenium interconnects, CFET and hybrid bonding. CTO Pushkar Ranade discusses how tool supply limits the response to AI chip demand, competition with TSMC, the Terafab partnership with Elon Musk, and rethinking fab design.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-10-22-ai-just-saved-spacex-record-14-6b-quarter-first-profit-and-a-tesla-mer",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-10-22",
+   "slug": "ai-just-saved-spacex-record-14-6b-quarter-first-profit-and-a-tesla-mer",
+   "title": "AI Just Saved SpaceX: Record $14.6B Quarter, First Profit and a Tesla Merger",
+   "url": "https://share.transistor.fm/s/47d471c0",
+   "youtube": "https://www.youtube.com/watch?v=i1mmVrkUnSM",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "Ejaaz Ahamadeen breaks down SpaceX's quarterly earnings: $14.6 billion revenue and first-ever profit, driven by an AI compute-rental business that now out-earns Starlink. He covers the xAI acquisition, power bottlenecks, short-term premium leases, share unlock risks, the proposed SpaceX–Tesla merger, StarMind, TeraFab and what could go wrong.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-10-22-the-recommendation-engine-for-commodity-traders-anekha-sokhal-moshi",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-10-22",
+   "slug": "the-recommendation-engine-for-commodity-traders-anekha-sokhal-moshi",
+   "title": "The Recommendation Engine for Commodity Traders — Anekha Sokhal, Moshi",
+   "url": "https://www.latent.space/p/moshi",
+   "youtube": null,
+   "guests": [
+    "Anekha Sokhal"
+   ],
+   "durationMin": 27,
+   "summary": "swyx talks with Anekha Sokhal, CEO of Moshi and former JP Morgan energy derivatives trader, at AIE New York. They discuss Moshi's real-time insights and recommendation engine for commodity traders, data types and privacy, Bloomberg comparisons, and her post-talk inbound from the conference.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-10-22-why-ai-compute-comes-in-rectangles-erik-bernhardsson-modal-ceo",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-10-22",
+   "slug": "why-ai-compute-comes-in-rectangles-erik-bernhardsson-modal-ceo",
+   "title": "Why AI Compute Comes in Rectangles — Erik Bernhardsson, Modal CEO",
+   "url": "https://www.latent.space/p/modal-d",
+   "youtube": null,
+   "guests": [
+    "Erik Bernhardsson"
+   ],
+   "durationMin": 86,
+   "summary": "Modal CEO Erik Bernhardsson discusses Modal's growth from Stable Diffusion inference to Functions and Sandboxes, how the company procures GPU capacity across ~25 clouds amid long-term 'rectangular' contracts, and his views on neoclouds, alternative accelerators, agent-driven developer experience, FDEs and team culture.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-10-22-what-trends-are-influencing-the-food-and-beverage-industry",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-10-22",
+   "slug": "what-trends-are-influencing-the-food-and-beverage-industry",
+   "title": "What trends are influencing the food and beverage industry?",
+   "url": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/what-trends-are-influencing-the-food-and-beverage-industry",
+   "youtube": "https://www.youtube.com/watch?v=w0Ur_Jue70c",
+   "guests": [
+    "Frank Sänger",
+    "Duncan Miller"
+   ],
+   "durationMin": 21,
+   "summary": "McKinsey senior partners Frank Sänger and Duncan Miller discuss the State of Food and Beverage report with Roberta Fusaro: the sector's near-$1 trillion value loss from slowing volume growth, consumers trading down and up, and small brands and private label squeezing incumbents. They argue AI should fund and drive growth rather than just cut costs, recommending focus on one or two domains to escape pilotitis, and name product innovation as decisive.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "no-priors/2026-10-22-the-new-apex-predator-crowdstrike-ceo-george-kurtz-on-adversaries-arme",
+   "show": "no-priors",
+   "showName": "No Priors",
+   "date": "2026-10-22",
+   "slug": "the-new-apex-predator-crowdstrike-ceo-george-kurtz-on-adversaries-arme",
+   "title": "The New Apex Predator: CrowdStrike CEO George Kurtz on Adversaries Armed With AI Agents",
+   "url": "https://www.youtube.com/watch?v=PST8yesYOSo",
+   "youtube": "https://www.youtube.com/watch?v=PST8yesYOSo",
+   "guests": [],
+   "durationMin": 45,
+   "summary": "CrowdStrike CEO George Kurtz explains how AI agents are flattening the adversary pyramid, speeding up attacks to seconds and shifting attackers to unguarded open-weight models. He describes CrowdStrike's SafeMind lab and red/blue security models built with Nvidia, its AIDR agent-monitoring product, lessons from the Hugging Face incident, enterprise moves to open-weight models, and why he sees AI as a net creator of jobs and opportunity.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "practical-ai/2026-10-22-exploit-development-agentic-vulnerability-discovery-and-fake-pocs",
+   "show": "practical-ai",
+   "showName": "Practical AI",
+   "date": "2026-10-22",
+   "slug": "exploit-development-agentic-vulnerability-discovery-and-fake-pocs",
+   "title": "Exploit Development, Agentic Vulnerability Discovery, and Fake PoCs",
+   "url": "https://share.transistor.fm/s/9a42098b",
+   "youtube": "https://www.youtube.com/watch?v=rrc0ec_r6ls",
+   "guests": [
+    "Spencer McIntyre"
+   ],
+   "durationMin": 45,
+   "summary": "Spencer McIntyre, Director of Exploit Development at VulnCheck, discusses how AI models and agents are speeding vulnerability discovery while still struggling to produce reliable exploits for some bug classes. Topics include a newly disclosed PHP vulnerability, VulnCheck's Go Exploit framework, guardrails on US proprietary models pushing researchers to local open-weight models like GLM, and VulnCheck's finding that over half of public PoCs are now illegitimate.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

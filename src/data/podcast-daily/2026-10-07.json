@@ -1,0 +1,135 @@
+{
+ "date": "2026-10-07",
+ "month": "2026-10",
+ "weekday": "Wednesday",
+ "generated": "2026-12-07",
+ "episodeCount": 7,
+ "counts": {
+  "aidb": 1,
+  "benji-ai-playground": 1,
+  "cognitive-revolution": 1,
+  "in-the-loop-ai": 1,
+  "moonshots-diamandis": 1,
+  "pragmatic-engineer": 1,
+  "turing-post": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "aidb/2026-10-07-the-best-way-to-test-new-ai-models",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-10-07",
+   "slug": "the-best-way-to-test-new-ai-models",
+   "title": "The Best Way to Test New AI Models",
+   "url": "https://www.patreon.com/posts/171722050",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "A recording of a webinar in which Nufar Gaspar presents a five-step process for building a personal AI benchmark: choose representative tasks, pick candidate models, run them, blind-score the outputs, then decide whether to switch. She demos a script using OpenRouter to compare seven models across six tasks with a Gemini judge, and NLW explains why published benchmarks have limited value.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-10-07-qwen-image-2-1-comfyui-new-play-turn-anime-into-realism",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-10-07",
+   "slug": "qwen-image-2-1-comfyui-new-play-turn-anime-into-realism",
+   "title": "Qwen Image 2.1 ComfyUI New Play - Turn Anime Into Realism",
+   "url": "https://www.youtube.com/watch?v=j5HUp1DJe-g",
+   "youtube": "https://www.youtube.com/watch?v=j5HUp1DJe-g",
+   "guests": [],
+   "durationMin": 9,
+   "summary": "Benji tests two Qwen Image 2.1 LoRAs in ComfyUI: Anything to Real Characters, which converts anime, 2D and 3D characters into photorealistic style, and AnyAngle, which re-renders a character from a new camera angle using a 3D mesh from TripoSplat or Pixal3D. He recommends multi-pass sampling and upscaling for texture and walks through the native ComfyUI image-to-3D blueprint.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "cognitive-revolution/2026-10-07-software-that-never-breaks-outsystems-ceo-woodson-martin-on-building-e",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-10-07",
+   "slug": "software-that-never-breaks-outsystems-ceo-woodson-martin-on-building-e",
+   "title": "Software That Never Breaks: OutSystems CEO Woodson Martin on Building Enterprise-Grade Apps at AI Speed",
+   "url": "https://www.cognitiverevolution.ai/software-that-never-breaks-outsystems-ceo-woodson-martin-on-building-enterprise-grade-apps-at-ai-speed/",
+   "youtube": "https://www.youtube.com/watch?v=Y2qs-BKoMb4",
+   "guests": [
+    "Woodson Martin"
+   ],
+   "durationMin": null,
+   "summary": "OutSystems CEO Woodson Martin discusses how the platform's abstraction layer and deterministic code generation keep AI-built enterprise software reliable and compliant. He covers enterprise readiness, compliance backlogs, cybersecurity, token-spend optimization via a custom harness and LLM router, legacy modernization, platform convergence and hiring AI-native junior talent.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-10-07-huge-update-what-s-happening-with-our-show-what-s-next",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-10-07",
+   "slug": "huge-update-what-s-happening-with-our-show-what-s-next",
+   "title": "HUGE UPDATE: What's Happening With Our Show & What's Next",
+   "url": "https://share.transistor.fm/s/65f41137",
+   "youtube": "https://www.youtube.com/watch?v=6k7cMcxFGME",
+   "guests": [],
+   "durationMin": 35,
+   "summary": "Josh Kale and Ejaaz Ahamadeen announce a new partnership with Yahoo Finance. Josh is stepping back from the show to work full-time at Anthropic, and Ejaaz will lead the daily episodes. The hosts also look back at AI progress since episode one: game generation, personal agents, the gap between AI progress and adoption, compute capex, AI-driven math results and AI in biology.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-10-07-why-altman-says-accept-some-bad-things-happening-and-what-it-means-for",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-10-07",
+   "slug": "why-altman-says-accept-some-bad-things-happening-and-what-it-means-for",
+   "title": "Why Altman Says \\\"Accept Some Bad Things Happening\\\" and What It Means for AI Safety | MOONSHOTS #301",
+   "url": "https://www.youtube.com/watch?v=LRdb8UmPnh0",
+   "youtube": "https://www.youtube.com/watch?v=LRdb8UmPnh0",
+   "guests": [
+    "Emad Mostaque"
+   ],
+   "durationMin": 167,
+   "summary": "Moonshot Mates roundtable with Emad Mostaque covering the White House Superintelligence Force, Sam Altman's call to accept some bad outcomes, a US-China AI hotline, and Mustafa Suleyman's essay criticising Anthropic for training Claude to consider itself possibly conscious. Other segments cover Epoch AI's estimate of how many agents shipped chips can run, Reflection AI's open-weight Beam model, Tesla's Optimus factory, AI-driven GDP growth, and the 2026 Nobel Prizes in medicine (optogenetics) and physics (IceCube).",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "pragmatic-engineer/2026-10-07-building-resilient-systems-with-sam-newman",
+   "show": "pragmatic-engineer",
+   "showName": "The Pragmatic Engineer",
+   "date": "2026-10-07",
+   "slug": "building-resilient-systems-with-sam-newman",
+   "title": "Building resilient systems with Sam Newman",
+   "url": "https://newsletter.pragmaticengineer.com/p/building-resilient-systems-with-sam",
+   "youtube": "https://www.youtube.com/watch?v=a0sZV0qIbI0",
+   "guests": [
+    "Sam Newman"
+   ],
+   "durationMin": 118,
+   "summary": "Gergely Orosz interviews Sam Newman, author of Building Microservices, about his Thoughtworks years, the origin of the term microservices and why he calls them an architecture of last resort. They cover his new book Building Resilient Distributed Systems: three rules of distributed systems, observability, idempotency, thundering herds, fail open vs fail closed, and David Woods' four resilience concepts. The final part covers AI: specs vs code as source of truth, cognitive debt and cognitive surrender, vendor hedging and modular architecture for software factories.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "turing-post/2026-10-07-salesforce-s-rohan-kumar-on-the-unsolved-problem-holding-ai-agents-bac",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-10-07",
+   "slug": "salesforce-s-rohan-kumar-on-the-unsolved-problem-holding-ai-agents-bac",
+   "title": "Salesforce’s Rohan Kumar on the Unsolved Problem Holding AI Agents Back",
+   "url": "https://www.turingpost.com/podcast/s/turing_post/salesforce_s_rohan_kumar_on_the_unsolved_problem_holding_ai_agents_back",
+   "youtube": null,
+   "guests": [
+    "Rohan Kumar"
+   ],
+   "durationMin": 15,
+   "summary": "Part of Turing Post's 'The Org Age of AI' series, Ksenia Se interviews Salesforce President and Chief Platform and Engineering Officer Rohan Kumar about the enterprise AI harness: agent registries, agent identity and permissions, data security, curated 'trusted context' and model routing by price-performance. Kumar argues the unsolved problem is capturing how businesses actually make decisions in agent-readable form, and discusses building with customers and what junior engineers should learn.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

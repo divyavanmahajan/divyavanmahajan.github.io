@@ -1,0 +1,67 @@
+{
+ "date": "2026-10-03",
+ "month": "2026-10",
+ "weekday": "Saturday",
+ "generated": "2026-12-07",
+ "episodeCount": 3,
+ "counts": {
+  "benji-ai-playground": 1,
+  "cognitive-revolution": 1,
+  "moonshots-diamandis": 1
+ },
+ "headline": null,
+ "themes": [],
+ "whyItMatters": null,
+ "themesEpisodeCount": null,
+ "episodes": [
+  {
+   "key": "benji-ai-playground/2026-10-03-minimax-h3-swap-any-character-in-video-no-masking-need",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-10-03",
+   "slug": "minimax-h3-swap-any-character-in-video-no-masking-need",
+   "title": "MiniMax H3 Swap Any Character in Video - No Masking Need",
+   "url": "https://www.youtube.com/watch?v=koI_VOTe0nM",
+   "youtube": "https://www.youtube.com/watch?v=koI_VOTe0nM",
+   "guests": [],
+   "durationMin": 10,
+   "summary": "Benji walks through the MiniMax H3 Character Swap LoRA in ComfyUI, which replaces a person in footage with a character from a reference image using the reference-to-video node and a one-sentence prompt template, without SAM masking. He covers sampler and scheduler choices, latent upscaling, tests on walking, kick and backflip footage, adding energy effects, and limits such as swapping more than one character.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "cognitive-revolution/2026-10-03-one-brain-any-body-google-deepmind-s-keerthana-on-gemini-robotics-2-cr",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-10-03",
+   "slug": "one-brain-any-body-google-deepmind-s-keerthana-on-gemini-robotics-2-cr",
+   "title": "One Brain, Any Body: Google DeepMind's Keerthana on Gemini Robotics 2, Cross-Embodiment & Humanoids",
+   "url": "https://www.cognitiverevolution.ai/one-brain-any-body-google-deepmind-s-keerthana-on-gemini-robotics-2-cross-embodiment-humanoids/",
+   "youtube": "https://www.youtube.com/watch?v=CVcyli4i5g0",
+   "guests": [
+    "Keerthana Gopalakrishnan"
+   ],
+   "durationMin": 92,
+   "summary": "Google DeepMind's Keerthana Gopalakrishnan returns to discuss Gemini Robotics 2, its three-model architecture (ER 2 reasoning model, VLA, on-device model) and whole-body humanoid control. The conversation covers sim-to-real, cross-embodiment, robotic hands, safety as a capability, data strategies and Jim Fan's ideas on world models.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-10-03-recursives-670m-bet-on-self-improving-ai-sonnet-5-5-hits-70-elon-co-le",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-10-03",
+   "slug": "recursives-670m-bet-on-self-improving-ai-sonnet-5-5-hits-70-elon-co-le",
+   "title": "Recursive's $670M Bet on Self-Improving AI, Sonnet 5.5 Hits 70%, Elon Co-Leads Pentagon Push | EP #299",
+   "url": "https://www.youtube.com/watch?v=Blyb1D927pM",
+   "youtube": "https://www.youtube.com/watch?v=Blyb1D927pM",
+   "guests": [
+    "Richard Socher"
+   ],
+   "durationMin": 147,
+   "summary": "Peter Diamandis and the Moonshot Mates host Richard Socher, CEO of Recursive and You.com, to discuss his book The Eureka Machine, AI for science, recursive self-improvement, ASI timelines and why he puts P(doom) at zero, plus Ro Khanna's proposed ban on recursive self-improvement and Socher's critique of Anthropic's constitution. News segments cover brain-image decoding, a federal mosquito gene-control order, Tavus's Griffin video Turing test, Gemini 4 Argon, Sonnet 5.5, Type-Safe's Jev decision model, GPU prices and the Pentagon's Project Meridian, ending with a listener AMA.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}
