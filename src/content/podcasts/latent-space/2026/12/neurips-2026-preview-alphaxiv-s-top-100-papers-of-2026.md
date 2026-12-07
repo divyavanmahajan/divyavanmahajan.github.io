@@ -1,5 +1,5 @@
 ---
-title: Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv
+title: 'NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026'
 description: >-
   The alphaXiv team walks through its top 100 papers of 2026, arguing that
   rising compute costs pushed academic research toward harnesses, analysis,
@@ -7,7 +7,7 @@ description: >-
 pubDate: '2026-12-06'
 show: latent-space
 url: >-
-  https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv
+  https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026
 durationMin: 90
 hosts:
   - Alessio Fanelli

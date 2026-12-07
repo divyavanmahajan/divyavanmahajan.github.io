@@ -2658,9 +2658,10 @@
   "enterprise-adoption",
   "anthropic"
  ],
- "latent-space/2026-12-06-top-100-papers-of-2026-neurips-2026-preview-with-alphaxiv": [
+ "latent-space/2026-12-06-neurips-2026-preview-alphaxiv-s-top-100-papers-of-2026": [
   "interpretability",
-  "agents"
+  "agents",
+  "anthropic"
  ],
  "cognitive-revolution/2023-02-03-the-pixel-revolution-with-playground-ai-s-suhail-doshi": [
   "consumer-ai",
@@ -4425,6 +4426,11 @@
   "open-weight-models",
   "us-china",
   "anthropic",
+  "openai"
+ ],
+ "cognitive-revolution/2026-12-06-jev-the-system-1-model-typesafe-ai-s-diogo-almeida-on-maximizing-intel": [
+  "ai-coding",
+  "models-and-benchmarks",
   "openai"
  ],
  "dwarkesh/2020-07-10-tyler-cowen-the-great-reset": [
@@ -7774,6 +7780,10 @@
  "turing-post/2026-12-05-liquid-ai-vs-jev-when-decision-models-can-see-and-hear": [
   "physical-ai",
   "infrastructure-and-chips"
+ ],
+ "turing-post/2026-12-06-yann-lecun-s-jepa-has-evolved-here-s-what-it-can-do": [
+  "generative-media",
+  "physical-ai"
  ],
  "epoch-ai/2025-01-16-ai-in-2030-scaling-bottlenecks-and-explosive-growth": [
   "infrastructure-and-chips",
@@ -13714,6 +13724,1064 @@
   "models-and-benchmarks",
   "agents",
   "ai-coding"
+ ],
+ "in-the-loop-ai/2025-05-08-ai-robots-and-the-10t-arms-race": [
+  "physical-ai",
+  "openai"
+ ],
+ "in-the-loop-ai/2025-05-08-the-age-of-hyper-acceleration-ai-agi-beyond": [
+  "science",
+  "physics-and-space"
+ ],
+ "in-the-loop-ai/2025-05-08-welcome-to-limitless": [],
+ "in-the-loop-ai/2025-05-12-shaun-maguire-this-is-far-bigger-than-the-internet-boom": [],
+ "in-the-loop-ai/2025-05-15-apple-s-200b-gut-punch-to-google-the-ai-war-just-escalated": [
+  "us-china",
+  "google",
+  "openai",
+  "apple"
+ ],
+ "in-the-loop-ai/2025-05-19-ai-will-take-your-job-in-3-years-your-playbook-to-survive-thrive-arjun": [
+  "jobs-and-work"
+ ],
+ "in-the-loop-ai/2025-05-22-will-google-s-veo-3-destroy-hollywood-everything-announced-at-google-i": [
+  "generative-media",
+  "google"
+ ],
+ "in-the-loop-ai/2025-05-27-the-intelligence-curse-how-agi-makes-us-all-obsolete-luke-drago-rudolf": [
+  "society-and-culture"
+ ],
+ "in-the-loop-ai/2025-05-29-the-new-openai-gadget-will-change-the-world-ai-calls-the-cops-ai-agent": [
+  "openai"
+ ],
+ "in-the-loop-ai/2025-06-02-how-nuclear-solves-the-energy-problem-valar-atomics-isaiah-taylor": [
+  "physics-and-space"
+ ],
+ "in-the-loop-ai/2025-06-04-ai-debate-runaway-superintelligence-or-normal-technology-daniel-kokota": [
+  "ai-safety"
+ ],
+ "in-the-loop-ai/2025-06-05-stargate-openai-s-500b-plan-to-build-a-planet-sized-supermind": [
+  "history-and-geopolitics",
+  "openai"
+ ],
+ "in-the-loop-ai/2025-06-09-how-ai-brings-manufacturing-back-to-america-aaron-slodov-atomic-indust": [],
+ "in-the-loop-ai/2025-06-11-u-s-vs-china-s-race-to-superintelligence-jeremie-edouard-harris": [
+  "us-china",
+  "infrastructure-and-chips",
+  "ai-safety"
+ ],
+ "in-the-loop-ai/2025-06-12-why-apple-s-siri-is-still-so-bad-in-the-age-of-ai-or-is-it": [
+  "apple",
+  "openai"
+ ],
+ "in-the-loop-ai/2025-06-16-zipline-the-drone-delivery-company-that-saves-lives-beat-amazon-keller": [
+  "ai-for-science",
+  "amazon"
+ ],
+ "in-the-loop-ai/2025-06-18-inside-meta-s-15b-ai-crashout-and-100m-employee-signing-bonus": [
+  "consumer-ai",
+  "meta"
+ ],
+ "in-the-loop-ai/2025-06-19-video-will-never-be-the-same-how-veo3-is-breaking-the-internet": [
+  "generative-media",
+  "google"
+ ],
+ "in-the-loop-ai/2025-06-20-how-the-1-ai-video-creator-is-hacking-hollywood": [
+  "generative-media",
+  "google"
+ ],
+ "in-the-loop-ai/2025-06-23-the-return-of-supersonic-air-travel-blake-scholl-founder-of-boom-super": [
+  "economics-and-crypto"
+ ],
+ "in-the-loop-ai/2025-06-26-the-dark-side-of-chatgpt-is-ai-making-us-dumber": [
+  "consumer-ai",
+  "jobs-and-work",
+  "openai"
+ ],
+ "in-the-loop-ai/2025-06-27-did-sam-altman-steal-this-6-5-billion-dollar-idea": [
+  "openai"
+ ],
+ "in-the-loop-ai/2025-07-03-zuck-s-2-3-billion-talent-heist-meta-s-plot-to-crush-openai": [
+  "jobs-and-work",
+  "meta",
+  "openai"
+ ],
+ "in-the-loop-ai/2025-07-04-the-2-dna-test-that-could-add-50-years-to-your-life-google-alphagenome": [
+  "ai-for-science",
+  "google",
+  "microsoft"
+ ],
+ "in-the-loop-ai/2025-07-07-cathie-wood-inside-ark-s-20-trillion-dollar-bets-in-ai-elon-musk-robot": [
+  "physical-ai",
+  "economics-and-crypto",
+  "xai"
+ ],
+ "in-the-loop-ai/2025-07-09-ceo-of-x-linda-yaccarino-unexpectedly-steps-down-hours-before-grok-4-r": [
+  "society-and-culture",
+  "xai"
+ ],
+ "in-the-loop-ai/2025-07-10-grok-4-is-now-the-smartest-ai-model-in-the-world-everything-you-need-t": [
+  "models-and-benchmarks",
+  "xai"
+ ],
+ "in-the-loop-ai/2025-07-14-dwarkesh-patel-the-scaling-era-of-ai-is-here": [
+  "training-and-rl"
+ ],
+ "in-the-loop-ai/2025-07-16-kimi-k2-is-the-open-source-claude-killer-us-vs-china-ai": [
+  "open-weight-models",
+  "us-china",
+  "anthropic",
+  "xai",
+  "openai"
+ ],
+ "in-the-loop-ai/2025-07-17-the-war-for-windsurf-the-3b-ai-coding-agent-openai-vs-google-vs-cognit": [
+  "ai-coding",
+  "google",
+  "openai"
+ ],
+ "in-the-loop-ai/2025-07-21-delphi-digital-why-the-10-000x-crypto-fund-is-pivoting-to-ai": [
+  "physical-ai",
+  "economics-and-crypto"
+ ],
+ "in-the-loop-ai/2025-07-23-openai-announces-the-chatgpt-agent-everything-you-need-to-know": [
+  "consumer-ai",
+  "openai"
+ ],
+ "in-the-loop-ai/2025-07-24-openai-and-google-just-beat-the-world-s-smartest-mathematicians": [
+  "jobs-and-work",
+  "models-and-benchmarks",
+  "openai",
+  "google"
+ ],
+ "in-the-loop-ai/2025-07-29-neuralink-s-plan-to-merge-ai-with-humans-before-it-s-too-lake": [
+  "ai-safety"
+ ],
+ "in-the-loop-ai/2025-07-30-ai-browsers-will-completely-change-how-you-use-the-internet": [
+  "consumer-ai"
+ ],
+ "in-the-loop-ai/2025-08-01-ai-arms-race-can-elon-s-550-000-gpu-monster-beat-openai-s-stargate": [
+  "infrastructure-and-chips",
+  "openai",
+  "xai"
+ ],
+ "in-the-loop-ai/2025-08-04-openrouter-the-only-ai-tool-you-ll-ever-need-founder-alex-atallah": [],
+ "in-the-loop-ai/2025-08-06-openai-just-gave-away-their-secret-formula-for-free": [
+  "openai"
+ ],
+ "in-the-loop-ai/2025-08-06-the-x-rated-ai-companion-that-s-going-mega-viral-grok-companions-xai": [
+  "xai"
+ ],
+ "in-the-loop-ai/2025-08-07-the-gpt-5-reveal-nobody-expected-not-in-a-good-way": [
+  "openai"
+ ],
+ "in-the-loop-ai/2025-08-08-ai-s-wild-week-everything-you-need-to-know-in-36-minutes": [
+  "generative-media",
+  "openai"
+ ],
+ "in-the-loop-ai/2025-08-12-how-nuclear-can-unlock-an-abundant-world-isabelle-boemeke": [
+  "physics-and-space"
+ ],
+ "in-the-loop-ai/2025-08-14-inside-the-strange-world-of-ai-romance": [
+  "openai"
+ ],
+ "in-the-loop-ai/2025-08-15-meta-s-new-ai-can-predict-your-emotions-better-than-you": [
+  "science",
+  "meta"
+ ],
+ "in-the-loop-ai/2025-08-18-aravind-srinivas-perplexity-ceo-s-all-in-gamble-to-take-down-google": [
+  "consumer-ai",
+  "agents",
+  "google"
+ ],
+ "in-the-loop-ai/2025-08-19-inside-the-world-s-first-robot-olympics-wild-real-unhinged": [
+  "physical-ai",
+  "models-and-benchmarks"
+ ],
+ "in-the-loop-ai/2025-08-20-lume-the-bedroom-robot-that-folds-your-laundry-founder-aaron-tan": [
+  "physical-ai"
+ ],
+ "in-the-loop-ai/2025-08-21-google-s-new-ai-phone-does-everything-that-apple-couldn-t": [
+  "apple",
+  "google"
+ ],
+ "in-the-loop-ai/2025-08-26-announcing-google-s-secret-new-ai-model-with-the-person-who-built-it-l": [
+  "generative-media",
+  "infrastructure-and-chips",
+  "google"
+ ],
+ "in-the-loop-ai/2025-08-27-google-is-the-new-king-of-ai-here-s-why": [
+  "generative-media",
+  "google",
+  "meta"
+ ],
+ "in-the-loop-ai/2025-08-29-spacex-starship-isn-t-about-mars-it-s-about-revolutionizing-the-intern": [
+  "physics-and-space",
+  "xai"
+ ],
+ "in-the-loop-ai/2025-09-02-why-it-s-not-too-late-to-invest-in-ai-dan-ives": [],
+ "in-the-loop-ai/2025-09-04-ai-news-meta-s-25b-fumble-anthropic-200b-valuation-openai-acquires-sta": [
+  "ai-economics",
+  "openai",
+  "anthropic",
+  "meta"
+ ],
+ "in-the-loop-ai/2025-09-05-openai-s-mind-blowing-discovery-to-reverse-aging": [
+  "ai-for-science",
+  "science",
+  "openai"
+ ],
+ "in-the-loop-ai/2025-09-10-elon-s-plan-for-starlink-to-destroy-verizon-at-t-and-t-mobile": [
+  "ai-economics",
+  "openai",
+  "microsoft",
+  "xai"
+ ],
+ "in-the-loop-ai/2025-09-11-the-sad-reality-of-apple-s-iphone-17-announcement": [
+  "apple"
+ ],
+ "in-the-loop-ai/2025-09-16-elon-s-new-chip-could-actually-dethrone-nvidia-tesla-ai5": [
+  "infrastructure-and-chips",
+  "physical-ai",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2025-09-18-meta-s-ray-ban-hud-groundbreaking-tech-or-a-stepping-stone": [
+  "meta"
+ ],
+ "in-the-loop-ai/2025-09-19-this-week-in-ai-explained-in-20-minutes": [
+  "ai-coding",
+  "infrastructure-and-chips",
+  "openai"
+ ],
+ "in-the-loop-ai/2025-09-23-elon-s-recipe-for-winning-the-ai-race-grok5-and-colossus": [
+  "training-and-rl",
+  "xai"
+ ],
+ "in-the-loop-ai/2025-09-24-debate-ios-26-is-not-just-an-update-apple-is-conditioning-you": [
+  "apple"
+ ],
+ "in-the-loop-ai/2025-09-26-the-10t-ai-scaling-race-who-s-winning-and-who-s-certain-to-lose": [
+  "infrastructure-and-chips",
+  "xai",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2025-09-30-meta-vibes-vs-openai-pulse-a-tale-of-two-releases": [
+  "consumer-ai",
+  "meta",
+  "openai"
+ ],
+ "in-the-loop-ai/2025-10-01-this-week-in-ai-chatgpt-instant-checkout-sora-2-claude-sonnet-4-5": [
+  "consumer-ai",
+  "generative-media",
+  "ai-coding",
+  "openai",
+  "anthropic",
+  "meta"
+ ],
+ "in-the-loop-ai/2025-10-02-openai-released-the-sora-2-video-platform-here-s-how-it-works": [
+  "generative-media",
+  "physics-and-space",
+  "openai"
+ ],
+ "in-the-loop-ai/2025-10-06-we-interviewed-the-team-behind-openai-s-1-feature": [
+  "consumer-ai",
+  "openai"
+ ],
+ "in-the-loop-ai/2025-10-07-openai-devday-2025-explained-in-20-minutes": [
+  "consumer-ai",
+  "openai"
+ ],
+ "in-the-loop-ai/2025-10-09-this-week-in-ai-nvidia-s-2b-elon-deal-openai-s-huge-user-base": [
+  "infrastructure-and-chips",
+  "openai"
+ ],
+ "in-the-loop-ai/2025-10-10-tesla-s-optimus-vs-figure-3-the-humanoid-robot-showdown": [
+  "physical-ai"
+ ],
+ "in-the-loop-ai/2025-10-14-spacex-s-11th-starship-launch-and-elon-s-vision-for-space": [
+  "physics-and-space",
+  "xai"
+ ],
+ "in-the-loop-ai/2025-10-16-the-meta-investment-thesis-the-markets-are-wrong": [
+  "meta"
+ ],
+ "in-the-loop-ai/2025-10-17-this-week-in-ai-anduril-s-makes-call-of-duty-real-life-chatgpt-goes-er": [
+  "consumer-ai",
+  "infrastructure-and-chips",
+  "openai",
+  "google"
+ ],
+ "in-the-loop-ai/2025-10-21-they-gave-ai-models-10-000-each-then-they-had-a-trading-competition": [
+  "models-and-benchmarks",
+  "open-weight-models",
+  "us-china",
+  "xai",
+  "deepseek"
+ ],
+ "in-the-loop-ai/2025-10-22-openai-launched-its-chatgpt-atlas-browser-is-this-the-end-of-google-ch": [
+  "consumer-ai",
+  "openai",
+  "google"
+ ],
+ "in-the-loop-ai/2025-10-24-amazon-s-robot-takeover-are-these-glasses-the-future-of-work": [
+  "jobs-and-work",
+  "open-weight-models",
+  "physical-ai",
+  "amazon",
+  "deepseek",
+  "openai"
+ ],
+ "in-the-loop-ai/2025-10-28-deepseek-traded-its-way-to-a-2x-can-you-do-it-yourself": [
+  "open-weight-models",
+  "us-china",
+  "deepseek"
+ ],
+ "in-the-loop-ai/2025-10-29-revealing-elon-s-tesla-ai-secrets-tsla-is-winning-ai-and-automation": [
+  "physical-ai",
+  "infrastructure-and-chips"
+ ],
+ "in-the-loop-ai/2025-10-30-this-week-in-ai-openai-changes-everything-neo-robot-nvidia-to-5t-groki": [
+  "infrastructure-and-chips",
+  "physical-ai",
+  "openai",
+  "microsoft"
+ ],
+ "in-the-loop-ai/2025-11-04-revealed-the-true-story-why-sam-altman-was-fired-from-openai": [
+  "openai"
+ ],
+ "in-the-loop-ai/2025-11-06-analysis-what-investors-get-wrong-about-apple-and-google": [
+  "infrastructure-and-chips",
+  "ai-economics",
+  "google",
+  "apple"
+ ],
+ "in-the-loop-ai/2025-11-07-this-week-in-ai-openai-asks-for-bailout-1b-google-x-apple-the-rise-of": [
+  "infrastructure-and-chips",
+  "enterprise-adoption",
+  "google",
+  "openai",
+  "apple"
+ ],
+ "in-the-loop-ai/2025-11-11-kimi-k2-thinking-is-china-s-plan-to-end-american-ai-dominance": [
+  "open-weight-models",
+  "us-china",
+  "openai"
+ ],
+ "in-the-loop-ai/2025-11-13-elon-s-1-trillion-tesla-plan-and-how-shareholders-get-rich": [
+  "physical-ai"
+ ],
+ "in-the-loop-ai/2025-11-14-this-week-in-ai-the-big-ai-short-failed": [
+  "infrastructure-and-chips",
+  "nvidia",
+  "google",
+  "microsoft"
+ ],
+ "in-the-loop-ai/2025-11-18-the-world-s-best-ai-investor-is-23-years-old-here-s-what-he-owns": [
+  "infrastructure-and-chips"
+ ],
+ "in-the-loop-ai/2025-11-19-agi-is-back-google-gemini-3-0-crushed-our-expectations": [
+  "infrastructure-and-chips",
+  "ai-coding",
+  "google"
+ ],
+ "in-the-loop-ai/2025-11-21-nvidia-s-q3-earnings-proves-that-the-bubble-isn-t-popping": [
+  "infrastructure-and-chips",
+  "generative-media",
+  "google"
+ ],
+ "in-the-loop-ai/2025-11-25-nano-banana-and-chatgpt-group-chats-will-change-how-we-use-ai": [
+  "consumer-ai",
+  "generative-media",
+  "google",
+  "openai",
+  "apple"
+ ],
+ "in-the-loop-ai/2025-11-26-how-multimodal-ai-is-changing-search-google-s-vp-of-product-robby-stei": [
+  "google"
+ ],
+ "in-the-loop-ai/2025-11-28-must-watch-limitless-energy-masterclass-from-atom-splitter-isaiah-tayl": [
+  "physics-and-space"
+ ],
+ "in-the-loop-ai/2025-12-02-google-s-new-ai-chip-could-actually-dethrone-nvidia-ironwood-v7-tpu": [
+  "infrastructure-and-chips",
+  "google",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2025-12-03-ai-in-space-google-and-spacex-s-wild-plan-to-fix-our-energy-crisis": [
+  "infrastructure-and-chips",
+  "ai-economics",
+  "google",
+  "xai"
+ ],
+ "in-the-loop-ai/2025-12-05-sam-altman-issues-a-code-red-the-tides-are-shifting-in-ai": [
+  "ai-coding",
+  "ai-economics",
+  "openai",
+  "google",
+  "amazon"
+ ],
+ "in-the-loop-ai/2025-12-09-revealing-elon-s-secret-ai-trading-bot-is-it-worth-it": [
+  "xai"
+ ],
+ "in-the-loop-ai/2025-12-10-the-ai-dark-horse-anthropic-s-300b-secret-formula": [
+  "ai-coding",
+  "enterprise-adoption",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2025-12-12-this-week-in-ai-why-spacex-s-1-5-trillion-ipo-is-undervalued": [
+  "ai-economics",
+  "infrastructure-and-chips",
+  "physics-and-space",
+  "xai",
+  "google",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2025-12-16-openai-s-existential-crisis-are-gpt-5-2-and-a-1b-disney-deal-enough": [
+  "openai",
+  "anthropic",
+  "google"
+ ],
+ "in-the-loop-ai/2025-12-17-tesla-rolls-out-full-self-driving-how-your-car-can-make-you-money": [
+  "physical-ai"
+ ],
+ "in-the-loop-ai/2025-12-19-this-week-in-ai-china-s-lithography-heist-the-lunar-mass-driver-15-bil": [
+  "us-china",
+  "infrastructure-and-chips",
+  "google"
+ ],
+ "in-the-loop-ai/2025-12-23-why-the-markets-ignore-amazon-aws-robotics-and-ai-chips-trainium-3": [
+  "infrastructure-and-chips",
+  "physical-ai",
+  "amazon",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2025-12-24-we-stepped-inside-a-memory-from-2005-apple-sharp-gaussian-splats": [
+  "apple"
+ ],
+ "in-the-loop-ai/2025-12-29-2025-ai-awards-ranking-the-best-and-worst-ai-companies-this-year": [
+  "google",
+  "meta"
+ ],
+ "in-the-loop-ai/2025-12-31-this-week-in-ai-nvidia-acquires-groq-meta-buys-manus-gemini-is-the-big": [
+  "infrastructure-and-chips",
+  "agents",
+  "google",
+  "nvidia",
+  "meta"
+ ],
+ "in-the-loop-ai/2026-01-02-ai-in-2026-predicting-the-next-trends-that-will-change-the-world": [
+  "infrastructure-and-chips",
+  "physical-ai",
+  "generative-media",
+  "xai",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-01-06-the-semiconductor-squeeze-is-quickly-becoming-the-biggest-ai-crisis": [
+  "infrastructure-and-chips",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2026-01-07-the-rumored-openai-device-is-it-really-a-pen": [
+  "openai"
+ ],
+ "in-the-loop-ai/2026-01-09-this-week-in-ai-nvidia-wins-ces-with-rubin-and-alpamayo-chatgpt-health": [
+  "infrastructure-and-chips",
+  "consumer-ai",
+  "physical-ai",
+  "anthropic",
+  "openai",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-01-13-testing-ai-morality-in-competitive-social-games-oddbit-s-peer-arena": [
+  "anthropic",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-01-14-google-took-a-bite-out-of-apple-the-gemini-masterplan": [
+  "consumer-ai",
+  "google",
+  "apple"
+ ],
+ "in-the-loop-ai/2026-01-16-claude-cowork-was-built-by-anthropic-s-ai-in-10-days-now-it-can-do-you": [
+  "ai-coding",
+  "jobs-and-work",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-01-20-elon-vs-sam-altman-the-134-billion-lawsuit-could-end-openai": [
+  "consumer-ai",
+  "openai",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-01-21-the-ai-water-use-controversy-how-it-s-completely-misunderstood": [
+  "infrastructure-and-chips"
+ ],
+ "in-the-loop-ai/2026-01-23-this-week-in-ai-the-agi-moment-at-davos-apple-s-ai-hardware-leaks-clau": [
+  "ai-coding",
+  "google",
+  "anthropic",
+  "apple"
+ ],
+ "in-the-loop-ai/2026-01-27-inside-clawdbot-the-hottest-agent-on-the-block": [
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-01-29-kimi-k2-5-the-best-new-model-is-open-source-again": [
+  "open-weight-models",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-01-30-this-week-in-ai-tesla-ending-model-s-gemini-in-google-chrome-grok-imag": [
+  "physical-ai",
+  "xai",
+  "google",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-02-02-capitalism-s-endgame-the-last-companies-that-will-ever-exist": [
+  "infrastructure-and-chips",
+  "economics-and-crypto",
+  "google",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-02-03-moltbook-the-real-dangers-of-a-1-5-million-ai-bot-social-network": [
+  "agents"
+ ],
+ "in-the-loop-ai/2026-02-04-elon-joins-spacex-and-xai-in-the-biggest-merger-ever-is-tesla-next": [
+  "infrastructure-and-chips",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-02-06-this-week-in-ai-2t-market-crash-anthropic-vs-openai-spacex-merger": [
+  "ai-economics",
+  "anthropic",
+  "openai",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-02-07-the-coding-model-wars-claude-opus-4-6-vs-gpt-5-3-codex": [
+  "ai-coding",
+  "anthropic",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-02-10-world-models-what-are-they-and-is-google-s-genie-3-agi": [
+  "physical-ai",
+  "generative-media",
+  "google"
+ ],
+ "in-the-loop-ai/2026-02-11-openai-device-leak-they-claim-fake-news-but-we-re-not-so-sure": [
+  "openai"
+ ],
+ "in-the-loop-ai/2026-02-13-this-week-in-ai-something-big-is-happening-the-xai-exodus-seedance-2-0": [
+  "xai"
+ ],
+ "in-the-loop-ai/2026-02-16-openai-just-acquired-openclaw-why-this-is-a-huge-deal": [
+  "agents",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-02-18-inside-openclaw-should-you-actually-use-it-probably-not": [
+  "agents",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-02-20-this-week-in-ai-toilet-co-challenges-nvidia-apple-ai-device-rumors-man": [
+  "agents",
+  "infrastructure-and-chips",
+  "apple",
+  "meta"
+ ],
+ "in-the-loop-ai/2026-02-24-google-s-lyria-3-the-music-ai-that-changes-everything": [
+  "models-and-benchmarks",
+  "google"
+ ],
+ "in-the-loop-ai/2026-02-25-anthropic-just-got-hacked-by-china-these-are-the-new-front-lines": [
+  "us-china",
+  "open-weight-models",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-02-27-this-week-in-ai-nvidia-earnings-anthropic-vs-pentagon-perplexity-compu": [
+  "infrastructure-and-chips",
+  "consumer-ai",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-03-02-operation-epic-fury-the-usa-banned-anthropic-but-used-it-anyways": [
+  "anthropic",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-03-03-inside-the-portfolio-of-the-24-year-old-who-made-4-5b-ai-investing": [
+  "infrastructure-and-chips"
+ ],
+ "in-the-loop-ai/2026-03-05-apple-s-biggest-ai-announcement-this-week-not-macbook-neo": [
+  "infrastructure-and-chips",
+  "apple"
+ ],
+ "in-the-loop-ai/2026-03-06-this-week-in-ai-anthropic-beats-openai-deveillance-ai-farming": [
+  "enterprise-adoption",
+  "openai",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-03-10-human-brain-cells-in-a-petri-dish-just-played-doom-this-is-real": [
+  "science"
+ ],
+ "in-the-loop-ai/2026-03-11-spacex-just-declared-war-on-your-cell-provider-verizon-t-mobile": [
+  "physics-and-space",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-03-12-the-good-and-bad-of-ai-coding-amazon-shuts-down-autoresearch-claude-co": [
+  "ai-coding",
+  "software-engineering",
+  "amazon",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-03-13-this-week-in-ai-nvidia-s-openclaw-killer-meta-buys-moltbook-perplexity": [
+  "infrastructure-and-chips",
+  "agents",
+  "consumer-ai",
+  "meta",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-03-16-will-ai-take-your-job-andrej-karpathy-s-report-shows-who-will-survive": [
+  "jobs-and-work"
+ ],
+ "in-the-loop-ai/2026-03-17-nvidia-gtc-jensen-huang-s-5-biggest-announcements": [
+  "infrastructure-and-chips",
+  "physical-ai",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2026-03-19-the-rise-and-fall-of-travis-kalanick-and-his-return-with-atoms": [
+  "physical-ai"
+ ],
+ "in-the-loop-ai/2026-03-20-this-week-in-ai-google-s-new-vibe-designer-the-rivian-uber-disaster-op": [
+  "ai-coding",
+  "enterprise-adoption",
+  "openai",
+  "google"
+ ],
+ "in-the-loop-ai/2026-03-23-elon-musk-s-terafab-the-impossible-plan-for-a-galactic-civilization": [
+  "infrastructure-and-chips",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-03-25-claude-is-becoming-openclaw-and-it-s-better": [
+  "agents",
+  "enterprise-adoption",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-03-26-everyones-losing-their-minds-over-the-stock-that-gets-you-anthropic-op": [
+  "ai-economics",
+  "anthropic",
+  "xai",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-03-27-this-week-in-ai-google-turboquant-openai-ends-sora-spacex-ipo": [
+  "generative-media",
+  "ai-economics",
+  "google",
+  "openai",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-03-31-claude-mythos-anthropic-s-leak-that-s-too-dangerous-to-release": [
+  "anthropic",
+  "google",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-04-01-anthropic-just-leaked-their-entire-claude-roadmap-by-accident-what-s-c": [
+  "ai-coding",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-04-02-nasa-s-artemis-ii-launched-but-it-should-have-been-a-spacex-mission": [
+  "physics-and-space",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-04-03-this-week-in-ai-qwen-3-6-is-scary-good-openai-s-record-shattering-fund": [
+  "open-weight-models",
+  "us-china",
+  "openai",
+  "oracle",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-04-07-openai-has-been-losing-its-edge-to-anthropic-but-not-for-long": [
+  "ai-economics",
+  "generative-media",
+  "openai",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-04-08-anthropic-s-claude-mythos-just-broke-containment-full-story": [
+  "infrastructure-and-chips",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-04-09-google-just-made-their-ai-free-private-and-yours-gemma-4": [
+  "models-and-benchmarks",
+  "google"
+ ],
+ "in-the-loop-ai/2026-04-10-this-week-in-ai-real-anthropic-revenue-meta-muse-spark-openai-s-next-m": [
+  "anthropic",
+  "meta",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-04-14-behind-apple-s-ai-smart-glasses-their-last-chance-and-greatest-hope": [
+  "apple",
+  "google"
+ ],
+ "in-the-loop-ai/2026-04-15-the-next-era-of-space-every-player-you-need-to-know": [
+  "physics-and-space"
+ ],
+ "in-the-loop-ai/2026-04-16-openclaw-overview-which-ai-agent-should-you-use": [
+  "agents",
+  "consumer-ai"
+ ],
+ "in-the-loop-ai/2026-04-17-this-week-in-ai-claude-opus-4-7-allbirds-ai-rebrand-leopold-s-bet-pays": [
+  "infrastructure-and-chips",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-04-21-breaking-apple-announces-new-ceo-john-ternus-vp-hardware": [
+  "apple"
+ ],
+ "in-the-loop-ai/2026-04-22-chatgpt-images-2-0-we-tested-everything-it-s-amazing": [
+  "consumer-ai",
+  "generative-media",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-04-23-the-unknown-tech-that-enables-agi-claude-mythos-and-nvidia-s-next-gene": [
+  "infrastructure-and-chips",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-04-24-this-week-in-ai-chat-gpt-5-5-beats-claude-mythos-spacex-cursor-rumors": [
+  "infrastructure-and-chips",
+  "ai-coding",
+  "open-weight-models",
+  "anthropic",
+  "openai",
+  "google"
+ ],
+ "in-the-loop-ai/2026-04-27-owning-the-future-usvc-explained-with-ankur-nagpal": [],
+ "in-the-loop-ai/2026-04-28-china-blocks-2b-meta-s-acquisition-of-manus-it-s-getting-real": [
+  "agents",
+  "us-china",
+  "infrastructure-and-chips",
+  "meta",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2026-04-30-the-trial-begins-elon-vs-sam-altman": [
+  "openai"
+ ],
+ "in-the-loop-ai/2026-05-01-this-week-in-ai-massive-quarterly-earnings-anthropic-s-project-deal-cu": [
+  "ai-coding",
+  "ai-economics",
+  "amazon",
+  "meta",
+  "microsoft"
+ ],
+ "in-the-loop-ai/2026-05-05-everyone-needs-to-use-openai-codex-until-claude-mythos-comes-out": [
+  "ai-coding",
+  "anthropic",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-05-06-the-openai-phone-is-coming-with-an-ai-operating-system": [
+  "enterprise-adoption",
+  "jobs-and-work",
+  "openai",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-05-07-making-sense-of-the-ai-cycle-where-are-we-now": [
+  "infrastructure-and-chips"
+ ],
+ "in-the-loop-ai/2026-05-08-this-week-in-ai-anthropic-spacexai-deal-elon-vs-openai-trial": [
+  "infrastructure-and-chips",
+  "anthropic",
+  "openai",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-05-12-cerebras-ipo-the-tech-breakthrough-that-could-change-everything": [
+  "infrastructure-and-chips",
+  "ai-economics",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2026-05-13-memory-could-be-the-last-great-investment-of-this-ai-cycle": [],
+ "in-the-loop-ai/2026-05-14-this-week-in-ai-google-s-ai-laptop-everyone-goes-to-china-thinking-mac": [
+  "us-china",
+  "google",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-05-18-leopold-is-back-13f-filings-reveal-a-new-bet": [
+  "infrastructure-and-chips"
+ ],
+ "in-the-loop-ai/2026-05-20-google-i-o-2026-their-next-big-thing-is-finally-here": [
+  "ai-coding",
+  "google"
+ ],
+ "in-the-loop-ai/2026-05-22-roundup-anthropic-pays-elon-45b-spacex-files-1-75t-ipo-claude-mythos-h": [
+  "ai-economics",
+  "anthropic",
+  "xai",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-05-25-the-story-of-cursor-the-fastest-ai-company-and-massive-comeback": [
+  "ai-coding",
+  "agents",
+  "anthropic",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-05-26-encouraging-athletes-to-take-steroids-bryan-johnson-s-enhanced-games": [
+  "ai-for-science"
+ ],
+ "in-the-loop-ai/2026-05-28-how-gavin-baker-invests-in-ai-and-where-the-bubble-is-going-next": [
+  "infrastructure-and-chips"
+ ],
+ "in-the-loop-ai/2026-05-29-this-week-in-ai-pope-approves-anthropic-comparing-ai-plans-starcloud-s": [
+  "models-and-benchmarks",
+  "ai-coding",
+  "anthropic",
+  "meta",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-06-02-dell-s-comeback-is-the-perfect-ai-case-study": [
+  "infrastructure-and-chips"
+ ],
+ "in-the-loop-ai/2026-06-03-spacex-openai-and-anthropic-ipos-ai-s-reckoning": [
+  "ai-economics",
+  "anthropic",
+  "xai",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-06-04-hijacking-instagram-behind-the-massive-ai-exploit": [
+  "meta"
+ ],
+ "in-the-loop-ai/2026-06-05-this-week-in-ai-microsoft-build-nvidia-at-computex-new-glenn-explosion": [
+  "infrastructure-and-chips",
+  "microsoft"
+ ],
+ "in-the-loop-ai/2026-06-09-apple-wwdc-2026-finally-delivering-on-ai-promises": [
+  "apple"
+ ],
+ "in-the-loop-ai/2026-06-10-claude-fable-5-the-most-impressive-ai-model-ever": [
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-06-11-ai-loops-how-the-world-s-best-engineers-use-ai": [],
+ "in-the-loop-ai/2026-06-12-this-week-in-ai-spacex-ipo-today-ai-1-satellite-claude-fable-5": [
+  "ai-economics",
+  "infrastructure-and-chips",
+  "physics-and-space",
+  "anthropic",
+  "xai",
+  "apple"
+ ],
+ "in-the-loop-ai/2026-06-16-the-united-states-of-claude-government-bans-fable-5": [
+  "policy-and-regulation",
+  "ai-safety",
+  "anthropic",
+  "amazon"
+ ],
+ "in-the-loop-ai/2026-06-17-updates-from-the-1-ai-investor-leopold-s-nvidia-anthropic-strategy": [
+  "infrastructure-and-chips",
+  "ai-economics",
+  "nvidia",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-06-18-the-spacex-investment-thesis-where-we-are-now": [
+  "ai-coding",
+  "ai-economics",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-06-19-this-week-in-ai-tension-at-world-ai-summit-snapchat-glasses-meta-s-cri": [
+  "open-weight-models",
+  "policy-and-regulation",
+  "us-china",
+  "anthropic",
+  "meta"
+ ],
+ "in-the-loop-ai/2026-06-23-the-point-of-no-return-glm-5-2-approaches-the-frontier": [
+  "open-weight-models",
+  "policy-and-regulation",
+  "us-china",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-06-25-the-quantum-computing-moment-the-last-tech-frontier": [
+  "policy-and-regulation",
+  "physics-and-space",
+  "google"
+ ],
+ "in-the-loop-ai/2026-06-26-this-week-in-ai-chatgpt-built-its-own-chip-micron-soars-a24-s-75m-goog": [
+  "ai-safety",
+  "open-weight-models",
+  "anthropic",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-06-30-gpt-5-6-openai-s-new-model-cheated-and-now-it-s-locked-away": [
+  "ai-safety",
+  "policy-and-regulation",
+  "training-and-rl",
+  "openai",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-07-01-the-ai-energy-stack-the-actual-industry-winners": [
+  "infrastructure-and-chips",
+  "ai-economics",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2026-07-03-this-week-in-ai-fable-5-returns-openai-might-nationalize-meta-sells-co": [
+  "infrastructure-and-chips",
+  "open-weight-models",
+  "economics-and-crypto",
+  "anthropic",
+  "openai",
+  "meta"
+ ],
+ "in-the-loop-ai/2026-07-07-the-age-of-inference-etched-startup-proves-the-next-ai-hotspot": [
+  "infrastructure-and-chips",
+  "agents",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2026-07-08-understanding-the-past-year-in-ai-200th-episode-special": [
+  "ai-coding",
+  "ai-for-science",
+  "anthropic",
+  "openai",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-07-09-the-memory-trade-samsung-s-record-breaking-profit": [
+  "infrastructure-and-chips",
+  "ai-economics"
+ ],
+ "in-the-loop-ai/2026-07-10-this-week-in-ai-grok-is-back-chatgpt-5-6-meta-s-new-models-china-s-thr": [
+  "us-china",
+  "open-weight-models",
+  "deepseek",
+  "meta",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-07-14-apple-v-openai-trade-secrets-and-corporate-espionage": [
+  "apple",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-07-15-the-government-banned-gpt-5-6-openai-released-it-anyways": [
+  "ai-safety",
+  "agents",
+  "openai",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-07-16-are-cheaper-ai-models-better-than-claude-and-chatgpt": [
+  "models-and-benchmarks",
+  "ai-economics",
+  "anthropic",
+  "meta"
+ ],
+ "in-the-loop-ai/2026-07-17-this-week-in-ai-kimi-k3-openai-s-alexa-grok-stealing-code-thinking-mac": [
+  "open-weight-models",
+  "infrastructure-and-chips",
+  "talent-war",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-07-21-ai-bubble-update-kimi-k3-sends-china-into-chaos": [
+  "open-weight-models",
+  "ai-economics",
+  "infrastructure-and-chips",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-07-22-elon-will-handle-the-energy-bottleneck-himself-buys-apr-energy-for-1b": [
+  "infrastructure-and-chips",
+  "us-china",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-07-23-a-prototype-gpt-6-broke-out-of-confinement-is-ai-alignment-possible": [
+  "ai-safety",
+  "open-weight-models",
+  "openai",
+  "hugging-face"
+ ],
+ "in-the-loop-ai/2026-07-24-this-week-in-ai-nvidia-dominates-google-america-vs-open-source-tesla-s": [
+  "open-weight-models",
+  "infrastructure-and-chips",
+  "models-and-benchmarks",
+  "google",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2026-07-28-why-claude-opus-5-is-our-favorite-ai-model-for-now": [
+  "ai-safety",
+  "open-weight-models",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-07-29-spacex-stock-crashed-starship-flight-13-didn-t": [
+  "infrastructure-and-chips",
+  "models-and-benchmarks",
+  "physics-and-space",
+  "xai"
+ ],
+ "in-the-loop-ai/2026-07-30-the-memory-selloff-record-profits-collapsing-stocks": [
+  "infrastructure-and-chips",
+  "agents"
+ ],
+ "in-the-loop-ai/2026-07-31-this-week-in-ai-leopold-s-fund-collapses-nvidia-backs-ilya-slowing-dow": [
+  "infrastructure-and-chips",
+  "ai-safety",
+  "open-weight-models",
+  "anthropic",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2026-08-04-situational-awareness-the-full-story-of-leopold-s-collapse": [
+  "us-china"
+ ],
+ "in-the-loop-ai/2026-08-06-making-sense-of-spacex-s-first-earnings-report": [
+  "infrastructure-and-chips",
+  "ai-economics",
+  "xai",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2026-08-07-this-week-in-ai-google-s-big-change-ai-keeps-breaking-out-openai-vs-ap": [
+  "ai-safety",
+  "agents",
+  "google",
+  "openai",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-08-11-the-ai-cyber-attack-era-3-weeks-3-hacks": [
+  "ai-safety",
+  "open-weight-models",
+  "agents",
+  "openai",
+  "anthropic",
+  "hugging-face"
+ ],
+ "in-the-loop-ai/2026-08-12-zuck-s-open-source-playbook-meta-muse-glimmer-and-14-page-manifesto": [
+  "infrastructure-and-chips",
+  "ai-economics",
+  "open-weight-models",
+  "meta"
+ ],
+ "in-the-loop-ai/2026-08-13-the-nvidia-bank-jensen-s-500b-wall-street-deal-and-gpus-as-an-asset-cl": [
+  "infrastructure-and-chips",
+  "ai-economics",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2026-08-14-this-week-in-ai-grok-bot-and-4-6-ai-watermarks-deepseek-strategy-selli": [
+  "infrastructure-and-chips",
+  "agents"
+ ],
+ "in-the-loop-ai/2026-08-18-new-13f-filings-leopold-s-ghost-portfolio-and-the-shifting-ai-trade": [
+  "infrastructure-and-chips",
+  "ai-economics"
+ ],
+ "in-the-loop-ai/2026-08-19-the-7-billion-ai-middle-man-stripe-buys-openrouter": [
+  "ai-coding",
+  "models-and-benchmarks"
+ ],
+ "in-the-loop-ai/2026-08-20-which-ai-should-you-actually-use-claude-vs-chatgpt-vs-grok-vs-gemini-2": [
+  "ai-economics",
+  "open-weight-models",
+  "openai",
+  "anthropic"
+ ],
+ "in-the-loop-ai/2026-08-21-this-week-in-ai-openai-pauses-research-huge-medical-breakthrough-unitr": [
+  "ai-safety",
+  "infrastructure-and-chips",
+  "openai",
+  "nvidia"
+ ],
+ "in-the-loop-ai/2026-08-26-robot-olympics-2026-china-s-robots-just-broke-human-world-records": [
+  "physical-ai",
+  "training-and-rl",
+  "us-china"
+ ],
+ "in-the-loop-ai/2026-08-27-ox-alpha-revealed-china-s-glm-5-3-flash-gave-away-free-ai": [
+  "open-weight-models",
+  "training-and-rl",
+  "us-china"
+ ],
+ "in-the-loop-ai/2026-08-28-this-week-in-ai-nvidia-acquires-huggingface-leopold-vs-sec-new-waymo-c": [
+  "open-weight-models",
+  "infrastructure-and-chips",
+  "physical-ai",
+  "nvidia",
+  "hugging-face"
  ],
  "in-the-loop-ai/2026-09-02-the-chatgpt-breakout-was-way-worse-than-we-thought": [
   "ai-safety",
