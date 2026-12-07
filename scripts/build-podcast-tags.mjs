@@ -68,6 +68,7 @@ for (const show of podcastShows) {
       tagSource[key] = 'summary';
       st.summary++;
     }
+    for (const x of (taxonomy.episode_include || {})[key] || []) if (!t.includes(x)) t.push(x);   // per-episode additions
     st.episodes++;
     if (!t.length) st.untagged++;
     tags[key] = t;

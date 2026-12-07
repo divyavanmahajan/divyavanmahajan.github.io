@@ -1133,5 +1133,14 @@
     "moonshots-diamandis/2026-02-19-ben-horowitz-xai-executive-exodus-apples-ai-crisis-the-pace-of-ai-232": [
       "generative-media"
     ]
+  },
+  "episode_include": {
+    "_doc": "Per-episode tag additions for episodes the name mapping misses (the user's call): {\"<show>/<basename>\": [tags]}. Applied after mapping and episode_exclude in build-podcast-tags.mjs; affects only the listed episodes.",
+    "in-the-loop-ai/2025-06-09-how-ai-brings-manufacturing-back-to-america-aaron-slodov-atomic-indust": [
+      "physical-ai"
+    ],
+    "in-the-loop-ai/2026-05-26-encouraging-athletes-to-take-steroids-bryan-johnson-s-enhanced-games": [
+      "society-and-culture"
+    ]
   }
 }

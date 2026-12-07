@@ -13787,7 +13787,9 @@
   "openai",
   "meta"
  ],
- "in-the-loop-ai/2025-06-09-how-ai-brings-manufacturing-back-to-america-aaron-slodov-atomic-indust": [],
+ "in-the-loop-ai/2025-06-09-how-ai-brings-manufacturing-back-to-america-aaron-slodov-atomic-indust": [
+  "physical-ai"
+ ],
  "in-the-loop-ai/2025-06-11-u-s-vs-china-s-race-to-superintelligence-jeremie-edouard-harris": [
   "infrastructure-and-chips",
   "us-china",
@@ -14693,7 +14695,9 @@
   "agents",
   "xai"
  ],
- "in-the-loop-ai/2026-05-26-encouraging-athletes-to-take-steroids-bryan-johnson-s-enhanced-games": [],
+ "in-the-loop-ai/2026-05-26-encouraging-athletes-to-take-steroids-bryan-johnson-s-enhanced-games": [
+  "society-and-culture"
+ ],
  "in-the-loop-ai/2026-05-28-how-gavin-baker-invests-in-ai-and-where-the-bubble-is-going-next": [
   "infrastructure-and-chips",
   "ai-economics"
