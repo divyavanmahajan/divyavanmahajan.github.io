@@ -25,7 +25,7 @@ export async function GET(context) {
 
     return rss({
         title: 'Podcast episode summaries',
-        description: "Divya's summaries of AI podcasts: Practical AI, Latent Space, The Cognitive Revolution, Dwarkesh Podcast, Lex Fridman Podcast, No Priors, Turing Post, Epoch After Hours (Epoch AI), The Pragmatic Engineer, The Moonshot Podcast (X, the moonshot factory), Moonshots with Peter Diamandis, The McKinsey Podcast (McKinsey & Company), Stratechery (Articles: Ben Thompson's written essays) and Benji's AI Playground (Innovate Futures: hands-on AI video and model tests on YouTube), plus a daily summary across all shows including The AI Daily Brief.",
+        description: "Divya's summaries of AI podcasts: Practical AI, Latent Space, The Cognitive Revolution, Dwarkesh Podcast, Lex Fridman Podcast, No Priors, Turing Post, Epoch After Hours (Epoch AI), The Pragmatic Engineer, The Moonshot Podcast (X, the moonshot factory), Moonshots with Peter Diamandis, The McKinsey Podcast (McKinsey & Company), Stratechery (Articles: Ben Thompson's written essays), Benji's AI Playground (Innovate Futures: hands-on AI video and model tests on YouTube) and In the Loop AI (Josh Kale and Ejaaz Ahamadeen, formerly the Limitless Podcast), plus a daily summary across all shows including The AI Daily Brief.",
         site: context.site || 'https://divyavanmahajan.github.io',
         items: [...episodes, ...daily].sort((a, b) => b.pubDate.valueOf() - a.pubDate.valueOf()),
         customData: `<language>en-us</language>`,

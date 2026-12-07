@@ -101,6 +101,12 @@ export const podcastShows = [
     homepage: 'https://www.youtube.com/@BenjisAIPlayground',
     format: 'video', // YouTube videos: pages say "video"/"watch", not "episode"/"listen"
   },
+  {
+    slug: 'in-the-loop-ai',
+    name: 'In the Loop AI',
+    description: 'Josh Kale and Ejaaz Ahamadeen (formerly the Limitless Podcast from Bankless) on the frontier AI race: labs, models, chips and data centers, AI stocks and markets, SpaceX and xAI, with weekly roundups and occasional builder interviews.',
+    homepage: 'https://limitless.fm',
+  },
 ];
 
 export const podcastShowSlugs = podcastShows.map((s) => s.slug);
