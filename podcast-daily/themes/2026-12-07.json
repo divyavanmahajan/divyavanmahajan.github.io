@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-07",
+ "episodeCount": 5,
+ "headline": "Monday's shows centred on how far ahead the labs' internal models are: The AI Daily Brief covered the OpenAI–Anthropic statement on AI-found weaknesses in encryption math and the NSA's push to pause that research, while In the Loop AI argued the gap between lab models and public ones is widening.",
+ "themes": [
+  {
+   "title": "AI, encryption and secret rules",
+   "body": "NLW reports that OpenAI and Anthropic say AI found weaknesses in the underlying mathematics of encryption and moved their own migration forward to the first half of 2027. Axios reported labs told the NSA they could plausibly crack encryption with enough compute and were asked to pause. Ejaaz Ahamadeen says these breakthroughs came from internal models at both labs.",
+   "eps": ["aidb/2026-12-07", "in-the-loop-ai/2026-12-07"]
+  },
+  {
+   "title": "Lab models versus public models",
+   "body": "Ejaaz argues lab models are two to four generations ahead of what the public can use. He covers Leopold Aschenbrenner's forecast of recursive self-improvement by mid-next year, Dario Amodei's six-week training pause and call for a 60 to 90 day wait between releases, and Dwarkesh Patel's proposed 90-day public deployment rule before a model can build its successor.",
+   "eps": ["in-the-loop-ai/2026-12-07"]
+  },
+  {
+   "title": "OpenAI revenue and Nvidia's hearing",
+   "body": "NLW cites a Wall Street Journal report that OpenAI's revenue was flat at about a $50 billion run rate for two months, and argues its roughly billion free users have become a cost burden. Nvidia missed its 10-Q deadline and its stock fell 7.8% after disclosing control weaknesses; Jensen Huang testified that the H200 China revenue share was settled at 25%.",
+   "eps": ["aidb/2026-12-07"]
+  },
+  {
+   "title": "Harnesses shrink, runtimes stay",
+   "body": "Ksenia Se uses AI Engineer NYC talks, including Jediah Katz's split of the harness into runtime and context orchestration, to argue that scaffolding that compensates for model weaknesses becomes obsolete while execution and permissions infrastructure remains. Separately, Benji tests Tela, a command-line engine for MiniMax H3 driven through agent harnesses, and finds it fast but weaker than ComfyUI on quality.",
+   "eps": ["turing-post/2026-12-07", "benji-ai-playground/2026-12-07"]
+  },
+  {
+   "title": "Robots for cell therapy manufacturing",
+   "body": "On Latent Space, Multiply Labs CEO Fred Parietti describes robots for sterile manufacturing of personalized cell therapies, charged per batch. He says the demonstrations needed to teach a robot a task have fallen from hundreds or thousands to about one to ten, with learning from video now the leading approach.",
+   "eps": ["latent-space/2026-12-07"]
+  }
+ ],
+ "whyItMatters": "If AI can weaken widely used encryption, encryption migration plans may need to move years earlier, and technology leaders should also expect the models they can buy to trail what the labs run internally."
+}

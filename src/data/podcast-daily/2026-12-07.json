@@ -1,0 +1,135 @@
+{
+ "date": "2026-12-07",
+ "month": "2026-12",
+ "weekday": "Monday",
+ "generated": "2026-12-08",
+ "episodeCount": 5,
+ "counts": {
+  "aidb": 1,
+  "benji-ai-playground": 1,
+  "in-the-loop-ai": 1,
+  "latent-space": 1,
+  "turing-post": 1
+ },
+ "headline": "Monday's shows centred on how far ahead the labs' internal models are: The AI Daily Brief covered the OpenAI–Anthropic statement on AI-found weaknesses in encryption math and the NSA's push to pause that research, while In the Loop AI argued the gap between lab models and public ones is widening.",
+ "themes": [
+  {
+   "title": "AI, encryption and secret rules",
+   "body": "NLW reports that OpenAI and Anthropic say AI found weaknesses in the underlying mathematics of encryption and moved their own migration forward to the first half of 2027. Axios reported labs told the NSA they could plausibly crack encryption with enough compute and were asked to pause. Ejaaz Ahamadeen says these breakthroughs came from internal models at both labs.",
+   "eps": [
+    "aidb/2026-12-07-ai-reignites-the-fight-over-who-controls-encryption",
+    "in-the-loop-ai/2026-12-07-the-ai-they-won-t-let-you-use-anthropic-openai-and-the-widening-gap-be"
+   ]
+  },
+  {
+   "title": "Lab models versus public models",
+   "body": "Ejaaz argues lab models are two to four generations ahead of what the public can use. He covers Leopold Aschenbrenner's forecast of recursive self-improvement by mid-next year, Dario Amodei's six-week training pause and call for a 60 to 90 day wait between releases, and Dwarkesh Patel's proposed 90-day public deployment rule before a model can build its successor.",
+   "eps": [
+    "in-the-loop-ai/2026-12-07-the-ai-they-won-t-let-you-use-anthropic-openai-and-the-widening-gap-be"
+   ]
+  },
+  {
+   "title": "OpenAI revenue and Nvidia's hearing",
+   "body": "NLW cites a Wall Street Journal report that OpenAI's revenue was flat at about a $50 billion run rate for two months, and argues its roughly billion free users have become a cost burden. Nvidia missed its 10-Q deadline and its stock fell 7.8% after disclosing control weaknesses; Jensen Huang testified that the H200 China revenue share was settled at 25%.",
+   "eps": [
+    "aidb/2026-12-07-ai-reignites-the-fight-over-who-controls-encryption"
+   ]
+  },
+  {
+   "title": "Harnesses shrink, runtimes stay",
+   "body": "Ksenia Se uses AI Engineer NYC talks, including Jediah Katz's split of the harness into runtime and context orchestration, to argue that scaffolding that compensates for model weaknesses becomes obsolete while execution and permissions infrastructure remains. Separately, Benji tests Tela, a command-line engine for MiniMax H3 driven through agent harnesses, and finds it fast but weaker than ComfyUI on quality.",
+   "eps": [
+    "turing-post/2026-12-07-ai-models-are-eating-their-harnesses-now-what",
+    "benji-ai-playground/2026-12-07-tela-on-minimax-h3-i-tested-is-it-worth-dropping-comfyui"
+   ]
+  },
+  {
+   "title": "Robots for cell therapy manufacturing",
+   "body": "On Latent Space, Multiply Labs CEO Fred Parietti describes robots for sterile manufacturing of personalized cell therapies, charged per batch. He says the demonstrations needed to teach a robot a task have fallen from hundreds or thousands to about one to ten, with learning from video now the leading approach.",
+   "eps": [
+    "latent-space/2026-12-07-robotics-for-personal-cell-therapy-with-batch-size-1-fred-parietti-mul"
+   ]
+  }
+ ],
+ "whyItMatters": "If AI can weaken widely used encryption, encryption migration plans may need to move years earlier, and technology leaders should also expect the models they can buy to trail what the labs run internally.",
+ "themesEpisodeCount": 5,
+ "episodes": [
+  {
+   "key": "aidb/2026-12-07-ai-reignites-the-fight-over-who-controls-encryption",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-12-07",
+   "slug": "ai-reignites-the-fight-over-who-controls-encryption",
+   "title": "AI Reignites the Fight Over Who Controls Encryption",
+   "url": "https://www.patreon.com/posts/177552244",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "The headlines cover Gemini 4 Neon adoption and OpenAI's memo shifting its focus to revenue ahead of an IPO. They also cover the White House safety accord's external auditor deadline and Nvidia's delayed 10-Q amid the Jensen Huang/Megaspeed scandal. The main segment covers the OpenAI–Anthropic joint statement on AI-discovered cryptographic weaknesses, the NSA's push to pause and restrict AI cryptographic research, the debate over secret regulation and open weights, Bitcoin's reaction, and FBI warnings about AI-automated cyberattacks.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-12-07-tela-on-minimax-h3-i-tested-is-it-worth-dropping-comfyui",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-12-07",
+   "slug": "tela-on-minimax-h3-i-tested-is-it-worth-dropping-comfyui",
+   "title": "Tela on MiniMax H3: I Tested, Is It Worth Dropping ComfyUI?",
+   "url": "https://www.youtube.com/watch?v=e8iGtUBlxjo",
+   "youtube": "https://www.youtube.com/watch?v=e8iGtUBlxjo",
+   "guests": [],
+   "durationMin": 12,
+   "summary": "Benji tests Tela, a C++/CUDA command-line inference engine from Sfumato AI that runs MiniMax H3 without ComfyUI. He drives it through AI agent harnesses, converts checkpoints to NVFP4 and works around a VAE incompatibility. He finds it fast and light on VRAM, but says the 4-bit weights hurt motion and geometry and that ComfyUI's custom sampling still wins on quality.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-12-07-the-ai-they-won-t-let-you-use-anthropic-openai-and-the-widening-gap-be",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-12-07",
+   "slug": "the-ai-they-won-t-let-you-use-anthropic-openai-and-the-widening-gap-be",
+   "title": "The AI They Won't Let You Use: Anthropic, OpenAI and the Widening Gap Between Lab Models and Ours",
+   "url": "https://share.transistor.fm/s/b946bdc1",
+   "youtube": "https://www.youtube.com/watch?v=xqg-HQz4Efs",
+   "guests": [],
+   "durationMin": 25,
+   "summary": "In a solo episode, Ejaaz Ahamadeen argues that the gap between public AI models and the internal models at Anthropic and OpenAI is widening. He covers Leopold Aschenbrenner's latest thesis, Dario Amodei's call to pace the frontier, David Sacks' critique, Sam McCandlish's compute update and Dwarkesh Patel's 90-day deployment amendment. He then sketches open versus closed futures for students, founders and everyday people, and predicts that governments will take stakes in AI companies.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-12-07-robotics-for-personal-cell-therapy-with-batch-size-1-fred-parietti-mul",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-12-07",
+   "slug": "robotics-for-personal-cell-therapy-with-batch-size-1-fred-parietti-mul",
+   "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+   "url": "https://latent.space/p/multiply",
+   "youtube": null,
+   "guests": [
+    "Fred Parietti"
+   ],
+   "durationMin": 91,
+   "summary": "Recorded on site at Multiply Labs, the episode features co-founder and CEO Fred Parietti on robotic systems for sterile, GMP-compliant manufacturing of personalized cell therapies such as CAR-T. Topics include learning from video demonstration versus teleoperation, wheeled humanoids for loading and unloading, and hardware supply chains and geopolitics. Parietti also discusses the company's business model, its $75M Series B, and inertia in the pharma industry.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "turing-post/2026-12-07-ai-models-are-eating-their-harnesses-now-what",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-12-07",
+   "slug": "ai-models-are-eating-their-harnesses-now-what",
+   "title": "AI Models Are Eating Their Harnesses. Now What?",
+   "url": "https://www.turingpost.com/podcast/s/turing_post/ai_models_are_eating_their_harnesses_now_what",
+   "youtube": "https://www.youtube.com/watch?v=pEHfZUrahGc",
+   "guests": [],
+   "durationMin": 29,
+   "summary": "In a solo Attention Span episode, Ksenia Se uses talks from the AI Engineer NYC conference to explain AI harnesses. She starts from a 25-line coding agent and covers context orchestration, multi-agent setups, persistent state for long-running agents, permissions, dynamic tool creation and evaluation. She argues that model-compensating scaffolding can be removed as models improve, while runtime infrastructure grows more important.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}
