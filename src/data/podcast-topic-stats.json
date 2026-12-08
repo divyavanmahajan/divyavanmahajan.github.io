@@ -634,6 +634,7 @@
   "latent-space/2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt": "extraction",
   "latent-space/2026-12-04-inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wim": "extraction",
   "latent-space/2026-12-06-neurips-2026-preview-alphaxiv-s-top-100-papers-of-2026": "extraction",
+  "latent-space/2026-12-07-robotics-for-personal-cell-therapy-with-batch-size-1-fred-parietti-mul": "extraction",
   "cognitive-revolution/2023-02-03-the-pixel-revolution-with-playground-ai-s-suhail-doshi": "extraction",
   "cognitive-revolution/2023-02-10-the-upside-and-downside-case-for-ai-with-nathan-labenz-and-erik-torenb": "extraction",
   "cognitive-revolution/2023-02-17-creating-compassionate-ai-with-replika-s-eugenia-kuyda": "extraction",
@@ -1880,6 +1881,7 @@
   "turing-post/2026-12-04-how-do-we-decide-without-all-the-facts-lessons-from-ataraxos": "extraction",
   "turing-post/2026-12-05-liquid-ai-vs-jev-when-decision-models-can-see-and-hear": "extraction",
   "turing-post/2026-12-06-yann-lecun-s-jepa-has-evolved-here-s-what-it-can-do": "extraction",
+  "turing-post/2026-12-07-ai-models-are-eating-their-harnesses-now-what": "extraction",
   "epoch-ai/2025-01-16-ai-in-2030-scaling-bottlenecks-and-explosive-growth": "extraction",
   "epoch-ai/2025-03-28-is-it-3-years-or-3-decades-away-disagreements-on-agi-timelines": "extraction",
   "epoch-ai/2025-09-05-forecasting-ai-progress-until-2040": "extraction",
@@ -3469,6 +3471,7 @@
   "benji-ai-playground/2026-11-29-minimax-h3-super-resolution-create-ai-video-locally-is-not-difficult-a": "extraction",
   "benji-ai-playground/2026-12-02-how-to-run-minimax-h3-turbo-fusion-in-comfyui": "extraction",
   "benji-ai-playground/2026-12-04-qwen4-35b-a3b-agent-test-fully-local-using-dsh": "extraction",
+  "benji-ai-playground/2026-12-07-tela-on-minimax-h3-i-tested-is-it-worth-dropping-comfyui": "extraction",
   "in-the-loop-ai/2025-05-08-ai-robots-and-the-10t-arms-race": "extraction",
   "in-the-loop-ai/2025-05-08-the-age-of-hyper-acceleration-ai-agi-beyond": "extraction",
   "in-the-loop-ai/2025-05-08-welcome-to-limitless": "extraction",
@@ -3742,7 +3745,8 @@
   "in-the-loop-ai/2026-12-01-ai-found-a-crack-in-quantum-proof-encryption-what-the-anthropic-rumor": "extraction",
   "in-the-loop-ai/2026-12-02-i-was-wrong-about-google-how-gemini-neon-tpus-and-sergey-brin-put-goog": "extraction",
   "in-the-loop-ai/2026-12-03-why-jeff-bezos-gave-his-ai-away-for-free-amazon-s-ergo-nvidia-s-nemotr": "extraction",
-  "in-the-loop-ai/2026-12-04-8-rival-tech-giants-just-issued-the-same-warning-post-quantum-encrypti": "extraction"
+  "in-the-loop-ai/2026-12-04-8-rival-tech-giants-just-issued-the-same-warning-post-quantum-encrypti": "extraction",
+  "in-the-loop-ai/2026-12-07-the-ai-they-won-t-let-you-use-anthropic-openai-and-the-widening-gap-be": "extraction"
  },
  "topics": {
   "machine-learning": {
@@ -4025,7 +4029,7 @@
     ]
    },
    "latent-space": {
-    "extractionEpisodes": 24,
+    "extractionEpisodes": 25,
     "related": [
      {
       "name": "Synthetic data",
@@ -4347,7 +4351,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 78,
+    "extractionEpisodes": 79,
     "related": [
      {
       "name": "AI bubble",
@@ -4359,7 +4363,7 @@
       "name": "Chip export controls",
       "kind": "concept",
       "central": 8,
-      "mentions": 20
+      "mentions": 21
      },
      {
       "name": "US–China AI competition",
@@ -4625,7 +4629,7 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 13,
+    "extractionEpisodes": 14,
     "related": [
      {
       "name": "AI cybersecurity",
@@ -5760,13 +5764,13 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 66,
+    "extractionEpisodes": 67,
     "related": [
      {
       "name": "AI and jobs",
       "kind": "concept",
       "central": 4,
-      "mentions": 12
+      "mentions": 13
      },
      {
       "name": "AI agents",
@@ -7175,7 +7179,7 @@
     ]
    },
    "latent-space": {
-    "extractionEpisodes": 10,
+    "extractionEpisodes": 11,
     "related": [
      {
       "name": "Video generation",
@@ -8076,13 +8080,13 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 91,
+    "extractionEpisodes": 92,
     "related": [
      {
       "name": "Anthropic",
       "kind": "company",
-      "central": 26,
-      "mentions": 54
+      "central": 27,
+      "mentions": 55
      },
      {
       "name": "Google",
@@ -8099,13 +8103,13 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 126,
+    "extractionEpisodes": 127,
     "related": [
      {
       "name": "Anthropic",
       "kind": "company",
-      "central": 21,
-      "mentions": 56
+      "central": 22,
+      "mentions": 57
      },
      {
       "name": "AI bubble",
@@ -8354,25 +8358,25 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 24,
+    "extractionEpisodes": 25,
     "related": [
      {
       "name": "Chip export controls",
       "kind": "concept",
       "central": 9,
-      "mentions": 13
+      "mentions": 14
      },
      {
       "name": "Anthropic",
       "kind": "company",
-      "central": 5,
-      "mentions": 12
+      "central": 6,
+      "mentions": 13
      },
      {
       "name": "OpenAI",
       "kind": "company",
-      "central": 4,
-      "mentions": 13
+      "central": 5,
+      "mentions": 14
      }
     ]
    }
@@ -9025,7 +9029,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 51,
+    "extractionEpisodes": 52,
     "related": [
      {
       "name": "US–China AI competition",
@@ -9037,7 +9041,7 @@
       "name": "Chip export controls",
       "kind": "concept",
       "central": 3,
-      "mentions": 8
+      "mentions": 9
      },
      {
       "name": "AI licensing regime",
@@ -10348,8 +10352,14 @@
     ]
    },
    "latent-space": {
-    "extractionEpisodes": 2,
+    "extractionEpisodes": 3,
     "related": [
+     {
+      "name": "CAR-T cell therapy",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
      {
       "name": "Daniel Bear",
       "kind": "person",
@@ -10359,12 +10369,6 @@
      {
       "name": "Fabian Theis",
       "kind": "person",
-      "central": 1,
-      "mentions": 1
-     },
-     {
-      "name": "Helmholtz Munich",
-      "kind": "organization",
       "central": 1,
       "mentions": 1
      }
@@ -11205,13 +11209,13 @@
     ]
    },
    "turing-post": {
-    "extractionEpisodes": 13,
+    "extractionEpisodes": 14,
     "related": [
      {
       "name": "AI agents",
       "kind": "concept",
       "central": 2,
-      "mentions": 5
+      "mentions": 6
      },
      {
       "name": "Michael Bolin",
@@ -12480,7 +12484,7 @@
     ]
    },
    "turing-post": {
-    "extractionEpisodes": 17,
+    "extractionEpisodes": 18,
     "related": [
      {
       "name": "Agentic coding",
@@ -12641,19 +12645,19 @@
     ]
    },
    "benji-ai-playground": {
-    "extractionEpisodes": 24,
+    "extractionEpisodes": 25,
     "related": [
      {
       "name": "MiniMax H3",
       "kind": "model",
-      "central": 8,
-      "mentions": 9
+      "central": 9,
+      "mentions": 10
      },
      {
       "name": "ComfyUI",
       "kind": "product",
-      "central": 5,
-      "mentions": 14
+      "central": 6,
+      "mentions": 15
      },
      {
       "name": "Reference-to-video",
@@ -13197,7 +13201,7 @@
     ]
    },
    "benji-ai-playground": {
-    "extractionEpisodes": 248,
+    "extractionEpisodes": 249,
     "related": [
      {
       "name": "Lip sync",
@@ -14054,13 +14058,13 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 86,
+    "extractionEpisodes": 87,
     "related": [
      {
       "name": "OpenAI",
       "kind": "company",
-      "central": 33,
-      "mentions": 63
+      "central": 34,
+      "mentions": 64
      },
      {
       "name": "AI bubble",
@@ -14077,13 +14081,13 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 153,
+    "extractionEpisodes": 154,
     "related": [
      {
       "name": "OpenAI",
       "kind": "company",
-      "central": 22,
-      "mentions": 74
+      "central": 23,
+      "mentions": 75
      },
      {
       "name": "AI and jobs",

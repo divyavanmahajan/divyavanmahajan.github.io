@@ -2663,6 +2663,11 @@
   "agents",
   "anthropic"
  ],
+ "latent-space/2026-12-07-robotics-for-personal-cell-therapy-with-batch-size-1-fred-parietti-mul": [
+  "physical-ai",
+  "infrastructure-and-chips",
+  "science"
+ ],
  "cognitive-revolution/2023-02-03-the-pixel-revolution-with-playground-ai-s-suhail-doshi": [
   "consumer-ai",
   "open-weight-models",
@@ -7784,6 +7789,10 @@
  "turing-post/2026-12-06-yann-lecun-s-jepa-has-evolved-here-s-what-it-can-do": [
   "generative-media",
   "physical-ai"
+ ],
+ "turing-post/2026-12-07-ai-models-are-eating-their-harnesses-now-what": [
+  "agents",
+  "ai-coding"
  ],
  "epoch-ai/2025-01-16-ai-in-2030-scaling-bottlenecks-and-explosive-growth": [
   "infrastructure-and-chips",
@@ -13725,6 +13734,10 @@
   "agents",
   "ai-coding"
  ],
+ "benji-ai-playground/2026-12-07-tela-on-minimax-h3-i-tested-is-it-worth-dropping-comfyui": [
+  "generative-media",
+  "agents"
+ ],
  "in-the-loop-ai/2025-05-08-ai-robots-and-the-10t-arms-race": [
   "consumer-ai",
   "ai-coding",
@@ -15258,5 +15271,11 @@
   "infrastructure-and-chips",
   "policy-and-regulation",
   "anthropic"
+ ],
+ "in-the-loop-ai/2026-12-07-the-ai-they-won-t-let-you-use-anthropic-openai-and-the-widening-gap-be": [
+  "policy-and-regulation",
+  "ai-safety",
+  "anthropic",
+  "openai"
  ]
 }
