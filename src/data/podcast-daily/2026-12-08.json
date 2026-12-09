@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-08",
+ "month": "2026-12",
+ "weekday": "Tuesday",
+ "generated": "2026-12-09",
+ "episodeCount": 4,
+ "counts": {
+  "aidb": 1,
+  "in-the-loop-ai": 1,
+  "latent-space": 1,
+  "turing-post": 1
+ },
+ "headline": "Tuesday's lead story was an Anthropic mathematician's claim that he, a colleague and Claude produced proofs of major open problems in number theory, which renewed debate on The AI Daily Brief and In the Loop AI about powerful models that labs keep internal.",
+ "themes": [
+  {
+   "title": "Claude and number theory",
+   "body": "NLW covers Levent Alpoge's claim that he, an anonymous colleague and Claude obtained results including ABC over number fields and effective Mordell. The show says decades of expected discovery were compressed into three months; Didi Das notes partial progress on these problems had earned five Fields Medals. Jan Kluwit called Alpoge plus Claude a unique mathematical cyborg.",
+   "eps": [
+    "aidb/2026-12-08-apparently-anthropic-just-solved-math"
+   ]
+  },
+  {
+   "title": "Internal models and OpenAI's prospects",
+   "body": "NLW highlights the gap between models labs use internally and public ones, citing Roy Carrillo's view that Anthropic does not intend to release them. In a solo episode, Ejaaz Ahamadeen says OpenAI also holds smarter internal models and argues writing it off after GPT-6.2's poor reviews is premature, pointing to a falling 'perplexity log' metric and rumours of an $11 billion raise.",
+   "eps": [
+    "aidb/2026-12-08-apparently-anthropic-just-solved-math",
+    "in-the-loop-ai/2026-12-08-is-openai-cooked-why-ruling-it-out-could-look-silly-in-the-coming-week"
+   ]
+  },
+  {
+   "title": "Agents that pay for tools",
+   "body": "On Latent Space, Apify CEO Jan Čurn describes a marketplace of about 100,000 agent tools and says the company is at about $80 million ARR. He argues agents will need money and economic autonomy for longer jobs, but says they mostly use fixed API keys today, and that he built Apify's billing himself because Stripe billing lacked the use cases.",
+   "eps": [
+    "latent-space/2026-12-08-the-state-of-agentic-commerce-jan-urn-ceo-of-apify"
+   ]
+  },
+  {
+   "title": "Are neural networks already clean?",
+   "body": "Ksenia Se walks through Nick Cammarata's essay arguing networks are easier to read than thought and Leo Gao's rebuttal, which proposes testing explanations by substituting predicted activations. She covers polysemanticity, superposition and Anthropic's Dallas-Texas experiment, where swapping in California-related information made Claude answer Sacramento, and argues AI agents could speed up interpretability research.",
+   "eps": [
+    "turing-post/2026-12-08-what-if-we-ve-been-reading-ai-wrong-for-years"
+   ]
+  }
+ ],
+ "whyItMatters": "If frontier labs keep their strongest models internal, the capabilities enterprises can buy may trail what labs demonstrate, while agent payment and tool marketplaces are still at an early, API-key stage worth tracking before committing to them.",
+ "themesEpisodeCount": 4,
+ "episodes": [
+  {
+   "key": "aidb/2026-12-08-apparently-anthropic-just-solved-math",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-12-08",
+   "slug": "apparently-anthropic-just-solved-math",
+   "title": "Apparently Anthropic Just Solved Math",
+   "url": "https://www.patreon.com/posts/177670482",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "The main episode covers Anthropic mathematician Levent Alpoge's claim that he, an anonymous colleague and Claude produced proofs of many major open problems in number theory. It also covers reactions about cryptography, the human-AI 'cyborg' period and the concentration of power from lab-only internal models. Headlines include the called-off SpaceX-Tesla merger, White House AI policy infighting, an energy permitting bill, an agent interoperability initiative and Meta's Muse launching in the EU.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-12-08-is-openai-cooked-why-ruling-it-out-could-look-silly-in-the-coming-week",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-12-08",
+   "slug": "is-openai-cooked-why-ruling-it-out-could-look-silly-in-the-coming-week",
+   "title": "Is OpenAI Cooked? Why Ruling It Out Could Look Silly in the Coming Weeks",
+   "url": "https://share.transistor.fm/s/14b01def",
+   "youtube": "https://www.youtube.com/watch?v=-xoRC0C7wKs",
+   "guests": [],
+   "durationMin": 20,
+   "summary": "In a solo episode, Ejaaz Ahamadeen argues that writing off OpenAI after the poorly received GPT-6.2 launch is premature, citing the falling 'perplexity log' pre-training loss metric and powerful internal models. He frames OpenAI as a test kitchen, restaurant and bank, weighs bear and bull cases including funding, revenue, ads, Codex and the Dots agent, and lists three things OpenAI needs to regain the top spot.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-12-08-the-state-of-agentic-commerce-jan-urn-ceo-of-apify",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-12-08",
+   "slug": "the-state-of-agentic-commerce-jan-urn-ceo-of-apify",
+   "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+   "url": "https://latent.space/p/apify",
+   "youtube": null,
+   "guests": [],
+   "durationMin": 24,
+   "summary": "Recorded at an AI Engineer event, this lightning episode features Apify co-founder and CEO Jan Čurn. He discusses Apify's marketplace of roughly 100,000 agent tools, its creator economics and growth, and the slow early volume of agentic payment protocols like x402 and MPP. The conversation also covers OpenRouter's acquisition by Stripe, Apify's homegrown billing system, a recent security incident, and plans for 2027.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "turing-post/2026-12-08-what-if-we-ve-been-reading-ai-wrong-for-years",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-12-08",
+   "slug": "what-if-we-ve-been-reading-ai-wrong-for-years",
+   "title": "What If We’ve Been Reading AI Wrong for Years?",
+   "url": "https://www.turingpost.com/podcast/s/turing_post/what_if_we_ve_been_reading_ai_wrong_for_years",
+   "youtube": "https://www.youtube.com/watch?v=VYzjtj-1CNk",
+   "guests": [],
+   "durationMin": 13,
+   "summary": "In this solo Attention Span episode, Ksenia Se walks through Nick Cammarata's essay 'Neural Networks Are Already Clean' and Leo Gao's rebuttal 'Neural Networks Are Not Already Clean'. She explains neurons, polysemanticity, superposition and sparse autoencoders, and covers Anthropic's Dallas-Texas-Austin intervention experiment. She closes by arguing that AI agents and better tooling could accelerate interpretability research.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}
