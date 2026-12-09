@@ -635,6 +635,7 @@
   "latent-space/2026-12-04-inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wim": "extraction",
   "latent-space/2026-12-06-neurips-2026-preview-alphaxiv-s-top-100-papers-of-2026": "extraction",
   "latent-space/2026-12-07-robotics-for-personal-cell-therapy-with-batch-size-1-fred-parietti-mul": "extraction",
+  "latent-space/2026-12-08-the-state-of-agentic-commerce-jan-urn-ceo-of-apify": "extraction",
   "cognitive-revolution/2023-02-03-the-pixel-revolution-with-playground-ai-s-suhail-doshi": "extraction",
   "cognitive-revolution/2023-02-10-the-upside-and-downside-case-for-ai-with-nathan-labenz-and-erik-torenb": "extraction",
   "cognitive-revolution/2023-02-17-creating-compassionate-ai-with-replika-s-eugenia-kuyda": "extraction",
@@ -1882,6 +1883,7 @@
   "turing-post/2026-12-05-liquid-ai-vs-jev-when-decision-models-can-see-and-hear": "extraction",
   "turing-post/2026-12-06-yann-lecun-s-jepa-has-evolved-here-s-what-it-can-do": "extraction",
   "turing-post/2026-12-07-ai-models-are-eating-their-harnesses-now-what": "extraction",
+  "turing-post/2026-12-08-what-if-we-ve-been-reading-ai-wrong-for-years": "extraction",
   "epoch-ai/2025-01-16-ai-in-2030-scaling-bottlenecks-and-explosive-growth": "extraction",
   "epoch-ai/2025-03-28-is-it-3-years-or-3-decades-away-disagreements-on-agi-timelines": "extraction",
   "epoch-ai/2025-09-05-forecasting-ai-progress-until-2040": "extraction",
@@ -3746,7 +3748,8 @@
   "in-the-loop-ai/2026-12-02-i-was-wrong-about-google-how-gemini-neon-tpus-and-sergey-brin-put-goog": "extraction",
   "in-the-loop-ai/2026-12-03-why-jeff-bezos-gave-his-ai-away-for-free-amazon-s-ergo-nvidia-s-nemotr": "extraction",
   "in-the-loop-ai/2026-12-04-8-rival-tech-giants-just-issued-the-same-warning-post-quantum-encrypti": "extraction",
-  "in-the-loop-ai/2026-12-07-the-ai-they-won-t-let-you-use-anthropic-openai-and-the-widening-gap-be": "extraction"
+  "in-the-loop-ai/2026-12-07-the-ai-they-won-t-let-you-use-anthropic-openai-and-the-widening-gap-be": "extraction",
+  "in-the-loop-ai/2026-12-08-is-openai-cooked-why-ruling-it-out-could-look-silly-in-the-coming-week": "extraction"
  },
  "topics": {
   "machine-learning": {
@@ -4652,13 +4655,13 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 70,
+    "extractionEpisodes": 71,
     "related": [
      {
       "name": "Data centers and power",
       "kind": "concept",
       "central": 5,
-      "mentions": 12
+      "mentions": 13
      },
      {
       "name": "Enterprise AI adoption",
@@ -5465,7 +5468,7 @@
     ]
    },
    "latent-space": {
-    "extractionEpisodes": 25,
+    "extractionEpisodes": 26,
     "related": [
      {
       "name": "Simon Willison",
@@ -8080,19 +8083,19 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 92,
+    "extractionEpisodes": 93,
     "related": [
      {
       "name": "Anthropic",
       "kind": "company",
       "central": 27,
-      "mentions": 55
+      "mentions": 56
      },
      {
       "name": "Google",
       "kind": "company",
       "central": 13,
-      "mentions": 33
+      "mentions": 34
      },
      {
       "name": "Meta",
@@ -10466,6 +10469,29 @@
      }
     ]
    },
+   "turing-post": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "Leo Gao",
+      "kind": "person",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Mechanistic interpretability",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Nick Cammarata",
+      "kind": "person",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
    "moonshot": {
     "extractionEpisodes": 6,
     "related": [
@@ -10999,6 +11025,29 @@
      }
     ]
    },
+   "turing-post": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "Leo Gao",
+      "kind": "person",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Nick Cammarata",
+      "kind": "person",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Polysemanticity",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
    "moonshots-diamandis": {
     "extractionEpisodes": 1,
     "related": [
@@ -11370,7 +11419,7 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 43,
+    "extractionEpisodes": 44,
     "related": [
      {
       "name": "AI and jobs",
@@ -12068,7 +12117,7 @@
     ]
    },
    "latent-space": {
-    "extractionEpisodes": 18,
+    "extractionEpisodes": 19,
     "related": [
      {
       "name": "Code Interpreter",
@@ -12321,7 +12370,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 41,
+    "extractionEpisodes": 42,
     "related": [
      {
       "name": "Personal AI agents",
@@ -12484,7 +12533,7 @@
     ]
    },
    "turing-post": {
-    "extractionEpisodes": 18,
+    "extractionEpisodes": 19,
     "related": [
      {
       "name": "Agentic coding",
@@ -12668,7 +12717,7 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 50,
+    "extractionEpisodes": 51,
     "related": [
      {
       "name": "Open-weight models",
@@ -13943,7 +13992,7 @@
     ]
    },
    "turing-post": {
-    "extractionEpisodes": 4,
+    "extractionEpisodes": 5,
     "related": [
      {
       "name": "AI safety",
@@ -14081,13 +14130,13 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 154,
+    "extractionEpisodes": 155,
     "related": [
      {
       "name": "OpenAI",
       "kind": "company",
       "central": 23,
-      "mentions": 75
+      "mentions": 76
      },
      {
       "name": "AI and jobs",

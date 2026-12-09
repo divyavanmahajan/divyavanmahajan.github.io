@@ -2668,6 +2668,10 @@
   "infrastructure-and-chips",
   "science"
  ],
+ "latent-space/2026-12-08-the-state-of-agentic-commerce-jan-urn-ceo-of-apify": [
+  "consumer-ai",
+  "ai-safety"
+ ],
  "cognitive-revolution/2023-02-03-the-pixel-revolution-with-playground-ai-s-suhail-doshi": [
   "consumer-ai",
   "open-weight-models",
@@ -7793,6 +7797,12 @@
  "turing-post/2026-12-07-ai-models-are-eating-their-harnesses-now-what": [
   "agents",
   "ai-coding"
+ ],
+ "turing-post/2026-12-08-what-if-we-ve-been-reading-ai-wrong-for-years": [
+  "interpretability",
+  "agents",
+  "science",
+  "anthropic"
  ],
  "epoch-ai/2025-01-16-ai-in-2030-scaling-bottlenecks-and-explosive-growth": [
   "infrastructure-and-chips",
@@ -15276,6 +15286,11 @@
   "policy-and-regulation",
   "ai-safety",
   "anthropic",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-12-08-is-openai-cooked-why-ruling-it-out-could-look-silly-in-the-coming-week": [
+  "agents",
+  "ai-coding",
   "openai"
  ]
 }
