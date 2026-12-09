@@ -6,7 +6,7 @@ author: "Divya van Mahajan"
 categories: ["AI", "Enterprise Architecture"]
 tags: ["enterprise-context", "context-engineering", "ai-agents", "platform-strategy", "mcp"]
 series: "platform_plays-010"
-draft: true
+draft: false
 linkedin: false
 ---
 
