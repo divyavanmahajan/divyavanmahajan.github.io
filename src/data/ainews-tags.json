@@ -2577,5 +2577,10 @@
   "nvidia",
   "openai",
   "anthropic"
+ ],
+ "2026-12-08-apparently-anthropic-just-solved-math": [
+  "policy-and-regulation",
+  "consumer-ai",
+  "anthropic"
  ]
 }
