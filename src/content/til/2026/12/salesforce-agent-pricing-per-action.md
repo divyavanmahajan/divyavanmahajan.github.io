@@ -3,7 +3,7 @@ title: "Salesforce Agent Pricing: You Pay per Action, Not per Outcome"
 description: "How Salesforce now bills AI agents (Flex Credits per action, a $2 conversation, seats with a pooled allowance, and a new $0.01/$0.10 meter for outside agents), why none of it is true outcome pricing, and how to turn it into a cost per outcome yourself."
 pubDate: 2026-12-09
 tags: ["salesforce", "agentforce", "pricing", "ai-agents", "mcp", "platform-strategy"]
-draft: true
+draft: false
 ---
 
 Today I learned that "pay for what the agent does" and "pay for what the agent achieves" are very different meters. Salesforce bills its agents for **actions**, not **outcomes**. If you want a cost per resolved case, you have to build it yourself.

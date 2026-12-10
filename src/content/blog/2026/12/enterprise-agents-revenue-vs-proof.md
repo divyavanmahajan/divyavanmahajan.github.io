@@ -6,7 +6,7 @@ author: "Divya van Mahajan"
 categories: ["AI", "Enterprise Architecture"]
 tags: ["ai-agents", "platform-strategy", "salesforce", "agentforce", "servicenow", "microsoft-copilot", "pricing"]
 series: "platform_plays-011"
-draft: true
+draft: false
 linkedin: false
 ---
 

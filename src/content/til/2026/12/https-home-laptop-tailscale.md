@@ -3,7 +3,7 @@ title: "HTTPS for a Laptop at Home Without Trusting a Self-Signed Certificate"
 description: "Three ways to get HTTPS for a local dev server (mkcert, your own domain with Let's Encrypt, Tailscale), which ones avoid installing a root certificate on every device and which still work away from home, and the four commands I used with Tailscale."
 pubDate: 2026-12-10
 tags: ["https", "tailscale", "lets-encrypt", "local-development", "astro", "networking"]
-draft: true
+draft: false
 ---
 
 Today I learned that you can't make a certificate yourself and have other devices trust it without installing something. A browser trusts a certificate only when it chains to a root the device already knows. So for HTTPS on my home network with no warnings, the certificate has to come from a public authority like Let's Encrypt. Tailscale makes that a one-line job.

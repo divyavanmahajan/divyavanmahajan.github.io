@@ -3,7 +3,7 @@ title: "ServiceNow's Craft Sharing Protocol (CSP): Sharing What Agents Learn, an
 description: "What ServiceNow's open Craft Sharing Protocol does, how it fits next to MCP, A2A and Agent Skills, and step-by-step instructions to install the CSP CLI, run a local file-backed CSP store server, and publish and search your first craft."
 pubDate: 2026-12-10
 tags: ["csp", "servicenow", "ai-agents", "enterprise-context", "mcp", "open-standards"]
-draft: true
+draft: false
 ---
 
 Today I learned that the next open agent protocol is not about tools or other agents. It is about **what a person and their agent figured out together**. ServiceNow released the [Craft Sharing Protocol (CSP)](https://craftsharingprotocol.org/) on 9 December 2026: an open format and protocol for saving a solved problem as a "craft" that a colleague's agent can find and reuse.
