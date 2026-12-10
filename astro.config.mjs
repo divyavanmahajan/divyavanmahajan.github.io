@@ -37,7 +37,7 @@ export default defineConfig({
     base: process.env.BASE || '/',
     vite: {
         server: {
-            allowedHosts: ['picodvm-blog.tuns.sh', '.tuns.sh', 'localhost', '127.0.0.1'],
+            allowedHosts: ['picodvm-blog.tuns.sh', '.tuns.sh', '.ts.net', 'localhost', '127.0.0.1'],
         },
     },
 });
