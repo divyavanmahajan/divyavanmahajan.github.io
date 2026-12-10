@@ -1884,6 +1884,7 @@
   "turing-post/2026-12-06-yann-lecun-s-jepa-has-evolved-here-s-what-it-can-do": "extraction",
   "turing-post/2026-12-07-ai-models-are-eating-their-harnesses-now-what": "extraction",
   "turing-post/2026-12-08-what-if-we-ve-been-reading-ai-wrong-for-years": "extraction",
+  "turing-post/2026-12-09-deepseek-s-linux-moment-the-ai-race-just-changed": "extraction",
   "epoch-ai/2025-01-16-ai-in-2030-scaling-bottlenecks-and-explosive-growth": "extraction",
   "epoch-ai/2025-03-28-is-it-3-years-or-3-decades-away-disagreements-on-agi-timelines": "extraction",
   "epoch-ai/2025-09-05-forecasting-ai-progress-until-2040": "extraction",
@@ -1977,6 +1978,7 @@
   "pragmatic-engineer/2026-11-18-software-factories-and-code-reviews-with-harjot-gill": "extraction",
   "pragmatic-engineer/2026-11-25-how-anthropic-builds-software-in-2026-with-katelyn-lesse": "extraction",
   "pragmatic-engineer/2026-12-02-how-ramp-builds-with-ai": "extraction",
+  "pragmatic-engineer/2026-12-09-building-a-bare-metal-cloud-provider-with-48-people-railway": "extraction",
   "moonshot/2025-03-10-driving-the-future": "extraction",
   "moonshot/2025-03-17-essential-connections": "extraction",
   "moonshot/2025-03-24-machines-that-think-the-ai-moonshot": "extraction",
@@ -2331,6 +2333,7 @@
   "moonshots-diamandis/2026-11-28-can-the-glp-1-market-outpace-the-ai-market-inside-the-coming-longevity": "extraction",
   "moonshots-diamandis/2026-12-02-can-ai-hack-everything-inside-cybersecuritys-covid-moment-ep-318": "extraction",
   "moonshots-diamandis/2026-12-05-ai-vs-encryption-are-we-entering-the-post-encryption-era-w-dave-friedb": "extraction",
+  "moonshots-diamandis/2026-12-09-why-elon-musks-tesla-spacex-merger-collapsed-and-when-it-comes-back-ep": "extraction",
   "mckinsey/2015-12-15-going-from-fragile-to-agile": "extraction",
   "mckinsey/2016-01-12-how-companies-become-digital-leaders": "extraction",
   "mckinsey/2016-01-26-a-hands-on-approach-to-youth-unemployment": "extraction",
@@ -3474,6 +3477,7 @@
   "benji-ai-playground/2026-12-02-how-to-run-minimax-h3-turbo-fusion-in-comfyui": "extraction",
   "benji-ai-playground/2026-12-04-qwen4-35b-a3b-agent-test-fully-local-using-dsh": "extraction",
   "benji-ai-playground/2026-12-07-tela-on-minimax-h3-i-tested-is-it-worth-dropping-comfyui": "extraction",
+  "benji-ai-playground/2026-12-09-ming-image-0-2-released-best-open-weights-for-designers": "extraction",
   "in-the-loop-ai/2025-05-08-ai-robots-and-the-10t-arms-race": "extraction",
   "in-the-loop-ai/2025-05-08-the-age-of-hyper-acceleration-ai-agi-beyond": "extraction",
   "in-the-loop-ai/2025-05-08-welcome-to-limitless": "extraction",
@@ -3749,7 +3753,8 @@
   "in-the-loop-ai/2026-12-03-why-jeff-bezos-gave-his-ai-away-for-free-amazon-s-ergo-nvidia-s-nemotr": "extraction",
   "in-the-loop-ai/2026-12-04-8-rival-tech-giants-just-issued-the-same-warning-post-quantum-encrypti": "extraction",
   "in-the-loop-ai/2026-12-07-the-ai-they-won-t-let-you-use-anthropic-openai-and-the-widening-gap-be": "extraction",
-  "in-the-loop-ai/2026-12-08-is-openai-cooked-why-ruling-it-out-could-look-silly-in-the-coming-week": "extraction"
+  "in-the-loop-ai/2026-12-08-is-openai-cooked-why-ruling-it-out-could-look-silly-in-the-coming-week": "extraction",
+  "in-the-loop-ai/2026-12-09-ai-found-one-answer-to-eight-of-math-s-hardest-problems-what-levent-al": "extraction"
  },
  "topics": {
   "machine-learning": {
@@ -4239,7 +4244,7 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 62,
+    "extractionEpisodes": 63,
     "related": [
      {
       "name": "AI and jobs",
@@ -4354,7 +4359,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 79,
+    "extractionEpisodes": 80,
     "related": [
      {
       "name": "AI bubble",
@@ -4366,7 +4371,7 @@
       "name": "Chip export controls",
       "kind": "concept",
       "central": 8,
-      "mentions": 21
+      "mentions": 22
      },
      {
       "name": "US–China AI competition",
@@ -5675,7 +5680,7 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 84,
+    "extractionEpisodes": 85,
     "related": [
      {
       "name": "AI and jobs",
@@ -5687,7 +5692,7 @@
       "name": "Emad Mostaque",
       "kind": "person",
       "central": 10,
-      "mentions": 21
+      "mentions": 22
      },
      {
       "name": "Bitcoin",
@@ -5790,7 +5795,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 46,
+    "extractionEpisodes": 47,
     "related": [
      {
       "name": "OpenClaw",
@@ -6647,25 +6652,25 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 11,
+    "extractionEpisodes": 12,
     "related": [
+     {
+      "name": "Levent Alpöge",
+      "kind": "person",
+      "central": 2,
+      "mentions": 2
+     },
+     {
+      "name": "Riemann hypothesis",
+      "kind": "concept",
+      "central": 2,
+      "mentions": 2
+     },
      {
       "name": "AI infrastructure capex",
       "kind": "concept",
       "central": 1,
-      "mentions": 2
-     },
-     {
-      "name": "Genie 3",
-      "kind": "model",
-      "central": 1,
-      "mentions": 2
-     },
-     {
-      "name": "Logan Kilpatrick",
-      "kind": "person",
-      "central": 1,
-      "mentions": 2
+      "mentions": 3
      }
     ]
    },
@@ -6925,19 +6930,19 @@
     ]
    },
    "benji-ai-playground": {
-    "extractionEpisodes": 12,
+    "extractionEpisodes": 13,
     "related": [
+     {
+      "name": "ComfyUI",
+      "kind": "product",
+      "central": 3,
+      "mentions": 9
+     },
      {
       "name": "Wan 2.2",
       "kind": "model",
       "central": 3,
       "mentions": 4
-     },
-     {
-      "name": "ComfyUI",
-      "kind": "product",
-      "central": 2,
-      "mentions": 8
      },
      {
       "name": "Agentic coding",
@@ -8037,13 +8042,13 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 71,
+    "extractionEpisodes": 72,
     "related": [
      {
       "name": "Anthropic",
       "kind": "company",
       "central": 22,
-      "mentions": 41
+      "mentions": 42
      },
      {
       "name": "AI and jobs",
@@ -8054,8 +8059,8 @@
      {
       "name": "SpaceX",
       "kind": "company",
-      "central": 9,
-      "mentions": 16
+      "central": 10,
+      "mentions": 17
      }
     ]
    },
@@ -8106,13 +8111,13 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 127,
+    "extractionEpisodes": 128,
     "related": [
      {
       "name": "Anthropic",
       "kind": "company",
-      "central": 22,
-      "mentions": 57
+      "central": 23,
+      "mentions": 58
      },
      {
       "name": "AI bubble",
@@ -8894,7 +8899,7 @@
     ]
    },
    "turing-post": {
-    "extractionEpisodes": 17,
+    "extractionEpisodes": 18,
     "related": [
      {
       "name": "Kimi K3",
@@ -8912,7 +8917,7 @@
       "name": "AI agents",
       "kind": "concept",
       "central": 2,
-      "mentions": 3
+      "mentions": 4
      }
     ]
    },
@@ -9358,7 +9363,7 @@
     ]
    },
    "turing-post": {
-    "extractionEpisodes": 1,
+    "extractionEpisodes": 2,
     "related": [
      {
       "name": "Agentic coding",
@@ -9373,7 +9378,7 @@
       "mentions": 1
      },
      {
-      "name": "Vibe coding",
+      "name": "AI as electricity",
       "kind": "concept",
       "central": 1,
       "mentions": 1
@@ -9381,19 +9386,19 @@
     ]
    },
    "pragmatic-engineer": {
-    "extractionEpisodes": 75,
+    "extractionEpisodes": 76,
     "related": [
      {
       "name": "AI coding agents",
       "kind": "concept",
-      "central": 9,
-      "mentions": 15
+      "central": 10,
+      "mentions": 16
      },
      {
       "name": "Uber",
       "kind": "company",
       "central": 8,
-      "mentions": 17
+      "mentions": 18
      },
      {
       "name": "Junior engineers in the AI era",
@@ -9960,8 +9965,14 @@
     ]
    },
    "turing-post": {
-    "extractionEpisodes": 2,
+    "extractionEpisodes": 3,
     "related": [
+     {
+      "name": "Open-weight models",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 2
+     },
      {
       "name": "Agent harness",
       "kind": "concept",
@@ -9969,14 +9980,8 @@
       "mentions": 1
      },
      {
-      "name": "AI inference compute",
+      "name": "AI as electricity",
       "kind": "concept",
-      "central": 1,
-      "mentions": 1
-     },
-     {
-      "name": "Cordis",
-      "kind": "product",
       "central": 1,
       "mentions": 1
      }
@@ -13250,7 +13255,7 @@
     ]
    },
    "benji-ai-playground": {
-    "extractionEpisodes": 249,
+    "extractionEpisodes": 250,
     "related": [
      {
       "name": "Lip sync",
@@ -13528,7 +13533,7 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 65,
+    "extractionEpisodes": 66,
     "related": [
      {
       "name": "Data centers and power",
@@ -13714,7 +13719,7 @@
     ]
    },
    "turing-post": {
-    "extractionEpisodes": 1,
+    "extractionEpisodes": 2,
     "related": [
      {
       "name": "Agent harness",
@@ -13723,13 +13728,13 @@
       "mentions": 1
      },
      {
-      "name": "Cordis",
-      "kind": "product",
+      "name": "AI as electricity",
+      "kind": "concept",
       "central": 1,
       "mentions": 1
      },
      {
-      "name": "DeepSeek Harness",
+      "name": "Cordis",
       "kind": "product",
       "central": 1,
       "mentions": 1
@@ -14107,13 +14112,13 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 87,
+    "extractionEpisodes": 88,
     "related": [
      {
       "name": "OpenAI",
       "kind": "company",
       "central": 34,
-      "mentions": 64
+      "mentions": 65
      },
      {
       "name": "AI bubble",
@@ -14130,13 +14135,13 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 155,
+    "extractionEpisodes": 156,
     "related": [
      {
       "name": "OpenAI",
       "kind": "company",
-      "central": 23,
-      "mentions": 76
+      "central": 24,
+      "mentions": 77
      },
      {
       "name": "AI and jobs",
@@ -14619,19 +14624,19 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 45,
+    "extractionEpisodes": 46,
     "related": [
      {
       "name": "Anthropic",
       "kind": "company",
       "central": 15,
-      "mentions": 18
+      "mentions": 19
      },
      {
       "name": "OpenAI",
       "kind": "company",
-      "central": 10,
-      "mentions": 22
+      "central": 11,
+      "mentions": 23
      },
      {
       "name": "Humanoid robots",

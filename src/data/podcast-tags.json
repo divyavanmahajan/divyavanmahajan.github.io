@@ -7804,6 +7804,12 @@
   "science",
   "anthropic"
  ],
+ "turing-post/2026-12-09-deepseek-s-linux-moment-the-ai-race-just-changed": [
+  "open-weight-models",
+  "us-china",
+  "software-engineering",
+  "deepseek"
+ ],
  "epoch-ai/2025-01-16-ai-in-2030-scaling-bottlenecks-and-explosive-growth": [
   "infrastructure-and-chips",
   "models-and-benchmarks",
@@ -8217,6 +8223,9 @@
   "enterprise-adoption",
   "training-and-rl",
   "anthropic"
+ ],
+ "pragmatic-engineer/2026-12-09-building-a-bare-metal-cloud-provider-with-48-people-railway": [
+  "software-engineering"
  ],
  "moonshot/2025-03-10-driving-the-future": [
   "physical-ai"
@@ -9792,6 +9801,12 @@
   "economics-and-crypto",
   "anthropic",
   "nvidia",
+  "openai"
+ ],
+ "moonshots-diamandis/2026-12-09-why-elon-musks-tesla-spacex-merger-collapsed-and-when-it-comes-back-ep": [
+  "ai-safety",
+  "infrastructure-and-chips",
+  "xai",
   "openai"
  ],
  "mckinsey/2015-12-15-going-from-fragile-to-agile": [],
@@ -13748,6 +13763,10 @@
   "generative-media",
   "agents"
  ],
+ "benji-ai-playground/2026-12-09-ming-image-0-2-released-best-open-weights-for-designers": [
+  "generative-media",
+  "models-and-benchmarks"
+ ],
  "in-the-loop-ai/2025-05-08-ai-robots-and-the-10t-arms-race": [
   "consumer-ai",
   "ai-coding",
@@ -15292,5 +15311,10 @@
   "agents",
   "ai-coding",
   "openai"
+ ],
+ "in-the-loop-ai/2026-12-09-ai-found-one-answer-to-eight-of-math-s-hardest-problems-what-levent-al": [
+  "ai-for-science",
+  "ai-economics",
+  "anthropic"
  ]
 }
