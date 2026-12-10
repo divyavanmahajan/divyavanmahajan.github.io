@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-09",
+ "episodeCount": 5,
+ "headline": "Wednesday's shows turned to the cost and control of compute: Turing Post asked whether DeepSeek's open inference stack is a Linux moment for AI, Railway's CEO explained running a cloud on its own bare metal, and Moonshots dissected the called-off Tesla–SpaceX merger and OpenAI's flat revenue.",
+ "themes": [
+  {
+   "title": "Cheaper inference and owned hardware",
+   "body": "Ksenia Se covers DeepSeek's V4.1 Flash, the DeepInfer engine and off-peak pricing, where cached input costs a fiftieth of fresh input, and argues cheaper inference could raise total demand for chips and power. On The Pragmatic Engineer, Railway's Jake Cooper says servers first paid back in about two and a half months, now about eight, and that compute orders arrive 20 to 30 percent above quote.",
+   "eps": ["turing-post/2026-12-09", "pragmatic-engineer/2026-12-09"]
+  },
+  {
+   "title": "Claude and the eight math results",
+   "body": "In a solo episode, Ejaaz Ahamadeen discusses Levent Alpöge's announcement of eight number-theory results obtained heavily using Claude, and argues they share one underlying definition. He says the model is an internal one not publicly available, claims more math problems were solved in six months than in the previous 25 years, and guesses physics and engineering come next.",
+   "eps": ["in-the-loop-ai/2026-12-09"]
+  },
+  {
+   "title": "Tesla, SpaceX and OpenAI's numbers",
+   "body": "Peter Diamandis says Tesla and SpaceX called off their merger over valuation, and Emad Mostaque argues Elon Musk's dual-class SpaceX shares mean he does not need it. Diamandis cites reporting that OpenAI ended November at about $50 billion annualized revenue, flat for two months, and cut its raise target. Alexander Wissner-Gross argues competition among diverse superintelligences is the safest alignment.",
+   "eps": ["moonshots-diamandis/2026-12-09"]
+  },
+  {
+   "title": "Layered image editing in ComfyUI",
+   "body": "Benji tests Ant Group's Ming Image 0.2, which he says tops the Artificial Analysis open-weights image ranking. He finds the Design Layer checkpoint, which splits an image into separate transparent layers, the more distinctive model, shows JSON bounding-box edits for exact placement, and exports the ComfyUI workflow as an API for his own agentic app.",
+   "eps": ["benji-ai-playground/2026-12-09"]
+  }
+ ],
+ "whyItMatters": "Open inference stacks, time-of-day and cache-based pricing, and rising hardware quotes all change the cost model for running agents, so platform teams should revisit hosting and model-sourcing assumptions rather than treating inference prices as stable."
+}

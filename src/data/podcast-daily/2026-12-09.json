@@ -1,0 +1,131 @@
+{
+ "date": "2026-12-09",
+ "month": "2026-12",
+ "weekday": "Wednesday",
+ "generated": "2026-12-10",
+ "episodeCount": 5,
+ "counts": {
+  "benji-ai-playground": 1,
+  "in-the-loop-ai": 1,
+  "moonshots-diamandis": 1,
+  "pragmatic-engineer": 1,
+  "turing-post": 1
+ },
+ "headline": "Wednesday's shows turned to the cost and control of compute: Turing Post asked whether DeepSeek's open inference stack is a Linux moment for AI, Railway's CEO explained running a cloud on its own bare metal, and Moonshots dissected the called-off Tesla–SpaceX merger and OpenAI's flat revenue.",
+ "themes": [
+  {
+   "title": "Cheaper inference and owned hardware",
+   "body": "Ksenia Se covers DeepSeek's V4.1 Flash, the DeepInfer engine and off-peak pricing, where cached input costs a fiftieth of fresh input, and argues cheaper inference could raise total demand for chips and power. On The Pragmatic Engineer, Railway's Jake Cooper says servers first paid back in about two and a half months, now about eight, and that compute orders arrive 20 to 30 percent above quote.",
+   "eps": [
+    "turing-post/2026-12-09-deepseek-s-linux-moment-the-ai-race-just-changed",
+    "pragmatic-engineer/2026-12-09-building-a-bare-metal-cloud-provider-with-48-people-railway"
+   ]
+  },
+  {
+   "title": "Claude and the eight math results",
+   "body": "In a solo episode, Ejaaz Ahamadeen discusses Levent Alpöge's announcement of eight number-theory results obtained heavily using Claude, and argues they share one underlying definition. He says the model is an internal one not publicly available, claims more math problems were solved in six months than in the previous 25 years, and guesses physics and engineering come next.",
+   "eps": [
+    "in-the-loop-ai/2026-12-09-ai-found-one-answer-to-eight-of-math-s-hardest-problems-what-levent-al"
+   ]
+  },
+  {
+   "title": "Tesla, SpaceX and OpenAI's numbers",
+   "body": "Peter Diamandis says Tesla and SpaceX called off their merger over valuation, and Emad Mostaque argues Elon Musk's dual-class SpaceX shares mean he does not need it. Diamandis cites reporting that OpenAI ended November at about $50 billion annualized revenue, flat for two months, and cut its raise target. Alexander Wissner-Gross argues competition among diverse superintelligences is the safest alignment.",
+   "eps": [
+    "moonshots-diamandis/2026-12-09-why-elon-musks-tesla-spacex-merger-collapsed-and-when-it-comes-back-ep"
+   ]
+  },
+  {
+   "title": "Layered image editing in ComfyUI",
+   "body": "Benji tests Ant Group's Ming Image 0.2, which he says tops the Artificial Analysis open-weights image ranking. He finds the Design Layer checkpoint, which splits an image into separate transparent layers, the more distinctive model, shows JSON bounding-box edits for exact placement, and exports the ComfyUI workflow as an API for his own agentic app.",
+   "eps": [
+    "benji-ai-playground/2026-12-09-ming-image-0-2-released-best-open-weights-for-designers"
+   ]
+  }
+ ],
+ "whyItMatters": "Open inference stacks, time-of-day and cache-based pricing, and rising hardware quotes all change the cost model for running agents, so platform teams should revisit hosting and model-sourcing assumptions rather than treating inference prices as stable.",
+ "themesEpisodeCount": 5,
+ "episodes": [
+  {
+   "key": "benji-ai-playground/2026-12-09-ming-image-0-2-released-best-open-weights-for-designers",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-12-09",
+   "slug": "ming-image-0-2-released-best-open-weights-for-designers",
+   "title": "Ming Image 0.2 Released Best Open Weights For Designers!",
+   "url": "https://www.youtube.com/watch?v=V0nIBtqd2lY",
+   "youtube": "https://www.youtube.com/watch?v=V0nIBtqd2lY",
+   "guests": [],
+   "durationMin": 17,
+   "summary": "Benji tests Ant Group's Ming Image 0.2 release in ComfyUI: the 6B Design checkpoint for text-to-image and JSON bounding-box image edits, and the Design Layer checkpoint that decomposes an existing image into separate transparent layers. He covers required model files, prompt enhancement with Qwen models, and exporting the workflow as an API for use in his own agentic app.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-12-09-ai-found-one-answer-to-eight-of-math-s-hardest-problems-what-levent-al",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-12-09",
+   "slug": "ai-found-one-answer-to-eight-of-math-s-hardest-problems-what-levent-al",
+   "title": "AI Found One Answer to Eight of Math's Hardest Problems: What Levent Alpöge and Claude Just Did",
+   "url": "https://share.transistor.fm/s/4b913899",
+   "youtube": "https://www.youtube.com/watch?v=57ZQOJLQh0I",
+   "guests": [],
+   "durationMin": 17,
+   "summary": "In a solo episode, Ejaaz Ahamadeen discusses mathematician Levent Alpöge's announcement of eight number-theory results obtained using Claude, two weeks after the Riemann hypothesis result, and argues they stem from one underlying 'right definition'. He covers whether humans can understand machine-generated proofs (Jack Clark's 'machine hermeneutics'), predicts similar breakthroughs in biology, physics and engineering, and discusses implications for compute, memory, power and AI adoption.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-12-09-why-elon-musks-tesla-spacex-merger-collapsed-and-when-it-comes-back-ep",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-12-09",
+   "slug": "why-elon-musks-tesla-spacex-merger-collapsed-and-when-it-comes-back-ep",
+   "title": "Why Elon Musk's Tesla–SpaceX Merger Collapsed (and When It Comes Back) | EP#320",
+   "url": "https://www.youtube.com/watch?v=HhUt9ioO5QU",
+   "youtube": "https://www.youtube.com/watch?v=HhUt9ioO5QU",
+   "guests": [
+    "Emad Mostaque"
+   ],
+   "durationMin": 125,
+   "summary": "The Moonshot Mates and Emad Mostaque discuss the called-off Tesla–SpaceX merger, OpenAI's stalling revenue and new focus on topline revenue, OpenAI's alignment measurement post and evaluation awareness, and Dario Amodei's call for a verifiable global AI pause including China. They also cover ongoing AI-driven cyber attacks, a new US energy permitting law, the Make Me a Million benchmark, Lexfina's formalization of US federal law in Lean, a Chinese asteroid sampling mission, NASA's Roman telescope first images, and listener AMA questions.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "pragmatic-engineer/2026-12-09-building-a-bare-metal-cloud-provider-with-48-people-railway",
+   "show": "pragmatic-engineer",
+   "showName": "The Pragmatic Engineer",
+   "date": "2026-12-09",
+   "slug": "building-a-bare-metal-cloud-provider-with-48-people-railway",
+   "title": "Building a bare-metal cloud provider with 48 people: Railway",
+   "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+   "youtube": "https://www.youtube.com/watch?v=S6r0rjsbcGg",
+   "guests": [
+    "Central Station"
+   ],
+   "durationMin": 98,
+   "summary": "Gergely Orosz interviews Jake Cooper, founder and CEO of Railway, about how a team of fewer than 50 built a cloud provider on its own bare-metal data centers. Topics include Railway's origins after Uber's Jump layoffs, the economics of bare metal and redundant rack design, the CPU crunch, AI agents as most of Railway's users, and Rust with formal verification. They also cover engineering culture (six-week onboarding, no weekend work, uncapped AI spend) and Railway's October security incident involving AI-key theft for distillation attacks.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "turing-post/2026-12-09-deepseek-s-linux-moment-the-ai-race-just-changed",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-12-09",
+   "slug": "deepseek-s-linux-moment-the-ai-race-just-changed",
+   "title": "DeepSeek’s Linux Moment: The AI Race Just Changed",
+   "url": "https://www.turingpost.com/podcast/s/turing_post/deepseek_s_linux_moment_the_ai_race_just_changed",
+   "youtube": "https://www.youtube.com/watch?v=SU9UW1p-uKI",
+   "guests": [
+    "Linux Moment"
+   ],
+   "durationMin": 17,
+   "summary": "In this solo Attention Span episode, Ksenia Se looks at DeepSeek's recent releases: the V4.1 Flash open-weight update, the DeepInfer inference engine and deployment guide, the DSec agent-training environments and the 3FS storage system. She uses Andrew Ng's 'AI is the new electricity' and the history of Linux to ask whether this is a Linux moment for AI. She also covers off-peak and KV-cache pricing, DeepSeek's collaboration with Huawei, and a US federal order to remove DeepSeek products.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-10",
+ "episodeCount": 1,
+ "headline": "The AI Daily Brief argued that reports of NSA and CIA involvement with frontier labs show the Overton window shifting toward government control of AI, after the labs found a practical weakness in elliptic curve cryptography.",
+ "themes": [
+  {
+   "title": "Intelligence agencies and the labs",
+   "body": "NLW cites New York Times reporting that the NSA asked OpenAI and Anthropic to confine cryptographic work to a small team coordinating with the agency, after Anthropic found an elliptic curve weakness in October that OpenAI replicated in November. The Washington Post reports CIA meetings with major labs. NLW argues nationalization is not inevitable but looks much more likely than in February.",
+   "eps": ["aidb/2026-12-10"]
+  },
+  {
+   "title": "Images, chips and export bills",
+   "body": "Headlines cover Google's Nano Banana 3 image model with element-level editing, Meta's Muse Ember 1.1, new DOJ chip smuggling charges tied to Megaspeed, and export control bills added to the National Defense Authorization Act. NLW expects AI policy to become a referendum on concentration of power.",
+   "eps": ["aidb/2026-12-10"]
+  }
+ ],
+ "whyItMatters": "If governments steer what frontier labs may research and whom they brief, model access, cryptography roadmaps and vendor risk assessments can change through policy rather than product decisions, which technology leaders should factor into sourcing plans."
+}
