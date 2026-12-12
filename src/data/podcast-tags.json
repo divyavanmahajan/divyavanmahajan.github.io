@@ -1553,6 +1553,12 @@
   "ai-coding",
   "infrastructure-and-chips"
  ],
+ "practical-ai/2026-12-10-building-safer-ai-agents-zero-trust-risk-management": [
+  "enterprise-adoption",
+  "jobs-and-work",
+  "software-engineering",
+  "anthropic"
+ ],
  "latent-space/2023-02-23-chatgpt-gpt4-hype-and-building-llm-native-products-with-logan-kilpatri": [
   "consumer-ai",
   "context-engineering",
@@ -2671,6 +2677,10 @@
  "latent-space/2026-12-08-the-state-of-agentic-commerce-jan-urn-ceo-of-apify": [
   "consumer-ai",
   "ai-safety"
+ ],
+ "latent-space/2026-12-10-inside-lovable-engineering-the-13b-vibe-coding-machine-a-latent-space": [
+  "ai-coding",
+  "agents"
  ],
  "cognitive-revolution/2023-02-03-the-pixel-revolution-with-playground-ai-s-suhail-doshi": [
   "consumer-ai",
@@ -4441,6 +4451,12 @@
   "ai-coding",
   "models-and-benchmarks",
   "openai"
+ ],
+ "cognitive-revolution/2026-12-10-ai-am-make-me-a-million-frontier-models-10-leopold-s-black-hole-the-ri": [
+  "agents",
+  "us-china",
+  "ai-safety",
+  "anthropic"
  ],
  "dwarkesh/2020-07-10-tyler-cowen-the-great-reset": [
   "economics-and-crypto"
@@ -7503,6 +7519,12 @@
   "training-and-rl",
   "ai-coding"
  ],
+ "no-priors/2026-12-10-how-devin-hit-1-3b-in-2-years-cognition-ceo-scott-wu-on-agentic-ai": [
+  "ai-coding",
+  "jobs-and-work",
+  "ai-safety",
+  "anthropic"
+ ],
  "turing-post/2025-04-28-when-will-we-speak-without-language-barrier-a-conversation-with-mati-s": [
   "generative-media",
   "open-weight-models"
@@ -7810,6 +7832,12 @@
   "software-engineering",
   "deepseek"
  ],
+ "turing-post/2026-12-10-a-new-theory-of-the-universe-137-quantum-entanglement-and-ai": [
+  "ai-for-science",
+  "physics-and-space",
+  "openai"
+ ],
+ "turing-post/2026-12-11-this-ai-model-learns-to-read-without-a-tokenizer": [],
  "epoch-ai/2025-01-16-ai-in-2030-scaling-bottlenecks-and-explosive-growth": [
   "infrastructure-and-chips",
   "models-and-benchmarks",
@@ -9809,6 +9837,12 @@
   "xai",
   "openai"
  ],
+ "moonshots-diamandis/2026-12-11-the-year-of-dario-amodei-times-person-of-the-year-and-the-race-to-supe": [
+  "open-weight-models",
+  "ai-safety",
+  "us-china",
+  "anthropic"
+ ],
  "mckinsey/2015-12-15-going-from-fragile-to-agile": [],
  "mckinsey/2016-01-12-how-companies-become-digital-leaders": [],
  "mckinsey/2016-01-26-a-hands-on-approach-to-youth-unemployment": [],
@@ -10429,6 +10463,12 @@
  "mckinsey/2026-12-03-ai-is-changing-the-way-consumers-shop-are-cmos-ready": [
   "agents",
   "enterprise-adoption"
+ ],
+ "mckinsey/2026-12-10-why-openais-chief-economist-is-bullish-on-humans": [
+  "enterprise-adoption",
+  "jobs-and-work",
+  "economics-and-crypto",
+  "openai"
  ],
  "stratechery/2009-12-09-dropbox-and-the-entrepreneurs-blindspot": [],
  "stratechery/2010-01-08-stuck-in-the-past": [],
@@ -13767,6 +13807,11 @@
   "generative-media",
   "models-and-benchmarks"
  ],
+ "benji-ai-playground/2026-12-11-nvidia-anyflow-2-0-a-fine-tune-minimax-h3-how-is-the-speed-and-quality": [
+  "generative-media",
+  "open-weight-models",
+  "training-and-rl"
+ ],
  "in-the-loop-ai/2025-05-08-ai-robots-and-the-10t-arms-race": [
   "consumer-ai",
   "ai-coding",
@@ -15316,5 +15361,17 @@
   "ai-for-science",
   "ai-economics",
   "anthropic"
+ ],
+ "in-the-loop-ai/2026-12-10-he-s-not-a-biologist-how-ryan-xu-and-an-ai-found-235-000-new-species-o": [
+  "ai-for-science",
+  "context-engineering",
+  "science",
+  "anthropic",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-12-11-why-meta-will-win-the-ai-agent-race": [
+  "agents",
+  "consumer-ai",
+  "meta"
  ]
 }

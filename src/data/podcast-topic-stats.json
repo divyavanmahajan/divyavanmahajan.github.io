@@ -386,6 +386,7 @@
   "practical-ai/2026-11-19-building-human-centered-ai": "extraction",
   "practical-ai/2026-11-26-humans-in-a-post-human-world": "extraction",
   "practical-ai/2026-12-03-ai-street-cred-in-4-bits-or-less-how-to-talk-quantization-at-a-holiday": "extraction",
+  "practical-ai/2026-12-10-building-safer-ai-agents-zero-trust-risk-management": "extraction",
   "latent-space/2023-02-23-chatgpt-gpt4-hype-and-building-llm-native-products-with-logan-kilpatri": "extraction",
   "latent-space/2023-03-02-97-cheaper-faster-better-correct-ai-with-varun-mohan-of-codeium": "extraction",
   "latent-space/2023-03-10-from-astrophysics-to-ai-building-the-future-ai-data-stack-with-sarah-n": "extraction",
@@ -636,6 +637,7 @@
   "latent-space/2026-12-06-neurips-2026-preview-alphaxiv-s-top-100-papers-of-2026": "extraction",
   "latent-space/2026-12-07-robotics-for-personal-cell-therapy-with-batch-size-1-fred-parietti-mul": "extraction",
   "latent-space/2026-12-08-the-state-of-agentic-commerce-jan-urn-ceo-of-apify": "extraction",
+  "latent-space/2026-12-10-inside-lovable-engineering-the-13b-vibe-coding-machine-a-latent-space": "extraction",
   "cognitive-revolution/2023-02-03-the-pixel-revolution-with-playground-ai-s-suhail-doshi": "extraction",
   "cognitive-revolution/2023-02-10-the-upside-and-downside-case-for-ai-with-nathan-labenz-and-erik-torenb": "extraction",
   "cognitive-revolution/2023-02-17-creating-compassionate-ai-with-replika-s-eugenia-kuyda": "extraction",
@@ -1031,6 +1033,7 @@
   "cognitive-revolution/2026-11-28-1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-eve": "extraction",
   "cognitive-revolution/2026-12-03-we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the": "extraction",
   "cognitive-revolution/2026-12-06-jev-the-system-1-model-typesafe-ai-s-diogo-almeida-on-maximizing-intel": "extraction",
+  "cognitive-revolution/2026-12-10-ai-am-make-me-a-million-frontier-models-10-leopold-s-black-hole-the-ri": "extraction",
   "dwarkesh/2020-07-10-tyler-cowen-the-great-reset": "extraction",
   "dwarkesh/2022-01-31-david-deutsch-ai-america-fun-bayes": "extraction",
   "dwarkesh/2022-07-05-sam-bankman-fried-crypto-altruism-and-leadership": "extraction",
@@ -1819,6 +1822,7 @@
   "no-priors/2026-11-12-powering-ai-driven-drug-discovery-with-president-of-isomorphic-labs-ma": "extraction",
   "no-priors/2026-11-19-superintelligence-needs-the-physical-world-with-ceo-and-co-founder-of": "extraction",
   "no-priors/2026-12-03-why-agi-misses-the-real-manufacturing-problem-with-lumaril-founders-be": "extraction",
+  "no-priors/2026-12-10-how-devin-hit-1-3b-in-2-years-cognition-ceo-scott-wu-on-agentic-ai": "extraction",
   "turing-post/2025-04-28-when-will-we-speak-without-language-barrier-a-conversation-with-mati-s": "extraction",
   "turing-post/2025-04-30-when-will-we-solve-ai-hallucinations-a-conversation-with-sharon-zhou-c": "extraction",
   "turing-post/2025-05-02-when-will-we-stop-coding-a-conversation-with-amjad-masad-ceo-and-co-fo": "extraction",
@@ -1885,6 +1889,8 @@
   "turing-post/2026-12-07-ai-models-are-eating-their-harnesses-now-what": "extraction",
   "turing-post/2026-12-08-what-if-we-ve-been-reading-ai-wrong-for-years": "extraction",
   "turing-post/2026-12-09-deepseek-s-linux-moment-the-ai-race-just-changed": "extraction",
+  "turing-post/2026-12-10-a-new-theory-of-the-universe-137-quantum-entanglement-and-ai": "extraction",
+  "turing-post/2026-12-11-this-ai-model-learns-to-read-without-a-tokenizer": "extraction",
   "epoch-ai/2025-01-16-ai-in-2030-scaling-bottlenecks-and-explosive-growth": "extraction",
   "epoch-ai/2025-03-28-is-it-3-years-or-3-decades-away-disagreements-on-agi-timelines": "extraction",
   "epoch-ai/2025-09-05-forecasting-ai-progress-until-2040": "extraction",
@@ -2334,6 +2340,7 @@
   "moonshots-diamandis/2026-12-02-can-ai-hack-everything-inside-cybersecuritys-covid-moment-ep-318": "extraction",
   "moonshots-diamandis/2026-12-05-ai-vs-encryption-are-we-entering-the-post-encryption-era-w-dave-friedb": "extraction",
   "moonshots-diamandis/2026-12-09-why-elon-musks-tesla-spacex-merger-collapsed-and-when-it-comes-back-ep": "extraction",
+  "moonshots-diamandis/2026-12-11-the-year-of-dario-amodei-times-person-of-the-year-and-the-race-to-supe": "extraction",
   "mckinsey/2015-12-15-going-from-fragile-to-agile": "extraction",
   "mckinsey/2016-01-12-how-companies-become-digital-leaders": "extraction",
   "mckinsey/2016-01-26-a-hands-on-approach-to-youth-unemployment": "extraction",
@@ -2600,6 +2607,7 @@
   "mckinsey/2026-11-05-beauty-redefined": "extraction",
   "mckinsey/2026-11-13-always-orbiting-how-consumers-plan-travel-experiences-now": "extraction",
   "mckinsey/2026-12-03-ai-is-changing-the-way-consumers-shop-are-cmos-ready": "extraction",
+  "mckinsey/2026-12-10-why-openais-chief-economist-is-bullish-on-humans": "extraction",
   "stratechery/2009-12-09-dropbox-and-the-entrepreneurs-blindspot": "extraction",
   "stratechery/2010-01-08-stuck-in-the-past": "extraction",
   "stratechery/2010-12-09-apple-and-the-innovators-dilemma": "extraction",
@@ -3478,6 +3486,7 @@
   "benji-ai-playground/2026-12-04-qwen4-35b-a3b-agent-test-fully-local-using-dsh": "extraction",
   "benji-ai-playground/2026-12-07-tela-on-minimax-h3-i-tested-is-it-worth-dropping-comfyui": "extraction",
   "benji-ai-playground/2026-12-09-ming-image-0-2-released-best-open-weights-for-designers": "extraction",
+  "benji-ai-playground/2026-12-11-nvidia-anyflow-2-0-a-fine-tune-minimax-h3-how-is-the-speed-and-quality": "extraction",
   "in-the-loop-ai/2025-05-08-ai-robots-and-the-10t-arms-race": "extraction",
   "in-the-loop-ai/2025-05-08-the-age-of-hyper-acceleration-ai-agi-beyond": "extraction",
   "in-the-loop-ai/2025-05-08-welcome-to-limitless": "extraction",
@@ -3754,7 +3763,9 @@
   "in-the-loop-ai/2026-12-04-8-rival-tech-giants-just-issued-the-same-warning-post-quantum-encrypti": "extraction",
   "in-the-loop-ai/2026-12-07-the-ai-they-won-t-let-you-use-anthropic-openai-and-the-widening-gap-be": "extraction",
   "in-the-loop-ai/2026-12-08-is-openai-cooked-why-ruling-it-out-could-look-silly-in-the-coming-week": "extraction",
-  "in-the-loop-ai/2026-12-09-ai-found-one-answer-to-eight-of-math-s-hardest-problems-what-levent-al": "extraction"
+  "in-the-loop-ai/2026-12-09-ai-found-one-answer-to-eight-of-math-s-hardest-problems-what-levent-al": "extraction",
+  "in-the-loop-ai/2026-12-10-he-s-not-a-biologist-how-ryan-xu-and-an-ai-found-235-000-new-species-o": "extraction",
+  "in-the-loop-ai/2026-12-11-why-meta-will-win-the-ai-agent-race": "extraction"
  },
  "topics": {
   "machine-learning": {
@@ -4660,7 +4671,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 71,
+    "extractionEpisodes": 72,
     "related": [
      {
       "name": "Data centers and power",
@@ -4816,6 +4827,29 @@
      },
      {
       "name": "AI for science",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
+   "turing-post": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "AI for science",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Alex Wissner-Gross",
+      "kind": "person",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Chain Theory",
       "kind": "concept",
       "central": 1,
       "mentions": 1
@@ -5496,7 +5530,7 @@
     ]
    },
    "cognitive-revolution": {
-    "extractionEpisodes": 158,
+    "extractionEpisodes": 159,
     "related": [
      {
       "name": "GPT-4",
@@ -5565,7 +5599,7 @@
     ]
    },
    "no-priors": {
-    "extractionEpisodes": 23,
+    "extractionEpisodes": 24,
     "related": [
      {
       "name": "AI for science",
@@ -5680,7 +5714,7 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 85,
+    "extractionEpisodes": 86,
     "related": [
      {
       "name": "AI and jobs",
@@ -5795,7 +5829,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 47,
+    "extractionEpisodes": 48,
     "related": [
      {
       "name": "OpenClaw",
@@ -6050,7 +6084,7 @@
     ]
    },
    "mckinsey": {
-    "extractionEpisodes": 39,
+    "extractionEpisodes": 40,
     "related": [
      {
       "name": "Sven Smit",
@@ -6068,7 +6102,7 @@
       "name": "Productivity",
       "kind": "concept",
       "central": 3,
-      "mentions": 6
+      "mentions": 7
      }
     ]
    },
@@ -6121,13 +6155,13 @@
   },
   "enterprise-adoption": {
    "practical-ai": {
-    "extractionEpisodes": 31,
+    "extractionEpisodes": 32,
     "related": [
      {
       "name": "AI and jobs",
       "kind": "concept",
       "central": 2,
-      "mentions": 6
+      "mentions": 7
      },
      {
       "name": "Mike Lewis",
@@ -6305,25 +6339,25 @@
     ]
    },
    "mckinsey": {
-    "extractionEpisodes": 23,
+    "extractionEpisodes": 24,
     "related": [
+     {
+      "name": "Leadership",
+      "kind": "concept",
+      "central": 3,
+      "mentions": 9
+     },
      {
       "name": "Agentic AI",
       "kind": "concept",
       "central": 3,
-      "mentions": 7
+      "mentions": 8
      },
      {
       "name": "Generative AI",
       "kind": "concept",
       "central": 3,
       "mentions": 5
-     },
-     {
-      "name": "Kate Smaje",
-      "kind": "person",
-      "central": 3,
-      "mentions": 3
      }
     ]
    },
@@ -6514,7 +6548,7 @@
     ]
    },
    "turing-post": {
-    "extractionEpisodes": 2,
+    "extractionEpisodes": 3,
     "related": [
      {
       "name": "AI mathematician",
@@ -6523,14 +6557,14 @@
       "mentions": 1
      },
      {
-      "name": "Carina Hong",
+      "name": "Alex Wissner-Gross",
       "kind": "person",
       "central": 1,
       "mentions": 1
      },
      {
-      "name": "Claude Fable",
-      "kind": "model",
+      "name": "Carina Hong",
+      "kind": "person",
       "central": 1,
       "mentions": 1
      }
@@ -6652,7 +6686,7 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 12,
+    "extractionEpisodes": 13,
     "related": [
      {
       "name": "Levent Alpöge",
@@ -7764,25 +7798,25 @@
     ]
    },
    "benji-ai-playground": {
-    "extractionEpisodes": 9,
+    "extractionEpisodes": 10,
     "related": [
+     {
+      "name": "MiniMax H3",
+      "kind": "model",
+      "central": 3,
+      "mentions": 3
+     },
+     {
+      "name": "Inference speed",
+      "kind": "concept",
+      "central": 2,
+      "mentions": 5
+     },
      {
       "name": "Wan 2.2",
       "kind": "model",
       "central": 2,
       "mentions": 3
-     },
-     {
-      "name": "MiniMax H3",
-      "kind": "model",
-      "central": 2,
-      "mentions": 2
-     },
-     {
-      "name": "Video upscaling",
-      "kind": "concept",
-      "central": 2,
-      "mentions": 2
      }
     ]
    },
@@ -7973,7 +8007,7 @@
     ]
    },
    "turing-post": {
-    "extractionEpisodes": 10,
+    "extractionEpisodes": 11,
     "related": [
      {
       "name": "Agentic coding",
@@ -8064,6 +8098,29 @@
      }
     ]
    },
+   "mckinsey": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "AI and jobs",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "AI high performers",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "AI ROI",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
    "stratechery": {
     "extractionEpisodes": 22,
     "related": [
@@ -8088,13 +8145,13 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 93,
+    "extractionEpisodes": 94,
     "related": [
      {
       "name": "Anthropic",
       "kind": "company",
-      "central": 27,
-      "mentions": 56
+      "central": 28,
+      "mentions": 57
      },
      {
       "name": "Google",
@@ -8391,7 +8448,7 @@
   },
   "jobs-and-work": {
    "practical-ai": {
-    "extractionEpisodes": 36,
+    "extractionEpisodes": 37,
     "related": [
      {
       "name": "AI ethics",
@@ -8409,7 +8466,7 @@
       "name": "Enterprise AI adoption",
       "kind": "concept",
       "central": 2,
-      "mentions": 3
+      "mentions": 4
      }
     ]
    },
@@ -8506,7 +8563,7 @@
     ]
    },
    "no-priors": {
-    "extractionEpisodes": 22,
+    "extractionEpisodes": 23,
     "related": [
      {
       "name": "AI software engineer",
@@ -8644,7 +8701,7 @@
     ]
    },
    "mckinsey": {
-    "extractionEpisodes": 25,
+    "extractionEpisodes": 26,
     "related": [
      {
       "name": "Generative AI",
@@ -8662,7 +8719,7 @@
       "name": "Productivity",
       "kind": "concept",
       "central": 2,
-      "mentions": 5
+      "mentions": 6
      }
     ]
    },
@@ -8736,7 +8793,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 65,
+    "extractionEpisodes": 66,
     "related": [
      {
       "name": "Enterprise AI adoption",
@@ -8922,13 +8979,13 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 16,
+    "extractionEpisodes": 17,
     "related": [
      {
       "name": "US–China AI competition",
       "kind": "concept",
       "central": 4,
-      "mentions": 7
+      "mentions": 8
      },
      {
       "name": "Emad Mostaque",
@@ -8991,7 +9048,7 @@
     ]
    },
    "benji-ai-playground": {
-    "extractionEpisodes": 57,
+    "extractionEpisodes": 58,
     "related": [
      {
       "name": "Image editing",
@@ -9000,16 +9057,16 @@
       "mentions": 13
      },
      {
+      "name": "MiniMax H3",
+      "kind": "model",
+      "central": 6,
+      "mentions": 7
+     },
+     {
       "name": "Image generation",
       "kind": "concept",
       "central": 5,
       "mentions": 8
-     },
-     {
-      "name": "MiniMax H3",
-      "kind": "model",
-      "central": 5,
-      "mentions": 6
      }
     ]
    },
@@ -9248,7 +9305,7 @@
   },
   "software-engineering": {
    "practical-ai": {
-    "extractionEpisodes": 28,
+    "extractionEpisodes": 29,
     "related": [
      {
       "name": "MLOps",
@@ -9260,7 +9317,7 @@
       "name": "AI and jobs",
       "kind": "concept",
       "central": 2,
-      "mentions": 4
+      "mentions": 5
      },
      {
       "name": "Agentic coding",
@@ -9873,7 +9930,7 @@
     ]
    },
    "cognitive-revolution": {
-    "extractionEpisodes": 37,
+    "extractionEpisodes": 38,
     "related": [
      {
       "name": "US-China AI competition",
@@ -9988,25 +10045,25 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 16,
+    "extractionEpisodes": 17,
     "related": [
      {
       "name": "AI safety",
       "kind": "concept",
+      "central": 4,
+      "mentions": 8
+     },
+     {
+      "name": "Open-weight models",
+      "kind": "concept",
       "central": 3,
-      "mentions": 7
+      "mentions": 8
      },
      {
       "name": "AI and jobs",
       "kind": "concept",
       "central": 3,
       "mentions": 6
-     },
-     {
-      "name": "China",
-      "kind": "government",
-      "central": 3,
-      "mentions": 4
      }
     ]
    },
@@ -10590,8 +10647,14 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 7,
+    "extractionEpisodes": 8,
     "related": [
+     {
+      "name": "AI for science",
+      "kind": "concept",
+      "central": 2,
+      "mentions": 2
+     },
      {
       "name": "Neuralink",
       "kind": "company",
@@ -10600,12 +10663,6 @@
      },
      {
       "name": "Aging as a disease",
-      "kind": "concept",
-      "central": 1,
-      "mentions": 1
-     },
-     {
-      "name": "AI for biology",
       "kind": "concept",
       "central": 1,
       "mentions": 1
@@ -11148,19 +11205,19 @@
     ]
    },
    "latent-space": {
-    "extractionEpisodes": 76,
+    "extractionEpisodes": 77,
     "related": [
+     {
+      "name": "AI agents",
+      "kind": "concept",
+      "central": 8,
+      "mentions": 15
+     },
      {
       "name": "Model evaluation",
       "kind": "concept",
       "central": 7,
       "mentions": 19
-     },
-     {
-      "name": "AI agents",
-      "kind": "concept",
-      "central": 7,
-      "mentions": 14
      },
      {
       "name": "Retrieval-augmented generation",
@@ -11240,7 +11297,7 @@
     ]
    },
    "no-priors": {
-    "extractionEpisodes": 21,
+    "extractionEpisodes": 22,
     "related": [
      {
       "name": "AI agents",
@@ -11249,16 +11306,16 @@
       "mentions": 6
      },
      {
+      "name": "AI and jobs",
+      "kind": "concept",
+      "central": 3,
+      "mentions": 5
+     },
+     {
       "name": "Reinforcement learning",
       "kind": "concept",
       "central": 3,
       "mentions": 3
-     },
-     {
-      "name": "AI and jobs",
-      "kind": "concept",
-      "central": 2,
-      "mentions": 4
      }
     ]
    },
@@ -11447,7 +11504,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 188,
+    "extractionEpisodes": 189,
     "related": [
      {
       "name": "AI agents",
@@ -11459,7 +11516,7 @@
       "name": "AI and jobs",
       "kind": "concept",
       "central": 12,
-      "mentions": 26
+      "mentions": 27
      },
      {
       "name": "Enterprise AI adoption",
@@ -11796,7 +11853,7 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 4,
+    "extractionEpisodes": 5,
     "related": [
      {
       "name": "AI agents",
@@ -12352,7 +12409,7 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 29,
+    "extractionEpisodes": 30,
     "related": [
      {
       "name": "AI agents",
@@ -12423,7 +12480,7 @@
     ]
    },
    "latent-space": {
-    "extractionEpisodes": 70,
+    "extractionEpisodes": 71,
     "related": [
      {
       "name": "Retrieval-augmented generation",
@@ -12446,7 +12503,7 @@
     ]
    },
    "cognitive-revolution": {
-    "extractionEpisodes": 64,
+    "extractionEpisodes": 65,
     "related": [
      {
       "name": "GPT-4",
@@ -12722,7 +12779,7 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 51,
+    "extractionEpisodes": 52,
     "related": [
      {
       "name": "Open-weight models",
@@ -12737,10 +12794,10 @@
       "mentions": 8
      },
      {
-      "name": "AI safety",
-      "kind": "concept",
+      "name": "GrokBot",
+      "kind": "product",
       "central": 3,
-      "mentions": 5
+      "mentions": 6
      }
     ]
    },
@@ -13000,25 +13057,25 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 28,
+    "extractionEpisodes": 29,
     "related": [
      {
       "name": "OpenAI",
       "kind": "company",
       "central": 8,
-      "mentions": 19
+      "mentions": 20
      },
      {
       "name": "Anthropic",
       "kind": "company",
       "central": 5,
-      "mentions": 15
+      "mentions": 16
      },
      {
       "name": "Google",
       "kind": "company",
       "central": 5,
-      "mentions": 12
+      "mentions": 13
      }
     ]
    },
@@ -13255,7 +13312,7 @@
     ]
    },
    "benji-ai-playground": {
-    "extractionEpisodes": 250,
+    "extractionEpisodes": 251,
     "related": [
      {
       "name": "Lip sync",
@@ -13556,13 +13613,13 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 101,
+    "extractionEpisodes": 102,
     "related": [
      {
       "name": "AI and jobs",
       "kind": "concept",
       "central": 8,
-      "mentions": 20
+      "mentions": 21
      },
      {
       "name": "Enterprise AI adoption",
@@ -13574,7 +13631,7 @@
       "name": "Data centers and power",
       "kind": "concept",
       "central": 4,
-      "mentions": 13
+      "mentions": 14
      }
     ]
    }
@@ -13859,16 +13916,16 @@
   },
   "anthropic": {
    "practical-ai": {
-    "extractionEpisodes": 10,
+    "extractionEpisodes": 11,
     "related": [
      {
-      "name": "Agent harness",
+      "name": "AI and jobs",
       "kind": "concept",
       "central": 1,
-      "mentions": 2
+      "mentions": 3
      },
      {
-      "name": "AI and jobs",
+      "name": "Agent harness",
       "kind": "concept",
       "central": 1,
       "mentions": 2
@@ -13905,7 +13962,7 @@
     ]
    },
    "cognitive-revolution": {
-    "extractionEpisodes": 57,
+    "extractionEpisodes": 58,
     "related": [
      {
       "name": "Zvi Mowshowitz",
@@ -13917,7 +13974,7 @@
       "name": "Recursive self-improvement",
       "kind": "concept",
       "central": 7,
-      "mentions": 18
+      "mentions": 19
      },
      {
       "name": "US–China AI competition",
@@ -13974,8 +14031,14 @@
     ]
    },
    "no-priors": {
-    "extractionEpisodes": 5,
+    "extractionEpisodes": 6,
     "related": [
+     {
+      "name": "AI and jobs",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 2
+     },
      {
       "name": "Model Context Protocol",
       "kind": "product",
@@ -13983,16 +14046,10 @@
       "mentions": 2
      },
      {
-      "name": "Agentic coding",
+      "name": "Recursive self-improvement",
       "kind": "concept",
       "central": 1,
-      "mentions": 1
-     },
-     {
-      "name": "AGI timelines",
-      "kind": "concept",
-      "central": 1,
-      "mentions": 1
+      "mentions": 2
      }
     ]
    },
@@ -14066,13 +14123,13 @@
     ]
    },
    "moonshots-diamandis": {
-    "extractionEpisodes": 56,
+    "extractionEpisodes": 57,
     "related": [
      {
       "name": "OpenAI",
       "kind": "company",
       "central": 20,
-      "mentions": 43
+      "mentions": 44
      },
      {
       "name": "SpaceX",
@@ -14112,13 +14169,13 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 88,
+    "extractionEpisodes": 89,
     "related": [
      {
       "name": "OpenAI",
       "kind": "company",
-      "central": 34,
-      "mentions": 65
+      "central": 35,
+      "mentions": 66
      },
      {
       "name": "AI bubble",
@@ -14135,19 +14192,19 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 156,
+    "extractionEpisodes": 158,
     "related": [
      {
       "name": "OpenAI",
       "kind": "company",
       "central": 24,
-      "mentions": 77
+      "mentions": 79
      },
      {
       "name": "AI and jobs",
       "kind": "concept",
       "central": 12,
-      "mentions": 25
+      "mentions": 26
      },
      {
       "name": "Enterprise AI adoption",
