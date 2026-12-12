@@ -3,7 +3,7 @@ title: "Open Knowledge Format (OKF): Google's Spec for LLM Wikis, Tested on My O
 description: "What Google's Open Knowledge Format v0.3 defines (one required field, Markdown links, trust and freshness fields, two agent skills), who backs it, how Knowledge Catalog imports it, and what happened when I ran the official validator on my own Markdown wikis."
 pubDate: 2026-12-10
 tags: ["okf", "llm-wiki", "enterprise-context", "knowledge-management", "google-cloud", "open-standards"]
-draft: true
+draft: false
 ---
 
 Today I learned that my wikis are almost Open Knowledge Format already, with one gap. OKF tools can't see any of my links.
