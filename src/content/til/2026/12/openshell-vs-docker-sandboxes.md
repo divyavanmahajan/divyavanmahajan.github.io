@@ -3,7 +3,7 @@ title: "OpenShell vs Docker Sandboxes for Injecting Credentials into AI Agents"
 description: "Two young sandboxes can keep API tokens out of an agent's reach: NVIDIA's open-source OpenShell and Docker's sbx. How they compare on Windows support, credential binding, token rotation, MCP, isolation, audit and licence, which differences decide the choice, and the ten tests I'd run before picking one."
 pubDate: 2026-12-12
 tags: ["ai-agents", "security", "sandbox", "secrets", "mcp", "docker"]
-draft: true
+draft: false
 ---
 
 Today I learned that the two sandboxes that can keep a token out of an agent's reach make opposite trade-offs. **NVIDIA OpenShell** is open, scriptable and precise about what a credential may touch. **Docker Sandboxes (`sbx`)** has stronger isolation, better Windows support and agents that work out of the box. Neither wins on paper, so I'd decide with a short test.

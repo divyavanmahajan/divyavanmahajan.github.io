@@ -3,7 +3,7 @@ title: "Giving AI Agents Credentials Without Giving Them the Secret"
 description: "AI agents need short-lived tokens to call APIs, but anything in an agent's context can leak. The generic problem, five patterns that solve it (placeholders and an injection proxy, a broker behind MCP, OS token brokers, human approval per request, signed and encrypted delivery through an untrusted queue), and the open-source projects that implement parts of it."
 pubDate: 2026-12-12
 tags: ["ai-agents", "security", "secrets", "mcp", "sandbox", "credentials"]
-draft: true
+draft: false
 ---
 
 Today I learned that the safest way to give an AI agent an API token is to **not give it the token at all**. The agent gets a placeholder, and something outside the agent swaps in the real token on the way out, only for the requests you allow.
