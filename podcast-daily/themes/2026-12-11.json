@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-11",
+ "episodeCount": 5,
+ "headline": "Calls to slow frontier AI, now coming from inside the labs, led the day: NLW traced the return of pause talk and the Moonshots hosts discussed TIME naming Dario Amodei its 2026 Person of the Year. Other shows covered Meta's bid for consumer agents, tokenizer-free models and faster video generation.",
+ "themes": [
+  {
+   "title": "Pacing the frontier",
+   "body": "NLW says calls to slow down returned in 2026 from inside the labs. Amodei wrote that no lab should pause alone but a verifiable global pause including China should be pursued, and proposed a 60 to 90 day wait before stronger models help build future ones. OpenAI's Jakub Pachocki called for a capability stopping point. On Moonshots, Alexander Wissner-Gross argues Suleyman's call for controllable AI talks Microsoft's book.",
+   "eps": ["aidb/2026-12-11", "moonshots-diamandis/2026-12-11"]
+  },
+  {
+   "title": "Anthropic under scrutiny",
+   "body": "The Moonshots hosts discuss TIME naming Dario Amodei its 2026 Person of the Year. Wissner-Gross says Anthropic wet labs where AI fully manages experiments undercut its claim to the safety high ground, and that it asked to be regulated but disliked the result. NLW notes Anthropic committed to embedding external evaluators, and Amodei credits it with helping pass Illinois's AI law.",
+   "eps": ["moonshots-diamandis/2026-12-11", "aidb/2026-12-11"]
+  },
+  {
+   "title": "Consumer agents and cheap models",
+   "body": "Ejaaz Ahamadeen argues on In the Loop AI that Meta is best placed to win consumer agents with Muse, citing compute second only to SpaceX, distribution across its apps and cheap models. He says Muse adds 250,000 to 500,000 users a day with 37 percent retention after two weeks. Moonshots reports open-weight models now carry 78 percent of OpenRouter traffic, though closed US models take 75 percent of spending.",
+   "eps": ["in-the-loop-ai/2026-12-11", "moonshots-diamandis/2026-12-11"]
+  },
+  {
+   "title": "Models without fixed tokenizers",
+   "body": "Ksenia Se explains on Turing Post that fixed tokenizers struggle with code, numbers and less common languages, inflating token counts. She walks through Cartesia's H-Net, where a small encoder reads raw bytes and learns its own dynamic chunks so the main transformer runs on shorter sequences. She notes caveats: H-Net has more parameters than SmolLM3, and byte-level processing can be costly.",
+   "eps": ["turing-post/2026-12-11"]
+  },
+  {
+   "title": "Faster video generation",
+   "body": "Benji tests NVIDIA's AnyFlow 2.0, a 4-step distilled LoRA for MiniMax H3, in ComfyUI and says it cuts generation time by around 80 percent. Comparing with the same prompts and seed, he found his earlier Turbo Fusion LoRA gave richer output, especially in a camera orbit shot, since distillation tends to soften fine detail first. He still calls AnyFlow a good option for fast generation.",
+   "eps": ["benji-ai-playground/2026-12-11"]
+  }
+ ],
+ "whyItMatters": "If frontier labs adopt waiting periods and external evaluators, model release timing becomes less predictable, while the shift of traffic to cheap open-weight models argues for architectures that can swap model providers without rework."
+}

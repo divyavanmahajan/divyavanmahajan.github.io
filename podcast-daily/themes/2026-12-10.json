@@ -1,18 +1,33 @@
 {
  "date": "2026-12-10",
- "episodeCount": 1,
- "headline": "The AI Daily Brief argued that reports of NSA and CIA involvement with frontier labs show the Overton window shifting toward government control of AI, after the labs found a practical weakness in elliptic curve cryptography.",
+ "episodeCount": 9,
+ "headline": "NLW argued that governments are quietly moving closer to the frontier labs, citing NSA limits on cryptography research after the labs found a weakness in elliptic curve cryptography. Elsewhere, Lovable and Cognition described how coding agents now run at scale, and two shows asked what AI-produced science can actually be verified.",
  "themes": [
   {
-   "title": "Intelligence agencies and the labs",
-   "body": "NLW cites New York Times reporting that the NSA asked OpenAI and Anthropic to confine cryptographic work to a small team coordinating with the agency, after Anthropic found an elliptic curve weakness in October that OpenAI replicated in November. The Washington Post reports CIA meetings with major labs. NLW argues nationalization is not inevitable but looks much more likely than in February.",
-   "eps": ["aidb/2026-12-10"]
+   "title": "Governments move closer to the labs",
+   "body": "NLW says the NSA asked OpenAI and Anthropic to confine cryptographic work to a small team after Anthropic found an elliptic curve weakness that, per the Times, needs no quantum computer. He cites CIA intelligence sharing with five labs and argues nationalization looks much more likely than in February. On Cognitive Revolution, Exiger's Brandon Daniels says tracking every chip is impossible; the goal is minimizing loss.",
+   "eps": ["aidb/2026-12-10-the-quiet-nationalizatio", "cognitive-revolution/2026-12-10"]
   },
   {
-   "title": "Images, chips and export bills",
-   "body": "Headlines cover Google's Nano Banana 3 image model with element-level editing, Meta's Muse Ember 1.1, new DOJ chip smuggling charges tied to Megaspeed, and export control bills added to the National Defense Authorization Act. NLW expects AI policy to become a referendum on concentration of power.",
-   "eps": ["aidb/2026-12-10"]
+   "title": "Coding agents at scale",
+   "body": "Lovable CTO Fabian Hedin tells Latent Space that Lovable forks agents and sandboxes to run around 100 agents in parallel on one problem, and is now limited by world DRAM supply; swyx cites a $13 billion valuation. Cognition CEO Scott Wu tells No Priors that Devin passed a $1.3 billion revenue run rate, works across OpenAI, Anthropic and Google models, and that most of an average engineer's work no longer needs the most capable model.",
+   "eps": ["latent-space/2026-12-10", "no-priors/2026-12-10"]
+  },
+  {
+   "title": "AI in fundamental science",
+   "body": "Ejaaz Ahamadeen on In the Loop AI describes how Ryan Xu, a machine learning engineer and not a biologist, used agents on public DNA data to propose about 235,000 new bacterial species in four days. On Turing Post, Ksenia Se covers OpenAI's claimed results on the existence of QCD and Yang-Mills theory and Alex Wissner-Gross's Chain Theory, and both ask what can be verified.",
+   "eps": ["in-the-loop-ai/2026-12-10", "turing-post/2026-12-10"]
+  },
+  {
+   "title": "Making enterprise agents work safely",
+   "body": "OpenAI chief economist Ronnie Chatterji tells the McKinsey Podcast that many AI pilots fail because they are underpowered and lack senior leadership. SuiteFiles' Brendon Ford tells Practical AI that agents need zero trust and access limited to the specific task, and that risk management should enable rather than block. Raindrop's Ben Hylak warns that most agent prompts are now written by agents, not developers.",
+   "eps": ["mckinsey/2026-12-10", "practical-ai/2026-12-10", "cognitive-revolution/2026-12-10"]
+  },
+  {
+   "title": "Scoring a year of predictions",
+   "body": "NLW reviews the 47 predictions he made for 2026; three AI judges agreed on only 17. He says he wrongly predicted no OpenAI or Anthropic IPO, and missed harness engineering and the fine-tuning revival. Looking ahead, Scott Wu predicts an AI lab will be the most valuable company by the end of next year, while Andon Labs reports none of 15 AI-run businesses turned a profit.",
+   "eps": ["aidb/2026-12-10-i-made-47-predictions-ab", "no-priors/2026-12-10", "cognitive-revolution/2026-12-10"]
   }
  ],
- "whyItMatters": "If governments steer what frontier labs may research and whom they brief, model access, cryptography roadmaps and vendor risk assessments can change through policy rather than product decisions, which technology leaders should factor into sourcing plans."
+ "whyItMatters": "As security agencies take a closer interest in frontier labs and agents run in parallel at scale, technology leaders should plan for tighter access controls on agents, senior ownership of AI programs, and supplier and model risks shaped by government policy."
 }

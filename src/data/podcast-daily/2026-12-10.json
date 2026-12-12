@@ -2,31 +2,81 @@
  "date": "2026-12-10",
  "month": "2026-12",
  "weekday": "Thursday",
- "generated": "2026-12-10",
- "episodeCount": 1,
+ "generated": "2026-12-12",
+ "episodeCount": 9,
  "counts": {
-  "aidb": 1
+  "aidb": 2,
+  "cognitive-revolution": 1,
+  "in-the-loop-ai": 1,
+  "latent-space": 1,
+  "mckinsey": 1,
+  "no-priors": 1,
+  "practical-ai": 1,
+  "turing-post": 1
  },
- "headline": "The AI Daily Brief argued that reports of NSA and CIA involvement with frontier labs show the Overton window shifting toward government control of AI, after the labs found a practical weakness in elliptic curve cryptography.",
+ "headline": "NLW argued that governments are quietly moving closer to the frontier labs, citing NSA limits on cryptography research after the labs found a weakness in elliptic curve cryptography. Elsewhere, Lovable and Cognition described how coding agents now run at scale, and two shows asked what AI-produced science can actually be verified.",
  "themes": [
   {
-   "title": "Intelligence agencies and the labs",
-   "body": "NLW cites New York Times reporting that the NSA asked OpenAI and Anthropic to confine cryptographic work to a small team coordinating with the agency, after Anthropic found an elliptic curve weakness in October that OpenAI replicated in November. The Washington Post reports CIA meetings with major labs. NLW argues nationalization is not inevitable but looks much more likely than in February.",
+   "title": "Governments move closer to the labs",
+   "body": "NLW says the NSA asked OpenAI and Anthropic to confine cryptographic work to a small team after Anthropic found an elliptic curve weakness that, per the Times, needs no quantum computer. He cites CIA intelligence sharing with five labs and argues nationalization looks much more likely than in February. On Cognitive Revolution, Exiger's Brandon Daniels says tracking every chip is impossible; the goal is minimizing loss.",
    "eps": [
-    "aidb/2026-12-10-the-quiet-nationalization-of-ai"
+    "aidb/2026-12-10-the-quiet-nationalization-of-ai",
+    "cognitive-revolution/2026-12-10-ai-am-make-me-a-million-frontier-models-10-leopold-s-black-hole-the-ri"
    ]
   },
   {
-   "title": "Images, chips and export bills",
-   "body": "Headlines cover Google's Nano Banana 3 image model with element-level editing, Meta's Muse Ember 1.1, new DOJ chip smuggling charges tied to Megaspeed, and export control bills added to the National Defense Authorization Act. NLW expects AI policy to become a referendum on concentration of power.",
+   "title": "Coding agents at scale",
+   "body": "Lovable CTO Fabian Hedin tells Latent Space that Lovable forks agents and sandboxes to run around 100 agents in parallel on one problem, and is now limited by world DRAM supply; swyx cites a $13 billion valuation. Cognition CEO Scott Wu tells No Priors that Devin passed a $1.3 billion revenue run rate, works across OpenAI, Anthropic and Google models, and that most of an average engineer's work no longer needs the most capable model.",
    "eps": [
-    "aidb/2026-12-10-the-quiet-nationalization-of-ai"
+    "latent-space/2026-12-10-inside-lovable-engineering-the-13b-vibe-coding-machine-a-latent-space",
+    "no-priors/2026-12-10-how-devin-hit-1-3b-in-2-years-cognition-ceo-scott-wu-on-agentic-ai"
+   ]
+  },
+  {
+   "title": "AI in fundamental science",
+   "body": "Ejaaz Ahamadeen on In the Loop AI describes how Ryan Xu, a machine learning engineer and not a biologist, used agents on public DNA data to propose about 235,000 new bacterial species in four days. On Turing Post, Ksenia Se covers OpenAI's claimed results on the existence of QCD and Yang-Mills theory and Alex Wissner-Gross's Chain Theory, and both ask what can be verified.",
+   "eps": [
+    "in-the-loop-ai/2026-12-10-he-s-not-a-biologist-how-ryan-xu-and-an-ai-found-235-000-new-species-o",
+    "turing-post/2026-12-10-a-new-theory-of-the-universe-137-quantum-entanglement-and-ai"
+   ]
+  },
+  {
+   "title": "Making enterprise agents work safely",
+   "body": "OpenAI chief economist Ronnie Chatterji tells the McKinsey Podcast that many AI pilots fail because they are underpowered and lack senior leadership. SuiteFiles' Brendon Ford tells Practical AI that agents need zero trust and access limited to the specific task, and that risk management should enable rather than block. Raindrop's Ben Hylak warns that most agent prompts are now written by agents, not developers.",
+   "eps": [
+    "mckinsey/2026-12-10-why-openais-chief-economist-is-bullish-on-humans",
+    "practical-ai/2026-12-10-building-safer-ai-agents-zero-trust-risk-management",
+    "cognitive-revolution/2026-12-10-ai-am-make-me-a-million-frontier-models-10-leopold-s-black-hole-the-ri"
+   ]
+  },
+  {
+   "title": "Scoring a year of predictions",
+   "body": "NLW reviews the 47 predictions he made for 2026; three AI judges agreed on only 17. He says he wrongly predicted no OpenAI or Anthropic IPO, and missed harness engineering and the fine-tuning revival. Looking ahead, Scott Wu predicts an AI lab will be the most valuable company by the end of next year, while Andon Labs reports none of 15 AI-run businesses turned a profit.",
+   "eps": [
+    "aidb/2026-12-10-i-made-47-predictions-about-ai-heres-how-i-did",
+    "no-priors/2026-12-10-how-devin-hit-1-3b-in-2-years-cognition-ceo-scott-wu-on-agentic-ai",
+    "cognitive-revolution/2026-12-10-ai-am-make-me-a-million-frontier-models-10-leopold-s-black-hole-the-ri"
    ]
   }
  ],
- "whyItMatters": "If governments steer what frontier labs may research and whom they brief, model access, cryptography roadmaps and vendor risk assessments can change through policy rather than product decisions, which technology leaders should factor into sourcing plans.",
- "themesEpisodeCount": 1,
+ "whyItMatters": "As security agencies take a closer interest in frontier labs and agents run in parallel at scale, technology leaders should plan for tighter access controls on agents, senior ownership of AI programs, and supplier and model risks shaped by government policy.",
+ "themesEpisodeCount": 9,
  "episodes": [
+  {
+   "key": "aidb/2026-12-10-i-made-47-predictions-about-ai-heres-how-i-did",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-12-10",
+   "slug": "i-made-47-predictions-about-ai-heres-how-i-did",
+   "title": "I Made 47 Predictions About AI. Here’s How I Did",
+   "url": "https://www.patreon.com/posts/177871305",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "NLW reviews the 47 AI predictions he made in December 2025 for 2026. Three AI models served as judges, and he adds his own verdicts. The predictions span models and capabilities, vibe coding, enterprise adoption, competition, markets and politics. He also reflects on what he missed, including harness engineering, the fine-tuning revival, token efficiency and Anthropic's IPO.",
+   "summarySource": "extraction",
+   "partial": false
+  },
   {
    "key": "aidb/2026-12-10-the-quiet-nationalization-of-ai",
    "show": "aidb",
@@ -39,6 +89,123 @@
    "guests": [],
    "durationMin": null,
    "summary": "Headlines cover Google's Nano Banana 3 image model, Meta's Muse Ember 1.1, new DOJ chip smuggling charges tied to Megaspeed, and export control bills added to the NDAA. The main episode argues that the Overton window on government involvement in AI labs is shifting. It cites NSA restrictions on cryptographic research after the labs found weaknesses in elliptic curve cryptography, and CIA intelligence sharing with frontier labs.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "cognitive-revolution/2026-12-10-ai-am-make-me-a-million-frontier-models-10-leopold-s-black-hole-the-ri",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-12-10",
+   "slug": "ai-am-make-me-a-million-frontier-models-10-leopold-s-black-hole-the-ri",
+   "title": "AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold's Black Hole & the Rise of Open-Ended AI",
+   "url": "https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai/",
+   "youtube": "https://www.youtube.com/watch?v=11fgc9bbytM",
+   "guests": [
+    "Prakash Narayanan",
+    "Brandon Daniels",
+    "Ben Hylak",
+    "Ken Stanley",
+    "Lukas Petersson",
+    "Axel Backlund"
+   ],
+   "durationMin": 133,
+   "summary": "A weekly highlights episode of AI in the AM in which Nathan Labenz and Prakash Narayanan discuss Anthropic's disclosure that most of its 2026 models used under 10^26 FLOPs and what that means for export controls, with guest segments on chip and supply-chain tracking (Brandon Daniels, Exiger), agent misalignment in production (Ben Hylak, Raindrop), and open-endedness (Ken Stanley, Lila Sciences). The hosts debate Situational Awareness LP's 'value black hole' investor letter, make prediction-market calls, hear GV's Erik Nordlander on agent-driven software teams and cyberattacks, and hear Andon Labs on the Make Me a Million benchmark, where none of 15 AI-run businesses turned a profit. It closes on AI-driven disempowerment and whose 'global maximum' AI optimizes for.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-12-10-he-s-not-a-biologist-how-ryan-xu-and-an-ai-found-235-000-new-species-o",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-12-10",
+   "slug": "he-s-not-a-biologist-how-ryan-xu-and-an-ai-found-235-000-new-species-o",
+   "title": "He's Not a Biologist: How Ryan Xu and an AI Found 235,000 New Species of Bacteria in Four Days",
+   "url": "https://share.transistor.fm/s/ce7275ce",
+   "youtube": "https://www.youtube.com/watch?v=k52OTv9iMSk",
+   "guests": [],
+   "durationMin": 22,
+   "summary": "In a solo episode, Ejaaz Ahamadeen covers how Ryan Xu, a machine learning engineer at the Prague trading firm EquiLibre, used AI agents on public DNA data to propose roughly 235,000 new bacterial species in about four days for under $10,000. He argues that AI is spreading from mathematics to other sciences, citing a PhD student's 125-word Claude prompt that found a candidate dwarf planet, an MIT lab formalizing physics in Lean, and a group doing the same with US law. He also covers Anthropic and OpenAI spending on biology, robotics and chips, and the jagged frontier of AI capability.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-12-10-inside-lovable-engineering-the-13b-vibe-coding-machine-a-latent-space",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-12-10",
+   "slug": "inside-lovable-engineering-the-13b-vibe-coding-machine-a-latent-space",
+   "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+   "url": "https://latent.space/p/lovable",
+   "youtube": null,
+   "guests": [],
+   "durationMin": 36,
+   "summary": "Recorded at AI Engineer CODE with Scott Tolinski of Syntax.fm, this episode interviews Lovable cofounder and CTO Fabian Hedin. Topics include Lovable's move from landing pages to full-stack apps, cloud and business infrastructure, and forking agents and sandboxes to run many agents in parallel. It also covers verification, avoiding AI slop in generated designs, output-token pricing and model routing, the Rust rewrite of Vite, and plans for real-world business tasks such as company incorporation.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "mckinsey/2026-12-10-why-openais-chief-economist-is-bullish-on-humans",
+   "show": "mckinsey",
+   "showName": "The McKinsey Podcast",
+   "date": "2026-12-10",
+   "slug": "why-openais-chief-economist-is-bullish-on-humans",
+   "title": "Why OpenAI’s chief economist is bullish on humans",
+   "url": "https://omny.fm/shows/the-mckinsey-podcast/why-openai-s-chief-economist-is-bullish-on-humans",
+   "youtube": "https://www.youtube.com/watch?v=Z6_k2dvFU7I",
+   "guests": [
+    "Ronnie Chatterji",
+    "Michael Chui"
+   ],
+   "durationMin": 32,
+   "summary": "Lucia Rahilly talks with OpenAI chief economist Ronnie Chatterji and McKinsey Senior Fellow Michael Chui about how companies can turn large AI investments into growth. Topics include AI regulation, how employees use ChatGPT beyond their job descriptions, AI and jobs, what separates AI high performers and frontier firms, agentic AI governance, the AI infrastructure investment boom, and the risk that AI weakens critical thinking.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "no-priors/2026-12-10-how-devin-hit-1-3b-in-2-years-cognition-ceo-scott-wu-on-agentic-ai",
+   "show": "no-priors",
+   "showName": "No Priors",
+   "date": "2026-12-10",
+   "slug": "how-devin-hit-1-3b-in-2-years-cognition-ceo-scott-wu-on-agentic-ai",
+   "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+   "url": "https://www.youtube.com/watch?v=K-7ml6dpVJo",
+   "youtube": "https://www.youtube.com/watch?v=K-7ml6dpVJo",
+   "guests": [],
+   "durationMin": 49,
+   "summary": "Cognition co-founder and CEO Scott Wu talks with Sarah Guo and Elad Gil about Devin, Cognition's growth to $1.3B revenue run rate, and its model-agnostic approach. Topics include enterprise use such as Citi's outsourcing cuts, the SaaSpocalypse, AI-driven cybersecurity risk, recursive self-improvement, intelligence saturation, knowledge work automation, robotics, biology, and lessons from poker and Go.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "practical-ai/2026-12-10-building-safer-ai-agents-zero-trust-risk-management",
+   "show": "practical-ai",
+   "showName": "Practical AI",
+   "date": "2026-12-10",
+   "slug": "building-safer-ai-agents-zero-trust-risk-management",
+   "title": "Building Safer AI Agents: Zero Trust & Risk Management",
+   "url": "https://share.transistor.fm/s/0c5ed172",
+   "youtube": "https://www.youtube.com/watch?v=B8AH3D9eSqE",
+   "guests": [
+    "Brendon Ford"
+   ],
+   "durationMin": 46,
+   "summary": "Chris Benson talks with Brendon Ford, head of product at SuiteFiles, about integrating agentic AI into an enterprise document management product safely. They discuss zero trust and least-privilege access for agents, observability, subprocessor and software supply chain risk, human-in-the-loop design, and reframing risk management as an enabler. Ford closes with hopes that agents automate mundane work and help capture organizational knowledge for graduates.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "turing-post/2026-12-10-a-new-theory-of-the-universe-137-quantum-entanglement-and-ai",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-12-10",
+   "slug": "a-new-theory-of-the-universe-137-quantum-entanglement-and-ai",
+   "title": "A New Theory of the Universe? 137, Quantum Entanglement, and AI",
+   "url": "https://www.turingpost.com/podcast/s/turing_post/a_new_theory_of_the_universe_137_quantum_entanglement_and_ai",
+   "youtube": "https://www.youtube.com/watch?v=DT43JrrvAIg",
+   "guests": [],
+   "durationMin": 18,
+   "summary": "In a solo Attention Span episode, Ksenia Se explains Alex Wissner-Gross's Chain Theory, which builds on quantum entanglement and proposes a calculation of the fine-structure constant (~1/137). She then covers OpenAI's announcement that its models produced mathematical results on the existence of QCD and Yang–Mills theory, a proof related to the local smoothing and Kakeya conjectures, and an argument against the exponential time hypothesis. Throughout, she asks what AI's role in fundamental research means and what can actually be verified.",
    "summarySource": "extraction",
    "partial": false
   }

@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-11",
+ "month": "2026-12",
+ "weekday": "Friday",
+ "generated": "2026-12-12",
+ "episodeCount": 5,
+ "counts": {
+  "aidb": 1,
+  "benji-ai-playground": 1,
+  "in-the-loop-ai": 1,
+  "moonshots-diamandis": 1,
+  "turing-post": 1
+ },
+ "headline": "Calls to slow frontier AI, now coming from inside the labs, led the day: NLW traced the return of pause talk and the Moonshots hosts discussed TIME naming Dario Amodei its 2026 Person of the Year. Other shows covered Meta's bid for consumer agents, tokenizer-free models and faster video generation.",
+ "themes": [
+  {
+   "title": "Pacing the frontier",
+   "body": "NLW says calls to slow down returned in 2026 from inside the labs. Amodei wrote that no lab should pause alone but a verifiable global pause including China should be pursued, and proposed a 60 to 90 day wait before stronger models help build future ones. OpenAI's Jakub Pachocki called for a capability stopping point. On Moonshots, Alexander Wissner-Gross argues Suleyman's call for controllable AI talks Microsoft's book.",
+   "eps": [
+    "aidb/2026-12-11-an-ai-pause-is-becoming-a-real-possibility",
+    "moonshots-diamandis/2026-12-11-the-year-of-dario-amodei-times-person-of-the-year-and-the-race-to-supe"
+   ]
+  },
+  {
+   "title": "Anthropic under scrutiny",
+   "body": "The Moonshots hosts discuss TIME naming Dario Amodei its 2026 Person of the Year. Wissner-Gross says Anthropic wet labs where AI fully manages experiments undercut its claim to the safety high ground, and that it asked to be regulated but disliked the result. NLW notes Anthropic committed to embedding external evaluators, and Amodei credits it with helping pass Illinois's AI law.",
+   "eps": [
+    "moonshots-diamandis/2026-12-11-the-year-of-dario-amodei-times-person-of-the-year-and-the-race-to-supe",
+    "aidb/2026-12-11-an-ai-pause-is-becoming-a-real-possibility"
+   ]
+  },
+  {
+   "title": "Consumer agents and cheap models",
+   "body": "Ejaaz Ahamadeen argues on In the Loop AI that Meta is best placed to win consumer agents with Muse, citing compute second only to SpaceX, distribution across its apps and cheap models. He says Muse adds 250,000 to 500,000 users a day with 37 percent retention after two weeks. Moonshots reports open-weight models now carry 78 percent of OpenRouter traffic, though closed US models take 75 percent of spending.",
+   "eps": [
+    "in-the-loop-ai/2026-12-11-why-meta-will-win-the-ai-agent-race",
+    "moonshots-diamandis/2026-12-11-the-year-of-dario-amodei-times-person-of-the-year-and-the-race-to-supe"
+   ]
+  },
+  {
+   "title": "Models without fixed tokenizers",
+   "body": "Ksenia Se explains on Turing Post that fixed tokenizers struggle with code, numbers and less common languages, inflating token counts. She walks through Cartesia's H-Net, where a small encoder reads raw bytes and learns its own dynamic chunks so the main transformer runs on shorter sequences. She notes caveats: H-Net has more parameters than SmolLM3, and byte-level processing can be costly.",
+   "eps": [
+    "turing-post/2026-12-11-this-ai-model-learns-to-read-without-a-tokenizer"
+   ]
+  },
+  {
+   "title": "Faster video generation",
+   "body": "Benji tests NVIDIA's AnyFlow 2.0, a 4-step distilled LoRA for MiniMax H3, in ComfyUI and says it cuts generation time by around 80 percent. Comparing with the same prompts and seed, he found his earlier Turbo Fusion LoRA gave richer output, especially in a camera orbit shot, since distillation tends to soften fine detail first. He still calls AnyFlow a good option for fast generation.",
+   "eps": [
+    "benji-ai-playground/2026-12-11-nvidia-anyflow-2-0-a-fine-tune-minimax-h3-how-is-the-speed-and-quality"
+   ]
+  }
+ ],
+ "whyItMatters": "If frontier labs adopt waiting periods and external evaluators, model release timing becomes less predictable, while the shift of traffic to cheap open-weight models argues for architectures that can swap model providers without rework.",
+ "themesEpisodeCount": 5,
+ "episodes": [
+  {
+   "key": "aidb/2026-12-11-an-ai-pause-is-becoming-a-real-possibility",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-12-11",
+   "slug": "an-ai-pause-is-becoming-a-real-possibility",
+   "title": "An AI Pause Is Becoming a Real Possibility",
+   "url": "https://www.patreon.com/posts/177979480",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "NLW reviews the history of AI pause discourse since the 2023 Future of Life Institute letter and how calls to slow down returned in 2026 from inside the labs. He covers Dario Amodei's pacing essays and X posts, OpenAI chief scientist Jakub Pachocki's proposed perplexity-based stopping point, Brad Smith's call for limits, and Ben Horowitz stepping back from pure accelerationism.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-12-11-nvidia-anyflow-2-0-a-fine-tune-minimax-h3-how-is-the-speed-and-quality",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-12-11",
+   "slug": "nvidia-anyflow-2-0-a-fine-tune-minimax-h3-how-is-the-speed-and-quality",
+   "title": "Nvidia AnyFlow 2.0 A Fine Tune Minimax H3 - How Is The Speed And Quality Run In ComfyUI?",
+   "url": "https://www.youtube.com/watch?v=D_NEE4r832U",
+   "youtube": "https://www.youtube.com/watch?v=D_NEE4r832U",
+   "guests": [],
+   "durationMin": 15,
+   "summary": "Benji tests NVIDIA's AnyFlow 2.0, a 4-step distilled LoRA for MiniMax H3, in a ComfyUI reference-to-video workflow. He compares it side by side with his earlier H3 Turbo Fusion LoRA run using the same prompts, the same seed and the same settings. He looks at generation time, motion and fine detail, and also tries SOL attention for extra speed.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-12-11-why-meta-will-win-the-ai-agent-race",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-12-11",
+   "slug": "why-meta-will-win-the-ai-agent-race",
+   "title": "Why Meta Will Win the AI Agent Race",
+   "url": "https://share.transistor.fm/s/9a83cb52",
+   "youtube": "https://www.youtube.com/watch?v=D374EbbWoK4",
+   "guests": [],
+   "durationMin": 15,
+   "summary": "In a solo episode, Ejaaz Ahamadeen argues that Meta is best placed to win consumer AI agents with its Muse agent, citing compute, distribution across its apps, and cheap models like Muse Ember 1.1. He compares rivals including OpenAI's Dots, SpaceX's GrokBot, Anthropic's Claude Duet and Projects, and Google's new Gemini Minis, and predicts that apps will be absorbed by AI agents.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-12-11-the-year-of-dario-amodei-times-person-of-the-year-and-the-race-to-supe",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-12-11",
+   "slug": "the-year-of-dario-amodei-times-person-of-the-year-and-the-race-to-supe",
+   "title": "The Year of Dario Amodei: TIME's Person of the Year and the Race to Superintelligence | EP#321",
+   "url": "https://www.youtube.com/watch?v=uOB3NkwkiCE",
+   "youtube": "https://www.youtube.com/watch?v=uOB3NkwkiCE",
+   "guests": [],
+   "durationMin": 52,
+   "summary": "The Moonshot Mates discuss TIME naming Anthropic CEO Dario Amodei 2026 Person of the Year, his remarks on open-weight models and on merging AI companies, and the shift of OpenRouter traffic to cheap Chinese open-weight models. They also cover CIA intelligence sharing with US AI labs, Mustafa Suleyman's call for controllable AI, and Meta's Universal Brain Model as a path to mind uploading. Further segments cover OpenAI's energy and water figures per query and Claude finding a dwarf planet candidate in five hours.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "turing-post/2026-12-11-this-ai-model-learns-to-read-without-a-tokenizer",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-12-11",
+   "slug": "this-ai-model-learns-to-read-without-a-tokenizer",
+   "title": "This AI Model Learns to Read Without a Tokenizer",
+   "url": "https://www.turingpost.com/podcast/s/turing_post/this_ai_model_learns_to_read_without_a_tokenizer",
+   "youtube": "https://www.youtube.com/watch?v=Q9mGVb_T_Tk",
+   "guests": [],
+   "durationMin": 14,
+   "summary": "In this solo Attention Span episode, Ksenia Se explains tokenizers and byte pair encoding and their limitations. She then walks through Cartesia's H-Net, a hierarchical byte-level model that learns its own dynamic chunking. She covers its claimed efficiency against SmolLM3 and its caveats, and describes an experiment in which an H-Net trained on DNA learned codon-aligned boundaries.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}
