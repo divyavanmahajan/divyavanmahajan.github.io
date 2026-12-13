@@ -3,7 +3,7 @@ title: "Purgeable space on a Mac doesn't come back when you reboot"
 description: "What macOS 'purgeable' space is, why a reboot doesn't release it, and the tmutil commands to back up, inspect and delete Time Machine local snapshots."
 pubDate: 2026-12-13
 tags: ["macos", "time-machine", "productivity", "devtools"]
-draft: true
+draft: false
 ---
 
 Today I learned that **rebooting a Mac doesn't free "purgeable" disk space**. Most of that
