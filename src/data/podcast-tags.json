@@ -2682,6 +2682,10 @@
   "ai-coding",
   "agents"
  ],
+ "latent-space/2026-12-15-how-harbor-became-the-standard-for-ai-agent-evals-alex-shaw-manifest": [
+  "training-and-rl",
+  "ai-safety"
+ ],
  "cognitive-revolution/2023-02-03-the-pixel-revolution-with-playground-ai-s-suhail-doshi": [
   "consumer-ai",
   "open-weight-models",
@@ -4457,6 +4461,10 @@
   "us-china",
   "ai-safety",
   "anthropic"
+ ],
+ "cognitive-revolution/2026-12-15-the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-b": [
+  "context-engineering",
+  "policy-and-regulation"
  ],
  "dwarkesh/2020-07-10-tyler-cowen-the-great-reset": [
   "economics-and-crypto"
@@ -7838,6 +7846,25 @@
   "openai"
  ],
  "turing-post/2026-12-11-this-ai-model-learns-to-read-without-a-tokenizer": [],
+ "turing-post/2026-12-12-deepseek-s-super-agent-wants-to-end-ai-babysitting": [
+  "open-weight-models",
+  "us-china",
+  "deepseek"
+ ],
+ "turing-post/2026-12-13-why-do-we-need-a-mathematical-city-axiom-math-s-version": [
+  "ai-for-science",
+  "agents"
+ ],
+ "turing-post/2026-12-14-insights-from-lauren-tan-lydia-hallie-steve-yegge-ai-coding-agents-got": [
+  "ai-coding",
+  "context-engineering",
+  "anthropic"
+ ],
+ "turing-post/2026-12-15-simon-willison-ai-agents-made-me-more-productive-so-why-am-i-working-h": [
+  "ai-coding",
+  "models-and-benchmarks",
+  "anthropic"
+ ],
  "epoch-ai/2025-01-16-ai-in-2030-scaling-bottlenecks-and-explosive-growth": [
   "infrastructure-and-chips",
   "models-and-benchmarks",
@@ -9842,6 +9869,13 @@
   "ai-safety",
   "us-china",
   "anthropic"
+ ],
+ "moonshots-diamandis/2026-12-15-openais-gpt-6-3-astra-the-model-that-works-for-a-full-day-at-1-10th-th": [
+  "infrastructure-and-chips",
+  "jobs-and-work",
+  "openai",
+  "nvidia",
+  "apple"
  ],
  "mckinsey/2015-12-15-going-from-fragile-to-agile": [],
  "mckinsey/2016-01-12-how-companies-become-digital-leaders": [],
@@ -12877,6 +12911,10 @@
   "meta",
   "anthropic"
  ],
+ "stratechery/2026-12-14-ai-computers": [
+  "agents",
+  "apple"
+ ],
  "benji-ai-playground/2025-01-07-hunyuan-video-lora-in-comfyui-generate-ai-video-with-specific-characte": [
   "generative-media"
  ],
@@ -13811,6 +13849,9 @@
   "generative-media",
   "open-weight-models",
   "training-and-rl"
+ ],
+ "benji-ai-playground/2026-12-15-minimax-h3-character-swap-codecopsd-in-comfyui-token-drop-and-how-is-t": [
+  "generative-media"
  ],
  "in-the-loop-ai/2025-05-08-ai-robots-and-the-10t-arms-race": [
   "consumer-ai",
@@ -15373,5 +15414,17 @@
   "agents",
   "consumer-ai",
   "meta"
+ ],
+ "in-the-loop-ai/2026-12-14-google-s-new-ai-can-predict-how-our-cells-talk-to-each-other": [
+  "ai-economics",
+  "science",
+  "anthropic",
+  "google",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-12-15-openai-s-gpt-6-3-astra-costs-one-tenth-of-anthropic-s-best-model": [
+  "generative-media",
+  "physical-ai",
+  "openai"
  ]
 }
