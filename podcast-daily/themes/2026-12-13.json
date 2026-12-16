@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-13",
+ "episodeCount": 2,
+ "headline": "NLW used Satya Nadella's essay on the two frontiers of intelligence to argue that the AI gap between leading and average organizations is widening. Turing Post looked at Axiom Math's release of about 16 million lines of Lean code formalizing the Stacks Project.",
+ "themes": [
+  {
+   "title": "The widening AI gap",
+   "body": "NLW reads Satya Nadella's essay 'The Two Frontiers of Intelligence', which separates building intelligence from building with it and asks how much intelligence a task is worth. NLW argues frontier organizations are compounding gains with agents, while average ones see value flatline from work slop, security costs, token costs and legacy systems. He cites a study where 41 percent of workers received work slop in a month.",
+   "eps": ["aidb/2026-12-13"]
+  },
+  {
+   "title": "Machine-checked mathematics at scale",
+   "body": "Ksenia Se says Axiom Math released roughly 16 million lines of Lean code on November 4 formalizing the Stacks Project, a 7,500-page algebraic geometry reference, using a hierarchy of coordinated agents. She explains that Lean's kernel checks every step, so error-prone models can propose proofs without grading their own work, though humans still review translation accuracy. Formalization uncovered a counterexample to one textbook lemma.",
+   "eps": ["turing-post/2026-12-13"]
+  }
+ ],
+ "whyItMatters": "Value from AI depends on matching cost to outcome and on independent checks of model output, so leaders should invest in verification, cost control and cleaner systems rather than simply adding more AI to existing work."
+}

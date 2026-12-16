@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-13",
+ "month": "2026-12",
+ "weekday": "Sunday",
+ "generated": "2026-12-16",
+ "episodeCount": 2,
+ "counts": {
+  "aidb": 1,
+  "turing-post": 1
+ },
+ "headline": "NLW used Satya Nadella's essay on the two frontiers of intelligence to argue that the AI gap between leading and average organizations is widening. Turing Post looked at Axiom Math's release of about 16 million lines of Lean code formalizing the Stacks Project.",
+ "themes": [
+  {
+   "title": "The widening AI gap",
+   "body": "NLW reads Satya Nadella's essay 'The Two Frontiers of Intelligence', which separates building intelligence from building with it and asks how much intelligence a task is worth. NLW argues frontier organizations are compounding gains with agents, while average ones see value flatline from work slop, security costs, token costs and legacy systems. He cites a study where 41 percent of workers received work slop in a month.",
+   "eps": [
+    "aidb/2026-12-13-the-ai-gap-is-becoming-a-chasm"
+   ]
+  },
+  {
+   "title": "Machine-checked mathematics at scale",
+   "body": "Ksenia Se says Axiom Math released roughly 16 million lines of Lean code on November 4 formalizing the Stacks Project, a 7,500-page algebraic geometry reference, using a hierarchy of coordinated agents. She explains that Lean's kernel checks every step, so error-prone models can propose proofs without grading their own work, though humans still review translation accuracy. Formalization uncovered a counterexample to one textbook lemma.",
+   "eps": [
+    "turing-post/2026-12-13-why-do-we-need-a-mathematical-city-axiom-math-s-version"
+   ]
+  }
+ ],
+ "whyItMatters": "Value from AI depends on matching cost to outcome and on independent checks of model output, so leaders should invest in verification, cost control and cleaner systems rather than simply adding more AI to existing work.",
+ "themesEpisodeCount": 2,
+ "episodes": [
+  {
+   "key": "aidb/2026-12-13-the-ai-gap-is-becoming-a-chasm",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-12-13",
+   "slug": "the-ai-gap-is-becoming-a-chasm",
+   "title": "The AI Gap Is Becoming a Chasm",
+   "url": "https://www.patreon.com/posts/178120346",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "NLW reads and discusses Satya Nadella's essay 'The Two Frontiers of Intelligence', which argues for a cost-to-outcome frontier focused on applying AI for economic value. He argues frontier organizations are compounding their AI gains with agentic systems while average organizations see AI value flatline, dragged down by work slop, security costs, token cost management, legacy systems and misaligned incentives.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "turing-post/2026-12-13-why-do-we-need-a-mathematical-city-axiom-math-s-version",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-12-13",
+   "slug": "why-do-we-need-a-mathematical-city-axiom-math-s-version",
+   "title": "Why Do We Need a Mathematical City? Axiom Math’s version",
+   "url": "https://www.turingpost.com/podcast/s/turing_post/why_do_we_need_a_mathematical_city_axiom_math_s_version",
+   "youtube": "https://www.youtube.com/watch?v=jMnkncc4-Es",
+   "guests": [],
+   "durationMin": 17,
+   "summary": "In this solo Attention Span episode, Ksenia Se walks through Axiom Math's release of roughly 16 million lines of Lean code formalizing the Stacks Project, an algebraic geometry reference, and its 3D city-style explorer. She traces automated math from Karpathy and Johnson's 2015 neural net to AI agent fleets producing kernel-checked proofs. She also covers what Lean verifies, the difference between logical validity and translation accuracy, and a counterexample to a textbook lemma that formalization uncovered.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

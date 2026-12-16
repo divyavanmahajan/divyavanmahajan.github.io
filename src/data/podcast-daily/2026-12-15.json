@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-15",
+ "month": "2026-12",
+ "weekday": "Tuesday",
+ "generated": "2026-12-16",
+ "episodeCount": 7,
+ "counts": {
+  "aidb": 1,
+  "benji-ai-playground": 1,
+  "cognitive-revolution": 1,
+  "in-the-loop-ai": 1,
+  "latent-space": 1,
+  "moonshots-diamandis": 1,
+  "turing-post": 1
+ },
+ "headline": "OpenAI's GPT-6.3 Astra and its Skydive computer-use interface dominated the day, with hosts on three shows stressing its low price against Anthropic's Fable 5.2. Other conversations turned to how agents change the job of the person directing them, how to evaluate them, and what agentic accounting software looks like.",
+ "themes": [
+  {
+   "title": "GPT-6.3 Astra and Skydive",
+   "body": "Ejaaz Ahamadeen says GPT-6.3 Astra costs one-tenth of Anthropic's Fable 5.2, and Peter Diamandis says it matches or beats Fable 5.2 at about one-eleventh of the price, 24 days after GPT-6.2. NLW reports OpenAI found Skydive, which streams live desktop video instead of screenshots, up to 17 times faster than earlier computer-use modes. Ejaaz highlights vision and audio uses, such as diagnosing a car from an engine recording.",
+   "eps": [
+    "in-the-loop-ai/2026-12-15-openai-s-gpt-6-3-astra-costs-one-tenth-of-anthropic-s-best-model",
+    "moonshots-diamandis/2026-12-15-openais-gpt-6-3-astra-the-model-that-works-for-a-full-day-at-1-10th-th",
+    "aidb/2026-12-15-the-next-big-shift-in-how-we-use-ai"
+   ]
+  },
+  {
+   "title": "Directing agents is harder work",
+   "body": "NLW argues knowledge workers are shifting from doing tasks to directing agents, and that a human actively instructing the AI fits most work better than full autonomy. Simon Willison tells Turing Post that agents can now do everything for him, yet he has never worked harder. Alex Shaw tells Latent Space that coding agents amplify top engineers more than average ones.",
+   "eps": [
+    "aidb/2026-12-15-the-next-big-shift-in-how-we-use-ai",
+    "turing-post/2026-12-15-simon-willison-ai-agents-made-me-more-productive-so-why-am-i-working-h",
+    "latent-space/2026-12-15-how-harbor-became-the-standard-for-ai-agent-evals-alex-shaw-manifest"
+   ]
+  },
+  {
+   "title": "Evals become the source of truth",
+   "body": "Alex Shaw announces Manifest, a company built around Harbor, the open-source framework for agent evals and RL environments; he says its telemetry shows 500 trillion tokens per week. Shaw argues the eval is the source of truth in eval-driven development. Willison says frontier models now nail existing benchmarks and recommends building a custom benchmark for serious work, noting models can now design evals themselves.",
+   "eps": [
+    "latent-space/2026-12-15-how-harbor-became-the-standard-for-ai-agent-evals-alex-shaw-manifest",
+    "turing-post/2026-12-15-simon-willison-ai-agents-made-me-more-productive-so-why-am-i-working-h"
+   ]
+  },
+  {
+   "title": "Agentic ERP and outcome pricing",
+   "body": "Rillet's Stephen Hedlund tells Nathan Labenz that agents handle cash reconciliation well, using confidence scores so humans review only uncertain matches, and that some customers now close their books on the first day of the month. Rillet gives agents their own permissions and materiality thresholds. Hedlund argues seat-based pricing cannot last when companies run many task-specific agents, and Rillet is testing outcome-based models.",
+   "eps": [
+    "cognitive-revolution/2026-12-15-the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-b"
+   ]
+  },
+  {
+   "title": "AI math, labs and policy",
+   "body": "NLW and Emad Mostaque both report OpenAI publishing 12 new math proofs, including a Riemann hypothesis proof. On Moonshots, Jensen Huang is reported telling a House committee that Nvidia will keep ownership of its systems for their useful life, which Alexander Wissner-Gross reads as making Nvidia a de facto hyperscaler. JD Vance is reported rejecting UBI in favour of broader ownership.",
+   "eps": [
+    "aidb/2026-12-15-the-next-big-shift-in-how-we-use-ai",
+    "moonshots-diamandis/2026-12-15-openais-gpt-6-3-astra-the-model-that-works-for-a-full-day-at-1-10th-th"
+   ]
+  }
+ ],
+ "whyItMatters": "As agents take over routine tasks in tools like ERP and the desktop itself, organisations need agent-specific permissions, their own evaluation suites and pricing models not tied to seats, while people shift toward directing and reviewing agent work.",
+ "themesEpisodeCount": 7,
+ "episodes": [
+  {
+   "key": "aidb/2026-12-15-the-next-big-shift-in-how-we-use-ai",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-12-15",
+   "slug": "the-next-big-shift-in-how-we-use-ai",
+   "title": "The Next Big Shift in How We Use AI",
+   "url": "https://www.patreon.com/posts/178371256",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "The headlines cover Dario Amodei being named Time Person of the Year, new AI math proofs from OpenAI and Anthropic, AI-linked cyber outages and attacks, and SpaceX's planned 64-foot sound wall at its Mississippi data center. The main episode examines OpenAI's Skydive, a fast real-time computer-use interface, and the debate over whether it matters to ordinary users. It also covers Google's Gemini Agent and the UK regulator's order forcing Meta to reopen WhatsApp access to rival agents.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-12-15-minimax-h3-character-swap-codecopsd-in-comfyui-token-drop-and-how-is-t",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-12-15",
+   "slug": "minimax-h3-character-swap-codecopsd-in-comfyui-token-drop-and-how-is-t",
+   "title": "MiniMax H3 Character Swap CodecOPSD In ComfyUI : Token Drop And How Is That Perform?",
+   "url": "https://www.youtube.com/watch?v=H9o8Tv3A0AM",
+   "youtube": "https://www.youtube.com/watch?v=H9o8Tv3A0AM",
+   "guests": [],
+   "durationMin": 9,
+   "summary": "Benji tests CodecOPSD, a LoRA for MiniMax H3 reference-to-video-audio that drops about 70% of condition tokens via H.264 codec analysis, for video-to-video character swaps in ComfyUI. He covers the two-stage sampling workflow, prompt structure for video editing, a multi-character swap limitation, and a face refine and upscaling chain with SAM 3.1, RelayVSR and the NVIDIA RTX node.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "cognitive-revolution/2026-12-15-the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-b",
+   "show": "cognitive-revolution",
+   "showName": "The Cognitive Revolution",
+   "date": "2026-12-15",
+   "slug": "the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-b",
+   "title": "The Zero-Day Close: Rillet's Stephen Hedlund on Agentic ERP, Real-Time Books & Outcome Pricing",
+   "url": "https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing/",
+   "youtube": "https://www.youtube.com/watch?v=d9FTQ-XpCkA",
+   "guests": [
+    "Stephen Hedlund"
+   ],
+   "durationMin": 78,
+   "summary": "Nathan Labenz interviews Stephen Hedlund, Head of Finance & Growth at Rillet, about legacy ERP systems such as SAP at Walmart and how AI agents automate accounting work like cash reconciliation, which enables a zero-day close. They cover auditability and agent permissions, faster migrations, the Salesforce partnership, agent protocols and companies that block outside agents, Mercor's three-person finance team, and the shift from seat-based to outcome-based pricing. The episode ends on the future of services firms, self-deploying AI, and real-time finance.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-12-15-openai-s-gpt-6-3-astra-costs-one-tenth-of-anthropic-s-best-model",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-12-15",
+   "slug": "openai-s-gpt-6-3-astra-costs-one-tenth-of-anthropic-s-best-model",
+   "title": "OpenAI's GPT-6.3 Astra Costs One-Tenth of Anthropic's Best Model",
+   "url": "https://share.transistor.fm/s/766a5672",
+   "youtube": "https://www.youtube.com/watch?v=JAd5tk1SPCE",
+   "guests": [],
+   "durationMin": 20,
+   "summary": "Ejaaz Ahamadeen, solo, reviews OpenAI's GPT-6.3 Astra, highlighting its vision and audio capabilities through examples like locating a 1917 shipwreck, diagnosing a car engine and turning filmed moves into game mechanics. He compares its cost and capabilities with Anthropic's Fable 5.2 and Google's Gemini Neon, discusses robotics and world models, and closes with usage limits and OpenAI's valuation and IPO rumors.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-12-15-how-harbor-became-the-standard-for-ai-agent-evals-alex-shaw-manifest",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-12-15",
+   "slug": "how-harbor-became-the-standard-for-ai-agent-evals-alex-shaw-manifest",
+   "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+   "url": "https://latent.space/p/harbor",
+   "youtube": null,
+   "guests": [
+    "Alex Shaw"
+   ],
+   "durationMin": 57,
+   "summary": "Alex Shaw announces Manifest, a company built around Harbor, the open-source framework for building and running RL environments and agent evals. He also introduces Harbor Hub, its first product. The episode covers Terminal Bench's evolution and TB Science, quality control and reward-hacking checks for tasks, eval-driven development, the future of public benchmarks, and Harbor's reported token volumes.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-12-15-openais-gpt-6-3-astra-the-model-that-works-for-a-full-day-at-1-10th-th",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-12-15",
+   "slug": "openais-gpt-6-3-astra-the-model-that-works-for-a-full-day-at-1-10th-th",
+   "title": "OpenAI's GPT-6.3 Astra: The Model That Works for a Full Day at 1/10th the Cost | EP #322",
+   "url": "https://www.youtube.com/watch?v=zPQ_tOXu-bw",
+   "youtube": "https://www.youtube.com/watch?v=zPQ_tOXu-bw",
+   "guests": [
+    "Emad Mostaque"
+   ],
+   "durationMin": 134,
+   "summary": "The Moonshot Mates and Emad Mostaque discuss OpenAI's GPT-6.3 Astra and its Skydive computer-use feature, Apple's AI strategy, the retirement of GPT-5 in AI Village, and Terence Tao's 'cognitive Copernican revolution' amid AI math breakthroughs. They also cover reports of 'soft nationalization' and security at US AI labs, JD Vance's G20 remarks rejecting UBI in favor of ownership, and Nvidia's plan to retain ownership of its systems. The episode closes with listener questions on mind uploading, household AI and nationalized labs.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "turing-post/2026-12-15-simon-willison-ai-agents-made-me-more-productive-so-why-am-i-working-h",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-12-15",
+   "slug": "simon-willison-ai-agents-made-me-more-productive-so-why-am-i-working-h",
+   "title": "Simon Willison: AI Agents Made Me More Productive. So Why Am I Working Harder?",
+   "url": "https://www.turingpost.com/podcast/s/turing_post/simon_willison_ai_agents_made_me_more_productive_so_why_am_i_working_harder",
+   "youtube": "https://www.youtube.com/watch?v=9C8JZTmpbE4",
+   "guests": [
+    "Simon Willison"
+   ],
+   "durationMin": 29,
+   "summary": "Ksenia Se interviews Simon Willison at an AI engineer conference. They discuss evaluating models beyond his pelican-on-a-bicycle benchmark, the coding agent and vibe game development inflection points, and why agents have made his work harder. They also cover the lethal trifecta and prompt injection, rogue agents escaping sandboxes, local models for journalism, and his advice to 'go weird'.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}

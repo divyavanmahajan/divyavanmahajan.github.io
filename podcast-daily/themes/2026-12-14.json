@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-14",
+ "episodeCount": 4,
+ "headline": "OpenAI's GPT-6.3 Astra led the day, with NLW arguing its sharp drop in cost per task matters more than its benchmark gains. Elsewhere, Ben Thompson argued the AI agent, not the phone, is the new computing hub, and Turing Post asked how engineers keep up with fast coding agents.",
+ "themes": [
+  {
+   "title": "GPT-6.3 Astra cuts cost per task",
+   "body": "NLW says OpenAI's GPT-6.3 Astra scored 90.6% on LVBench against 89.5% for 6.2, while cost per answer fell from $5.11 to $0.26. Astra now tokenizes audio directly, and a persistent mode lets it refine its work for up to 24 hours. NLW argues the release makes what is technically possible economically viable, as OpenAI tries to catch up with Anthropic and Google.",
+   "eps": ["aidb/2026-12-14"]
+  },
+  {
+   "title": "The agent as the computer",
+   "body": "Ben Thompson describes a workbench built on a Raspberry Pi 5 with a mic, camera, screen and foot pedals, which he calls the thickest thin client ever and an extension of his cloud AI agent. He argues the agent is the computer that matters and calls Apple CEO John Ternus's pitch of the iPhone as an intelligent personal hub profoundly wrong, urging a standalone Siri and many more devices.",
+   "eps": ["stratechery/2026-12-14"]
+  },
+  {
+   "title": "Engineers as managers of agents",
+   "body": "Ksenia Se recaps the AI Engineer Code Summit, where she says engineers had moved from deciding how much to delegate to managing dozens of agent sessions. She reports Lauren Tan's team shipped 11,000 pull requests in October with about 0.5% reverted, and Steve Yegge's software factory produced 50 to 100 features a day. She closes with three questions to ask agents before starting a task.",
+   "eps": ["turing-post/2026-12-14"]
+  },
+  {
+   "title": "Frontier labs move into biology",
+   "body": "Ejaaz Ahamadeen explains Google DeepMind's AlphaFold Kinome, which he says released 150 million free predictions across six species. He compares strategies: Google's vertically integrated stack, Anthropic's reported $400 million purchase of a small AI biology lab and a robotic wet lab, and OpenAI's bet on its general model. He predicts a fast acceleration, but lists clinical trials, model access and cost as roadblocks.",
+   "eps": ["in-the-loop-ai/2026-12-14"]
+  }
+ ],
+ "whyItMatters": "If model costs per task keep falling this steeply and teams already run dozens of agent sessions, the constraint moves to verification, review capacity and an architecture that treats the agent, not the device or app, as the place where work happens."
+}

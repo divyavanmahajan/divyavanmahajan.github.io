@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-12",
+ "month": "2026-12",
+ "weekday": "Saturday",
+ "generated": "2026-12-16",
+ "episodeCount": 1,
+ "counts": {
+  "turing-post": 1
+ },
+ "headline": "A quiet Saturday with one episode: on Turing Post, Ksenia Se walked through the DeepSeek Harness team's open-sourced Super-agent design, which aims to cut the human effort spent managing many agent sessions at once.",
+ "themes": [
+  {
+   "title": "DeepSeek's open Super-agent design",
+   "body": "Ksenia Se explains on Turing Post that the DeepSeek Harness team split work between a router, which receives requests and forwards them unchanged, and worker agents with their own context that make the technical decisions. The design runs many tasks in parallel and adds event triggers, interruptibility, chain-of-recall retrieval, persistence and watchdog supervision. Se contrasts closed-source Anthropic with DeepSeek building agents in the open.",
+   "eps": [
+    "turing-post/2026-12-12-deepseek-s-super-agent-wants-to-end-ai-babysitting"
+   ]
+  },
+  {
+   "title": "Measuring agents by human attention",
+   "body": "Se argues the real metric for a super agent is useful work finished versus human attention demanded, the problem the DeepSeek design targets. She also flags the limits of what was released: the public prototype connects to a single GitHub repository with an optional team chat hook, and its README says it is a minimal validation repo, distinct from DeepSeek's internal deployment and full paper design.",
+   "eps": [
+    "turing-post/2026-12-12-deepseek-s-super-agent-wants-to-end-ai-babysitting"
+   ]
+  }
+ ],
+ "whyItMatters": "As agent counts grow, the cost that matters is the human attention spent supervising them, so teams should judge agent platforms on routing, interruptibility and supervision, and treat open prototypes as reference designs rather than production systems.",
+ "themesEpisodeCount": 1,
+ "episodes": [
+  {
+   "key": "turing-post/2026-12-12-deepseek-s-super-agent-wants-to-end-ai-babysitting",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-12-12",
+   "slug": "deepseek-s-super-agent-wants-to-end-ai-babysitting",
+   "title": "DeepSeek’s Super-Agent Wants to End AI Babysitting",
+   "url": "https://www.turingpost.com/podcast/s/turing_post/deepseek_s_super-agent_wants_to_end_ai_babysitting",
+   "youtube": "https://www.youtube.com/watch?v=lnp9VVTsUtE",
+   "guests": [],
+   "durationMin": 17,
+   "summary": "In a solo Attention Span episode, Ksenia Se walks through DeepSeek Harness team's open-sourced Super-agent design, which separates a router from worker agents to run many tasks in parallel. She covers event triggers, interruptibility, chain-of-recall retrieval, persistence, watchdog supervision, benchmark results and safety caveats of the public prototype.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}
