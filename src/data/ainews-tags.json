@@ -2599,5 +2599,19 @@
   "policy-and-regulation",
   "ai-safety",
   "anthropic"
+ ],
+ "2026-12-13-the-ai-gap-is-becoming-a-chasm": [
+  "models-and-benchmarks",
+  "ai-economics",
+  "microsoft"
+ ],
+ "2026-12-14-how-gpt-63-astra-changes-what-you-can-build-with-ai": [
+  "models-and-benchmarks",
+  "openai"
+ ],
+ "2026-12-15-the-next-big-shift-in-how-we-use-ai": [
+  "agents",
+  "ai-safety",
+  "openai"
  ]
 }
