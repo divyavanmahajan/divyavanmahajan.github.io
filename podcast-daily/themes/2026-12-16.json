@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-16",
+  "episodeCount": 4,
+  "headline": "Agents moved from talk to working software: Ejaaz Ahamadeen walked through OpenAI's voice-driven Skydive, Angie Jones explained how Block's agents only paid off once they ran autonomously, and NLW surveyed a policy debate split between fear of losing control of AI and fear of concentrated power.",
+  "themes": [
+    {"title": "Agents that act on their own",
+     "body": "Ejaaz Ahamadeen describes OpenAI's Skydive as an AI that runs a computer by voice at 200 to 300 clicks a minute, cutting one task from 11 minutes to two. Angie Jones tells Gergely Orosz that Block reached about 95% AI adoption among roughly 3,500 engineers without faster shipping until agents became autonomous, and argues engineers should start building agents now.",
+     "eps": ["in-the-loop-ai/2026-12-16", "pragmatic-engineer/2026-12-16"]},
+    {"title": "Open standards for agent plumbing",
+     "body": "Jones says Block built Goose as the first MCP client while acting as Anthropic's design partner on the spec, and that the Agentic AI Foundation, formed by Anthropic, OpenAI and Block, now has over 300 member companies. She sets out agentic primitives (agent loop, model, tools, context, memory) and covers model routing, evals and agent security.",
+     "eps": ["pragmatic-engineer/2026-12-16"]},
+    {"title": "Two fears in AI policy",
+     "body": "NLW says AI doom discourse reached a fever pitch as G20 leaders met in Miami amid AI-powered cyber attacks. He covers the TRACE Act's proposed ID rules for open-weight model distribution, OpenAI's proposal for a new federal agency, and a rising fear of AI-enabled power concentration that commentators call 'P. Orwell'.",
+     "eps": ["aidb/2026-12-16"]},
+    {"title": "Memory boom versus new architectures",
+     "body": "Ksenia Se sets Samsung's quarterly operating profit of roughly $80 billion, 99% from chips, against viral claims that Stanford's Next-Concept Modeling paper ends LLMs. She reports NCM runs 21 times faster than Duo on LM1B, but argues a clever paper does not cancel multi-year fab contracts and that parallel generation makes GPUs more useful.",
+     "eps": ["turing-post/2026-12-16"]}
+  ],
+  "whyItMatters": "Agent value showed up only when agents worked autonomously on open protocols such as MCP, so technology leaders should plan integration standards, evals and security controls for agents now, while tracking AI policy that may restrict open-weight models."
+}

@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-17",
+ "month": "2026-12",
+ "weekday": "Thursday",
+ "generated": "2026-12-17",
+ "episodeCount": 1,
+ "counts": {
+  "latent-space": 1
+ },
+ "headline": "Latent Space spoke with Adrian Veres and Sam Sinai of Dyno Therapeutics about using machine learning to design gene-therapy delivery capsids.",
+ "themes": [
+  {
+   "title": "Machine learning for gene-therapy delivery",
+   "body": "Adrian Veres and Sam Sinai describe how Dyno Therapeutics pairs massively multiplexed in vivo experiments with machine learning to design gene-therapy delivery capsids. In their account, model-proposed candidates replace discovery experiments that used to take a year and cost about a million dollars each. The hosts frame Dyno's approach as a kind of GPU for biology: faster, cheaper search through candidate designs.",
+   "eps": [
+    "latent-space/2026-12-17-a-gpu-for-biology-adrian-veres-sam-sinai-dyno-therapeutics"
+   ]
+  }
+ ],
+ "whyItMatters": "The episode shows a pattern that applies beyond biology: pairing high-throughput experiments with models that propose the next candidates can shorten slow, expensive discovery cycles, provided the data pipeline feeds results back into the model.",
+ "themesEpisodeCount": 1,
+ "episodes": [
+  {
+   "key": "latent-space/2026-12-17-a-gpu-for-biology-adrian-veres-sam-sinai-dyno-therapeutics",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-12-17",
+   "slug": "a-gpu-for-biology-adrian-veres-sam-sinai-dyno-therapeutics",
+   "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+   "url": "https://latent.space/p/dyno",
+   "youtube": null,
+   "guests": [
+    "Adrian Veres",
+    "Sam Sinai"
+   ],
+   "durationMin": 116,
+   "summary": "Dyno pairs massively multiplexed in vivo experiments with machine learning to design gene-therapy delivery capsids, replacing year-long, million-dollar discovery experiments with model-proposed candidates.",
+   "summarySource": "blog",
+   "partial": false
+  }
+ ]
+}

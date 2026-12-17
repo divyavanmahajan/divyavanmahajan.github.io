@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-16",
+ "month": "2026-12",
+ "weekday": "Wednesday",
+ "generated": "2026-12-17",
+ "episodeCount": 4,
+ "counts": {
+  "aidb": 1,
+  "in-the-loop-ai": 1,
+  "pragmatic-engineer": 1,
+  "turing-post": 1
+ },
+ "headline": "Agents moved from talk to working software: Ejaaz Ahamadeen walked through OpenAI's voice-driven Skydive, Angie Jones explained how Block's agents only paid off once they ran autonomously, and NLW surveyed a policy debate split between fear of losing control of AI and fear of concentrated power.",
+ "themes": [
+  {
+   "title": "Agents that act on their own",
+   "body": "Ejaaz Ahamadeen describes OpenAI's Skydive as an AI that runs a computer by voice at 200 to 300 clicks a minute, cutting one task from 11 minutes to two. Angie Jones tells Gergely Orosz that Block reached about 95% AI adoption among roughly 3,500 engineers without faster shipping until agents became autonomous, and argues engineers should start building agents now.",
+   "eps": [
+    "in-the-loop-ai/2026-12-16-openai-s-skydive-lets-you-run-your-computer-just-by-talking",
+    "pragmatic-engineer/2026-12-16-building-ai-agents-with-angie-jones"
+   ]
+  },
+  {
+   "title": "Open standards for agent plumbing",
+   "body": "Jones says Block built Goose as the first MCP client while acting as Anthropic's design partner on the spec, and that the Agentic AI Foundation, formed by Anthropic, OpenAI and Block, now has over 300 member companies. She sets out agentic primitives (agent loop, model, tools, context, memory) and covers model routing, evals and agent security.",
+   "eps": [
+    "pragmatic-engineer/2026-12-16-building-ai-agents-with-angie-jones"
+   ]
+  },
+  {
+   "title": "Two fears in AI policy",
+   "body": "NLW says AI doom discourse reached a fever pitch as G20 leaders met in Miami amid AI-powered cyber attacks. He covers the TRACE Act's proposed ID rules for open-weight model distribution, OpenAI's proposal for a new federal agency, and a rising fear of AI-enabled power concentration that commentators call 'P. Orwell'.",
+   "eps": [
+    "aidb/2026-12-16-the-two-great-fears-driving-the-ai-debate"
+   ]
+  },
+  {
+   "title": "Memory boom versus new architectures",
+   "body": "Ksenia Se sets Samsung's quarterly operating profit of roughly $80 billion, 99% from chips, against viral claims that Stanford's Next-Concept Modeling paper ends LLMs. She reports NCM runs 21 times faster than Duo on LM1B, but argues a clever paper does not cancel multi-year fab contracts and that parallel generation makes GPUs more useful.",
+   "eps": [
+    "turing-post/2026-12-16-why-everyone-is-talking-about-ncm-and-why-samsung-s-80b-memory-boom-is"
+   ]
+  }
+ ],
+ "whyItMatters": "Agent value showed up only when agents worked autonomously on open protocols such as MCP, so technology leaders should plan integration standards, evals and security controls for agents now, while tracking AI policy that may restrict open-weight models.",
+ "themesEpisodeCount": 4,
+ "episodes": [
+  {
+   "key": "aidb/2026-12-16-the-two-great-fears-driving-the-ai-debate",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-12-16",
+   "slug": "the-two-great-fears-driving-the-ai-debate",
+   "title": "The Two Great Fears Driving the AI Debate",
+   "url": "https://www.patreon.com/posts/178481087",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "As G20 leaders meet in Miami amid AI-powered cyber attacks, NLW surveys the increasingly apocalyptic AI policy discourse, from predictions of imminent AI catastrophe to proposals like a global Technology Stability Board, the TRACE Act, AI insurance and an OpenAI-proposed federal agency. He contrasts fear of AI loss of control with the rising fear of power concentration, dubbed 'P. Orwell'.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-12-16-openai-s-skydive-lets-you-run-your-computer-just-by-talking",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-12-16",
+   "slug": "openai-s-skydive-lets-you-run-your-computer-just-by-talking",
+   "title": "OpenAI's Skydive Lets You Run Your Computer Just by Talking",
+   "url": "https://share.transistor.fm/s/06241af5",
+   "youtube": "https://www.youtube.com/watch?v=1aGWIh6ykV0",
+   "guests": [],
+   "durationMin": 16,
+   "summary": "Ejaaz Ahamadeen, solo, walks through OpenAI's Skydive, a voice-controlled computer-use AI. He covers launch demos and accessibility use cases, then its speed gains and its use of a single multimodal model. He closes with implications for software moats, robotics and pricing, and who can access it.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "pragmatic-engineer/2026-12-16-building-ai-agents-with-angie-jones",
+   "show": "pragmatic-engineer",
+   "showName": "The Pragmatic Engineer",
+   "date": "2026-12-16",
+   "slug": "building-ai-agents-with-angie-jones",
+   "title": "Building AI agents with Angie Jones",
+   "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+   "youtube": "https://www.youtube.com/watch?v=ASQOSHacnS8",
+   "guests": [
+    "Angie Jones"
+   ],
+   "durationMin": 83,
+   "summary": "Gergely Orosz talks with Angie Jones, VP at the Agentic AI Foundation and Goose maintainer, about why 95% AI adoption at Block did not speed up shipping until agents became autonomous, and about Block's early role in shaping MCP. Jones lays out her model of agentic primitives (agent loop, model, tools, context, memory), when to use skills versus AGENTS.md, model routing, evals and agent security. They also cover the Agentic AI Foundation, Block's February layoffs, and why she argues engineers should start building agents now.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "turing-post/2026-12-16-why-everyone-is-talking-about-ncm-and-why-samsung-s-80b-memory-boom-is",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-12-16",
+   "slug": "why-everyone-is-talking-about-ncm-and-why-samsung-s-80b-memory-boom-is",
+   "title": "Why Everyone Is Talking About NCM – And Why Samsung's $80B Memory Boom Isn't Over",
+   "url": "https://www.turingpost.com/podcast/s/turing_post/why_everyone_is_talking_about_ncm_and_why_samsung_s_80b_memory_boom_isn_t_over",
+   "youtube": "https://www.youtube.com/watch?v=SdVGVQcewh4",
+   "guests": [],
+   "durationMin": 18,
+   "summary": "In this solo Attention Span episode, Ksenia Se sets record memory-chip profits at Samsung, SK Hynix and Micron against viral claims that Stanford's Next-Concept Modeling paper ends LLMs and makes memory chips unnecessary. She explains how NCM's multiscale tokenizer and next-concept transformer work, traces the method back to the 1983 Laplacian pyramid and VAR, and reviews its benchmarks. She then sets out five limitations and argues that parallel generation makes GPUs more useful, not less.",
+   "summarySource": "extraction",
+   "partial": false
+  }
+ ]
+}
