@@ -2613,5 +2613,11 @@
   "agents",
   "ai-safety",
   "openai"
+ ],
+ "2026-12-16-the-two-great-fears-driving-the-ai-debate": [
+  "policy-and-regulation",
+  "ai-safety",
+  "open-weight-models",
+  "openai"
  ]
 }
