@@ -639,6 +639,7 @@
   "latent-space/2026-12-08-the-state-of-agentic-commerce-jan-urn-ceo-of-apify": "extraction",
   "latent-space/2026-12-10-inside-lovable-engineering-the-13b-vibe-coding-machine-a-latent-space": "extraction",
   "latent-space/2026-12-15-how-harbor-became-the-standard-for-ai-agent-evals-alex-shaw-manifest": "extraction",
+  "latent-space/2026-12-17-a-gpu-for-biology-adrian-veres-sam-sinai-dyno-therapeutics": "summary",
   "cognitive-revolution/2023-02-03-the-pixel-revolution-with-playground-ai-s-suhail-doshi": "extraction",
   "cognitive-revolution/2023-02-10-the-upside-and-downside-case-for-ai-with-nathan-labenz-and-erik-torenb": "extraction",
   "cognitive-revolution/2023-02-17-creating-compassionate-ai-with-replika-s-eugenia-kuyda": "extraction",
@@ -1897,6 +1898,7 @@
   "turing-post/2026-12-13-why-do-we-need-a-mathematical-city-axiom-math-s-version": "extraction",
   "turing-post/2026-12-14-insights-from-lauren-tan-lydia-hallie-steve-yegge-ai-coding-agents-got": "extraction",
   "turing-post/2026-12-15-simon-willison-ai-agents-made-me-more-productive-so-why-am-i-working-h": "extraction",
+  "turing-post/2026-12-16-why-everyone-is-talking-about-ncm-and-why-samsung-s-80b-memory-boom-is": "extraction",
   "epoch-ai/2025-01-16-ai-in-2030-scaling-bottlenecks-and-explosive-growth": "extraction",
   "epoch-ai/2025-03-28-is-it-3-years-or-3-decades-away-disagreements-on-agi-timelines": "extraction",
   "epoch-ai/2025-09-05-forecasting-ai-progress-until-2040": "extraction",
@@ -1991,6 +1993,7 @@
   "pragmatic-engineer/2026-11-25-how-anthropic-builds-software-in-2026-with-katelyn-lesse": "extraction",
   "pragmatic-engineer/2026-12-02-how-ramp-builds-with-ai": "extraction",
   "pragmatic-engineer/2026-12-09-building-a-bare-metal-cloud-provider-with-48-people-railway": "extraction",
+  "pragmatic-engineer/2026-12-16-building-ai-agents-with-angie-jones": "extraction",
   "moonshot/2025-03-10-driving-the-future": "extraction",
   "moonshot/2025-03-17-essential-connections": "extraction",
   "moonshot/2025-03-24-machines-that-think-the-ai-moonshot": "extraction",
@@ -3776,7 +3779,8 @@
   "in-the-loop-ai/2026-12-10-he-s-not-a-biologist-how-ryan-xu-and-an-ai-found-235-000-new-species-o": "extraction",
   "in-the-loop-ai/2026-12-11-why-meta-will-win-the-ai-agent-race": "extraction",
   "in-the-loop-ai/2026-12-14-google-s-new-ai-can-predict-how-our-cells-talk-to-each-other": "extraction",
-  "in-the-loop-ai/2026-12-15-openai-s-gpt-6-3-astra-costs-one-tenth-of-anthropic-s-best-model": "extraction"
+  "in-the-loop-ai/2026-12-15-openai-s-gpt-6-3-astra-costs-one-tenth-of-anthropic-s-best-model": "extraction",
+  "in-the-loop-ai/2026-12-16-openai-s-skydive-lets-you-run-your-computer-just-by-talking": "extraction"
  },
  "topics": {
   "machine-learning": {
@@ -4174,7 +4178,7 @@
     ]
    },
    "turing-post": {
-    "extractionEpisodes": 9,
+    "extractionEpisodes": 10,
     "related": [
      {
       "name": "Physical AI",
@@ -4682,7 +4686,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 72,
+    "extractionEpisodes": 73,
     "related": [
      {
       "name": "Data centers and power",
@@ -4697,10 +4701,10 @@
       "mentions": 8
      },
      {
-      "name": "AI bubble",
+      "name": "Open-weight models",
       "kind": "concept",
       "central": 3,
-      "mentions": 14
+      "mentions": 17
      }
     ]
    }
@@ -5840,8 +5844,14 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 49,
+    "extractionEpisodes": 50,
     "related": [
+     {
+      "name": "Open-weight models",
+      "kind": "concept",
+      "central": 3,
+      "mentions": 7
+     },
      {
       "name": "OpenClaw",
       "kind": "product",
@@ -5849,16 +5859,10 @@
       "mentions": 4
      },
      {
-      "name": "Open-weight models",
+      "name": "AI regulation",
       "kind": "concept",
       "central": 2,
-      "mentions": 6
-     },
-     {
-      "name": "Andrej Karpathy",
-      "kind": "person",
-      "central": 2,
-      "mentions": 4
+      "mentions": 11
      }
     ]
    }
@@ -6928,6 +6932,29 @@
      }
     ]
    },
+   "pragmatic-engineer": {
+    "extractionEpisodes": 1,
+    "related": [
+     {
+      "name": "Agent loop",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Agent security",
+      "kind": "concept",
+      "central": 1,
+      "mentions": 1
+     },
+     {
+      "name": "Agentic AI Foundation",
+      "kind": "organization",
+      "central": 1,
+      "mentions": 1
+     }
+    ]
+   },
    "moonshot": {
     "extractionEpisodes": 1,
     "related": [
@@ -7508,7 +7535,7 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 21,
+    "extractionEpisodes": 22,
     "related": [
      {
       "name": "Tesla",
@@ -8156,7 +8183,7 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 96,
+    "extractionEpisodes": 97,
     "related": [
      {
       "name": "Anthropic",
@@ -8179,7 +8206,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 130,
+    "extractionEpisodes": 131,
     "related": [
      {
       "name": "Anthropic",
@@ -8342,7 +8369,7 @@
     ]
    },
    "turing-post": {
-    "extractionEpisodes": 6,
+    "extractionEpisodes": 7,
     "related": [
      {
       "name": "Autonomous driving",
@@ -9105,7 +9132,7 @@
     ]
    },
    "ai-daily-brief": {
-    "extractionEpisodes": 52,
+    "extractionEpisodes": 53,
     "related": [
      {
       "name": "US–China AI competition",
@@ -11795,7 +11822,7 @@
     ]
    },
    "pragmatic-engineer": {
-    "extractionEpisodes": 7,
+    "extractionEpisodes": 8,
     "related": [
      {
       "name": "AI coding agents",
@@ -12652,22 +12679,22 @@
     ]
    },
    "pragmatic-engineer": {
-    "extractionEpisodes": 7,
+    "extractionEpisodes": 8,
     "related": [
+     {
+      "name": "Model Context Protocol",
+      "kind": "product",
+      "central": 2,
+      "mentions": 4
+     },
      {
       "name": "AI and jobs",
       "kind": "concept",
       "central": 2,
-      "mentions": 2
+      "mentions": 3
      },
      {
       "name": "AI code review",
-      "kind": "concept",
-      "central": 2,
-      "mentions": 2
-     },
-     {
-      "name": "AI coding agents",
       "kind": "concept",
       "central": 2,
       "mentions": 2
@@ -12790,7 +12817,7 @@
     ]
    },
    "in-the-loop-ai": {
-    "extractionEpisodes": 52,
+    "extractionEpisodes": 53,
     "related": [
      {
       "name": "Open-weight models",

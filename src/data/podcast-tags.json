@@ -2686,6 +2686,11 @@
   "training-and-rl",
   "ai-safety"
  ],
+ "latent-space/2026-12-17-a-gpu-for-biology-adrian-veres-sam-sinai-dyno-therapeutics": [
+  "ai-for-science",
+  "infrastructure-and-chips",
+  "science"
+ ],
  "cognitive-revolution/2023-02-03-the-pixel-revolution-with-playground-ai-s-suhail-doshi": [
   "consumer-ai",
   "open-weight-models",
@@ -7865,6 +7870,10 @@
   "models-and-benchmarks",
   "anthropic"
  ],
+ "turing-post/2026-12-16-why-everyone-is-talking-about-ncm-and-why-samsung-s-80b-memory-boom-is": [
+  "infrastructure-and-chips",
+  "nvidia"
+ ],
  "epoch-ai/2025-01-16-ai-in-2030-scaling-bottlenecks-and-explosive-growth": [
   "infrastructure-and-chips",
   "models-and-benchmarks",
@@ -8281,6 +8290,11 @@
  ],
  "pragmatic-engineer/2026-12-09-building-a-bare-metal-cloud-provider-with-48-people-railway": [
   "software-engineering"
+ ],
+ "pragmatic-engineer/2026-12-16-building-ai-agents-with-angie-jones": [
+  "agents",
+  "context-engineering",
+  "models-and-benchmarks"
  ],
  "moonshot/2025-03-10-driving-the-future": [
   "physical-ai"
@@ -15424,6 +15438,11 @@
  ],
  "in-the-loop-ai/2026-12-15-openai-s-gpt-6-3-astra-costs-one-tenth-of-anthropic-s-best-model": [
   "generative-media",
+  "physical-ai",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-12-16-openai-s-skydive-lets-you-run-your-computer-just-by-talking": [
+  "agents",
   "physical-ai",
   "openai"
  ]
