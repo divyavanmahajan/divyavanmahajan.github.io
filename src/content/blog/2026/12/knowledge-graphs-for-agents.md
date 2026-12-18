@@ -1,7 +1,7 @@
 ---
 title: "Two kinds of graph: what KumoRFM, NVIDIA Auto-Ontology and OntoBricks each do for agents"
 description: "A relational foundation model and an ontology both turn your database into a graph, but they answer different questions. A plain-English look at KumoRFM-2 (now NVIDIA Kumo Relational), NVIDIA Auto-Ontology and Databricks Labs OntoBricks, how they fit together, and how well each one works with Databricks."
-pubDate: 2026-12-18
+pubDate: 2026-12-16
 author: "Divya van Mahajan"
 categories: ["AI", "Enterprise Architecture"]
 tags: ["enterprise-context", "context-engineering", "ai-agents", "data-architecture", "knowledge-management", "mcp"]
