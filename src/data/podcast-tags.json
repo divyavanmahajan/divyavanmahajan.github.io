@@ -1559,6 +1559,11 @@
   "software-engineering",
   "anthropic"
  ],
+ "practical-ai/2026-12-17-an-ai-agent-walks-into-a-bank": [
+  "infrastructure-and-chips",
+  "ai-safety",
+  "nvidia"
+ ],
  "latent-space/2023-02-23-chatgpt-gpt4-hype-and-building-llm-native-products-with-logan-kilpatri": [
   "consumer-ai",
   "context-engineering",
@@ -2690,6 +2695,11 @@
   "ai-for-science",
   "infrastructure-and-chips",
   "science"
+ ],
+ "latent-space/2026-12-17-the-state-of-agent-engineering-harrison-chase-julia-schottenstein-lang": [
+  "context-engineering",
+  "enterprise-adoption",
+  "software-engineering"
  ],
  "cognitive-revolution/2023-02-03-the-pixel-revolution-with-playground-ai-s-suhail-doshi": [
   "consumer-ai",
@@ -7538,6 +7548,12 @@
   "ai-safety",
   "anthropic"
  ],
+ "no-priors/2026-12-17-what-s-next-in-ai-for-2027-rsi-biology-robotics-cybersecurity": [
+  "ai-safety",
+  "ai-for-science",
+  "science",
+  "anthropic"
+ ],
  "turing-post/2025-04-28-when-will-we-speak-without-language-barrier-a-conversation-with-mati-s": [
   "generative-media",
   "open-weight-models"
@@ -7873,6 +7889,10 @@
  "turing-post/2026-12-16-why-everyone-is-talking-about-ncm-and-why-samsung-s-80b-memory-boom-is": [
   "infrastructure-and-chips",
   "nvidia"
+ ],
+ "turing-post/2026-12-17-yann-lecun-s-jepa-just-hit-the-limit-of-offline-ai-here-s-what-comes-n": [
+  "generative-media",
+  "physical-ai"
  ],
  "epoch-ai/2025-01-16-ai-in-2030-scaling-bottlenecks-and-explosive-growth": [
   "infrastructure-and-chips",
@@ -9890,6 +9910,11 @@
   "openai",
   "nvidia",
   "apple"
+ ],
+ "moonshots-diamandis/2026-12-17-2027-predictions-ai-cracks-physics-quantum-computing-is-cooked-and-bit": [
+  "agents",
+  "jobs-and-work",
+  "physics-and-space"
  ],
  "mckinsey/2015-12-15-going-from-fragile-to-agile": [],
  "mckinsey/2016-01-12-how-companies-become-digital-leaders": [],
@@ -13867,6 +13892,10 @@
  "benji-ai-playground/2026-12-15-minimax-h3-character-swap-codecopsd-in-comfyui-token-drop-and-how-is-t": [
   "generative-media"
  ],
+ "benji-ai-playground/2026-12-17-ideogram-4-6-in-comfyui-image-edit-without-drift-really-say-bye-to-pho": [
+  "generative-media",
+  "open-weight-models"
+ ],
  "in-the-loop-ai/2025-05-08-ai-robots-and-the-10t-arms-race": [
   "consumer-ai",
   "ai-coding",
@@ -15444,6 +15473,13 @@
  "in-the-loop-ai/2026-12-16-openai-s-skydive-lets-you-run-your-computer-just-by-talking": [
   "agents",
   "physical-ai",
+  "openai"
+ ],
+ "in-the-loop-ai/2026-12-17-ai-is-now-building-the-ai-labs-from-code-to-chips": [
+  "agents",
+  "jobs-and-work",
+  "anthropic",
+  "google",
   "openai"
  ]
 }
