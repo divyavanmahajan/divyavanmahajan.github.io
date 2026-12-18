@@ -1,24 +1,24 @@
 ---
-title: "Three kinds of graph: what KumoRFM, Auto-Ontology, OntoBricks, Fabric IQ and GraphRAG each do for agents"
-description: "A relational foundation model, an ontology and an LLM-extracted document graph all get called a knowledge graph, but they answer different questions. A plain-English look at KumoRFM-2 (now NVIDIA Kumo Relational), NVIDIA Auto-Ontology, Databricks Labs OntoBricks, Microsoft Fabric IQ and Microsoft GraphRAG, how they fit together, and how well each one works with Databricks."
+title: "Three kinds of graph: what KumoRFM, Auto-Ontology, OntoBricks, Fabric IQ, GraphRAG and Foundry IQ each do for agents"
+description: "A relational foundation model, an ontology and an LLM-extracted document graph all get called a knowledge graph, but they answer different questions. A plain-English look at KumoRFM-2 (now NVIDIA Kumo Relational), NVIDIA Auto-Ontology, Databricks Labs OntoBricks, Microsoft Fabric IQ, Microsoft GraphRAG and its successor GraphRAG Zero in Foundry IQ, how they fit together, and how well each one works with Databricks."
 pubDate: 2026-12-16
 author: "Divya van Mahajan"
 categories: ["AI", "Enterprise Architecture"]
 tags: ["enterprise-context", "context-engineering", "ai-agents", "data-architecture", "knowledge-management", "mcp"]
-series: "platform_plays-012"
 draft: false
 linkedin: false
 ---
 
 "Put a knowledge graph under your agents" has become standard advice. But three very different things now go by that name. One kind of graph helps an agent *predict*. One helps it *understand* your business terms. The third helps it *read* your documents. If you mix them up, you buy the wrong tool.
 
-Five releases show the split:
+Six releases show the split:
 
 - **KumoRFM-2**, now **NVIDIA Kumo Relational**: a pre-trained model that treats your database as a graph and predicts churn or demand without per-task training.
 - **NVIDIA Auto-Ontology**: an open-source library that drafts an ontology from your database for experts to review, then helps agents write correct SQL.
 - **Databricks Labs OntoBricks**: an app for designing a formal ontology on Unity Catalog tables and exposing it to agents.
 - **Microsoft Fabric IQ**: an ontology that binds business concepts, rules and Power BI measures to data in OneLake.
-- **Microsoft GraphRAG**: a research library in which a language model builds a graph from documents, now carried on in Microsoft's Foundry IQ.
+- **Microsoft GraphRAG**: a research library in which a language model builds a graph from documents.
+- **Microsoft Foundry IQ knowledge graphs**: the managed successor on Azure, with GraphRAG Zero for themes and an ontology-guided entity graph.
 
 Below: the three kinds of graph in one small example, each tool, how they fit together and how each works with Databricks. It follows my comparison of [enterprise context layers](/posts/2026/12/enterprise-context-layers-compared/) and the posts on [Interoperable Context](/posts/2026/12/interoperable-context/) and the [Open Knowledge Format](/til/2026/12/open-knowledge-format/). All benchmark figures below are the vendors' own.
 
@@ -51,7 +51,7 @@ Next to it sit the customers' emails, support tickets and contracts.
 
 NVIDIA's Auto-Ontology post puts the problem that ontologies solve well: "With the wrong definition, an agent can write valid SQL that answers a different business question." ([NVIDIA](https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/)). A relational model solves a different problem. Kumo co-founder Jure Leskovec put it this way: "Database is not a document, it is a graph of relationships" ([PR Newswire](https://www.prnewswire.com/news-releases/kumo-launches-kumorfm-2-the-first-foundation-model-to-outperform-machine-learning-on-enterprise-data-scaling-to-500-billion-rows-302741975.html)). GraphRAG starts from the documents that sentence excludes.
 
-## The five tools
+## The six tools
 
 ### KumoRFM-2, now NVIDIA Kumo Relational
 
@@ -107,9 +107,22 @@ One more thing changed this week. Databricks renamed Genie Ontology to [Unity On
 
 **Cost.** Indexing is the expensive part: the README says to start small, and graph extraction is about 75% of indexing cost. A cheaper "fast" mode uses classic NLP instead. Microsoft Research then built [LazyGraphRAG](https://www.microsoft.com/en-us/research/blog/lazygraphrag-setting-a-new-standard-for-quality-and-cost/), which postpones all language-model work until a question arrives. In Microsoft's tests, indexing cost fell to 0.1% of full GraphRAG's, and answers to global questions were of comparable quality at more than 700 times lower query cost. LazyGraphRAG is not in the open-source library.
 
-**Where it lives now.** At Ignite, Microsoft added [knowledge graphs to Foundry IQ](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/foundry-iq-introducing-knowledge-graphs-engineered-for-agents/4572683) (Azure AI Search), in public preview. A *topic graph* groups content into communities from existing embeddings, for broad questions. An *entity graph* extracts entities from documents, guided by an ontology you supply as JSON-LD with OWL classes, and you can query it in GQL with citations ([docs](https://learn.microsoft.com/en-us/azure/search/knowledge-graph-features-overview)). Microsoft Research [says](https://www.microsoft.com/en-us/research/story/the-evolution-of-graphrag-advancing-systems-and-evaluation-together/) its newest version, GraphRAG Zero, is now an option in Foundry IQ and makes no language-model calls at indexing time.
+**Where it lives now.** Microsoft carried the ideas into a product, Foundry IQ, covered next.
 
 *What only it does:* it answers questions about a whole document collection, not only about the passages that match the query.
+
+### Microsoft Foundry IQ knowledge graphs and GraphRAG Zero
+
+**What it is.** Foundry IQ, labelled "Foundry IQ (Azure AI Search)" in Microsoft's docs, is the document part of Microsoft IQ, next to Fabric IQ for business data. At Ignite (17 November 2026) Microsoft added [knowledge graphs](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/foundry-iq-introducing-knowledge-graphs-engineered-for-agents/4572683) in public preview. There are two kinds, for two kinds of question ([overview](https://learn.microsoft.com/en-us/azure/search/knowledge-graph-features-overview)):
+
+- A **topic graph** groups related content into communities and arranges them in a hierarchy. It needs no ontology. It is for broad questions such as "what topics do the customer feedback documents cover?", and it works by sampling evidence across topics on top of your existing vector search ([how-to](https://learn.microsoft.com/en-us/azure/search/agentic-knowledge-source-how-to-topic-graph)).
+- An **entity graph** extracts people, organisations, products and their relationships from documents in Blob Storage. You must supply an ontology, written as a small JSON-LD document with OWL classes and properties, and the service extracts only those types. You query it through a knowledge base in natural language, or directly in GQL, with source citations ([how-to](https://learn.microsoft.com/en-us/azure/search/agentic-knowledge-source-how-to-entity-graph)).
+
+**GraphRAG Zero.** Microsoft Research [describes](https://www.microsoft.com/en-us/research/story/the-evolution-of-graphrag-advancing-systems-and-evaluation-together/) GraphRAG Zero as the latest, lightweight version of GraphRAG and says it "is now available as an option within Foundry IQ (Azure AI Search)". The big change: it "eliminates LLM calls at index time". It builds its graph from the geometry of text embeddings instead of from language-model extraction, and it can also retrieve without any language-model call at query time, so retrieval takes under a second. The path there was gradual: the original GraphRAG used a model for everything, LazyGraphRAG moved the model work to question time, and GraphRAG Zero takes it out of indexing altogether. In Microsoft's own test on podcast transcripts and news articles, coverage of the points a good answer to a global question should contain rose from 53.4% with plain vector search to 57.4% with GraphRAG Zero, using the same embedding model and answer model. That is a modest gain, but it comes almost free. The Learn pages don't use the name, but the description matches the topic graph. GitHub's Repo Mind Light also ships with it.
+
+**Cost and status.** Both graph types are in public preview. During the preview there is no extra charge for the entity graph itself, but you pay for the model tokens used to extract it, so Microsoft advises estimating cost from corpus size and the number of entities extracted. The entity graph reads Blob Storage only for now: no ADLS Gen2, and no permission or sensitivity-label ingestion. Microsoft also announced SharePoint grounding with each user's permissions enforced, and a small model, Microsoft Retriever 1, that plans searches without a frontier model (both preview).
+
+*What only it does:* it gives you GraphRAG-style answers over documents as a managed service, with no graph database to build, and it lets your ontology decide which entities the text graph contains. That ontology link is what joins the third kind of graph to the second.
 
 ## How they fit together
 
@@ -147,6 +160,8 @@ I checked the docs and, where possible, the code. "Native" means it runs inside 
 In short, only OntoBricks runs natively in Databricks, with no SLA and a Databricks-only licence. Auto-Ontology connects like any SQL engine, with good per-user identity. Kumo Relational reads tables and metric views through its client, but agents call it through code, not MCP; its former Databricks native app pages now redirect.
 
 Fabric IQ reaches Azure Databricks data only through OneLake mirroring, which is read-only and copies no data. The ontology docs list mirrored databases as a source, but I found no page that names a mirrored Databricks catalog, so test that binding. Your Databricks definitions (metric views, Unity Ontology) do not come across, so you would maintain a second set in Fabric. Microsoft's GraphRAG has no Databricks integration; you can run it in a notebook and load its parquet output into Delta yourself. Databricks' own "GraphRAG" [examples](https://www.databricks.com/blog/building-improving-and-deploying-knowledge-graph-rag-systems-databricks) use Neo4j and LangChain, not this library.
+
+Foundry IQ's entity graph reads Azure Blob Storage only for now, with no ADLS Gen2, so Databricks data has to be exported to Blob first. I found no documented Databricks integration for it.
 
 ## What I would do
 
