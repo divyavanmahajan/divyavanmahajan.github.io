@@ -2,6 +2,7 @@
 title: "What the Research Says About LLM-Built Wikis, and What It Means for Enterprise Context"
 description: "Karpathy's LLM wiki, STORM, GraphRAG, RAPTOR, HippoRAG and the 2026 work on agent memory, read side by side: what makes an LLM-maintained knowledge base reliable, how it fails, how to test it, and what that means for companies building context from documents, meetings and tickets."
 pubDate: 2026-12-06
+updatedDate: 2026-12-16
 tags: ["llm-wiki", "knowledge-management", "enterprise-context", "rag", "context-engineering", "ai-agents"]
 draft: false
 ---
@@ -60,14 +61,14 @@ What it already has from the research:
 - **A full, deterministic rebuild.** The expensive LLM step runs only on new episodes. The cheap page build runs from scratch every time and deletes pages that have lost their sources. That is "compile" taken literally, and it avoids drift, because no page is ever a summary of an earlier version of itself.
 - **Time-based summaries.** Monthly and yearly pages per show, written from verified claims.
 
-What it lacks:
+What it lacked when I first wrote this, and what I have added since (update, 16 December 2026):
 
-- **Topic hierarchy.** "Related" is co-occurrence counting, not GraphRAG-style communities with their own summaries. A question about the main themes in agent tooling this year still needs search plus an agent.
-- **Contradiction handling.** The timeline lists claims by date. If two guests disagree, both appear, and nothing flags the conflict.
-- **Temporal validity.** Pages have `created` and `updated` dates, but no claim is ever marked as superseded.
-- **Synthesis.** A page's description is copied from one extraction, not written from all of them. That is safer, but thinner than a real wiki article.
-- **An evaluation set.** The quote check tests grounding, not usefulness. I have no fixed list of questions to re-run after each rebuild.
-- **Truth.** A verified quote proves the show said it, not that it is true. Every page says so.
+- **Topic hierarchy: added.** The builder now groups pages into topic communities over the co-occurrence graph (Louvain clustering), 189 across all shows, each with a short LLM summary written only from the claims on its pages. That is close to GraphRAG's cheaper "fast" mode, not the full entity-extraction version.
+- **Contradiction handling: added as a review file.** A lint script asks an LLM to compare claims about the same page and fact type across episodes. It found 353 possible contradictions (75 on facts, 21 on forecasts, 257 on opinions) and writes them to a review file. It never edits pages.
+- **Temporal validity: added.** Claims about prices, specs, benchmarks, business numbers and releases get a `valid_until` date, and a claim replaced by a newer value gets `superseded_by`. Of about 155,000 verified claims, 10,113 count as volatile, 7,211 are shown as possibly out of date and 451 as superseded.
+- **An evaluation set: added.** 40 questions with known answer episodes, re-run after rebuilds. The first run found the right episode or page first for 17, in the top 5 for 28 and in the top 10 for 32.
+- **Synthesis: still thin.** A page's description is still copied from one extraction, not written from all of them.
+- **Truth: unchanged.** A verified quote proves the show said it, not that it is true. Every page says so.
 
 ## What it means for enterprise context
 
@@ -86,7 +87,4 @@ Google's loop covers three gaps in my own pipeline: freshness, conflicts and hum
 
 ## What I'd add next
 
-- A **lint job** that compares claims about the same entity across episodes and writes possible contradictions to a review file, without editing pages.
-- **Community summaries** over the co-occurrence graph, one level up, rebuilt with the pages.
-- A small **question set** (30-50 questions with known episodes) to check search and wiki answers after each rebuild.
-- `valid_until` or `superseded_by` on claims about products and prices, the parts of a podcast wiki that go stale fastest.
+All four items I listed here are now built (see above). What's left: real synthesis per page from all its claims, with the quote check still applied, and a larger question set that also tests the community summaries.
