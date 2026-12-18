@@ -1,11 +1,23 @@
 {
   "date": "2026-12-17",
-  "episodeCount": 1,
-  "headline": "Latent Space spoke with Adrian Veres and Sam Sinai of Dyno Therapeutics about using machine learning to design gene-therapy delivery capsids.",
+  "episodeCount": 9,
+  "headline": "Several shows described AI agents now doing a large share of work inside labs, banks and software teams, while NLW weighed an Anthropic report showing productivity gains in AI-exposed industries against rising worker anxiety, and year-end episodes made bold 2027 predictions.",
   "themes": [
-    {"title": "Machine learning for gene-therapy delivery",
-     "body": "Adrian Veres and Sam Sinai describe how Dyno Therapeutics pairs massively multiplexed in vivo experiments with machine learning to design gene-therapy delivery capsids. In their account, model-proposed candidates replace discovery experiments that used to take a year and cost about a million dollars each. The hosts frame Dyno's approach as a kind of GPU for biology: faster, cheaper search through candidate designs.",
-     "eps": ["latent-space/2026-12-17"]}
+    {"title": "Agents doing the work",
+     "body": "Ejaaz Ahamadeen says agents at Anthropic outnumber employees about 8 to 1 and that OpenAI used AI to design a chip rivalling Nvidia's. Harrison Chase says LangChain, now valued at $3 billion, sees a shift toward persistent, proactive agents. Aser Blanco of NVIDIA says banks report 25% productivity gains for commercial bankers from orchestrated agents.",
+     "eps": ["in-the-loop-ai/2026-12-17", "latent-space/2026-12-17-the-state-of-agent-engin", "practical-ai/2026-12-17"]},
+    {"title": "Productivity up, job anxiety too",
+     "body": "NLW covers the Anthropic Economic Index: workers in AI-exposed industries produced over 20% more per hour than before ChatGPT, yet unemployment and wages show no visible effect. He contrasts that with hiring freezes and worker anxiety. Ejaaz Ahamadeen argues humans have become the bottleneck and that junior roles are most at risk.",
+     "eps": ["aidb/2026-12-17", "in-the-loop-ai/2026-12-17"]},
+    {"title": "Governing agents and security",
+     "body": "Blanco proposes treating agents the way banks treat employees, with trust, controls and monitoring from day zero. Sarah Guo argues large companies cannot test and patch AI-found vulnerabilities fast enough and expects a large DevSecOps upgrade. Chase frames LangChain's products around designed, observed, improved and governed agent behavior.",
+     "eps": ["practical-ai/2026-12-17", "no-priors/2026-12-17", "latent-space/2026-12-17-the-state-of-agent-engin"]},
+    {"title": "Predictions for 2027",
+     "body": "Elad Gil predicts 99% of people will barely be affected by AI next year while a small minority accelerates. On Moonshots, Emad Mostaque predicts AI finds a grand unified theory of physics and digital-twin layoffs begin, Salim Ismail predicts Bitcoin at $200,000, and Alexander Wissner-Gross calls quantum computing 'cooked'.",
+     "eps": ["no-priors/2026-12-17", "moonshots-diamandis/2026-12-17"]},
+    {"title": "Models for science and images",
+     "body": "Ksenia Se reviews two JEPA papers from Yann LeCun and collaborators, including a proof that world models trained only on offline data cannot answer individual what-if questions in general. Dyno Therapeutics describes pairing large experiments with machine learning to speed up gene-therapy discovery. Benji finds Ideogram 4.6 Dev edits precise in ComfyUI.",
+     "eps": ["turing-post/2026-12-17", "latent-space/2026-12-17-a-gpu-for-biology-adrian", "benji-ai-playground/2026-12-17"]}
   ],
-  "whyItMatters": "The episode shows a pattern that applies beyond biology: pairing high-throughput experiments with models that propose the next candidates can shorten slow, expensive discovery cycles, provided the data pipeline feeds results back into the model."
+  "whyItMatters": "As agents take on real work, technology leaders need governance, monitoring and patching capacity designed for agents from the start, and should track productivity gains alongside the effect on entry-level hiring."
 }

@@ -2,24 +2,112 @@
  "date": "2026-12-17",
  "month": "2026-12",
  "weekday": "Thursday",
- "generated": "2026-12-17",
- "episodeCount": 1,
+ "generated": "2026-12-18",
+ "episodeCount": 9,
  "counts": {
-  "latent-space": 1
+  "aidb": 1,
+  "benji-ai-playground": 1,
+  "in-the-loop-ai": 1,
+  "latent-space": 2,
+  "moonshots-diamandis": 1,
+  "no-priors": 1,
+  "practical-ai": 1,
+  "turing-post": 1
  },
- "headline": "Latent Space spoke with Adrian Veres and Sam Sinai of Dyno Therapeutics about using machine learning to design gene-therapy delivery capsids.",
+ "headline": "Several shows described AI agents now doing a large share of work inside labs, banks and software teams, while NLW weighed an Anthropic report showing productivity gains in AI-exposed industries against rising worker anxiety, and year-end episodes made bold 2027 predictions.",
  "themes": [
   {
-   "title": "Machine learning for gene-therapy delivery",
-   "body": "Adrian Veres and Sam Sinai describe how Dyno Therapeutics pairs massively multiplexed in vivo experiments with machine learning to design gene-therapy delivery capsids. In their account, model-proposed candidates replace discovery experiments that used to take a year and cost about a million dollars each. The hosts frame Dyno's approach as a kind of GPU for biology: faster, cheaper search through candidate designs.",
+   "title": "Agents doing the work",
+   "body": "Ejaaz Ahamadeen says agents at Anthropic outnumber employees about 8 to 1 and that OpenAI used AI to design a chip rivalling Nvidia's. Harrison Chase says LangChain, now valued at $3 billion, sees a shift toward persistent, proactive agents. Aser Blanco of NVIDIA says banks report 25% productivity gains for commercial bankers from orchestrated agents.",
    "eps": [
-    "latent-space/2026-12-17-a-gpu-for-biology-adrian-veres-sam-sinai-dyno-therapeutics"
+    "in-the-loop-ai/2026-12-17-ai-is-now-building-the-ai-labs-from-code-to-chips",
+    "latent-space/2026-12-17-the-state-of-agent-engineering-harrison-chase-julia-schottenstein-lang",
+    "practical-ai/2026-12-17-an-ai-agent-walks-into-a-bank"
+   ]
+  },
+  {
+   "title": "Productivity up, job anxiety too",
+   "body": "NLW covers the Anthropic Economic Index: workers in AI-exposed industries produced over 20% more per hour than before ChatGPT, yet unemployment and wages show no visible effect. He contrasts that with hiring freezes and worker anxiety. Ejaaz Ahamadeen argues humans have become the bottleneck and that junior roles are most at risk.",
+   "eps": [
+    "aidb/2026-12-17-why-ai-job-anxiety-is-so-high-when-unemployment-is-so-low",
+    "in-the-loop-ai/2026-12-17-ai-is-now-building-the-ai-labs-from-code-to-chips"
+   ]
+  },
+  {
+   "title": "Governing agents and security",
+   "body": "Blanco proposes treating agents the way banks treat employees, with trust, controls and monitoring from day zero. Sarah Guo argues large companies cannot test and patch AI-found vulnerabilities fast enough and expects a large DevSecOps upgrade. Chase frames LangChain's products around designed, observed, improved and governed agent behavior.",
+   "eps": [
+    "practical-ai/2026-12-17-an-ai-agent-walks-into-a-bank",
+    "no-priors/2026-12-17-what-s-next-in-ai-for-2027-rsi-biology-robotics-cybersecurity",
+    "latent-space/2026-12-17-the-state-of-agent-engineering-harrison-chase-julia-schottenstein-lang"
+   ]
+  },
+  {
+   "title": "Predictions for 2027",
+   "body": "Elad Gil predicts 99% of people will barely be affected by AI next year while a small minority accelerates. On Moonshots, Emad Mostaque predicts AI finds a grand unified theory of physics and digital-twin layoffs begin, Salim Ismail predicts Bitcoin at $200,000, and Alexander Wissner-Gross calls quantum computing 'cooked'.",
+   "eps": [
+    "no-priors/2026-12-17-what-s-next-in-ai-for-2027-rsi-biology-robotics-cybersecurity",
+    "moonshots-diamandis/2026-12-17-2027-predictions-ai-cracks-physics-quantum-computing-is-cooked-and-bit"
+   ]
+  },
+  {
+   "title": "Models for science and images",
+   "body": "Ksenia Se reviews two JEPA papers from Yann LeCun and collaborators, including a proof that world models trained only on offline data cannot answer individual what-if questions in general. Dyno Therapeutics describes pairing large experiments with machine learning to speed up gene-therapy discovery. Benji finds Ideogram 4.6 Dev edits precise in ComfyUI.",
+   "eps": [
+    "turing-post/2026-12-17-yann-lecun-s-jepa-just-hit-the-limit-of-offline-ai-here-s-what-comes-n",
+    "latent-space/2026-12-17-a-gpu-for-biology-adrian-veres-sam-sinai-dyno-therapeutics",
+    "benji-ai-playground/2026-12-17-ideogram-4-6-in-comfyui-image-edit-without-drift-really-say-bye-to-pho"
    ]
   }
  ],
- "whyItMatters": "The episode shows a pattern that applies beyond biology: pairing high-throughput experiments with models that propose the next candidates can shorten slow, expensive discovery cycles, provided the data pipeline feeds results back into the model.",
- "themesEpisodeCount": 1,
+ "whyItMatters": "As agents take on real work, technology leaders need governance, monitoring and patching capacity designed for agents from the start, and should track productivity gains alongside the effect on entry-level hiring.",
+ "themesEpisodeCount": 9,
  "episodes": [
+  {
+   "key": "aidb/2026-12-17-why-ai-job-anxiety-is-so-high-when-unemployment-is-so-low",
+   "show": "aidb",
+   "showName": "The AI Daily Brief",
+   "date": "2026-12-17",
+   "slug": "why-ai-job-anxiety-is-so-high-when-unemployment-is-so-low",
+   "title": "Why AI Job Anxiety Is So High When Unemployment Is So Low",
+   "url": "https://www.patreon.com/posts/178572846",
+   "youtube": null,
+   "guests": [],
+   "durationMin": null,
+   "summary": "Headlines cover OpenAI's planned spring IPO, Google's bespoke cyber model Titanium, Meta's Muse on smart glasses and Meta's new token budgets. The main episode examines the latest Anthropic Economic Index report on productivity, unemployment and wages. It contrasts calm macro labor data with hiring freezes, long unemployment durations and rising worker anxiety about AI.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "benji-ai-playground/2026-12-17-ideogram-4-6-in-comfyui-image-edit-without-drift-really-say-bye-to-pho",
+   "show": "benji-ai-playground",
+   "showName": "Benji's AI Playground (Innovate Futures)",
+   "date": "2026-12-17",
+   "slug": "ideogram-4-6-in-comfyui-image-edit-without-drift-really-say-bye-to-pho",
+   "title": "Ideogram 4.6 In ComfyUI Image Edit Without Drift! Really Say Bye To Photoshop",
+   "url": "https://www.youtube.com/watch?v=_zLYhroV-_Q",
+   "youtube": "https://www.youtube.com/watch?v=_zLYhroV-_Q",
+   "guests": [],
+   "durationMin": 10,
+   "summary": "Benji tests Ideogram 4.6 Dev, an open-weight image model, in ComfyUI with a focus on precise image editing. He walks through the required files, the native Magic Prompt, Ideogram 4 scheduler and SnapBack nodes, and runs three edits using a skin texture LoRA and a 2-step DMD2 distillation LoRA.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "in-the-loop-ai/2026-12-17-ai-is-now-building-the-ai-labs-from-code-to-chips",
+   "show": "in-the-loop-ai",
+   "showName": "In the Loop AI",
+   "date": "2026-12-17",
+   "slug": "ai-is-now-building-the-ai-labs-from-code-to-chips",
+   "title": "AI Is Now Building the AI Labs, From Code to Chips",
+   "url": "https://share.transistor.fm/s/ea5845d5",
+   "youtube": "https://www.youtube.com/watch?v=cXwMmTGI3eI",
+   "guests": [],
+   "durationMin": 13,
+   "summary": "In a solo episode, Ejaaz Ahamadeen describes how AI agents now do much of the work inside Anthropic, OpenAI and Google, and how OpenAI used AI to design a chip that rivals Nvidia's. He discusses labs racing to own every layer of the stack, Google walling off its apps from AI agents, open-source models closing the gap, and argues AI will change jobs rather than end them, while junior roles are at risk.",
+   "summarySource": "extraction",
+   "partial": false
+  },
   {
    "key": "latent-space/2026-12-17-a-gpu-for-biology-adrian-veres-sam-sinai-dyno-therapeutics",
    "show": "latent-space",
@@ -36,6 +124,88 @@
    "durationMin": 116,
    "summary": "Dyno pairs massively multiplexed in vivo experiments with machine learning to design gene-therapy delivery capsids, replacing year-long, million-dollar discovery experiments with model-proposed candidates.",
    "summarySource": "blog",
+   "partial": false
+  },
+  {
+   "key": "latent-space/2026-12-17-the-state-of-agent-engineering-harrison-chase-julia-schottenstein-lang",
+   "show": "latent-space",
+   "showName": "Latent Space",
+   "date": "2026-12-17",
+   "slug": "the-state-of-agent-engineering-harrison-chase-julia-schottenstein-lang",
+   "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+   "url": "https://latent.space/p/langchain-agents",
+   "youtube": null,
+   "guests": [
+    "Harrison Chase",
+    "Julia Schottenstein"
+   ],
+   "durationMin": 80,
+   "summary": "swyx and Alessio check in with LangChain's Harrison Chase and Julia Schottenstein after the company's Series C. Topics include LangChain's platform for agent engineering (LangGraph, LangSmith, LangSmith Engine, Deep Agents), the shift from tasks to goal-oriented persistent agents, internal agents like GTM Agent, OpenSUE/Robin and Content Studio, memory, governance, ROI and customer stories. The intro also covers the launch of Raven One, a trajectory-analysis model.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "moonshots-diamandis/2026-12-17-2027-predictions-ai-cracks-physics-quantum-computing-is-cooked-and-bit",
+   "show": "moonshots-diamandis",
+   "showName": "Moonshots with Peter Diamandis",
+   "date": "2026-12-17",
+   "slug": "2027-predictions-ai-cracks-physics-quantum-computing-is-cooked-and-bit",
+   "title": "2027 Predictions: AI Cracks Physics, Quantum Computing Is Cooked, and Bitcoin Hits $200K | EP #323",
+   "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c",
+   "youtube": "https://www.youtube.com/watch?v=xm8Z-S9QX1c",
+   "guests": [
+    "Emad Mostaque"
+   ],
+   "durationMin": 106,
+   "summary": "The Moonshot Mates and Emad Mostaque grade their 2026 predictions and each make three predictions for 2027. Topics include AI-run businesses, US open-weight models, cyber attacks, agent-wielding workers, a grand unified theory of physics, digital-twin layoffs, the Fermi paradox, Bitcoin at $200K, a Google–Anthropic merger and the claim that quantum computing is 'cooked'.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "no-priors/2026-12-17-what-s-next-in-ai-for-2027-rsi-biology-robotics-cybersecurity",
+   "show": "no-priors",
+   "showName": "No Priors",
+   "date": "2026-12-17",
+   "slug": "what-s-next-in-ai-for-2027-rsi-biology-robotics-cybersecurity",
+   "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
+   "url": "https://www.youtube.com/watch?v=mWmSEsssR9Y",
+   "youtube": "https://www.youtube.com/watch?v=mWmSEsssR9Y",
+   "guests": [],
+   "durationMin": 28,
+   "summary": "In this host-only end-of-year episode, Sarah Guo and Elad Gil review a month of rapid AI progress in math and look ahead to 2027. They cover AI drug discovery and regulation, biohacking, robotics, AI-designed hardware, agent teams, the cybersecurity 'vulnpocalypse', and a definition of recursive self-improvement. Elad Gil predicts that most people will barely notice AI next year while a small minority is massively accelerated.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "practical-ai/2026-12-17-an-ai-agent-walks-into-a-bank",
+   "show": "practical-ai",
+   "showName": "Practical AI",
+   "date": "2026-12-17",
+   "slug": "an-ai-agent-walks-into-a-bank",
+   "title": "An AI Agent Walks Into a Bank…",
+   "url": "https://share.transistor.fm/s/687949d4",
+   "youtube": "https://www.youtube.com/watch?v=9c4Y_VfXjIg",
+   "guests": [
+    "Aser Blanco"
+   ],
+   "durationMin": 51,
+   "summary": "Chris Benson interviews Aser Blanco, NVIDIA's Global Head of Banking and Insurance, about how AI is transforming banking. They cover bank-owned intelligence layers such as Revolut's banking foundation model, agentic layers and agent governance, AI-driven fraud defense and cybersecurity, and real-time banking. They close with predictions for agent-to-agent interactions, agentic commerce, personalized products and data centers in space.",
+   "summarySource": "extraction",
+   "partial": false
+  },
+  {
+   "key": "turing-post/2026-12-17-yann-lecun-s-jepa-just-hit-the-limit-of-offline-ai-here-s-what-comes-n",
+   "show": "turing-post",
+   "showName": "Turing Post",
+   "date": "2026-12-17",
+   "slug": "yann-lecun-s-jepa-just-hit-the-limit-of-offline-ai-here-s-what-comes-n",
+   "title": "Yann LeCun's JEPA Just Hit the Limit of Offline AI (Here's What Comes Next)",
+   "url": "https://www.turingpost.com/podcast/s/turing_post/yann_lecun_s_jepa_just_hit_the_limit_of_offline_ai_here_s_what_comes_next",
+   "youtube": "https://www.youtube.com/watch?v=oaIgPi4OLcU",
+   "guests": [],
+   "durationMin": 21,
+   "summary": "In this solo Attention Span episode, Ksenia Se walks through two November 18, 2026 JEPA papers from Yann LeCun and collaborators. One is on the content–geometry tradeoff and the Slow SVReg method; the other is on counterfactual world models and residual reuse. She discusses Randall Balestriero's note that offline data provably cannot support counterfactual reasoning about touch and contact, and reviews online-learning JEPA work (AdaJEPA, JEPA-TTT, OpTTA).",
+   "summarySource": "extraction",
    "partial": false
   }
  ]
