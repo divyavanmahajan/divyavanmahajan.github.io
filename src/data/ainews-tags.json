@@ -2625,5 +2625,10 @@
   "ai-coding",
   "anthropic",
   "openai"
+ ],
+ "2026-12-18-ai-is-moving-faster-than-science-can-keep-up": [
+  "ai-for-science",
+  "ai-safety",
+  "anthropic"
  ]
 }
