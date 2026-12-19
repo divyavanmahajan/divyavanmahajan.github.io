@@ -5,6 +5,7 @@ pubDate: 2026-12-18
 author: "Divya van Mahajan"
 categories: ["AI", "Enterprise Architecture"]
 tags: ["ai-agents", "ai-strategy", "transformation", "leadership", "agent-governance"]
+series: "agentic_org-001"
 draft: false
 linkedin: false
 ---
@@ -12,6 +13,8 @@ linkedin: false
 BCG published a short, sharp piece this month: [Building Agentic Organizations for Today and Tomorrow](https://www.bcg.com/publications/2026/redesign-organizations-for-ai-agents) by Stephen Robnett (4 December 2026). Its argument fits in one line: if you only add agents to the organization you have, you will end up, in its words, with "far more agents and much the same organization."
 
 Here is the article in summary, then what the podcasts add and what I take from it.
+
+*This is part 1 of the agentic organizations series. [Part 2: When Agents Write the Code, Redesign the Software Team](/posts/2026/12/agentic-software-development/) applies the same lens to software development.*
 
 ## The argument
 
