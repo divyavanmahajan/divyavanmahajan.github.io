@@ -2701,6 +2701,11 @@
   "enterprise-adoption",
   "software-engineering"
  ],
+ "latent-space/2026-12-18-dark-factories-are-total-bullshit-atlassian-ceo-mike-cannon-brookes": [
+  "context-engineering",
+  "enterprise-adoption",
+  "software-engineering"
+ ],
  "cognitive-revolution/2023-02-03-the-pixel-revolution-with-playground-ai-s-suhail-doshi": [
   "consumer-ai",
   "open-weight-models",
@@ -4480,6 +4485,13 @@
  "cognitive-revolution/2026-12-15-the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-b": [
   "context-engineering",
   "policy-and-regulation"
+ ],
+ "cognitive-revolution/2026-12-18-ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic": [
+  "ai-safety",
+  "agents",
+  "nlp-and-speech",
+  "anthropic",
+  "openai"
  ],
  "dwarkesh/2020-07-10-tyler-cowen-the-great-reset": [
   "economics-and-crypto"
@@ -7893,6 +7905,12 @@
  "turing-post/2026-12-17-yann-lecun-s-jepa-just-hit-the-limit-of-offline-ai-here-s-what-comes-n": [
   "generative-media",
   "physical-ai"
+ ],
+ "turing-post/2026-12-18-ai-models-didn-t-eat-their-harnesses-they-married-them": [
+  "agents",
+  "models-and-benchmarks",
+  "open-weight-models",
+  "hugging-face"
  ],
  "epoch-ai/2025-01-16-ai-in-2030-scaling-bottlenecks-and-explosive-growth": [
   "infrastructure-and-chips",
@@ -15481,5 +15499,10 @@
   "anthropic",
   "google",
   "openai"
+ ],
+ "in-the-loop-ai/2026-12-18-robots-just-had-their-chatgpt-moment": [
+  "physical-ai",
+  "infrastructure-and-chips",
+  "anthropic"
  ]
 }
