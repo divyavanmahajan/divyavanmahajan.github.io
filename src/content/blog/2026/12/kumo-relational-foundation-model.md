@@ -6,7 +6,7 @@ author: "Divya van Mahajan"
 categories: ["AI", "Enterprise Architecture"]
 tags: ["ai-agents", "data-architecture", "machine-learning", "enterprise-context", "knowledge-management"]
 series: "knowledge_graphs-002"
-draft: true
+draft: false
 linkedin: false
 ---
 
