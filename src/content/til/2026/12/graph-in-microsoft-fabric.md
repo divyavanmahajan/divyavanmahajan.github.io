@@ -3,7 +3,7 @@ title: "Graph in Microsoft Fabric: What It Is, How Agents Reach It, and Whether 
 description: "Graph in Microsoft Fabric builds a GQL property graph from OneLake tables. How to use it, its documented limits and price, the four ways an agent can reach it over MCP, an honest comparison with Neo4j, and why NVIDIA Kumo Relational is a different kind of tool."
 pubDate: 2026-12-18
 tags: ["microsoft-fabric", "graph-database", "gql", "knowledge-graph", "neo4j", "mcp", "enterprise-context"]
-draft: true
+draft: false
 ---
 
 Today I learned that **Graph in Microsoft Fabric is an analytics graph, not an operational graph database.** It reads lakehouse tables, builds a read-optimised copy of them as a graph, and lets you query that copy in GQL. You cannot write to it with GQL. That one fact settles most of the "can it replace Neo4j?" question.

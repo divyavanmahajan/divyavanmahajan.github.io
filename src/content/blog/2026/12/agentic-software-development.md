@@ -6,7 +6,7 @@ author: "Divya van Mahajan"
 categories: ["AI", "Coding"]
 tags: ["ai-agents", "software-development", "coding-assistants", "leadership", "security"]
 series: "agentic_org-002"
-draft: true
+draft: false
 linkedin: false
 ---
 
